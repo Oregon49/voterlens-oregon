@@ -62,3 +62,26 @@ html.vl-es .lang-note-es{display:block}
 .badge-note{font-size:.92em;margin:.2em 0 .6em}
 .badge-check{background:var(--goodbg);border:1px solid var(--good);border-radius:.5rem;padding:.6em .9em;margin:.8em 0}
 .badge-check strong{color:var(--good)}
+
+/* RWB refresh — Dec 2, 2026 (approved mockup voterlens-look-preview).
+   CSS/layout only: compact single-line header, thin red chrome accent,
+   rounded cards/buttons, neutral party labels. Grade colors untouched. */
+.site-head{border-bottom-width:3px}
+.header-bar-inner{min-height:56px}
+.brand-lockup{flex-wrap:nowrap;min-width:0}
+.brand-lockup span{white-space:nowrap}
+.header-actions{flex-wrap:nowrap;min-width:0}
+.header-share-button{box-shadow:0 3px 0 var(--accent)}
+.view-jump{top:64px;margin-top:58px}
+#jump-top,#jump-missing,#jump-federal,#jump-state,#jump-county,#jump-city,#jump-soil,#jump-judicial,#jump-measure{scroll-margin-top:140px}
+.share-confirmation{top:64px}
+.install-hint{top:64px}
+.mode-workspace{scroll-margin-top:70px}
+.person-card,.bill-card,.grade-explainer,.controls,.method,.measure-status,.ballot-group,.ballot-start,.feedback-panel,.quiz-question,.qa-card,.measure-example,.detail-head,.mode-workspace,.admin-panel,.metric,.candidate,.statement-card,.ballot-summary,.coverage-demo,.measure-card,.quiz-result,.completion-card,.ballot-caveats,.disclosure-banner,.vote-compact li,.match-list li,.grade-scale li,.grade-bands li,.axis-card,.ward-option,.demo-zip,.mode-choice,.booth-choice,.booth-card,.pilot-quiz,.candidate-quiz-result,.about-ballot,.feedback-invite,.email-preview,.admin-login,.admin-head,.admin-status,.admin-controls,.measure-fact,.find-measures,.voting-method,.run-office-door,.news-door,.bill-door,.rule-door,.rep-tracker-banner,.tour-dialog,.iphone-guide-box,.promise-vote,.promise-note,.promise-gap,.ward-confirm,.exact-address-panel,.coverage-strip,.scope-warning,.booth-notice,.sample-banner,.lean-placeholder,.org-output,.pick-link-box,.pick-row,.quiz-intro,.qr-output,.lang-note-es,.badge-check,.context-share,.sponsor-preview{border-radius:12px}
+button{border-radius:8px}
+.header-share-button,.header-exit-button,.header-install-button,.header-lang-button,.install-cta,.iphone-guide-close{border-radius:8px}
+input,select,textarea{border-radius:8px}
+input[type=search],select,.address-form input,.feedback-form textarea,.feedback-form input[type=text],.admin-login input,.pick-link-box input,.email-preview textarea{border-radius:8px}
+.party-chip,.status-chip,.tendency{background:var(--neutral);color:var(--muted)}
+@media(max-width:760px){.brand-lockup span{display:none}.header-bar-inner{gap:.5rem}}
+@media(max-width:640px){.header-exit-button{display:none}.header-actions{gap:.3rem}.header-share-button,.header-exit-button,.header-install-button,.header-lang-button{padding:.35rem .45rem;font-size:.92rem}}
