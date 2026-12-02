@@ -85,3 +85,7 @@ input[type=search],select,.address-form input,.feedback-form textarea,.feedback-
 .party-chip,.status-chip,.tendency{background:var(--neutral);color:var(--muted)}
 @media(max-width:760px){.brand-lockup span{display:none}.header-bar-inner{gap:.5rem}}
 @media(max-width:640px){.header-exit-button{display:none}.header-actions{gap:.3rem}.header-share-button,.header-exit-button,.header-install-button,.header-lang-button{padding:.35rem .45rem;font-size:.92rem}}
+/* Jump-to-politician dropdown — Dec 2, 2026 */
+.jump-row{margin-bottom:.8rem}
+.jump-row select{border-color:var(--navy);font-weight:700}
+.jump-target{outline:3px solid var(--focus)!important;outline-offset:2px;box-shadow:0 0 0 6px rgba(240,180,41,.25)}
