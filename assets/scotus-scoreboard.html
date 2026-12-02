@@ -8,7 +8,7 @@
 <style>
   *{box-sizing:border-box}
   body{margin:0;background:#f2f5f7;color:#111820;font-family:ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;font-size:1rem;line-height:1.55}
-  .site-head{background:#102b46;color:#fff;padding:1.2rem 1rem 1.4rem;border-bottom:5px solid #9d3a25}
+  .site-head{background:#102b46;color:#fff;padding:1.2rem 1rem 1.4rem;border-bottom:3px solid #9d3a25}
   .site-head .inner{max-width:860px;margin:0 auto}
   .eyebrow{font-size:.85rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:#dbe6ef;margin:0 0 .3rem}
   .site-head h1{margin:0;font-family:Georgia,"Times New Roman",serif;font-size:clamp(1.8rem,4vw,2.6rem);line-height:1.1}
@@ -46,6 +46,15 @@
   blockquote{margin:.6rem 0 .6rem 1rem;padding:.5rem .8rem;border-left:4px solid #102b46;background:#f2f5f7;font-style:italic}
   footer{margin-top:2rem;border-top:2px solid #bac5ce;padding-top:.8rem;color:#46515e;font-size:.9rem}
   .small{font-size:.9rem;color:#46515e}
+  .filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:flex-end;background:#f2f5f7;border:1px solid #bac5ce;border-radius:8px;padding:.8rem .9rem;margin:.9rem 0}
+  .filter-field{flex:1 1 150px;min-width:0}
+  .filter-field label{display:block;font-size:.85rem;font-weight:800;color:#46515e;margin-bottom:.25rem}
+  .filter-field select{width:100%;padding:.55rem .6rem;font-size:1rem;font-family:inherit;color:#111820;background:#fff;border:1px solid #bac5ce;border-radius:8px}
+  .filter-field select:focus{outline:2px solid #102b46;outline-offset:1px}
+  .filter-reset{flex:0 0 auto;padding:.55rem 1rem;font-size:1rem;font-family:inherit;font-weight:700;color:#fff;background:#102b46;border:1px solid #102b46;border-radius:8px;cursor:pointer}
+  .filter-reset:hover{background:#1d4266}
+  .filter-empty{font-weight:700;padding:.8rem 0}
+  @media (max-width:480px){.filter-field{flex:1 1 100%}.filter-reset{width:100%}}
 </style>
 </head>
 <body>
@@ -75,7 +84,14 @@
 <h2>OT2025 &mdash; the 14 major constitutional cases</h2>
 <p class="small">October Term 2025 ran October 2025 to June 2026. All 14 cases below are decided. 9 verdicts Consistent, 5 Mixed, 0 Inconsistent.</p>
 
-<details open><summary><strong>1. First Choice Women&rsquo;s Resource Centers, Inc. v. Davenport</strong> &mdash; No. 24-781 &middot; April 29, 2026 &middot; 9-0 &middot; Gorsuch &nbsp;<span class="verdict consistent">CONSISTENT</span></summary>
+<div class="filter-bar">
+  <div class="filter-field"><label for="filter-year">Year</label><select id="filter-year"><option value="all">All years</option></select></div>
+  <div class="filter-field"><label for="filter-month">Month</label><select id="filter-month"><option value="all">All months</option></select></div>
+  <div class="filter-field"><label for="filter-case">Case name</label><select id="filter-case"><option value="all">All cases</option></select></div>
+  <button type="button" class="filter-reset" id="filter-reset">Show all</button>
+</div>
+
+<details open class="case-entry" data-year="2026" data-month="April" data-case="First Choice Women&rsquo;s Resource Centers, Inc. v. Davenport"><summary><strong>1. First Choice Women&rsquo;s Resource Centers, Inc. v. Davenport</strong> &mdash; No. 24-781 &middot; April 29, 2026 &middot; 9-0 &middot; Gorsuch &nbsp;<span class="verdict consistent">CONSISTENT</span></summary>
 <p class="meta"><strong>Provision:</strong> First Amendment (freedom of association); Article III (standing). <strong>Who dissented:</strong> nobody (unanimous).</p>
 <p><strong>Holding in one sentence:</strong> A state attorney general&rsquo;s subpoena demanding a nonprofit&rsquo;s donor names causes a present injury to its First Amendment associational rights, so the group has standing to challenge it in federal court &mdash; even before the subpoena is enforced.</p>
 <blockquote>&ldquo;Congress shall make no law&hellip; abridging the freedom of speech, or of the press; or the right of the people peaceably to assemble, and to petition the Government for a redress of grievances.&rdquo; (First Amendment)</blockquote>
@@ -86,7 +102,7 @@
 <p class="small"><strong>Scope note:</strong> the Court decided standing only. It did NOT rule on whether the subpoena itself violates the First Amendment on the merits &mdash; that question goes back to the lower courts.</p>
 </details>
 
-<details open><summary><strong>2. Chiles v. Salazar</strong> &mdash; No. 24-539 &middot; March 31, 2026 &middot; 8-1 &middot; Gorsuch &nbsp;<span class="verdict consistent">CONSISTENT</span></summary>
+<details open class="case-entry" data-year="2026" data-month="March" data-case="Chiles v. Salazar"><summary><strong>2. Chiles v. Salazar</strong> &mdash; No. 24-539 &middot; March 31, 2026 &middot; 8-1 &middot; Gorsuch &nbsp;<span class="verdict consistent">CONSISTENT</span></summary>
 <p class="meta"><strong>Provision:</strong> First Amendment (freedom of speech). <strong>Who dissented:</strong> Jackson.</p>
 <p><strong>Holding in one sentence:</strong> Colorado&rsquo;s ban on &ldquo;conversion therapy&rdquo; for minors, as applied to a licensed counselor who uses only talk therapy, violates the First Amendment because it is viewpoint discrimination.</p>
 <blockquote>&ldquo;Congress shall make no law&hellip; abridging the freedom of speech&hellip;&rdquo; (First Amendment)</blockquote>
@@ -97,7 +113,7 @@
 <p class="small"><strong>Scope note:</strong> the ruling is as-applied to talk-only counseling. The Court did not decide whether a content-based but viewpoint-neutral restriction on therapeutic speech would survive.</p>
 </details>
 
-<details open><summary><strong>3. Learning Resources, Inc. v. Trump</strong> (consolidated with Trump v. V.O.S. Selections, Inc.) &mdash; No. 24-1287 &middot; February 20, 2026 &middot; 6-3 &middot; Roberts &nbsp;<span class="verdict consistent">CONSISTENT</span></summary>
+<details open class="case-entry" data-year="2026" data-month="February" data-case="Learning Resources, Inc. v. Trump"><summary><strong>3. Learning Resources, Inc. v. Trump</strong> (consolidated with Trump v. V.O.S. Selections, Inc.) &mdash; No. 24-1287 &middot; February 20, 2026 &middot; 6-3 &middot; Roberts &nbsp;<span class="verdict consistent">CONSISTENT</span></summary>
 <p class="meta"><strong>Provision:</strong> Article I, &sect;8 (taxing power); separation of powers. <strong>Majority:</strong> Roberts, Sotomayor, Kagan, Gorsuch, Barrett, Jackson. <strong>Dissent:</strong> Kavanaugh (joined by Thomas and Alito); Thomas also dissented separately.</p>
 <p><strong>Holding in one sentence:</strong> The International Emergency Economic Powers Act (IEEPA) does not authorize the President to impose tariffs.</p>
 <blockquote>&ldquo;The Congress shall have Power To lay and collect Taxes, Duties, Imposts and Excises&hellip;&rdquo; (Article I, &sect;8, cl. 1). &ldquo;No Tax or Duty shall be laid on Articles exported from any State.&rdquo; (Article I, &sect;9, cl. 5)</blockquote>
@@ -108,7 +124,7 @@
 <p class="small"><strong>Scope note:</strong> this was a statutory holding (what IEEPA means), reached with constitutional avoidance &mdash; the Court did not strike IEEPA down. The verdict measures the outcome against the text&rsquo;s vesting of the taxing power in Congress.</p>
 </details>
 
-<details open><summary><strong>4. Louisiana v. Callais</strong> &mdash; No. 24-109 &middot; April 29, 2026 &middot; 6-3 &middot; Alito &nbsp;<span class="verdict consistent">CONSISTENT</span></summary>
+<details open class="case-entry" data-year="2026" data-month="April" data-case="Louisiana v. Callais"><summary><strong>4. Louisiana v. Callais</strong> &mdash; No. 24-109 &middot; April 29, 2026 &middot; 6-3 &middot; Alito &nbsp;<span class="verdict consistent">CONSISTENT</span></summary>
 <p class="meta"><strong>Provision:</strong> Fourteenth Amendment, Equal Protection Clause; Voting Rights Act &sect;2. <strong>Majority:</strong> Alito, Roberts, Thomas, Gorsuch, Kavanaugh, Barrett. <strong>Dissent:</strong> Kagan (joined by Sotomayor and Jackson). Thomas concurred (joined by Gorsuch).</p>
 <p><strong>Holding in one sentence:</strong> Louisiana&rsquo;s second majority-Black congressional district was an unconstitutional racial gerrymander, because the Voting Rights Act did not require the state to create it.</p>
 <blockquote>&ldquo;No State shall&hellip; deny to any person within its jurisdiction the equal protection of the laws.&rdquo; (Fourteenth Amendment, &sect;1)</blockquote>
@@ -119,7 +135,7 @@
 <p class="small"><strong>Concurrence note:</strong> Justice Thomas, joined by Gorsuch, would go further &mdash; &sect;2 covers ballot access only, not districting at all.</p>
 </details>
 
-<details open><summary><strong>5. United States v. Hemani</strong> &mdash; No. 24-1234 &middot; June 18, 2026 &middot; 9-0 &middot; Gorsuch &nbsp;<span class="verdict consistent">CONSISTENT</span></summary>
+<details open class="case-entry" data-year="2026" data-month="June" data-case="United States v. Hemani"><summary><strong>5. United States v. Hemani</strong> &mdash; No. 24-1234 &middot; June 18, 2026 &middot; 9-0 &middot; Gorsuch &nbsp;<span class="verdict consistent">CONSISTENT</span></summary>
 <p class="meta"><strong>Provision:</strong> Second Amendment. <strong>Who dissented:</strong> nobody (unanimous in result). Alito concurred in the judgment only (joined by Kagan); Thomas and Jackson concurred separately.</p>
 <p><strong>Holding in one sentence:</strong> The government may not prosecute a person under the federal &ldquo;unlawful user&rdquo; gun ban, 18 U.S.C. &sect; 922(g)(3), based on habitual marijuana use alone, without proof of dangerousness or intoxication.</p>
 <blockquote>&ldquo;A well regulated Militia, being necessary to the security of a free State, the right of the people to keep and bear Arms, shall not be infringed.&rdquo; (Second Amendment)</blockquote>
@@ -130,7 +146,7 @@
 <p class="small"><strong>Scope note:</strong> narrow and as-applied. The Court expressly did NOT decide bans on addicts, people presently intoxicated while possessing firearms, felon-in-possession laws, or a future case where the government proves the defendant&rsquo;s drug use made him dangerous. The statute itself was not struck off the books.</p>
 </details>
 
-<details open><summary><strong>6. Landor v. Louisiana Department of Corrections and Public Safety</strong> &mdash; No. 23-1197 &middot; June 23, 2026 &middot; 6-3 &middot; Gorsuch &nbsp;<span class="verdict mixed">MIXED</span></summary>
+<details open class="case-entry" data-year="2026" data-month="June" data-case="Landor v. Louisiana Department of Corrections and Public Safety"><summary><strong>6. Landor v. Louisiana Department of Corrections and Public Safety</strong> &mdash; No. 23-1197 &middot; June 23, 2026 &middot; 6-3 &middot; Gorsuch &nbsp;<span class="verdict mixed">MIXED</span></summary>
 <p class="meta"><strong>Provision:</strong> Spending Clause (Article I, &sect;8); Religious Land Use and Institutionalized Persons Act (RLUIPA); First Amendment free exercise in the background. <strong>Majority:</strong> Gorsuch, Roberts, Thomas, Alito, Kavanaugh, Barrett. <strong>Dissent:</strong> Jackson (joined by Sotomayor and Kagan).</p>
 <p><strong>Holding in one sentence:</strong> A person may not be held personally liable for money damages under a Spending Clause statute unless that person voluntarily and knowingly consented to be sued.</p>
 <blockquote>&ldquo;The Congress shall have Power To lay and collect Taxes&hellip; to&hellip; provide for the&hellip; general Welfare of the United States&hellip;&rdquo; (Article I, &sect;8, cl. 1). &ldquo;Congress shall make no law&hellip; prohibiting the free exercise [of religion]&hellip;&rdquo; (First Amendment)</blockquote>
@@ -141,7 +157,7 @@
 <p class="small"><strong>Scope note:</strong> this is a remedy case, not a ruling on the underlying First Amendment right. Nobody on the Court disputed that Landor&rsquo;s religious exercise was violated.</p>
 </details>
 
-<details open><summary><strong>7. Wolford v. Lopez</strong> &mdash; No. 24-1046 &middot; June 25, 2026 &middot; 6-3 &middot; Alito &nbsp;<span class="verdict consistent">CONSISTENT</span></summary>
+<details open class="case-entry" data-year="2026" data-month="June" data-case="Wolford v. Lopez"><summary><strong>7. Wolford v. Lopez</strong> &mdash; No. 24-1046 &middot; June 25, 2026 &middot; 6-3 &middot; Alito &nbsp;<span class="verdict consistent">CONSISTENT</span></summary>
 <p class="meta"><strong>Provision:</strong> Second Amendment; Fourteenth Amendment. <strong>Majority:</strong> Alito, Roberts, Thomas, Gorsuch, Kavanaugh, Barrett (Barrett also concurred separately). <strong>Dissents:</strong> Kagan (joined by Jackson); Jackson (joined by Sotomayor).</p>
 <p><strong>Holding in one sentence:</strong> Hawaii may not make it a crime for a licensed concealed-carry permit holder to bring a handgun onto private property open to the public unless the owner gives express authorization.</p>
 <blockquote>&ldquo;&hellip;the right of the people to keep and bear Arms, shall not be infringed.&rdquo; (Second Amendment)</blockquote>
@@ -152,7 +168,7 @@
 <p class="small"><strong>Scope note:</strong> the Court decided only the private-property default rule. The rest of Hawaii&rsquo;s &ldquo;sensitive places&rdquo; list was not before the Court and remains in litigation.</p>
 </details>
 
-<details open><summary><strong>8. Trump v. Slaughter</strong> &mdash; No. 25-332 &middot; June 29, 2026 &middot; 6-3 &middot; Roberts &nbsp;<span class="verdict consistent">CONSISTENT</span></summary>
+<details open class="case-entry" data-year="2026" data-month="June" data-case="Trump v. Slaughter"><summary><strong>8. Trump v. Slaughter</strong> &mdash; No. 25-332 &middot; June 29, 2026 &middot; 6-3 &middot; Roberts &nbsp;<span class="verdict consistent">CONSISTENT</span></summary>
 <p class="meta"><strong>Provision:</strong> Article II (vesting and Take Care Clauses); separation of powers. <strong>Majority:</strong> Roberts, Alito, Gorsuch, Kavanaugh, Barrett, and Thomas (all but the section reserving edge cases). <strong>Dissent:</strong> Sotomayor (joined by Kagan and Jackson). Gorsuch concurred.</p>
 <p><strong>Holding in one sentence:</strong> The Federal Trade Commission Act&rsquo;s &ldquo;for-cause&rdquo; limits on removing FTC commissioners violate the separation of powers, and <em>Humphrey&rsquo;s Executor</em> (1935) is overruled.</p>
 <blockquote>&ldquo;The executive Power shall be vested in a President of the United States of America&hellip;&rdquo; (Article II, &sect;1). &ldquo;&hellip;he shall take Care that the Laws be faithfully executed&hellip;&rdquo; (Article II, &sect;3)</blockquote>
@@ -163,7 +179,7 @@
 <p class="small"><strong>Concurrence note:</strong> Justice Gorsuch agreed with the holding but warned that concentrating all delegated power in presidential hands raises its own separation-of-powers concerns. <strong>Scope note:</strong> the majority expressly reserved questions about the Federal Reserve and judges of non-Article III courts. The Fed question was addressed the same day in <em>Trump v. Cook</em> (case 9).</p>
 </details>
 
-<details open><summary><strong>9. Trump v. Cook</strong> &mdash; No. 25A312 &middot; June 29, 2026 &middot; 5-4 &middot; Roberts &nbsp;<span class="verdict mixed">MIXED</span></summary>
+<details open class="case-entry" data-year="2026" data-month="June" data-case="Trump v. Cook"><summary><strong>9. Trump v. Cook</strong> &mdash; No. 25A312 &middot; June 29, 2026 &middot; 5-4 &middot; Roberts &nbsp;<span class="verdict mixed">MIXED</span></summary>
 <p class="meta"><strong>Provision:</strong> Article II; Federal Reserve Act; Fifth Amendment Due Process Clause. <strong>Majority:</strong> Roberts, Sotomayor, Kagan, Kavanaugh, Jackson. <strong>Dissents:</strong> Thomas; Alito (joined by Gorsuch); Barrett (own opinion). Kavanaugh and Jackson concurred.</p>
 <p><strong>Holding in one sentence:</strong> The Federal Reserve&rsquo;s for-cause protection for its governors is consistent with the Constitution, the President must give a governor notice and an opportunity to respond before removal, and the stay of the order keeping Governor Lisa Cook in office is denied.</p>
 <blockquote>&ldquo;The executive Power shall be vested in a President of the United States of America&hellip;&rdquo; (Article II, &sect;1). &ldquo;No person shall&hellip; be deprived of life, liberty, or property, without due process of law&hellip;&rdquo; (Fifth Amendment)</blockquote>
@@ -174,7 +190,7 @@
 <p class="small"><strong>Scope note:</strong> interim docket, narrow grounds, case continues in the lower courts. The injunction does not stop the President &ldquo;from trying again&rdquo; &mdash; with proper process. In October 2026 the President created a committee of inquiry to recommend whether cause exists.</p>
 </details>
 
-<details open><summary><strong>10. Chatrie v. United States</strong> &mdash; No. 25-112 &middot; June 29, 2026 &middot; 6-3 &middot; Kagan &nbsp;<span class="verdict mixed">MIXED</span></summary>
+<details open class="case-entry" data-year="2026" data-month="June" data-case="Chatrie v. United States"><summary><strong>10. Chatrie v. United States</strong> &mdash; No. 25-112 &middot; June 29, 2026 &middot; 6-3 &middot; Kagan &nbsp;<span class="verdict mixed">MIXED</span></summary>
 <p class="meta"><strong>Provision:</strong> Fourth Amendment. <strong>Majority opinion:</strong> Kagan, Roberts, Sotomayor, Kavanaugh, Jackson. Gorsuch concurred in the judgment. <strong>Dissents:</strong> Alito (Thomas joined Part I; Barrett joined Parts II-B, II-C-1, II-C-2); Barrett (own opinion).</p>
 <p><strong>Holding in one sentence:</strong> Police conduct a Fourth Amendment search when they acquire a person&rsquo;s cell-phone location data from Google through a geofence warrant; whether that particular warrant was valid goes back to the lower court.</p>
 <blockquote>&ldquo;The right of the people to be secure in their persons, houses, papers, and effects, against unreasonable searches and seizures, shall not be violated, and no Warrants shall issue, but upon probable cause, supported by Oath or affirmation, and particularly describing the place to be searched, and the persons or things to be seized.&rdquo; (Fourth Amendment)</blockquote>
@@ -185,7 +201,7 @@
 <p class="small"><strong>Scope note:</strong> the 6-3 margin describes the judgment, not the reasoning &mdash; Kagan&rsquo;s opinion had five votes; Gorsuch supplied the sixth on different grounds.</p>
 </details>
 
-<details open><summary><strong>11. Watson v. Republican National Committee</strong> &mdash; No. 24-1260 &middot; June 29, 2026 &middot; 5-4 &middot; Barrett &nbsp;<span class="verdict mixed">MIXED</span></summary>
+<details open class="case-entry" data-year="2026" data-month="June" data-case="Watson v. Republican National Committee"><summary><strong>11. Watson v. Republican National Committee</strong> &mdash; No. 24-1260 &middot; June 29, 2026 &middot; 5-4 &middot; Barrett &nbsp;<span class="verdict mixed">MIXED</span></summary>
 <p class="meta"><strong>Provision:</strong> Elections Clause (Article I, &sect;4); federal election-day statutes. <strong>Majority:</strong> Barrett, Roberts, Sotomayor, Kagan, Jackson. <strong>Dissent:</strong> Alito (joined by Thomas and Gorsuch); Kavanaugh joined in part.</p>
 <p><strong>Holding in one sentence:</strong> Federal election-day statutes govern when voters must cast their ballots, not when those ballots must physically arrive &mdash; so they do not preempt Mississippi&rsquo;s law counting mail ballots postmarked by Election Day and received up to five days later.</p>
 <blockquote>&ldquo;The Times, Places and Manner of holding Elections for Senators and Representatives, shall be prescribed in each State by the Legislature thereof; but the Congress may at any time by Law make or alter such Regulations&hellip;&rdquo; (Article I, &sect;4, cl. 1)</blockquote>
@@ -196,7 +212,7 @@
 <p class="small"><strong>Scope note:</strong> the ruling affects roughly thirty states that count late-arriving mail ballots. Justice Barrett wrote the majority; a switch by her would have changed the result.</p>
 </details>
 
-<details open><summary><strong>12. Trump v. Barbara</strong> &mdash; No. 25-365 &middot; June 30, 2026 &middot; 6-3 on the judgment (majority opinion 5-4) &middot; Roberts &nbsp;<span class="verdict mixed">MIXED</span></summary>
+<details open class="case-entry" data-year="2026" data-month="June" data-case="Trump v. Barbara"><summary><strong>12. Trump v. Barbara</strong> &mdash; No. 25-365 &middot; June 30, 2026 &middot; 6-3 on the judgment (majority opinion 5-4) &middot; Roberts &nbsp;<span class="verdict mixed">MIXED</span></summary>
 <p class="meta"><strong>Provision:</strong> Fourteenth Amendment, Citizenship Clause. <strong>Majority opinion:</strong> Roberts, Sotomayor, Kagan, Barrett, Jackson. Kavanaugh concurred in the judgment only (on statutory grounds). <strong>Dissents:</strong> Thomas (joined by Gorsuch); Alito; Gorsuch (separately).</p>
 <p><strong>Holding in one sentence:</strong> Children born in the United States to parents who are unlawfully or temporarily present are citizens at birth, because they are &ldquo;subject to the jurisdiction&rdquo; of the United States.</p>
 <blockquote>&ldquo;All persons born or naturalized in the United States, and subject to the jurisdiction thereof, are citizens of the United States&hellip;&rdquo; (Fourteenth Amendment, &sect;1)</blockquote>
@@ -207,7 +223,7 @@
 <p class="small"><strong>Scope note:</strong> the longest opinion of the term (over 60,000 words across all opinions). Justice Kavanaugh agreed with the result but only on the narrower statutory ground (the order violates 8 U.S.C. &sect; 1401(a)), and disagreed with the constitutional holding &mdash; a sign of how contested the constitutional question was even inside the majority.</p>
 </details>
 
-<details open><summary><strong>13. West Virginia v. B.P.J.</strong> (consolidated with Little v. Hecox) &mdash; Nos. 24-43 and 24-38 &middot; June 30, 2026 &middot; Title IX 9-0; Equal Protection 6-3 &middot; Kavanaugh &nbsp;<span class="verdict consistent">CONSISTENT</span></summary>
+<details open class="case-entry" data-year="2026" data-month="June" data-case="West Virginia v. B.P.J."><summary><strong>13. West Virginia v. B.P.J.</strong> (consolidated with Little v. Hecox) &mdash; Nos. 24-43 and 24-38 &middot; June 30, 2026 &middot; Title IX 9-0; Equal Protection 6-3 &middot; Kavanaugh &nbsp;<span class="verdict consistent">CONSISTENT</span></summary>
 <p class="meta"><strong>Provision:</strong> Fourteenth Amendment, Equal Protection Clause; Title IX of the Education Amendments of 1972. <strong>Equal Protection majority:</strong> Kavanaugh, Roberts, Thomas, Alito, Gorsuch, Barrett. <strong>Concurring in the judgment in part and dissenting in part:</strong> Sotomayor (joined by Kagan and Jackson); Jackson (separately). Thomas and Gorsuch concurred.</p>
 <p><strong>Holding in one sentence:</strong> Schools may maintain girls&rsquo; and boys&rsquo; sports teams defined by biological sex &mdash; unanimously under Title IX, and 6-3 under the Equal Protection Clause.</p>
 <blockquote>&ldquo;No State shall&hellip; deny to any person within its jurisdiction the equal protection of the laws.&rdquo; (Fourteenth Amendment, &sect;1) &ldquo;No person in the United States shall, on the basis of sex, be excluded from participation in, be denied the benefits of, or be subjected to discrimination under any education program or activity receiving Federal financial assistance.&rdquo; (Title IX, 20 U.S.C. &sect; 1681(a) &mdash; a statute, not constitutional text)</blockquote>
@@ -218,7 +234,7 @@
 <p class="small"><strong>Scope note:</strong> the Title IX holding was unanimous &mdash; all nine justices agreed the laws do not violate Title IX. The Court split 6-3 only on the constitutional question. The ruling decides eligibility for sex-segregated school sports; it does not announce a general theory about transgender constitutional protections.</p>
 </details>
 
-<details open><summary><strong>14. National Republican Senatorial Committee v. Federal Election Commission</strong> &mdash; No. 24-621 &middot; June 30, 2026 &middot; 6-3 &middot; Kavanaugh &nbsp;<span class="verdict consistent">CONSISTENT</span></summary>
+<details open class="case-entry" data-year="2026" data-month="June" data-case="National Republican Senatorial Committee v. Federal Election Commission"><summary><strong>14. National Republican Senatorial Committee v. Federal Election Commission</strong> &mdash; No. 24-621 &middot; June 30, 2026 &middot; 6-3 &middot; Kavanaugh &nbsp;<span class="verdict consistent">CONSISTENT</span></summary>
 <p class="meta"><strong>Provision:</strong> First Amendment (freedom of speech). <strong>Majority:</strong> Kavanaugh, Roberts, Thomas, Alito, Gorsuch, Barrett. <strong>Dissent:</strong> Kagan (joined by Sotomayor and Jackson).</p>
 <p><strong>Holding in one sentence:</strong> The Federal Election Campaign Act&rsquo;s limits on how much political parties may spend in coordination with their candidates violate the First Amendment.</p>
 <blockquote>&ldquo;Congress shall make no law&hellip; abridging the freedom of speech&hellip;&rdquo; (First Amendment)</blockquote>
@@ -228,6 +244,8 @@
 <p><strong>What the dissent argued:</strong> Justice Kagan said the caps are necessary because donors can route hundreds of thousands of dollars to a candidate through joint fundraising committees without technically earmarking, making earmarking rules and disclosure insufficient &mdash; the decision &ldquo;ushers back in the same opportunities for quid pro quo corruption that the contribution limits were meant to check.&rdquo;</p>
 <p class="small"><strong>Scope note:</strong> the ruling does not change how much individuals or PACs may contribute to parties &mdash; only how parties may spend what they raise in coordination with candidates.</p>
 </details>
+
+<p id="no-match" class="filter-empty" hidden>No rulings match those choices.</p>
 
 <h2>Per-justice tally &mdash; OT2025</h2>
 <p><strong>Rule:</strong> a justice &ldquo;aligns&rdquo; when their vote was on the side the verdict says matches the text. <strong>Mixed cases (Landor, Cook, Chatrie, Watson, Barbara) are counted in votes but NOT scored for alignment</strong> &mdash; neither side is marked right or wrong when the framework itself is ambiguous. All nine justices participated in all 14 cases. &ldquo;Scored cases&rdquo; = the 9 cases with a Consistent verdict.</p>
@@ -303,5 +321,35 @@
 </footer>
 
 </main>
+<script>
+(function(){
+  var MONTH_ORDER=["January","February","March","April","May","June","July","August","September","October","November","December"];
+  var cases=Array.prototype.slice.call(document.querySelectorAll("details.case-entry"));
+  var yearSel=document.getElementById("filter-year");
+  var monthSel=document.getElementById("filter-month");
+  var caseSel=document.getElementById("filter-case");
+  var noMatch=document.getElementById("no-match");
+  function uniq(list){return list.filter(function(v,i,a){return a.indexOf(v)===i;});}
+  function addOption(sel,value,label){var o=document.createElement("option");o.value=value;o.textContent=label;sel.appendChild(o);}
+  uniq(cases.map(function(c){return c.dataset.year;})).sort().forEach(function(y){addOption(yearSel,y,y);});
+  uniq(cases.map(function(c){return c.dataset.month;})).sort(function(a,b){return MONTH_ORDER.indexOf(a)-MONTH_ORDER.indexOf(b);}).forEach(function(m){addOption(monthSel,m,m);});
+  cases.forEach(function(c){addOption(caseSel,c.dataset.case,c.dataset.case);});
+  function apply(){
+    var y=yearSel.value, m=monthSel.value, n=caseSel.value, shown=0;
+    cases.forEach(function(c){
+      var ok=(y==="all"||c.dataset.year===y)&&(m==="all"||c.dataset.month===m)&&(n==="all"||c.dataset.case===n);
+      c.style.display=ok?"":"none";
+      if(ok)shown++;
+    });
+    noMatch.hidden=shown>0;
+  }
+  yearSel.addEventListener("change",apply);
+  monthSel.addEventListener("change",apply);
+  caseSel.addEventListener("change",apply);
+  document.getElementById("filter-reset").addEventListener("click",function(){
+    yearSel.value="all";monthSel.value="all";caseSel.value="all";apply();
+  });
+})();
+</script>
 </body>
 </html>
