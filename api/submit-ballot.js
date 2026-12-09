@@ -23,6 +23,8 @@
  *     email, message
  *   feedback: rating, clarity, helpful, improve, permission, firstName,
  *     subject, message
+ *   referendum-idea: idea (required), whatItDoes (required), foundersTest,
+ *     firstName, email
  *
  * Photo attachments are capped at 5 MB of binary content.
  */
@@ -123,6 +125,26 @@ module.exports = async function (req, res) {
       '',
       'Testimonial permission: ' + (clean(body.permission, 80) || 'Not answered'),
       'First name: ' + (clean(body.firstName, 80) || 'Not answered')
+    ];
+  } else if (kind === 'referendum-idea') {
+    var idea = clean(body.idea, 120);
+    var whatItDoes = clean(body.whatItDoes, 2000);
+    if (!idea) return json(res, 400, { ok: false, error: 'Tell us your referendum idea in a few words.' });
+    if (!whatItDoes) return json(res, 400, { ok: false, error: 'Tell us what your idea would do.' });
+    subject = 'Referendum idea — ' + idea;
+    lines = [
+      'Referendum idea from VoterLens (Have Your Say)',
+      '',
+      'Idea: ' + idea,
+      '',
+      'What it would do:',
+      whatItDoes,
+      '',
+      'How it meets the Founders\u2019 test:',
+      clean(body.foundersTest, 2000) || 'Not answered',
+      '',
+      'Name: ' + (clean(body.firstName, 80) || 'Not given'),
+      'Contact email: ' + (clean(body.email, 120) || 'Not given')
     ];
   } else {
     return json(res, 400, { ok: false, error: 'Unknown form type.' });

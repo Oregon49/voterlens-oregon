@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Should the People Have a Say on It? | VoterLens</title>
+<style>
+  :root{
+    --navy:#16265c;
+    --navy-dark:#101d47;
+    --red:#c8102e;
+    --ink:#1a1a1a;
+    --muted:#555;
+    --card:#ffffff;
+    --page:#f2f4f7;
+    --border:#e2e6ea;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:var(--page);color:var(--ink);line-height:1.6}
+  header{background:var(--navy);color:#fff;padding:22px 16px 20px;text-align:center}
+  header .kicker{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#bcd0e4;margin:0 0 6px}
+  header h1{margin:0;font-size:26px;line-height:1.25}
+  header p{margin:8px auto 0;max-width:640px;color:#d7e2ee;font-size:15px}
+  .accent{height:3px;background:var(--red)}
+  main{max-width:720px;margin:0 auto;padding:16px 14px 48px}
+  .card{background:var(--card);border:1px solid var(--border);border-radius:14px;padding:20px 18px;margin:0 0 16px;box-shadow:0 1px 3px rgba(0,0,0,.06)}
+  h2{font-size:21px;line-height:1.3;margin:0 0 10px;color:var(--navy)}
+  h3{font-size:17px;margin:18px 0 8px;color:var(--navy)}
+  h4{font-size:15px;margin:14px 0 6px;color:var(--navy)}
+  p{margin:0 0 12px}
+  ul,ol{margin:0 0 12px;padding-left:22px}
+  li{margin-bottom:6px}
+  blockquote{margin:12px 0;padding:12px 14px;background:#f6f8fb;border-left:4px solid var(--navy);border-radius:0 8px 8px 0}
+  blockquote p{margin:0}
+  .position-note{background:#eef4fb;border:1px solid #c9d9ec;border-radius:10px;padding:14px;margin:14px 0}
+  .position-note p{margin:0}
+  .trap{background:#fdf0f1;border:1px solid #f3c2c7;border-radius:10px;padding:14px;margin:14px 0}
+  .trap p{margin:0}
+  .practice-note{background:#eef7ee;border:1px solid #bcdcc0;border-radius:10px;padding:14px;margin:0 0 14px}
+  .practice-note p{margin:0}
+  .vote{border:1px solid var(--border);border-radius:12px;padding:16px;margin:0 0 16px;background:#fff}
+  .vote h3{margin-top:0}
+  .vote .q{font-weight:700}
+  .vote-buttons{display:flex;gap:10px;margin:12px 0 4px}
+  .vote-buttons button{flex:1;padding:12px 10px;font-size:16px;font-weight:700;border-radius:10px;border:2px solid var(--navy);background:#fff;color:var(--navy);cursor:pointer}
+  .vote-buttons button[aria-pressed="true"]{background:var(--navy);color:#fff}
+  .vote-result{margin:10px 0 0;font-weight:700;color:var(--navy);min-height:1.4em}
+  .vote-result small{display:block;font-weight:400;color:var(--muted);margin-top:2px}
+  .cases{display:grid;grid-template-columns:1fr;gap:12px;margin-top:12px}
+  @media(min-width:560px){.cases{grid-template-columns:1fr 1fr}}
+  .case{border:1px solid var(--border);border-radius:10px;padding:12px 14px;background:#fafbfc}
+  .case h4{margin-top:0}
+  .case ul{margin-bottom:0}
+  dl{margin:0}
+  dt{font-weight:700;color:var(--navy);margin-top:12px}
+  dd{margin:2px 0 0 0}
+  .faq p{margin-bottom:6px}
+  .faq strong{color:var(--navy)}
+  .sources{font-size:13px;color:var(--muted)}
+  .pending-notice{background:#fff3cd;border:2px solid #8a6d00;border-radius:10px;padding:14px;margin:0 0 14px;font-weight:600}
+  .idea-form label{display:block;font-weight:700;margin:12px 0 4px}
+  .idea-form input[type="text"],.idea-form input[type="email"],.idea-form textarea{width:100%;padding:10px 12px;font-size:1rem;font-family:inherit;border:2px solid var(--navy);border-radius:6px;box-sizing:border-box}
+  .idea-form textarea{min-height:90px;resize:vertical}
+  .idea-form .hint{font-weight:400;font-size:14px;color:var(--muted)}
+  .idea-form button{margin-top:14px;padding:12px 20px;font-size:16px;font-weight:700;border-radius:10px;border:2px solid var(--navy);background:var(--navy);color:#fff;cursor:pointer}
+  .idea-status{margin-top:12px;font-weight:700;min-height:1.4em}
+  footer{max-width:720px;margin:0 auto;padding:0 14px 40px;color:var(--muted);font-size:13px;text-align:center}
+</style>
+</head>
+<body>
+<header>
+  <p class="kicker">VoterLens &middot; Oregon Constitutional Scorecard</p>
+  <h1>Should the People Have a Say on It?</h1>
+  <p>A plain-words guide to the referendum &mdash; what it is, how it works in Oregon, and the plan to use one to call a constitutional convention.</p>
+</header>
+<div class="accent" aria-hidden="true"></div>
+<main>
+<p><a href="../index.html?v=20261209">&larr; Back to VoterLens</a></p>
+
+<section class="card" id="guardrails">
+  <h2>The guardrails first &mdash; what this project is about</h2>
+  <p><strong>Should the people have a say on it?</strong></p>
+  <p>That is the question this page is about. And here is the reason for the question, in plain words.</p>
+  <p>A majority of voters can vote almost anything into law. If enough people vote for it, they could vote the Constitution itself out of existence &mdash; and vote in a system where the government owns and runs everything, the kind of system people call socialism or communism. Nothing in a vote count by itself stops that from happening. A vote is a count, not a guardrail.</p>
+  <p>The Constitution exists to put limits on government. That is its whole job. Power starts with the people, and the Constitution is the people&rsquo;s way of saying to the government: this far, and no farther. The amendments this project is working toward would put checks in the Constitution so that a majority vote cannot sweep those limits away. Guardrails, not new powers.</p>
+  <div class="position-note">
+    <p><strong>A position, labeled as a position:</strong> The guardrail purpose above is Allan&rsquo;s position &mdash; the reason he is building this project. The how-it-works sections below are facts about Oregon law, checked against official sources, and the practice votes give both sides their say. Facts and positions are kept separate on this page.</p>
+  </div>
+</section>
+
+<section class="card" id="founders-test">
+  <h2>The test every referendum faces</h2>
+  <p>Every vote and every ruling is judged by one question: would the Founders say this keeps the Constitution intact? They debated these words thoroughly. So the test is what the words meant when they were written &mdash; and whether the people&rsquo;s freedoms and liberty stay safe from the government.</p>
+  <p>That is the same test this whole project uses. The judges&rsquo; board judges rulings by it. The lawmaker grades judge votes by it. And every referendum on this page is judged by it too &mdash; including the practice ones below.</p>
+  <p>&ldquo;Is it constitutional?&rdquo; by itself is not enough. A thing can be constitutional by the book and still vote the Constitution out of existence. The Founders&rsquo; test asks the harder question: does it keep the Constitution intact, and does it keep the people&rsquo;s freedoms and liberty safe from the government? If it does not, it fails the test &mdash; no matter how it was passed.</p>
+  <p>Under each practice vote below, there is a short &ldquo;How it measures against the Founders&rsquo; test&rdquo; &mdash; what the test asks of that measure, and what each side says when the test is applied. The test does not vote for you. It is the question you carry into the booth.</p>
+</section>
+
+<section class="card" id="what-is">
+  <h2>What is a referendum?</h2>
+  <p>A referendum is a vote by the people on a law the legislature already passed. Think of it like a family dinner. The legislature cooked the meal and set it on the table. Before anyone has to eat it, the family gets to vote: do we keep this, or send it back to the kitchen? The people get the last word.</p>
+  <p>The word itself tells the story. &ldquo;Referendum&rdquo; comes from a word that means &ldquo;referred back.&rdquo; The law is referred back to the people &mdash; sent back to the voters &mdash; for a yes or no.</p>
+</section>
+
+<section class="card" id="how-it-works">
+  <h2>How a referendum works in Oregon, step by step</h2>
+  <ol>
+    <li><strong>The legislature passes a law.</strong> This only works on a law that was just passed &mdash; a nonemergency Act. A bill the governor vetoed cannot be referred. An old law that has been on the books for years cannot be referred either.</li>
+    <li><strong>People who disagree gather signatures.</strong> To put the law on the ballot takes signatures from 4% of the people who voted for governor in the last governor&rsquo;s election. For the 2026 cycle, that number is <strong>78,116 valid signatures</strong>.</li>
+    <li><strong>The signatures are due fast.</strong> They must be turned in no later than <strong>90 days after the legislature adjourns</strong> &mdash; that is, after the session ends for good. There is no extra time.</li>
+    <li><strong>While the petition is being checked, the law waits.</strong> The referred law does not take effect until the signatures are checked and found good enough, or until the election is held.</li>
+    <li><strong>The people vote.</strong> If enough valid signatures are turned in, the law goes on the ballot at the next election, and voters decide whether it stays or goes.</li>
+  </ol>
+  <h3>The yes-means-keep trap</h3>
+  <div class="trap">
+    <p>Here is the part that trips people up. On a veto referendum, <strong>a &ldquo;yes&rdquo; vote keeps the law, and a &ldquo;no&rdquo; vote repeals it</strong>. That is backwards from how most people read a ballot &mdash; most people read &ldquo;no&rdquo; as &ldquo;do nothing.&rdquo; So read the question twice: voting yes means the law stays.</p>
+  </div>
+  <p>It really works. In the September 2025 special session, the legislature passed a transportation bill (HB 3991) that raised the gas tax. Opponents gathered signatures &mdash; 163,451 of the 191,828 they turned in were valid &mdash; and the referendum qualified for the November 3, 2026 ballot. The parts of the bill that were referred have been on hold ever since the petition qualified; they never took effect as planned. (The result of that November 3, 2026 vote is not reported here.)</p>
+  <p>The legal basis for all of this is the Oregon Constitution, Article IV, Section 1, parts (2) and (3), and ORS chapter 250.</p>
+</section>
+
+<section class="card" id="compare">
+  <h2>Referendum, initiative, recall &mdash; what is the difference?</h2>
+  <p>People mix these up. They are three different tools.</p>
+  <ul>
+    <li><strong>Referendum &mdash; &ldquo;Should this new law stay?&rdquo;</strong> Voters decide on a law the legislature just passed. 4% of the governor&rsquo;s-election vote. 2026 cycle: 78,116 valid signatures. Due within 90 days after adjournment.</li>
+    <li><strong>Initiative &mdash; &ldquo;Here is a new law we wrote.&rdquo;</strong> Voters propose a brand-new law themselves, instead of waiting for the legislature. A regular law takes 6% &mdash; 2026 cycle: 117,173 signatures. Changing the Constitution takes 8% &mdash; 2026 cycle: 156,231 signatures &mdash; and a constitutional initiative can only cover one subject.</li>
+    <li><strong>Recall &mdash; &ldquo;We want this officeholder out now.&rdquo;</strong> Voters remove an elected official before their term ends. Different rules, different petition, same idea: the people get a say.</li>
+  </ul>
+  <p>A referendum looks backward at a law just passed. An initiative looks forward with a new law. A recall looks at a person in office.</p>
+</section>
+
+<section class="card" id="plan">
+  <h2>The plan: a convention first, then the whole rewrite at once</h2>
+  <p>Here is the plan, in plain words.</p>
+  <p><strong>Step one: a referendum to call a constitutional convention.</strong> Oregon&rsquo;s Constitution says how a convention gets called. Article XVII, Section 1:</p>
+  <blockquote>
+    <p>&ldquo;No convention shall be called to amend or propose amendments to this Constitution, or to propose a new Constitution, unless the law providing for such convention shall first be approved by the people on a referendum vote at a regular general election.&rdquo;</p>
+  </blockquote>
+  <p>So the route is: the legislature passes a law calling a convention, and then the voters have to approve that law at a regular general election &mdash; the big November election, not a special one. Voter approval is mandatory. The Constitution does not say who may start the convention law, so this page does not claim citizens can start one on their own, and does not claim they cannot. What is certain is that no convention happens without the people&rsquo;s yes at a regular general election.</p>
+  <p><strong>Step two: the whole rewrite goes through the convention at once.</strong> Instead of changing the Constitution one small piece at a time, the convention would take up the guardrails as one full rewrite &mdash; the checks that keep limited government in place no matter which way a majority votes.</p>
+  <p><strong>The alternate plan, if the convention route stalls:</strong> split the rewrite into separate single-subject measures &mdash; one change at a time, each on its own, each voted on separately.</p>
+  <p><strong>How the signatures would get gathered (the plan):</strong> through VoterLens, by saturation &mdash; reaching enough voters in enough places that the signatures come from ordinary people, not from a paid crew. Anyone who wants to help can voluntarily opt in as a willing signer. People who opt in get a single-signature page to print, sign, and deliver to the collection point &mdash; one signer per sheet, following Oregon&rsquo;s single-signature sheet practice. Nobody is signed up without choosing to be. The anonymous-counts rule for ordinary VoterLens traffic does not change: visits are counted, voters are not tracked, and identification happens only through that voluntary opt-in.</p>
+</section>
+
+<section class="card" id="practice">
+  <h2>Practice ballot: try it before it counts</h2>
+  <div class="practice-note">
+    <p>These practice votes are <strong>in this page only. Nothing is recorded. Nothing is sent anywhere.</strong> They are here so you can see how the real thing feels &mdash; including the tricky yes-and-no wording.</p>
+  </div>
+
+  <div class="vote" id="pv1">
+    <h3>Practice vote 1: Should Oregon call a constitutional convention?</h3>
+    <p class="q">The question: Should Oregon call a convention to rewrite the state Constitution, with guardrails that limit government power?</p>
+    <p><strong>What a YES vote does:</strong> It approves calling the convention. The convention meets, writes the proposed changes, and those changes still come back to the voters to approve before anything becomes law.</p>
+    <p><strong>What a NO vote does:</strong> It stops the convention. The Constitution stays as it is, and any change would have to come through separate measures, one at a time.</p>
+    <div class="vote-buttons" role="group" aria-label="Practice vote 1">
+      <button type="button" data-vote="yes" aria-pressed="false">YES</button>
+      <button type="button" data-vote="no" aria-pressed="false">NO</button>
+    </div>
+    <p class="vote-result" aria-live="polite"></p>
+    <div class="cases">
+      <div class="case">
+        <h4>The case for YES:</h4>
+        <ul>
+          <li>The Constitution&rsquo;s limits need strengthening, because a bare majority vote can override them today.</li>
+          <li>Doing it all at once in a convention keeps the guardrails consistent with each other, instead of patched together piece by piece.</li>
+          <li>The people still get the final vote on whatever the convention proposes &mdash; the convention cannot change the Constitution by itself.</li>
+        </ul>
+      </div>
+      <div class="case">
+        <h4>The case for NO:</h4>
+        <ul>
+          <li>A convention can consider anything, and once it is called, its scope is hard to control &mdash; rights people value today could be put on the table too.</li>
+          <li>One big rewrite is harder for voters to read and judge than separate measures, one change at a time.</li>
+          <li>If the current Constitution is working, the risk of opening it up may outweigh the benefit.</li>
+        </ul>
+      </div>
+    </div>
+    <div class="founders-test">
+      <h4>How it measures against the Founders&rsquo; test:</h4>
+      <p>The test asks whether calling a convention keeps the Constitution intact. The case that it does: the convention is the people&rsquo;s own tool, written into the Constitution itself (Article XVII, Section 1), and nothing it proposes becomes law without the voters&rsquo; yes &mdash; the guardrails are decided by the people, not handed to the government. The case that it does not: a convention, once called, can consider anything, and opening the Constitution up puts everything in it on the table at once &mdash; and that is exactly what the test is for. The test does not settle this one; the vote itself has to answer it.</p>
+    </div>
+  </div>
+
+  <div class="vote" id="pv2">
+    <h3>Practice vote 2: A referred law &mdash; should the new fee stay?</h3>
+    <p class="q">The question: The legislature just passed a law adding a fee on vehicle registrations. The law has been referred to the voters. Should the law stay?</p>
+    <p>Remember the trap: <strong>yes keeps the law, no repeals it.</strong></p>
+    <p><strong>What a YES vote does:</strong> The fee stays. The money is collected and spent as the law says.</p>
+    <p><strong>What a NO vote does:</strong> The fee is repealed. The money is never collected.</p>
+    <div class="vote-buttons" role="group" aria-label="Practice vote 2">
+      <button type="button" data-vote="yes" aria-pressed="false">YES</button>
+      <button type="button" data-vote="no" aria-pressed="false">NO</button>
+    </div>
+    <p class="vote-result" aria-live="polite"></p>
+    <div class="cases">
+      <div class="case">
+        <h4>The case for YES (keep the law):</h4>
+        <ul>
+          <li>The fee pays for something the state needs, and there is no other money set aside for it.</li>
+          <li>Repealing it leaves a hole in the budget that has to be filled some other way, or the work does not get done.</li>
+        </ul>
+      </div>
+      <div class="case">
+        <h4>The case for NO (repeal the law):</h4>
+        <ul>
+          <li>The fee takes more money from people who are already stretched, and the state should live within what it already collects.</li>
+          <li>Voters were not asked before the legislature passed it; this vote is their chance to say no.</li>
+        </ul>
+      </div>
+    </div>
+    <div class="founders-test">
+      <h4>How it measures against the Founders&rsquo; test:</h4>
+      <p>The test asks whether the law keeps the people&rsquo;s freedoms safe from the government &mdash; and a fee is the government taking money from people&rsquo;s pockets. The case that it passes: the money pays for a real public need, the fee is fixed and limited, and the people&rsquo;s vote is the check &mdash; if the fee overreaches, the voters can repeal it. The case that it fails: every fee is a step toward the government taking more, and a government that can keep adding fees can keep growing past its limits. The test turns on whether the fee serves the people who pay it, or feeds the government.</p>
+    </div>
+  </div>
+
+  <div class="vote" id="pv3">
+    <h3>Practice vote 3: Bridge borrowing &mdash; should the county borrow to fix the bridge?</h3>
+    <p class="q">The question: The county wants to borrow money to replace an aging bridge. Should it?</p>
+    <p><strong>What a YES vote does:</strong> The county borrows the money, fixes the bridge, and pays the loan back over time out of taxes.</p>
+    <p><strong>What a NO vote does:</strong> The county does not borrow. The bridge is patched and inspected, and a replacement waits for another plan.</p>
+    <div class="vote-buttons" role="group" aria-label="Practice vote 3">
+      <button type="button" data-vote="yes" aria-pressed="false">YES</button>
+      <button type="button" data-vote="no" aria-pressed="false">NO</button>
+    </div>
+    <p class="vote-result" aria-live="polite"></p>
+    <div class="cases">
+      <div class="case">
+        <h4>The case for YES:</h4>
+        <ul>
+          <li>The bridge is wearing out, and fixing it now is cheaper and safer than waiting for it to fail.</li>
+          <li>Borrowing spreads the cost over the years the bridge will be used, instead of charging today&rsquo;s taxpayers for all of it at once.</li>
+        </ul>
+      </div>
+      <div class="case">
+        <h4>The case for NO:</h4>
+        <ul>
+          <li>Borrowing means paying interest on top of the cost, and the debt lands on taxpayers for years.</li>
+          <li>The county should save up first or find the money by cutting something else, rather than borrowing.</li>
+        </ul>
+      </div>
+    </div>
+    <div class="founders-test">
+      <h4>How it measures against the Founders&rsquo; test:</h4>
+      <p>The test asks whether borrowing keeps the Constitution intact and the people&rsquo;s liberty safe &mdash; and debt binds people who never voted for it. The case that it passes: the bridge is a real public need, the borrowing is for one fixed thing with a fixed end, and the people voting on it is the limit &mdash; no borrowing without the voters&rsquo; say. The case that it fails: debt hands the bill to the next generation, and a government that can borrow freely can spend freely &mdash; which is how limited government quietly stops being limited. The test turns on whether the borrowing stays inside what the people approved, or opens a door that does not close.</p>
+    </div>
+  </div>
+
+  <div class="vote" id="pv4">
+    <h3>Practice vote 4: A county trail &mdash; should the trail be built?</h3>
+    <p class="q">The question: The county proposes a public walking and biking trail along the river. Should it be built?</p>
+    <p><strong>What a YES vote does:</strong> The trail is built and maintained with public money.</p>
+    <p><strong>What a NO vote does:</strong> The land stays as it is, and the money is not spent.</p>
+    <div class="vote-buttons" role="group" aria-label="Practice vote 4">
+      <button type="button" data-vote="yes" aria-pressed="false">YES</button>
+      <button type="button" data-vote="no" aria-pressed="false">NO</button>
+    </div>
+    <p class="vote-result" aria-live="polite"></p>
+    <div class="cases">
+      <div class="case">
+        <h4>The case for YES:</h4>
+        <ul>
+          <li>A trail gives families a free, safe place to walk and ride, and brings visitors who spend money in town.</li>
+          <li>Public land should serve the public, and a trail is a lasting thing the whole county can use.</li>
+        </ul>
+      </div>
+      <div class="case">
+        <h4>The case for NO:</h4>
+        <ul>
+          <li>The money could go to roads, deputies, or other needs that matter more than a trail.</li>
+          <li>A trail brings upkeep costs every year, and once it is built the county is stuck with them.</li>
+        </ul>
+      </div>
+    </div>
+    <div class="founders-test">
+      <h4>How it measures against the Founders&rsquo; test:</h4>
+      <p>The test asks whether building the trail keeps the people&rsquo;s freedoms safe &mdash; a trail spends public money and puts land to government use. The case that it passes: the land is public, the trail is open to everyone, and the voters deciding it is the check &mdash; the government does nothing here the people did not approve. The case that it fails: public money spent on one thing is money the people cannot spend on anything else, and once the government starts buying land and building on it, there is no built-in place where it has to stop. The test turns on whether the trail serves the public that pays for it, or grows the government&rsquo;s footprint.</p>
+    </div>
+  </div>
+</section>
+
+<section class="card" id="have-your-say">
+  <h2>Have Your Say &mdash; suggesting what should be voted on</h2>
+  <p>VoterLens is adding a door called Have Your Say, where people suggest what should be put to a vote. Every suggestion faces the same test before it is put forward.</p>
+  <p><strong>The rule:</strong> a suggestion is judged by the Founders&rsquo; test first. Would the Founders say this keeps the Constitution intact? Does it keep the people&rsquo;s freedoms and liberty safe from the government? A suggestion that fails that test does not go forward &mdash; no matter how many people like it. A suggestion that passes it goes forward to be voted on, and the voters still have the last word.</p>
+  <p>That keeps the door honest. The people get to suggest &mdash; and the test makes sure what they suggest is a guardrail, not a way to vote the Constitution away.</p>
+  <div class="pending-notice">Submissions are not live yet &mdash; this form will send once the site&rsquo;s email connection is finished. Nothing you type here is stored or sent until then.</div>
+  <form class="idea-form" id="idea-form">
+    <label for="idea-title">Your referendum idea <span class="hint">(required, a few words)</span></label>
+    <input id="idea-title" name="idea" type="text" maxlength="120" required placeholder="For example: Repeal the new vehicle fee">
+    <label for="idea-what">What would it do? <span class="hint">(required)</span></label>
+    <textarea id="idea-what" name="whatItDoes" maxlength="2000" required placeholder="Say in plain words what the measure would change"></textarea>
+    <label for="idea-test">How does it meet the Founders&rsquo; test? <span class="hint">(optional)</span></label>
+    <textarea id="idea-test" name="foundersTest" maxlength="2000" placeholder="Would the Founders say it keeps the Constitution intact, and keeps the people&rsquo;s freedoms safe from the government?"></textarea>
+    <label for="idea-name">First name <span class="hint">(optional)</span></label>
+    <input id="idea-name" name="firstName" type="text" autocomplete="given-name" maxlength="80">
+    <label for="idea-email">Email <span class="hint">(optional &mdash; only if you want a reply)</span></label>
+    <input id="idea-email" name="email" type="email" autocomplete="email" maxlength="120">
+    <button type="submit">Send your idea</button>
+    <p class="idea-status" id="idea-status" role="status" aria-live="polite"></p>
+  </form>
+</section>
+
+<section class="card faq" id="questions">
+  <h2>Common questions</h2>
+  <p><strong>Is a referendum the same as an initiative?</strong><br>No. A referendum votes on a law the legislature just passed. An initiative is a new law voters write themselves. See the comparison above.</p>
+  <p><strong>Does voting yes always mean I agree with the change?</strong><br>Not on a veto referendum. On a veto referendum, yes keeps the law that is already passed, and no repeals it. On other measures, read the question itself &mdash; it tells you what yes and no do.</p>
+  <p><strong>Who can sign a referendum petition?</strong><br>Registered Oregon voters. Each signer signs a sheet, and each sheet is checked to make sure the signatures are valid and from registered voters.</p>
+  <p><strong>What happens if not enough valid signatures are turned in?</strong><br>The law takes effect as passed. The referendum only reaches the ballot if enough valid signatures are turned in on time.</p>
+  <p><strong>What is the signature number for the next cycle, after 2026?</strong><br>To be confirmed &mdash; the Secretary of State publishes the new threshold after the November 3, 2026 results are certified on December 10, 2026. The number is based on how many people voted for governor in that election, and it is not final until the results are certified. This page will not guess it.</p>
+  <p><strong>Can the people call a constitutional convention on their own, without the legislature?</strong><br>The Constitution does not say who may start the convention law. What it does say is that no convention can be called unless the voters approve the law calling it at a regular general election. There is no direct people-only call mechanism in the Constitution.</p>
+  <p><strong>Does the convention change the Constitution by itself?</strong><br>No. The convention proposes changes. The voters still have to approve them.</p>
+  <p><strong>Does a referendum cost the state money?</strong><br>Yes &mdash; checking signatures and putting a measure on the ballot costs money, paid from public funds. Supporters say that is the price of the people having the last word. Opponents say it is money that could be spent elsewhere.</p>
+  <p><strong>Is this page telling me how to vote?</strong><br>No. The how-it-works parts are facts. The guardrail purpose is labeled as a position. The practice votes show both sides. The real decision is yours.</p>
+  <p><strong>Does the Founders&rsquo; test decide the vote for me?</strong><br>No. The test is the question you carry into the booth. It tells you what to ask &mdash; does this keep the Constitution intact, and does it keep the people&rsquo;s freedoms safe? The vote itself is still yours.</p>
+
+</section>
+
+<section class="card" id="glossary">
+  <h2>Glossary &mdash; the words in plain English</h2>
+  <dl>
+    <dt>Referendum</dt>
+    <dd>A vote by the people on a law the legislature just passed. Voters decide whether it stays or goes.</dd>
+    <dt>Veto referendum</dt>
+    <dd>The kind of referendum that repeals a just-passed law if voters say no. &ldquo;Veto&rdquo; here means the people&rsquo;s veto.</dd>
+    <dt>Initiative</dt>
+    <dd>A new law (or constitutional change) proposed by voters themselves, by petition, instead of by the legislature.</dd>
+    <dt>Recall</dt>
+    <dd>Removing an elected official from office before their term ends, by a vote of the people.</dd>
+    <dt>Adjournment sine die</dt>
+    <dd>The legislature ending its session for good, with no set day to come back. The 90-day signature clock runs from this day.</dd>
+    <dt>Valid signature</dt>
+    <dd>A signature on a petition that counts &mdash; from a registered Oregon voter, signed correctly, and checked by the state.</dd>
+    <dt>Regular general election</dt>
+    <dd>The big election held in November of even-numbered years. A constitutional convention must be approved at one of these.</dd>
+    <dt>Constitutional convention</dt>
+    <dd>A meeting called to write changes to the Constitution, or a whole new one. In Oregon it needs voter approval first.</dd>
+    <dt>Amendment (Oregon Constitution, Article XVII, Section 1)</dt>
+    <dd>A change to the Constitution proposed in either house of the legislature, by a majority of all the members elected to each house, then referred to the voters at the next regular general election.</dd>
+    <dt>Revision (Oregon Constitution, Article XVII, Section 2)</dt>
+    <dd>A bigger reworking of the Constitution, proposed only by the legislature, needing two-thirds of each house, and voted on by the people as one question. The people cannot start a revision by initiative.</dd>
+    <dt>Single subject</dt>
+    <dd>The rule that a constitutional initiative can only cover one subject. One change, one question.</dd>
+    <dt>Nonemergency Act</dt>
+    <dd>A regular law, as opposed to an emergency law that takes effect right away. Only a nonemergency Act can be referred.</dd>
+    <dt>Sine die</dt>
+    <dd>Latin for &ldquo;without a day&rdquo; &mdash; the session is over, no return date set.</dd>
+    <dt>Founders&rsquo; test</dt>
+    <dd>The one question every vote, ruling, and referendum in this project is judged by &mdash; would the Founders say this keeps the Constitution intact, and does it keep the people&rsquo;s freedoms and liberty safe from the government?</dd>
+  </dl>
+</section>
+
+<section class="card sources" id="sources">
+  <h2>Sources</h2>
+  <p>Sources: Oregon Secretary of State, State Initiative and Referendum Manual; Oregon Secretary of State, Make or Change State Law; Oregon Secretary of State, Current &amp; Upcoming Elections; Oregon Constitution, Article IV, Section 1 and Article XVII, Sections 1&ndash;2; ORS chapter 250. Signature numbers are for the 2026 cycle. The 2028-cycle numbers are to be confirmed after the November 3, 2026 results are certified on December 10, 2026.</p>
+</section>
+
+</main>
+<footer>
+  <p><a href="../index.html?v=20261209">&larr; Back to VoterLens</a></p>
+  <p>VoterLens &mdash; Oregon Constitutional Scorecard. Facts and positions are kept separate on this page.</p>
+</footer>
+
+<script>
+window.addEventListener('pageshow',function(e){if(e.persisted){window.location.reload();}});
+// Idea form: posts to the site's existing form endpoint (/api/submit-ballot,
+// kind "referendum-idea"). Until the site's email connection is finished the
+// endpoint answers "not connected yet" and nothing is sent or stored.
+(function(){
+  var form=document.getElementById('idea-form');
+  if(!form)return;
+  form.addEventListener('submit',function(e){
+    e.preventDefault();
+    var status=document.getElementById('idea-status');
+    status.textContent='Sending…';
+    var data={kind:'referendum-idea',
+      idea:form.elements.idea.value.trim(),
+      whatItDoes:form.elements.whatItDoes.value.trim(),
+      foundersTest:form.elements.foundersTest.value.trim(),
+      firstName:form.elements.firstName.value.trim(),
+      email:form.elements.email.value.trim()};
+    fetch('/api/submit-ballot',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(data)})
+      .then(function(r){return r.json().then(function(j){return{ok:r.ok,j:j};});})
+      .then(function(x){
+        if(x.ok){status.textContent='Thank you — your referendum idea was sent to VoterLens.';form.reset();}
+        else if(x.j&&x.j.error&&x.j.error.indexOf('not connected yet')!==-1){status.textContent='Submissions are not live yet — the site’s email connection is not finished, so your idea was not sent or stored. Please try again once the connection is live.';}
+        else{status.textContent='Sending failed ('+((x.j&&x.j.error)||'server error')+'). Your idea was not sent. Please try again.';}
+      })
+      .catch(function(){status.textContent='Sending failed (network error). Your idea was not sent. Please try again.';});
+  });
+})();
+</script>
+<script>
+// Practice votes: in-page only. No counting, no network, no storage.
+// Tapping a button only changes the text shown on this page, in this visit.
+(function(){
+  var boxes = document.querySelectorAll('.vote');
+  boxes.forEach(function(box){
+    var result = box.querySelector('.vote-result');
+    var buttons = box.querySelectorAll('.vote-buttons button');
+    buttons.forEach(function(btn){
+      btn.addEventListener('click', function(){
+        buttons.forEach(function(b){ b.setAttribute('aria-pressed','false'); });
+        btn.setAttribute('aria-pressed','true');
+        var pick = btn.getAttribute('data-vote') === 'yes' ? 'YES' : 'NO';
+        result.textContent = 'You picked ' + pick + ' on this practice vote.';
+        var note = document.createElement('small');
+        note.textContent = 'Practice only — nothing was recorded or sent anywhere.';
+        result.appendChild(note);
+      });
+    });
+  });
+})();
+</script>
+</body>
+</html>

@@ -6,7 +6,11 @@
   var views = ["ballot","grades","votes","match","measures","method","feedback"];
   var view = params.get("view") || "";
   var zip = params.get("zip") || "";
+  var lawmaker = params.get("lawmaker") || "";
   function apply(){
+    // Roster link (?view=grades&lawmaker=<id>): a lawmaker id implies the
+    // grades view even if the view param is missing.
+    if (lawmaker && /^[a-z0-9-]+$/.test(lawmaker)) view = "grades";
     if (views.indexOf(view) >= 0) {
       var tab = document.getElementById("tab-" + view);
       if (tab) tab.click();
@@ -24,6 +28,18 @@
           else form.dispatchEvent(new Event("submit", {bubbles: true, cancelable: true}));
         }
       }
+    }
+    // Roster deep link: after the grades tab opens and the cards render,
+    // jump to the exact lawmaker card. jumpToPerson clears the filters,
+    // re-renders, scrolls the .person-card[data-id] into view and highlights
+    // it. The tab click above is synchronous, so a short deferral is enough
+    // for the view to switch before scrolling; retry once if the card is
+    // not there yet.
+    if (lawmaker && /^[a-z0-9-]+$/.test(lawmaker) && view === "grades" && typeof window.jumpToPerson === "function") {
+      setTimeout(function(){ window.jumpToPerson("leg:" + lawmaker); }, 100);
+      setTimeout(function(){
+        if (!document.querySelector('.person-card[data-id="' + lawmaker + '"]')) window.jumpToPerson("leg:" + lawmaker);
+      }, 600);
     }
     // Per-section Share buttons, so a family member can send exactly the
     // section they are looking at, not just the home page.

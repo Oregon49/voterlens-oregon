@@ -89,3 +89,16 @@ input[type=search],select,.address-form input,.feedback-form textarea,.feedback-
 .jump-row{margin-bottom:.8rem}
 .jump-row select{border-color:var(--navy);font-weight:700}
 .jump-target{outline:3px solid var(--focus)!important;outline-offset:2px;box-shadow:0 0 0 6px rgba(240,180,41,.25)}
+
+/* "What are you here for?" gateway (Dec 9, 2026) + roster door */
+.gateway{width:min(1180px,calc(100% - 2rem));margin:1rem auto;padding:.85rem 1rem;background:var(--paper);border:2px solid var(--navy);border-radius:.35rem}
+.gateway h2{margin:.1rem 0 .6rem}
+.gateway-choices{display:grid;grid-template-columns:1fr;gap:.6rem}
+.gateway-choice{display:block;padding:.9rem 1rem;background:var(--goodbg);border:2px solid var(--good);border-radius:.35rem;font-weight:650;text-decoration:none;color:inherit}
+.gateway-choice strong{display:block;font-size:1.1rem;margin-bottom:.2rem}
+.gateway-choice span{font-weight:500}
+.gateway-choice a{font-weight:850}
+@media(min-width:700px){.gateway-choices{grid-template-columns:1fr 1fr}}
+.roster-door{width:min(1180px,calc(100% - 2rem));margin:1rem auto;padding:.85rem 1rem;background:var(--paper);border:2px solid var(--navy);border-radius:.35rem;font-weight:650}
+.roster-door a{font-weight:850}
+@media(max-width:699px){.gateway{padding:.5rem .7rem;margin:.5rem auto}.gateway h2{font-size:1.05rem;margin:.05rem 0 .35rem}.gateway-choice{padding:.5rem .7rem}.gateway-choice strong{font-size:1rem;margin-bottom:.1rem}.gateway-choice span{font-size:.95rem}}
