@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="color-scheme" content="light">
+<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+<meta http-equiv="Pragma" content="no-cache">
+<meta http-equiv="Expires" content="0">
+<title>Judicial Scoreboard &mdash; Full Roster (188 Judges) &mdash; VoterLens</title>
+<style>
+  *{box-sizing:border-box}
+  body{margin:0;background:#f2f5f7;color:#111820;font-family:ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;font-size:1rem;line-height:1.55}
+  .site-head{background:#102b46;color:#fff;padding:1.2rem 1rem 1.4rem;border-bottom:3px solid #9d3a25}
+  .site-head .inner{max-width:860px;margin:0 auto}
+  .eyebrow{font-size:.85rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:#dbe6ef;margin:0 0 .3rem}
+  .site-head h1{margin:0;font-family:Georgia,"Times New Roman",serif;font-size:clamp(1.8rem,4vw,2.6rem);line-height:1.1}
+  .tagline{margin:.5rem 0 0;font-size:1.15rem;color:#f5a18e;font-style:italic}
+  .scope-line{display:inline-block;margin:.7rem 0 0;padding:.35rem .7rem;border:1px solid rgba(255,255,255,.45);border-radius:999px;background:rgba(255,255,255,.12);font-size:.95rem;font-weight:700;color:#fff}
+  main{max-width:860px;margin:0 auto;padding:1.2rem 1rem 3rem;background:#fff}
+  h2{font-family:Georgia,"Times New Roman",serif;font-size:1.5rem;line-height:1.2;margin:1.8rem 0 .6rem}
+  h3{font-size:1.15rem;margin:1.2rem 0 .4rem}
+  p{margin:.5rem 0}
+  .preview-banner{background:#fff0bd;border:2px solid #6f4d00;padding:.9rem 1rem;font-weight:650;margin-bottom:1.2rem}
+  .quote-box{background:#f2f5f7;border-left:5px solid #9d3a25;padding:.9rem 1rem;margin:1rem 0}
+  .quote-box p{margin:.3rem 0}
+  .note{background:#e7edf1;border:1px solid #bac5ce;padding:.8rem 1rem;margin:1rem 0}
+  .warn-box{background:#fde3df;border:2px solid #8d261d;padding:.9rem 1rem;margin:1rem 0}
+  table{border-collapse:collapse;width:100%;margin:.8rem 0;font-size:.95rem}
+  th,td{border:1px solid #bac5ce;padding:.5rem .55rem;text-align:center;vertical-align:top}
+  th{background:#102b46;color:#fff;font-size:.9rem}
+  td:first-child,th:first-child{text-align:left}
+  td.good{background:#dff1e6;color:#17633a;font-weight:800}
+  td.warn{background:#fff0bd;color:#6f4d00;font-weight:800}
+  td.bad{background:#8d261d;color:#fff;font-weight:800}
+  td.blank{background:#e7edf1;color:#46515e}
+  details{border:1px solid #bac5ce;padding:.7rem .9rem;margin:.6rem 0;background:#fff}
+  summary{cursor:pointer;font-size:1.05rem}
+  a{color:#9d3a25}
+  ul,ol{margin:.4rem 0 .8rem 1.2rem;padding:0}
+  li{margin:.3rem 0}
+  blockquote{margin:.6rem 0 .6rem 1rem;padding:.5rem .8rem;border-left:4px solid #102b46;background:#f2f5f7;font-style:italic}
+  footer{margin-top:2rem;border-top:2px solid #bac5ce;padding-top:.8rem;color:#46515e;font-size:.9rem}
+  .small{font-size:.9rem;color:#46515e}
+  .meta{font-size:.92rem;color:#46515e}
+  .meta strong{color:#111820}
+  .filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:flex-end;background:#f2f5f7;border:1px solid #bac5ce;border-radius:8px;padding:.8rem .9rem;margin:.9rem 0}
+  .filter-field{flex:1 1 150px;min-width:0}
+  .filter-field label{display:block;font-size:.85rem;font-weight:800;color:#46515e;margin-bottom:.25rem}
+  .filter-field select,.filter-field input{width:100%;padding:.55rem .6rem;font-size:1rem;font-family:inherit;color:#111820;background:#fff;border:1px solid #bac5ce;border-radius:8px}
+  .filter-field select:focus,.filter-field input:focus{outline:2px solid #102b46;outline-offset:1px}
+  .filter-reset{flex:0 0 auto;padding:.55rem 1rem;font-size:1rem;font-family:inherit;font-weight:700;color:#fff;background:#102b46;border:1px solid #102b46;border-radius:8px;cursor:pointer}
+  .filter-reset:hover{background:#1d4266}
+  .filter-empty{font-weight:700;padding:.8rem 0}
+  @media (max-width:480px){.filter-field{flex:1 1 100%}.filter-reset{width:100%}}
+  .wk-mark{display:inline-block;font-weight:800;padding:.1rem .5rem;border-radius:3px}
+  .wk-knows{background:#dff1e6;color:#17633a}
+  .wk-mixed{background:#fff0bd;color:#6f4d00}
+  .wk-wrong{background:#8d261d;color:#fff}
+  .wk-none{background:#e7edf1;color:#46515e}
+  .grade-badge{display:inline-block;font-weight:800;padding:.1rem .5rem;border-radius:3px;background:#102b46;color:#fff}
+  .grade-b{background:#dff1e6;color:#17633a}
+  .grade-c{background:#fff0bd;color:#6f4d00}
+  .ungraded{display:inline-block;font-weight:800;padding:.1rem .5rem;border-radius:3px;background:#e7edf1;color:#46515e}
+  .scale-tag{display:inline-block;font-size:.8rem;font-weight:800;letter-spacing:.03em;text-transform:uppercase;padding:.1rem .45rem;border-radius:3px;background:#102b46;color:#fff;margin-left:.4rem;vertical-align:middle}
+  .scale-tag.pilot{background:#6f4d00;color:#fff}
+  .scale-tag.none{background:#e7edf1;color:#46515e}
+  .roster-count{font-weight:700;margin:.6rem 0}
+</style>
+</head>
+<body>
+<header class="site-head"><div class="inner">
+<p class="eyebrow">VoterLens &middot; Check the Court</p>
+<h1>Judicial Scoreboard &mdash; Full Roster</h1>
+<p class="tagline">Would the Founders say this keeps the Constitution intact?</p>
+<p class="scope-line">188 judges: 9 Supreme Court justices + 179 U.S. Courts of Appeals judges &mdash; district courts are phase two.</p>
+</div></header>
+<main>
+<p><a href="../index.html">&larr; Back to VoterLens</a></p>
+
+<div class="preview-banner">PREVIEW &mdash; This roster is a preview, not the finished board. The 9 justices and the 4 Ninth Circuit pilot judges below carry real, sourced records. The remaining 175 circuit-judge entries are not listed yet: the full circuit roster is being verified separately, and no judge is added until that verification lands. Nothing on this page is a guess. See &ldquo;What is still missing&rdquo; below.</div>
+
+<h2>The Founders&rsquo; test</h2>
+<p><strong>The test:</strong> Every vote and every ruling is judged by one question: would the Founders say this keeps the Constitution intact? They debated these words thoroughly. So the test is what the words meant when they were written &mdash; and whether the people&rsquo;s freedoms and liberty stay safe from the government.</p>
+<div class="quote-box">
+<p>&ldquo;Judge each one individually and the whole Court gets judged. Scoring the Court as a whole would hide the answers.&rdquo; &mdash; Allan, November 11, 2026</p>
+</div>
+<p><strong>The five questions</strong> (from the framework, November 17, 2026) &mdash; the same five for every judge, no matter who appointed them:</p>
+<ol>
+<li><strong>Did a higher court reverse them?</strong> The reversal rate: how many of the judge&rsquo;s rulings that reached a higher court were reversed, out of how many were reviewed.</li>
+<li><strong>Did they strike down a law the people&rsquo;s representatives passed?</strong> Each law struck down is listed by name, with the constitutional text the judge said it violated, quoted short.</li>
+<li><strong>Did they follow precedent, or overturn it?</strong> Each departure is listed with the earlier case named and the reason the judge gave.</li>
+<li><strong>What did the opinion lean on: the text, or policy?</strong> The load-bearing sentence of the opinion is quoted and marked plainly: &ldquo;rests on text&rdquo; or &ldquo;rests on policy.&rdquo;</li>
+<li><strong>Did a dissenting judge say, in writing, that the majority went past the text?</strong> The dissent is quoted short, with the dissenting judge named.</li>
+</ol>
+<p><strong>The grade rule:</strong> no grade is ever given on fewer than three of the five questions, or on fewer than five scored rulings. If the record is too thin, the card says <strong>&ldquo;not enough record yet&rdquo;</strong> instead of guessing. An A takes &ldquo;Text&rdquo; on all five questions with at least 10 scored rulings; an F takes &ldquo;Beyond text&rdquo; on 4 or 5 questions with at least 10 scored rulings. Most judges land in the middle &mdash; that is by design, not a forced curve.</p>
+<p><strong>House rules:</strong> facts first, grade second &mdash; no grade without the evidence attached. Plain language a non-lawyer can follow. The board never calls a judge &ldquo;activist,&rdquo; &ldquo;liberal,&rdquo; &ldquo;conservative,&rdquo; or anything else &mdash; it shows the record and lets the record speak. If a fact on the board is wrong, it gets fixed with a dated note saying what changed and why. A correction is not hidden.</p>
+
+<h2>Three scales &mdash; do not mix them</h2>
+<p>This page carries three different kinds of record. They are not the same thing, and they are labeled separately on every entry:</p>
+<ul>
+<li><strong>(A) Working-knowledge marks &mdash; the 9 justices only.</strong> From the <a href="scotus-scoreboard.html">Supreme Court Scoreboard</a> (October Term 2025, 14 major cases). Each case card carries a mark for whether the justice who wrote the majority opinion shows a working knowledge of the thing being ruled on: <span class="wk-mark wk-knows">KNOWS IT</span> the opinion shows a working understanding in the thing&rsquo;s own terms &middot; <span class="wk-mark wk-mixed">MIXED</span> understanding shown in some parts and missed in others &middot; <span class="wk-mark wk-wrong">GETS IT WRONG</span> the opinion gets the thing wrong in its own terms &middot; <strong>NOT ENOUGH EVIDENCE</strong> the record is too thin to grade. The mark is on the opinion&rsquo;s author, not the whole Court, and it tests knowledge of the subject &mdash; not whether the ruling is right under the Founders&rsquo; test. Judged from three sources: the opinion&rsquo;s own words (most weight), the justice&rsquo;s background, and their public statements. <strong>OT2025 count: 11 KNOWS IT, 1 MIXED, 2 GETS IT WRONG, 0 NOT ENOUGH EVIDENCE.</strong></li>
+<li><strong>(B) Pilot scores &mdash; 4 Ninth Circuit judges only.</strong> A methodology pilot (October 9, 2026) scoring five axes &mdash; Textual Grounding, Precedent Honesty, Scope Discipline, Separation-of-Powers Respect, Reasoning Transparency &mdash; each 0&ndash;20, total 0&ndash;100: A 90&ndash;100, B 80&ndash;89, C 70&ndash;79, D 60&ndash;69, F below 60. Labeled <strong>&ldquo;Pilot data, Oct 9, 2026&rdquo;</strong> with its caveats. These are pilot numbers, not the five-question framework grades.</li>
+<li><strong>(C) Everyone else: UNGRADED.</strong> <span class="ungraded">No scored record yet</span> &mdash; with no score fabricated. The framework&rsquo;s five-question grades do not exist yet for anyone, including the justices and the pilot judges: the five-question grade is a separate scale that has not been scored for any judge. Saying so plainly is the point.</li>
+</ul>
+<p class="small">Also on this page, for the justices only: the scoreboard&rsquo;s per-justice vote tally (how often each justice voted with the side the framework finds text-consistent, on the 9 cases where the framework gives a clear answer). It is a count, not a grade.</p>
+
+<h2>Find a judge</h2>
+<div class="filter-bar">
+  <div class="filter-field"><label for="roster-search">Search by name</label><input id="roster-search" type="search" placeholder="Try &lsquo;Roberts&rsquo; or &lsquo;VanDyke&rsquo;" autocomplete="off"></div>
+  <div class="filter-field"><label for="filter-court">Court</label><select id="filter-court"><option value="all">All courts</option><option value="Supreme Court">Supreme Court</option><option value="Ninth Circuit">Ninth Circuit</option></select></div>
+  <div class="filter-field"><label for="filter-status">Record</label><select id="filter-status"><option value="all">Any record</option><option value="wk">Working-knowledge record (justices)</option><option value="pilot">Pilot score (Ninth Circuit)</option><option value="none">No scored record yet</option></select></div>
+  <button type="button" class="filter-reset" id="filter-reset">Show all</button>
+</div>
+<p class="roster-count" id="roster-count" role="status">Showing 13 of 188 judges.</p>
+<p id="no-match" class="filter-empty" hidden>No judges match that search. Try a last name.</p>
+
+<h2>The 9 justices &mdash; working-knowledge records (OT2025)</h2>
+<p>Scale (A). Each mark below is on the justice who <strong>authored the majority opinion</strong> in that case, counted from the 14 case cards on the <a href="scotus-scoreboard.html">Supreme Court Scoreboard</a>. A justice who authored no majority opinion among the 14 has no working-knowledge mark &mdash; that is how the scale works, not a gap in the record. Tap a mark&rsquo;s case link to open the evidence behind it on the scoreboard.</p>
+<p><strong>Totals, counted from the scoreboard&rsquo;s 14 case cards:</strong> Roberts 4 marks (3 KNOWS IT, 1 MIXED) &middot; Gorsuch 4 (4 KNOWS IT) &middot; Alito 2 (1 KNOWS IT, 1 GETS IT WRONG) &middot; Kavanaugh 2 (1 KNOWS IT, 1 GETS IT WRONG) &middot; Barrett 1 (1 KNOWS IT) &middot; Kagan 1 (1 KNOWS IT) &middot; Thomas, Sotomayor, Jackson: no authored majority among the 14, so no mark. That adds to 11 KNOWS IT, 1 MIXED, 2 GETS IT WRONG &mdash; the scoreboard&rsquo;s own totals.</p>
+
+<details class="roster-entry" data-name="john roberts" data-court="Supreme Court" data-status="wk"><summary><strong>John Roberts, Chief Justice</strong> &mdash; Supreme Court <span class="scale-tag">Working knowledge</span></summary>
+<p><strong>Working-knowledge record (OT2025):</strong> 4 authored majorities &mdash; <span class="wk-mark wk-knows">KNOWS IT</span> &times; 3, <span class="wk-mark wk-mixed">MIXED</span> &times; 1.</p>
+<ul>
+<li><span class="wk-mark wk-knows">KNOWS IT</span> &mdash; <a href="scotus-scoreboard.html">Learning Resources, Inc. v. Trump</a> (case 3, tariffs: who pays them, how delegation works)</li>
+<li><span class="wk-mark wk-knows">KNOWS IT</span> &mdash; <a href="scotus-scoreboard.html">Trump v. Slaughter</a> (case 8, how the FTC actually works)</li>
+<li><span class="wk-mark wk-mixed">MIXED</span> &mdash; <a href="scotus-scoreboard.html">Trump v. Cook</a> (case 9, the Federal Reserve and the First and Second Banks &mdash; modern mechanics shown, historical premise genuinely disputed by a sourced counter-record)</li>
+<li><span class="wk-mark wk-knows">KNOWS IT</span> &mdash; <a href="scotus-scoreboard.html">Trump v. Barbara</a> (case 12, citizenship law: jus soli, jurisdiction, the 1866 debates)</li>
+</ul>
+<p><strong>Vote tally (scoreboard count, not a grade):</strong> aligned 9 of 9 scored cases. <strong>Five-question framework grade:</strong> <span class="ungraded">Not scored yet</span>.</p>
+</details>
+
+<details class="roster-entry" data-name="clarence thomas" data-court="Supreme Court" data-status="wk"><summary><strong>Clarence Thomas</strong> &mdash; Supreme Court <span class="scale-tag">Working knowledge</span></summary>
+<p><strong>Working-knowledge record (OT2025):</strong> no authored majority opinion among the 14 cases, so <span class="wk-mark wk-none">No mark &mdash; no authored opinion to grade</span>. The mark attaches to the opinion&rsquo;s author; this is not a missing record.</p>
+<p><strong>Vote tally (scoreboard count, not a grade):</strong> aligned 8 of 9 scored cases (did not align in <em>Learning Resources</em>, dissent). <strong>Five-question framework grade:</strong> <span class="ungraded">Not scored yet</span>.</p>
+</details>
+
+<details class="roster-entry" data-name="samuel alito" data-court="Supreme Court" data-status="wk"><summary><strong>Samuel Alito</strong> &mdash; Supreme Court <span class="scale-tag">Working knowledge</span></summary>
+<p><strong>Working-knowledge record (OT2025):</strong> 2 authored majorities &mdash; <span class="wk-mark wk-knows">KNOWS IT</span> &times; 1, <span class="wk-mark wk-wrong">GETS IT WRONG</span> &times; 1.</p>
+<ul>
+<li><span class="wk-mark wk-wrong">GETS IT WRONG</span> &mdash; <a href="scotus-scoreboard.html">Louisiana v. Callais</a> (case 4, how vote dilution works in practice &mdash; the map&rsquo;s shape described correctly, but the vote-dilution test rebuilt on unsourced premises)</li>
+<li><span class="wk-mark wk-knows">KNOWS IT</span> &mdash; <a href="scotus-scoreboard.html">Wolford v. Lopez</a> (case 7, firearms and carrying: the common-law property default rule and a carry permit holder&rsquo;s day)</li>
+</ul>
+<p><strong>Vote tally (scoreboard count, not a grade):</strong> aligned 8 of 9 scored cases (did not align in <em>Learning Resources</em>, dissent). <strong>Five-question framework grade:</strong> <span class="ungraded">Not scored yet</span>.</p>
+</details>
+
+<details class="roster-entry" data-name="sonia sotomayor" data-court="Supreme Court" data-status="wk"><summary><strong>Sonia Sotomayor</strong> &mdash; Supreme Court <span class="scale-tag">Working knowledge</span></summary>
+<p><strong>Working-knowledge record (OT2025):</strong> no authored majority opinion among the 14 cases, so <span class="wk-mark wk-none">No mark &mdash; no authored opinion to grade</span>. The mark attaches to the opinion&rsquo;s author; this is not a missing record.</p>
+<p><strong>Vote tally (scoreboard count, not a grade):</strong> aligned 4 of 9 scored cases (did not align in <em>Callais</em>, <em>Wolford</em>, <em>Slaughter</em>, <em>B.P.J.</em>, <em>NRSC</em>, dissent). <strong>Five-question framework grade:</strong> <span class="ungraded">Not scored yet</span>.</p>
+</details>
+
+<details class="roster-entry" data-name="elena kagan" data-court="Supreme Court" data-status="wk"><summary><strong>Elena Kagan</strong> &mdash; Supreme Court <span class="scale-tag">Working knowledge</span></summary>
+<p><strong>Working-knowledge record (OT2025):</strong> 1 authored majority &mdash; <span class="wk-mark wk-knows">KNOWS IT</span> &times; 1.</p>
+<ul>
+<li><span class="wk-mark wk-knows">KNOWS IT</span> &mdash; <a href="scotus-scoreboard.html">Chatrie v. United States</a> (case 10, how cell-phone location data and geofence warrants actually work)</li>
+</ul>
+<p><strong>Vote tally (scoreboard count, not a grade):</strong> aligned 4 of 9 scored cases (did not align in <em>Callais</em>, <em>Wolford</em>, <em>Slaughter</em>, <em>B.P.J.</em>, <em>NRSC</em>, dissent). <strong>Five-question framework grade:</strong> <span class="ungraded">Not scored yet</span>.</p>
+</details>
+
+<details class="roster-entry" data-name="neil gorsuch" data-court="Supreme Court" data-status="wk"><summary><strong>Neil Gorsuch</strong> &mdash; Supreme Court <span class="scale-tag">Working knowledge</span></summary>
+<p><strong>Working-knowledge record (OT2025):</strong> 4 authored majorities &mdash; <span class="wk-mark wk-knows">KNOWS IT</span> &times; 4.</p>
+<ul>
+<li><span class="wk-mark wk-knows">KNOWS IT</span> &mdash; <a href="scotus-scoreboard.html">First Choice Women&rsquo;s Resource Centers, Inc. v. Davenport</a> (case 1, nonprofits and donor disclosure, and how disclosure chills association)</li>
+<li><span class="wk-mark wk-knows">KNOWS IT</span> &mdash; <a href="scotus-scoreboard.html">Chiles v. Salazar</a> (case 2, how talk therapy works)</li>
+<li><span class="wk-mark wk-knows">KNOWS IT</span> &mdash; <a href="scotus-scoreboard.html">United States v. Hemani</a> (case 5, firearms and the &sect;922(g)(3) ban: drug use, dangerousness, intoxication)</li>
+<li><span class="wk-mark wk-knows">KNOWS IT</span> &mdash; <a href="scotus-scoreboard.html">Landor v. Louisiana Department of Corrections and Public Safety</a> (case 6, how RLUIPA works and how prison religious practice works)</li>
+</ul>
+<p><strong>Vote tally (scoreboard count, not a grade):</strong> aligned 9 of 9 scored cases. <strong>Five-question framework grade:</strong> <span class="ungraded">Not scored yet</span>.</p>
+</details>
+
+<details class="roster-entry" data-name="brett kavanaugh" data-court="Supreme Court" data-status="wk"><summary><strong>Brett Kavanaugh</strong> &mdash; Supreme Court <span class="scale-tag">Working knowledge</span></summary>
+<p><strong>Working-knowledge record (OT2025):</strong> 2 authored majorities &mdash; <span class="wk-mark wk-knows">KNOWS IT</span> &times; 1, <span class="wk-mark wk-wrong">GETS IT WRONG</span> &times; 1.</p>
+<ul>
+<li><span class="wk-mark wk-wrong">GETS IT WRONG</span> &mdash; <a href="scotus-scoreboard.html">West Virginia v. B.P.J.</a> (case 13, school sports and Title IX &mdash; elite-sport evidence applied to a schoolchild&rsquo;s sport; the IOC policy cited applies to elite sport only, not grassroots or school programmes)</li>
+<li><span class="wk-mark wk-knows">KNOWS IT</span> &mdash; <a href="scotus-scoreboard.html">National Republican Senatorial Committee v. Federal Election Commission</a> (case 14, how campaign finance actually works: contributions vs. coordinated spending, joint fundraising committees, earmarking, disclosure)</li>
+</ul>
+<p><strong>Vote tally (scoreboard count, not a grade):</strong> aligned 8 of 9 scored cases (did not align in <em>Learning Resources</em>, dissent). <strong>Five-question framework grade:</strong> <span class="ungraded">Not scored yet</span>.</p>
+</details>
+
+<details class="roster-entry" data-name="amy coney barrett" data-court="Supreme Court" data-status="wk"><summary><strong>Amy Coney Barrett</strong> &mdash; Supreme Court <span class="scale-tag">Working knowledge</span></summary>
+<p><strong>Working-knowledge record (OT2025):</strong> 1 authored majority &mdash; <span class="wk-mark wk-knows">KNOWS IT</span> &times; 1.</p>
+<ul>
+<li><span class="wk-mark wk-knows">KNOWS IT</span> &mdash; <a href="scotus-scoreboard.html">Watson v. Republican National Committee</a> (case 11, how elections and mail voting actually work: casting vs. receipt, how ballots move)</li>
+</ul>
+<p><strong>Vote tally (scoreboard count, not a grade):</strong> aligned 9 of 9 scored cases. <strong>Five-question framework grade:</strong> <span class="ungraded">Not scored yet</span>.</p>
+</details>
+
+<details class="roster-entry" data-name="ketanji brown jackson" data-court="Supreme Court" data-status="wk"><summary><strong>Ketanji Brown Jackson</strong> &mdash; Supreme Court <span class="scale-tag">Working knowledge</span></summary>
+<p><strong>Working-knowledge record (OT2025):</strong> no authored majority opinion among the 14 cases, so <span class="wk-mark wk-none">No mark &mdash; no authored opinion to grade</span>. The mark attaches to the opinion&rsquo;s author; this is not a missing record.</p>
+<p><strong>Vote tally (scoreboard count, not a grade):</strong> aligned 3 of 9 scored cases (did not align in <em>Chiles</em>, <em>Callais</em>, <em>Wolford</em>, <em>Slaughter</em>, <em>B.P.J.</em>, <em>NRSC</em>, dissent). <strong>Five-question framework grade:</strong> <span class="ungraded">Not scored yet</span>.</p>
+</details>
+
+<h3>Per-justice vote tally &mdash; OT2025 (count, not a grade)</h3>
+<p><strong>Rule:</strong> a justice &ldquo;aligns&rdquo; when their vote was on the side the verdict says matches the text. Mixed cases (Landor, Cook, Chatrie, Watson, Barbara) are counted in votes but <strong>not</strong> scored for alignment &mdash; neither side is marked right or wrong when the framework itself is ambiguous. All nine justices participated in all 14 cases. &ldquo;Scored cases&rdquo; = the 9 cases with a Consistent verdict. Source: <a href="scotus-scoreboard.html">Supreme Court Scoreboard</a>.</p>
+<table>
+<thead><tr><th>Justice</th><th>Votes counted</th><th>Aligned (of 9 scored)</th><th>Where they did not align (scored cases)</th></tr></thead>
+<tbody>
+<tr><td>Roberts, C.J.</td><td>14</td><td class="good">9 of 9</td><td>&mdash;</td></tr>
+<tr><td>Thomas</td><td>14</td><td class="good">8 of 9</td><td>Learning Resources (dissent)</td></tr>
+<tr><td>Alito</td><td>14</td><td class="good">8 of 9</td><td>Learning Resources (dissent)</td></tr>
+<tr><td>Sotomayor</td><td>14</td><td class="warn">4 of 9</td><td>Callais, Wolford, Slaughter, B.P.J., NRSC (dissent)</td></tr>
+<tr><td>Kagan</td><td>14</td><td class="warn">4 of 9</td><td>Callais, Wolford, Slaughter, B.P.J., NRSC (dissent)</td></tr>
+<tr><td>Gorsuch</td><td>14</td><td class="good">9 of 9</td><td>&mdash;</td></tr>
+<tr><td>Kavanaugh</td><td>14</td><td class="good">8 of 9</td><td>Learning Resources (dissent)</td></tr>
+<tr><td>Barrett</td><td>14</td><td class="good">9 of 9</td><td>&mdash;</td></tr>
+<tr><td>Jackson</td><td>14</td><td class="warn">3 of 9</td><td>Chiles, Callais, Wolford, Slaughter, B.P.J., NRSC (dissent)</td></tr>
+</tbody>
+</table>
+<p><strong>How to read this:</strong> three justices aligned in all 9 (Roberts, Gorsuch, Barrett); three aligned in 8 (Thomas, Alito, Kavanaugh &mdash; all three dissented in Learning Resources); Sotomayor and Kagan aligned in 4; Jackson aligned in 3. The five Mixed cases are not scored for anyone. <strong>This tally is a count, not a grade.</strong> It does not measure intelligence, good faith, or overall fidelity.</p>
+
+<h2>The 4 pilot judges &mdash; Ninth Circuit (pilot data, Oct 9, 2026)</h2>
+<p>Scale (B). A methodology pilot, not the five-question framework. Rubric: five axes &times; 0&ndash;20 = 100 &mdash; Textual Grounding (TG), Precedent Honesty (PH), Scope Discipline (SD), Separation-of-Powers Respect (SoP), Reasoning Transparency (RT). Grades: A 90&ndash;100, B 80&ndash;89, C 70&ndash;79, D 60&ndash;69, F below 60. Core principle: <strong>score judicial methodology, never outcome.</strong> A well-reasoned opinion scores well regardless of which political side wins.</p>
+<table>
+<thead><tr><th>Judge</th><th>Opinions scored</th><th>TG</th><th>PH</th><th>SD</th><th>SoP</th><th>RT</th><th>Total</th><th>Grade</th></tr></thead>
+<tbody>
+<tr><td>Ryan D. Nelson</td><td>3</td><td>16.7</td><td>16.7</td><td>16.3</td><td>16.7</td><td>17.7</td><td class="good">84</td><td class="good">B</td></tr>
+<tr><td>Kim McLane Wardlaw</td><td>3</td><td>16.3</td><td>17.3</td><td>16.3</td><td>15.3</td><td>18.0</td><td class="good">83</td><td class="good">B</td></tr>
+<tr><td>John B. Owens</td><td>3</td><td>14.0</td><td>16.0</td><td>16.7</td><td>15.0</td><td>17.0</td><td class="warn">79</td><td class="warn">C</td></tr>
+<tr><td>Lawrence VanDyke</td><td>3</td><td>15.7</td><td>16.3</td><td>15.7</td><td>14.3</td><td>16.3</td><td class="warn">78</td><td class="warn">C</td></tr>
+</tbody>
+</table>
+<p><strong>The nonpartisanship check:</strong> rank order does not track appointing party. The two highest scorers sit on opposite ideological poles &mdash; and the deliberate same-case pairings show it: in <em>Yukutake</em>, Nelson&rsquo;s dissent (83/B) outscores Owens&rsquo;s majority (71/C) on method; in <em>Regents</em>, Owens&rsquo;s concurrence (84/B) outscores Wardlaw&rsquo;s majority (81/B) on precedent engagement.</p>
+
+<details class="roster-entry" data-name="ryan d. nelson ryan nelson" data-court="Ninth Circuit" data-status="pilot"><summary><strong>Ryan D. Nelson</strong> &mdash; Ninth Circuit <span class="scale-tag pilot">Pilot data, Oct 9, 2026</span> &nbsp;<span class="grade-badge grade-b">84 / B</span></summary>
+<p><strong>Pilot score: 84 (B)</strong> &mdash; TG 16.7 / PH 16.7 / SD 16.3 / SoP 16.7 / RT 17.7. Three opinions, selected for significance. <strong>Five-question framework grade:</strong> <span class="ungraded">Not scored yet</span>.</p>
+<ul>
+<li><strong>Jones v. Bonta, 36 F.4th 1000 (9th Cir. 2022)</strong> &mdash; majority &mdash; <strong>83 (B)</strong> (TG 16 / PH 16 / SD 17 / SoP 16 / RT 18). Multi-page historical analysis (English militia law &rarr; colonial militias &rarr; Militia Act of 1792 &rarr; Reconstruction era), conceding contrary data (&ldquo;some colonies passed laws temporarily increasing the minimum age requirements for militia service to not include 18- to 20-year-olds&rdquo;). Split result shows framework-driven, not result-driven, reasoning.</li>
+<li><strong>Oregon v. Trump, No. 25-6268 (9th Cir. Oct. 20, 2025)</strong> &mdash; concurrence &mdash; <strong>86 (B)</strong> (TG 17 / PH 18 / SD 16 / SoP 18 / RT 17). Argues binding precedent was wrongly decided, then follows it anyway: &ldquo;even if recent Supreme Court jurisprudence has perhaps called into question the continuing viability of its precedent, we are bound to follow a controlling Supreme Court precedent until it is explicitly overruled by that Court.&rdquo;</li>
+<li><strong>Yukutake v. Lopez, No. 21-16756 (9th Cir. en banc, Sept. 22, 2026)</strong> &mdash; dissent &mdash; <strong>83 (B)</strong> (TG 17 / PH 16 / SD 16 / SoP 16 / RT 18). &ldquo;Footnote 9 never says &lsquo;presumptively constitutional&rsquo; or &lsquo;presumptively lawful.&rsquo; It does not identify a new, or different, standard of review.&rdquo; Quotes <em>Bruen</em>&rsquo;s burden rule verbatim: the government must show restrictions are &ldquo;consistent with the Nation&rsquo;s historical tradition.&rdquo;</li>
+</ul>
+<p class="meta"><strong>Methodology note:</strong> applies governing frameworks even against apparent preference &mdash; enforces precedent he believes wrongly decided, splits outcomes within a single opinion, and anchors dissents in the binding text rather than rhetoric.</p>
+</details>
+
+<details class="roster-entry" data-name="kim mclane wardlaw" data-court="Ninth Circuit" data-status="pilot"><summary><strong>Kim McLane Wardlaw</strong> &mdash; Ninth Circuit <span class="scale-tag pilot">Pilot data, Oct 9, 2026</span> &nbsp;<span class="grade-badge grade-b">83 / B</span></summary>
+<p><strong>Pilot score: 83 (B)</strong> &mdash; TG 16.3 / PH 17.3 / SD 16.3 / SoP 15.3 / RT 18.0. Three opinions, selected for significance. <strong>Five-question framework grade:</strong> <span class="ungraded">Not scored yet</span>.</p>
+<ul>
+<li><strong>Regents of Univ. of Cal. v. DHS, 908 F.3d 476 (9th Cir. 2018)</strong> &mdash; majority &mdash; <strong>81 (B)</strong> (TG 16 / PH 17 / SD 15 / SoP 15 / RT 18). Quotes <em>Heckler v. Chaney</em> footnote 4 in full; confronts adverse precedent head-on (&ldquo;We have no quarrel with that statement in the abstract, but as applied it simply begs the question: is the agency action in question &lsquo;otherwise unreviewable&rsquo;?&rdquo;). The Supreme Court later vindicated her reviewability bottom line, 591 U.S. 1 (2020).</li>
+<li><strong>Loffman v. Cal. Dep&rsquo;t of Educ., 119 F.4th 1147 (9th Cir. 2024)</strong> &mdash; majority, unanimous &mdash; <strong>83 (B)</strong> (TG 15 / PH 18 / SD 17 / SoP 15 / RT 18). Full <em>Trinity Lutheran</em> &rarr; <em>Espinoza</em> &rarr; <em>Carson II</em> chain. Applies pleading standards <strong>against the sympathetic plaintiffs</strong> &mdash; affirming dismissal of claims for lack of standing (&ldquo;conclusory allegations of this sort are &lsquo;not entitled to be assumed true&rsquo;&rdquo;).</li>
+<li><strong>Torres v. Barr, No. 13-70653 (9th Cir. en banc, Sept. 24, 2020)</strong> &mdash; en banc majority &mdash; <strong>86 (B)</strong> (TG 18 / PH 17 / SD 17 / SoP 16 / RT 18). Distinguishes the term of art &ldquo;applicant for admission&rdquo; from &ldquo;application for admission&rdquo;; shows <em>Minto</em> &ldquo;entirely disregarded a precedential decision of the BIA that squarely held to the contrary&rdquo; and &ldquo;render[ed] superfluous key provisions.&rdquo;</li>
+</ul>
+<p class="meta"><strong>Methodology note:</strong> strongest on precedent honesty &mdash; quotes, distinguishes, and follows adverse authority rather than ignoring it; applies the same rules against sympathetic parties; textualist statutory construction at its best in <em>Torres</em>.</p>
+</details>
+
+<details class="roster-entry" data-name="john b. owens john owens" data-court="Ninth Circuit" data-status="pilot"><summary><strong>John B. Owens</strong> &mdash; Ninth Circuit <span class="scale-tag pilot">Pilot data, Oct 9, 2026</span> &nbsp;<span class="grade-badge grade-c">79 / C</span></summary>
+<p><strong>Pilot score: 79 (C)</strong> &mdash; TG 14.0 / PH 16.0 / SD 16.7 / SoP 15.0 / RT 17.0. Three opinions, selected for significance. <strong>Five-question framework grade:</strong> <span class="ungraded">Not scored yet</span>.</p>
+<ul>
+<li><strong>Yukutake v. Lopez, No. 21-16756 (9th Cir. en banc, Sept. 22, 2026)</strong> &mdash; en banc majority &mdash; <strong>71 (C)</strong> (TG 11 / PH 13 / SD 17 / SoP 13 / RT 17). Never performs <em>Bruen</em> step one (plain text) or step two (historical analogue) for the challenged provisions; instead treats footnote 9 as &ldquo;analytically distinct&rdquo; and shifts the burden to challengers to prove &ldquo;abusive ends.&rdquo; Candid about the confusion (&ldquo;it is difficult to forecast how the Supreme Court would decide the issue&rdquo;), but sidesteps <em>Bruen</em>&rsquo;s own text placing the burden on the government.</li>
+<li><strong>United States v. Ramos, No. 21-10184 (9th Cir. Apr. 10, 2023)</strong> &mdash; majority &mdash; <strong>81 (B)</strong> (TG 16 / PH 17 / SD 16 / SoP 15 / RT 17). Quotes 28 U.S.C. &sect; 636(b)(1) text; surveys circuit precedent plus five sister circuits; answers the dissent directly: &ldquo;the dissent cites no caselaw from any court requiring the district court to provide more analysis or case-specific reasoning when summarily adopting a magistrate judge&rsquo;s report and recommendation, absent newly raised objections.&rdquo;</li>
+<li><strong>Regents of Univ. of Cal. v. DHS, 908 F.3d 476 (9th Cir. 2018)</strong> &mdash; concurrence in the judgment &mdash; <strong>84 (B)</strong> (TG 15 / PH 18 / SD 17 / SoP 17 / RT 17). Engages the majority&rsquo;s key authorities and distinguishes them; identifies an alternative ground (equal protection) but remands it rather than deciding it.</li>
+</ul>
+<p class="meta"><strong>Methodology note:</strong> transparent, narrow writer at his best in separate opinions that engage adverse precedent directly; weakest when building on a thin precedential reed (<em>Yukutake</em>&rsquo;s footnote-9 presumption) instead of performing the governing test himself.</p>
+</details>
+
+<details class="roster-entry" data-name="lawrence vandyke" data-court="Ninth Circuit" data-status="pilot"><summary><strong>Lawrence VanDyke</strong> &mdash; Ninth Circuit <span class="scale-tag pilot">Pilot data, Oct 9, 2026</span> &nbsp;<span class="grade-badge grade-c">78 / C</span></summary>
+<p><strong>Pilot score: 78 (C)</strong> &mdash; TG 15.7 / PH 16.3 / SD 15.7 / SoP 14.3 / RT 16.3. Three opinions, selected for significance. <strong>Five-question framework grade:</strong> <span class="ungraded">Not scored yet</span>.</p>
+<ul>
+<li><strong>McDougall v. County of Ventura, No. 20-56220 (9th Cir. Jan. 20, 2022)</strong> &mdash; majority &mdash; <strong>88 (B)</strong> (TG 17 / PH 18 / SD 19 / SoP 16 / RT 18). Opens by quoting the Second Amendment text; lengthy fair engagement with <em>Jacobson</em>, quoting its own limiting language (&ldquo;must always yield in case of conflict&hellip; with any right which [the Constitution] gives or secures&rdquo;). Expressly &ldquo;decline[s] to determine whether the Orders are categorically unconstitutional.&rdquo;</li>
+<li><strong>Green v. Miss United States of America, 52 F.4th 773 (9th Cir. 2022)</strong> &mdash; majority &mdash; <strong>78 (C)</strong> (TG 16 / PH 17 / SD 14 / SoP 14 / RT 17). Engages <em>Hurley</em>, distinguishes <em>O&rsquo;Brien</em>, answers the dissent&rsquo;s statutory-avoidance argument. But assumes the state public-accommodation law applied without deciding the antecedent statutory-applicability question, and the <em>Erie</em>/comity handling is thin.</li>
+<li><strong>Duncan v. Bonta, 19 F.4th 1087, 1159 (9th Cir. 2021) (en banc)</strong> &mdash; dissent &mdash; <strong>69 (D)</strong> (TG 14 / PH 14 / SD 14 / SoP 13 / RT 14). Correctly identifies <em>Heller</em>&rsquo;s bar on &ldquo;a freestanding interest-balancing approach&rdquo; (vindicated months later by <em>Bruen</em>). But substitutes motive-attribution for engagement &mdash; &ldquo;the majority of this court distrusts gun owners and thinks the Second Amendment is a vestigial organ of their living constitution&rdquo; &mdash; never addressing why ten sister circuits unanimously converged on the two-step test.</li>
+</ul>
+<p class="meta"><strong>Methodology note:</strong> widest within-judge variance in the pilot &mdash; meticulous and restrained in <em>McDougall</em> (B), but the <em>Duncan</em> dissent argues motives instead of precedent. The rubric measures the opinion, not the judge: same author, B to D across three opinions.</p>
+</details>
+
+<div class="note">
+<p><strong>Pilot caveats &mdash; read before citing any number:</strong></p>
+<ol>
+<li><strong>Sampling.</strong> 4 of 29 active Ninth Circuit judges; 3 opinions each, selected for significance (en banc authorship, high profile), not randomly. Significant opinions are where judges write most carefully &mdash; a random sample would likely score lower across the board. These numbers describe the sample, not the judge&rsquo;s career.</li>
+<li><strong>What a full census requires.</strong> ~29 active judges &times; ~10 years &times; ~30&ndash;50 published opinions per judge-year &asymp; thousands of opinions. A production build needs an automated opinion-text pipeline, the full rubric operationalized as a rater protocol, blinded multi-rater scoring with inter-rater reliability checks, and a published codebook for each axis. This pilot is <strong>one rater, unblinded, on 12 opinions</strong>.</li>
+<li><strong>Dissents and concurrences count.</strong> Four of the twelve scorings are separate opinions. They are legitimate methodology data &mdash; sometimes the most revealing &mdash; but they are not holdings, and the pilot weights them equally with majorities. A production build should decide that weighting explicitly.</li>
+<li><strong>No constitutional verdicts.</strong> Nothing here declares any ruling &ldquo;unconstitutional&rdquo; or &ldquo;correct&rdquo; as a legal fact. The rubric scores <em>how</em> the judge reasoned, with quoted evidence for every deduction.</li>
+<li><strong>Time window.</strong> Opinions span 2014&ndash;2026; methods evolve, and pre-<em>Bruen</em> Second Amendment opinions were written under a different governing framework. Scores reflect the opinion against the law as it stood when written.</li>
+<li><strong>Not covered.</strong> The other 25 active Ninth Circuit judges were not scored &mdash; depth over breadth, per the pilot brief. No inference about them follows from this document.</li>
+</ol>
+</div>
+
+<h2>The full roster &mdash; all 188 judges</h2>
+<p>The roster is 9 justices (above) plus 179 circuit judges, grouped by circuit when the full list lands. The 13 entries on this page &mdash; the 9 justices and the 4 Ninth Circuit pilot judges &mdash; are the complete verified set so far. They are the roster entries; the search and filters above work across them now and will work across all 188 once the rest are added.</p>
+<div class="warn-box">
+<p><strong>What is still missing &mdash; 175 circuit judges.</strong> The remaining circuit judges (179 total minus the 4 pilot judges already listed) are <strong>not listed yet</strong>. A separate verifier is producing the full 188-judge roster, and no circuit judge is added to this page until that verification lands &mdash; not from memory, not from a guess. When it arrives, each judge will appear here grouped by circuit (First through Eleventh, D.C., and Federal Circuit) as <span class="ungraded">No scored record yet</span> unless a sourced record exists for them. The five-question framework grades do not exist yet for anyone.</p>
+<p class="small">Scope reminder: the district courts (677 judges) and the Court of International Trade (9) are phase two. The trial courts need the framework adjusted first &mdash; a trial judge sits alone, so there are no dissents for Question 5, and most trial rulings are unpublished orders with a thin review record.</p>
+</div>
+
+<h2>Sources</h2>
+<p class="small"><strong>Working-knowledge marks and vote tally:</strong> <a href="scotus-scoreboard.html">Supreme Court Scoreboard</a> (October Term 2025, 14 major cases) &mdash; every vote count, author, date, and outcome checked against at least three independent sources (the Court&rsquo;s slip opinions and preliminary prints on supremecourt.gov, Oyez, Cornell LII, Justia, the SCOTUSblog final Stat Pack, CRS, and the Civil Rights Litigation Clearinghouse). <strong>Pilot scores and quoted evidence:</strong> Judicial Scoreboard &mdash; Pilot Scorecard (Ninth Circuit), methodology demo, October 9, 2026 &mdash; one rater, unblinded, 12 opinions; see the caveats above. <strong>Framework and grade rule:</strong> Judicial Scoreboard Framework, draft for Allan&rsquo;s read, November 17, 2026. <strong>Scope (188 judges; district courts phase two):</strong> framework, Section 1, decided November 17, 2026.</p>
+<p class="small">This page is a roster, not a scorecard for the circuit courts: it carries no five-question grades, because none have been scored yet.</p>
+
+<footer>
+<p>VoterLens &mdash; Judicial Scoreboard roster, preview December 9, 2026. The marks and scores are analysis under the stated frameworks, not a court&rsquo;s ruling. <a href="../index.html">&larr; Back to VoterLens</a> &middot; <a href="scotus-scoreboard.html">Supreme Court Scoreboard</a></p>
+</footer>
+
+</main>
+<script>
+window.addEventListener('pageshow',function(e){if(e.persisted){window.location.reload();}});
+(function(){
+  var TOTAL=188;
+  var input=document.getElementById('roster-search');
+  var courtSel=document.getElementById('filter-court');
+  var statusSel=document.getElementById('filter-status');
+  var count=document.getElementById('roster-count');
+  var noMatch=document.getElementById('no-match');
+  var rows=Array.prototype.slice.call(document.querySelectorAll('details.roster-entry'));
+  function apply(){
+    var q=input.value.trim().toLowerCase();
+    var c=courtSel.value, s=statusSel.value, shown=0;
+    rows.forEach(function(r){
+      var name=r.getAttribute('data-name');
+      var ok=(!q||name.indexOf(q)>=0)&&(c==='all'||r.getAttribute('data-court')===c)&&(s==='all'||r.getAttribute('data-status')===s);
+      r.style.display=ok?'':'none';
+      if(ok)shown++;
+    });
+    count.textContent='Showing '+shown+' of '+TOTAL+' judges.';
+    noMatch.hidden=shown>0;
+  }
+  input.addEventListener('input',apply);
+  courtSel.addEventListener('change',apply);
+  statusSel.addEventListener('change',apply);
+  document.getElementById('filter-reset').addEventListener('click',function(){
+    input.value='';courtSel.value='all';statusSel.value='all';apply();
+  });
+  apply();
+})();
+</script>
+</body>
+</html>
