@@ -29,6 +29,12 @@
   a{color:#9d3a25}
   footer{margin-top:2rem;border-top:2px solid #bac5ce;padding-top:.8rem;color:#46515e;font-size:.9rem}
   .small{font-size:.9rem;color:#46515e}
+  .notify-box{background:#f2f5f7;border:2px solid #102b46;padding:1rem 1.1rem;margin:1rem 0}
+  .notify-box h2{margin-top:0}
+  .notify-box label{display:block;margin:.45rem 0}
+  .notify-box input[type="email"]{width:100%;max-width:22rem;padding:.5rem .6rem;font-size:1rem;border:1px solid #46515e;border-radius:4px}
+  .notify-box button{margin-top:.6rem;padding:.55rem 1.1rem;font-size:1rem;font-weight:700;color:#fff;background:#9d3a25;border:0;border-radius:4px;cursor:pointer}
+  .form-status{margin:.6rem 0 0;font-weight:700}
 </style>
 </head>
 <body>
@@ -63,11 +69,75 @@
 <li><a href="ai-arbiter-tracker.html"><strong>Tracker</strong></a> &mdash; the running tally. Backtests 2&ndash;0 AGREE. Predictions: 2 ruled, 0 decided, 1 pending. Emergency watch: K.M.K. v. Washington Interscholastic Activities Association, No. 26A458 &mdash; pending, last checked November 2, 2026; status to re-verify.</li>
 </ul>
 
+<div class="notify-box">
+<h2>Get notified when the Court decides</h2>
+<p>Put in your email and pick the cases you want to follow. When the Court rules on one of them &mdash; and the comparison with the AI ruling goes up &mdash; we will email you the Court&rsquo;s ruling and whether the Arbiter agreed, partially agreed, or disagreed.</p>
+<form id="arbiter-notify-form" novalidate>
+<label for="notify-email">Email</label>
+<input type="email" id="notify-email" name="email" required autocomplete="email" placeholder="you@example.com">
+<fieldset style="border:0;padding:0;margin:.6rem 0">
+<legend style="font-weight:700">Cases to follow</legend>
+<label><input type="checkbox" name="cases" value="st-mary"> St. Mary Catholic Parish v. Roy, No. 25-581</label>
+<label><input type="checkbox" name="cases" value="khaya-grant"> Khaya v. Cook County / Grant v. Higgins, Nos. 25-238 / 25-566</label>
+<label><input type="checkbox" name="cases" value="all"> All cases &mdash; including future predictions</label>
+</fieldset>
+<p class="small">Your email is used only for Arbiter case notifications. No spam, no selling, no sharing.</p>
+<button type="submit">Notify me</button>
+<p class="form-status" id="arbiter-notify-status" aria-live="polite"></p>
+</form>
+</div>
+
 <div class="note"><strong>What this is not:</strong> the AI arbiter is not a court, and its rulings are not law. A prediction is a forecast, never part of a holding. When the Court and the AI disagree, the disagreement gets written up as a case study &mdash; was the AI missing something obscure, or did the Court get it wrong?</div>
 
 <footer>
 <p>VoterLens &mdash; AI Constitutional Arbiter, live November 12, 2026. <a href="../index.html">&larr; Back to VoterLens</a></p>
 </footer>
 </main>
+<script>
+(function(){
+  // Cache freshness: same mechanism as the rest of the site (sw.js v4,
+  // network-first navigations). Reload on bfcache restore so a page
+  // reopened from memory never shows a stale board.
+  window.addEventListener('pageshow', function(e){ if (e.persisted) { window.location.reload(); } });
+  try {
+    if ('serviceWorker' in navigator) { navigator.serviceWorker.register('../sw.js').catch(function(){}); }
+  } catch (e) {}
+  var form = document.getElementById('arbiter-notify-form');
+  if (!form) return;
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var status = document.getElementById('arbiter-notify-status');
+    var email = form.elements.email.value.trim();
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+      status.textContent = 'Enter a valid email address.';
+      return;
+    }
+    var cases = [];
+    var boxes = form.querySelectorAll('input[name="cases"]:checked');
+    for (var i = 0; i < boxes.length; i++) { cases.push(boxes[i].value); }
+    if (cases.length === 0) {
+      status.textContent = 'Pick at least one case \u2014 or "All cases".';
+      return;
+    }
+    status.textContent = 'Sending\u2026';
+    fetch('/api/submit-ballot', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ kind: 'arbiter-notify', email: email, cases: cases })
+    }).then(function(r){
+      return r.json().then(function(j){ return { ok: r.ok, j: j }; });
+    }).then(function(x){
+      if (x.ok) {
+        status.textContent = 'Thank you \u2014 you\u2019re on the list. We\u2019ll email you when the Court decides on your cases.';
+        form.reset();
+      } else {
+        status.textContent = 'Sending failed (' + ((x.j && x.j.error) || 'server error') + '). Please try again.';
+      }
+    }).catch(function(){
+      status.textContent = 'Sending failed (network error). Please try again.';
+    });
+  });
+})();
+</script>
 </body>
 </html>

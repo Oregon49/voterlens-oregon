@@ -16,13 +16,17 @@
  * message instead of failing silently.
  *
  * POST JSON:
- *   kind: "missing-ballot" | "city-request" | "feedback"
+ *   kind: "missing-ballot" | "city-request" | "feedback" | "arbiter-notify"
  *   missing-ballot: zip (5 digits, required), ward, missing (required),
  *     ballotCode, photo {filename, contentType, content (base64)}
  *   city-request: zip (5 digits, required), city (required),
  *     email, message
  *   feedback: rating, clarity, helpful, improve, permission, firstName,
  *     subject, message
+ *   arbiter-notify: email (required), cases (array of "st-mary" |
+ *     "khaya-grant" | "all", at least one). The signup is forwarded to
+ *     Allan by email; he holds the list. Outbound case emails to
+ *     subscribers need a verified sending domain first.
  *
  * Photo attachments are capped at 5 MB of binary content.
  */
@@ -45,6 +49,10 @@ function clean(value, max) {
 
 function isZip(value) {
   return /^\d{5}$/.test(value || '');
+}
+
+function isEmail(value) {
+  return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(value || '');
 }
 
 module.exports = async function (req, res) {
@@ -123,6 +131,34 @@ module.exports = async function (req, res) {
       '',
       'Testimonial permission: ' + (clean(body.permission, 80) || 'Not answered'),
       'First name: ' + (clean(body.firstName, 80) || 'Not answered')
+    ];
+  } else if (kind === 'arbiter-notify') {
+    var notifyEmail = clean(body.email, 120);
+    if (!isEmail(notifyEmail)) return json(res, 400, { ok: false, error: 'Enter a valid email address.' });
+    var allowed = ['st-mary', 'khaya-grant', 'all'];
+    var picked = [];
+    if (Array.isArray(body.cases)) {
+      for (var i = 0; i < body.cases.length; i++) {
+        var c = clean(body.cases[i], 40);
+        if (allowed.indexOf(c) !== -1 && picked.indexOf(c) === -1) picked.push(c);
+      }
+    }
+    if (picked.length === 0) return json(res, 400, { ok: false, error: 'Pick at least one case.' });
+    var caseNames = {
+      'st-mary': 'St. Mary Catholic Parish v. Roy, No. 25-581',
+      'khaya-grant': 'Khaya v. Cook County / Grant v. Higgins, Nos. 25-238 / 25-566',
+      'all': 'All cases (including future predictions)'
+    };
+    var caseLines = picked.map(function(c){ return '- ' + caseNames[c]; });
+    subject = 'Arbiter case notification signup — ' + notifyEmail;
+    lines = [
+      'Arbiter case notification signup from VoterLens',
+      '',
+      'Email: ' + notifyEmail,
+      'Cases:',
+      caseLines.join('\n'),
+      '',
+      'Add this address to the Arbiter notification list. Outbound case emails need a verified sending domain first — this signup is the list, not the send.'
     ];
   } else {
     return json(res, 400, { ok: false, error: 'Unknown form type.' });
