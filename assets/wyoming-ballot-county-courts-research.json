@@ -1,0 +1,1162 @@
+{
+  "ballot_measures": [
+    {
+      "description": "Would have added a 50% homeowner's exemption of the assessed value of a primary residence (proposed W.S. 39-11-105(a)(xliii)).",
+      "no_pct_of_votes_on_measure": 56.79,
+      "no_votes": 105209,
+      "number": "Proposed Initiative Proposition Number One",
+      "outcome": "FAILED",
+      "pass_rule": "An initiated measure must receive a majority of the TOTAL ballots cast in the election (not just votes on the measure). 80,047 yes votes fell short of the 95,857 needed.",
+      "sources": [
+        "Wyoming SOS, Statewide Ballot Proposition Official Summary, Nov 3, 2026",
+        "Wyoming SOS, Initiative and Referendum Summary (revised 11/2026) — initiative defeated, Yes 80,047 / No 105,209, total votes cast 191,713, majority needed 95,857",
+        "AARP state ballot initiatives 2026 — 'Voters rejected by 57 to 43 percent an initiative that would have exempted 50 percent of a primary residence's assessed value'"
+      ],
+      "title": "People's Initiative to Limit Property Tax in Wyoming through a Homeowner's Property Exemption",
+      "total_ballots_cast_statewide": 191713,
+      "type": "citizen-initiated statutory initiative (not a constitutional amendment)",
+      "votes_needed_to_pass": 95857,
+      "yes_pct_of_votes_on_measure": 43.21,
+      "yes_votes": 80047
+    }
+  ],
+  "ballot_measures_note": "Proposed Initiative Proposition Number One was the ONLY statewide ballot measure on the Nov 3, 2026 Wyoming ballot. No constitutional amendment was on the 2026 ballot (confirmed by the SOS official ballot-proposition summary, which lists only Proposition One, and by the SOS-published Wyoming Constitution text, checked July 1, 2026). One low-quality web article (fortis.news) claimed Wyoming approved a citizen-only-voting constitutional amendment in Nov 2026; that claim is contradicted by the SOS official results and is treated as false — see SOURCES.md.",
+  "certification": {
+    "certification_date": "2026-11-10",
+    "certified_by": "Wyoming State Canvassing Board",
+    "note": "All vote totals below are the certified official results published by the Wyoming Secretary of State (official summary PDFs). Total ballots cast statewide: 191,713 (per the SOS Statewide Ballot Proposition Official Summary).",
+    "sources": [
+      "Wyoming Secretary of State, 2026 Official General Election Results (sos.wyo.gov/Elections/Docs/2026/2026GeneralResults.aspx) — official summaries for statewide candidates, judicial retentions, ballot propositions, and State Canvassing Board minutes/certification",
+      "SpectrumVote race pages citing 'the Wyoming State Canvassing Board's official canvass of Nov 10, 2026'",
+      "The Library Estate, 'The New Congressional Class: Harriet Hageman of Wyoming' — 'official results certified by the Wyoming State Canvassing Board on November 10'"
+    ],
+    "status": "CERTIFIED"
+  },
+  "counties": [
+    {
+      "county": "Albany",
+      "fips": "56001",
+      "seat": "Laramie"
+    },
+    {
+      "county": "Big Horn",
+      "fips": "56003",
+      "seat": "Basin"
+    },
+    {
+      "county": "Campbell",
+      "fips": "56005",
+      "seat": "Gillette"
+    },
+    {
+      "county": "Carbon",
+      "fips": "56007",
+      "seat": "Rawlins"
+    },
+    {
+      "county": "Converse",
+      "fips": "56009",
+      "seat": "Douglas"
+    },
+    {
+      "county": "Crook",
+      "fips": "56011",
+      "seat": "Sundance"
+    },
+    {
+      "county": "Fremont",
+      "fips": "56013",
+      "seat": "Lander"
+    },
+    {
+      "county": "Goshen",
+      "fips": "56015",
+      "seat": "Torrington"
+    },
+    {
+      "county": "Hot Springs",
+      "fips": "56017",
+      "seat": "Thermopolis"
+    },
+    {
+      "county": "Johnson",
+      "fips": "56019",
+      "seat": "Buffalo"
+    },
+    {
+      "county": "Laramie",
+      "fips": "56021",
+      "seat": "Cheyenne"
+    },
+    {
+      "county": "Lincoln",
+      "fips": "56023",
+      "seat": "Kemmerer"
+    },
+    {
+      "county": "Natrona",
+      "fips": "56025",
+      "seat": "Casper"
+    },
+    {
+      "county": "Niobrara",
+      "fips": "56027",
+      "seat": "Lusk"
+    },
+    {
+      "county": "Park",
+      "fips": "56029",
+      "seat": "Cody"
+    },
+    {
+      "county": "Platte",
+      "fips": "56031",
+      "seat": "Wheatland"
+    },
+    {
+      "county": "Sheridan",
+      "fips": "56033",
+      "seat": "Sheridan"
+    },
+    {
+      "county": "Sublette",
+      "fips": "56035",
+      "seat": "Pinedale"
+    },
+    {
+      "county": "Sweetwater",
+      "fips": "56037",
+      "seat": "Green River"
+    },
+    {
+      "county": "Teton",
+      "fips": "56039",
+      "seat": "Jackson"
+    },
+    {
+      "county": "Uinta",
+      "fips": "56041",
+      "seat": "Evanston"
+    },
+    {
+      "county": "Washakie",
+      "fips": "56043",
+      "seat": "Worland"
+    },
+    {
+      "county": "Weston",
+      "fips": "56045",
+      "seat": "Newcastle"
+    }
+  ],
+  "counties_note": "23 counties. Seats verified against W.S. 18-1-201 (county seats enumerated) and Wikipedia's List of counties in Wyoming. No state House/Senate district-to-county mapping is included: no official source stating that mapping was found, and Wyoming legislative districts routinely cross county lines, so any mapping would be a guess.",
+  "counties_sources": [
+    "Wyoming Statutes § 18-1-201 (Justia) — county seats enumerated",
+    "Wikipedia: List of counties in Wyoming"
+  ],
+  "direct_democracy": {
+    "constitutional_amendment": {
+      "note": "No constitutional amendment was on the Nov 2026 ballot.",
+      "what": "Only the Legislature may propose constitutional amendments (two-thirds vote of each house); voters then approve or reject. Passage requires a majority of all ballots cast in the election."
+    },
+    "constitutional_basis": "Wyoming Constitution, Article 3, Section 52 (initiative and referendum, added Dec 1968); Article 20 (constitutional amendments — legislature-proposed only, two-thirds vote of each house, then voter approval by a majority of all ballots cast). Citizens CANNOT amend the Wyoming Constitution by initiative — every constitutional amendment starts in the Legislature.",
+    "how_a_voter_checks": "The Wyoming Secretary of State's Election Division publishes the Initiative and Referendum Summary (sos.wyo.gov/Elections/Docs/IRSum.pdf, revised 11/2026) listing every filed initiative/referendum, its certification date, signature requirement, and outcome; the SOS Elections page lists measures certified for the ballot. A voter can also check a specific measure's status with the SOS Election Division.",
+    "initiative": {
+      "circulation_period": "18 months.",
+      "county_distribution": "At least 15% of the required signatures must come from at least two-thirds (2/3) of the state's counties (15 of 23).",
+      "example_2026": "For the 2026 ballot, 29,730 signatures were required (15% of votes cast in the 2022 general election). The property-tax initiative met it and appeared as Proposition One.",
+      "pass_rule": "To pass, an initiative must receive a majority of the TOTAL ballots cast in the election — not just a majority of votes on the measure. (2026: 95,857 of 191,713 ballots needed; the measure got 80,047 yes votes and failed.)",
+      "signature_threshold": "Signatures equal to at least 15% of the total votes cast in the preceding general election (Wyoming Constitution Art. 3, § 52, as amended 1998).",
+      "what": "Citizens may propose and enact state laws (statutes only, not constitutional amendments) by initiative."
+    },
+    "referendum": {
+      "county_distribution": "UNVERIFIED — whether the two-thirds-county distribution rule applies to referendum petitions the same way it does to initiatives was not confirmed in the sources checked; do not state it without checking Art. 3, § 52(c).",
+      "filing_window": "Petition must be filed within 90 days after adjournment of the legislative session that passed the act (2013 example: window expired May 28, 2013).",
+      "pass_rule": "Same as initiative: a majority of the total ballots cast in the election.",
+      "signature_threshold": "15% of the votes cast in the preceding general election (same formula as initiative). Example: the 2013 referendum attempt required 37,606 signatures.",
+      "what": "Citizens may reject (repeal) an act of the Legislature by referendum."
+    },
+    "sources": [
+      "Wyoming SOS, Initiative and Referendum Summary (revised 11/2026)",
+      "Wyoming Constitution, Article 3, Section 52 (via SOS-published constitution text; USGovExplained full text checked July 1, 2026)",
+      "Wyoming SOS, Statewide Ballot Proposition Official Summary, Nov 3, 2026 (pass rule printed on the summary)"
+    ]
+  },
+  "election_date": "2026-11-03",
+  "federal_delegation": {
+    "note": "As of the 120th Congress / 2027 session. Federal terms begin Jan 3, 2027.",
+    "representative": [
+      {
+        "district": "At-large",
+        "name": "Chuck Gray",
+        "note": "Elected Nov 3, 2026 (54.22%) to the open at-large seat. Previously Wyoming Secretary of State (2023–2027). Takes office Jan 3, 2027.",
+        "party": "R",
+        "sources": [
+          "Wyoming SOS, Statewide Candidates Official Summary, Nov 3, 2026",
+          "Wikipedia: 2026 United States House of Representatives election in Wyoming"
+        ],
+        "term_ends": "2029-01-03"
+      }
+    ],
+    "senators": [
+      {
+        "class": "I",
+        "name": "John Barrasso",
+        "note": "Re-elected Nov 5, 2024 (75.11%). Not on the 2026 ballot. Senate Majority Whip in the 119th Congress.",
+        "party": "R",
+        "senior": true,
+        "sources": [
+          "U.S. Senate, Class I senators (terms expire 2031)",
+          "barrasso.senate.gov biography",
+          "Wikipedia: 2024 United States Senate election in Wyoming"
+        ],
+        "term_ends": "2031-01-03"
+      },
+      {
+        "class": "II",
+        "name": "Harriet Hageman",
+        "note": "Elected Nov 3, 2026 (64.88%) to succeed Cynthia Lummis (R), who did not seek re-election. Previously Wyoming's at-large U.S. Representative (2023–2027). Takes office Jan 3, 2027.",
+        "party": "R",
+        "senior": false,
+        "sources": [
+          "Wyoming SOS, Statewide Candidates Official Summary, Nov 3, 2026",
+          "Wikipedia: 2026 United States Senate election in Wyoming"
+        ],
+        "term_ends": "2033-01-03"
+      }
+    ]
+  },
+  "generated": "2026-12-10",
+  "judicial_retentions_2026": {
+    "chancery_court": [
+      {
+        "court": "Wyoming Chancery Court",
+        "name": "Ben Burningham",
+        "no": 35456,
+        "retained": true,
+        "yes": 121291,
+        "yes_pct": 77.38
+      }
+    ],
+    "circuit_court": [
+      {
+        "district": "First Judicial District",
+        "name": "Sean C. Chambers",
+        "no": 6940,
+        "retained": true,
+        "yes": 20979,
+        "yes_pct": 75.14
+      },
+      {
+        "district": "First Judicial District",
+        "name": "Timothy (TJ) Forwood",
+        "no": 6651,
+        "retained": true,
+        "yes": 21328,
+        "yes_pct": 76.23
+      },
+      {
+        "district": "Second Judicial District",
+        "name": "Robert J. Sanford",
+        "no": 3074,
+        "retained": true,
+        "yes": 11004,
+        "yes_pct": 78.16
+      },
+      {
+        "district": "Third Judicial District",
+        "name": "John R. Prokos",
+        "no": 5064,
+        "retained": true,
+        "yes": 15574,
+        "yes_pct": 75.46
+      },
+      {
+        "district": "Sixth Judicial District",
+        "name": "Greg R. Steward",
+        "no": 3032,
+        "retained": true,
+        "yes": 10971,
+        "yes_pct": 78.35
+      },
+      {
+        "district": "Seventh Judicial District",
+        "name": "Cynthia Sweet",
+        "no": 4052,
+        "retained": true,
+        "yes": 14284,
+        "yes_pct": 77.9
+      },
+      {
+        "district": "Eighth Judicial District",
+        "name": "Clark C. Allan",
+        "no": 2397,
+        "retained": true,
+        "yes": 9170,
+        "yes_pct": 79.28
+      },
+      {
+        "district": "Eighth Judicial District",
+        "name": "Jacqueline K. Brown",
+        "no": 2483,
+        "retained": true,
+        "yes": 9052,
+        "yes_pct": 78.47
+      },
+      {
+        "district": "Ninth Judicial District",
+        "name": "Jefferson Boone Coombs",
+        "no": 4425,
+        "retained": true,
+        "yes": 16314,
+        "yes_pct": 78.66
+      },
+      {
+        "district": "Ninth Judicial District",
+        "name": "Erin E. Weisman",
+        "no": 4197,
+        "retained": true,
+        "yes": 17640,
+        "yes_pct": 80.78
+      }
+    ],
+    "district_court": [
+      {
+        "district": "First Judicial District",
+        "name": "Robin S. Cooley",
+        "no": 7289,
+        "retained": true,
+        "seat": "Judge A",
+        "yes": 20836,
+        "yes_pct": 74.08
+      },
+      {
+        "district": "First Judicial District",
+        "name": "Nathaniel S. Hibben",
+        "no": 7076,
+        "retained": true,
+        "seat": "Judge B",
+        "yes": 20853,
+        "yes_pct": 74.66
+      },
+      {
+        "district": "Third Judicial District",
+        "name": "Suzannah G. Robinson",
+        "no": 5107,
+        "retained": true,
+        "seat": "Judge C",
+        "yes": 15620,
+        "yes_pct": 75.36
+      },
+      {
+        "district": "Fifth Judicial District",
+        "name": "Bobbi Overfield",
+        "no": 3728,
+        "retained": true,
+        "seat": "Judge A",
+        "yes": 14320,
+        "yes_pct": 79.34
+      },
+      {
+        "district": "Sixth Judicial District",
+        "name": "Michael J. McGrady",
+        "no": 3331,
+        "retained": true,
+        "seat": "Judge D",
+        "yes": 10902,
+        "yes_pct": 76.6
+      },
+      {
+        "district": "Seventh Judicial District",
+        "name": "Daniel Forgey",
+        "no": 4837,
+        "retained": true,
+        "seat": "Judge A",
+        "yes": 14211,
+        "yes_pct": 74.61
+      },
+      {
+        "district": "Seventh Judicial District",
+        "name": "Kerri M. Johnson",
+        "no": 4109,
+        "retained": true,
+        "seat": "Judge B",
+        "yes": 14629,
+        "yes_pct": 78.07
+      },
+      {
+        "district": "Ninth Judicial District",
+        "name": "Jason M. Conder",
+        "no": 4417,
+        "retained": true,
+        "seat": "Judge A",
+        "yes": 16996,
+        "yes_pct": 79.37
+      }
+    ],
+    "note": "All 21 judges and justices on the Nov 3, 2026 retention ballot were retained. Percentages below are Yes share of Yes+No votes (undervotes excluded), computed from the SOS official summary. Terms: Supreme Court justices 8 years; district judges 6 years; circuit judges 4 years.",
+    "sources": [
+      "Wyoming SOS, Statewide Judicial Retentions Official Summary, Nov 3, 2026 (21 pp.)",
+      "Wyoming SOS, 2026 Judges Standing for Retention (Sept 9, 2026)",
+      "Wyoming Judicial Branch Facebook post, Nov 4, 2026 — 'Wyoming voters retained all Wyoming judges and justices who stood for retention'"
+    ],
+    "supreme_court": [
+      {
+        "name": "Bridget Hill",
+        "no": 38535,
+        "retained": true,
+        "yes": 122319,
+        "yes_pct": 76.04
+      },
+      {
+        "name": "Robert C. Jarosh",
+        "no": 38904,
+        "retained": true,
+        "yes": 119945,
+        "yes_pct": 75.51
+      }
+    ]
+  },
+  "key_dates": {
+    "federal_terms_begin": {
+      "date": "2027-01-03",
+      "note": "120th Congress convenes; Sen.-elect Hageman and Rep.-elect Gray take office.",
+      "sources": [
+        "U.S. Constitution, Amend. 20; standard congressional term start"
+      ]
+    },
+    "legislative_session_2027": {
+      "date": "2027-01-12",
+      "note": "69th Wyoming Legislature, 2027 General Session convenes (second Tuesday in January, W.S. 28-1-102(a)); up to 40 legislative days. Last scheduled day March 10, 2027 (Day 38, tentative; veto-override day). THIN on time of day: the wyoleg.gov calendar lists convening at 2:00 p.m.; the LSO session schedule says noon; WyoVote reported both at different times. Date itself is confirmed by wyoleg.gov, ACLU-WY, Wyoming Farm Bureau, and the LSO schedule.",
+      "sources": [
+        "wyoleg.gov (2027 General Session — Convenes January 12)",
+        "Wyoming Legislature, 2027 Legislative Session Schedule (LSO, tentative)",
+        "WyoVote, Nov 30, 2026 (session calendar)",
+        "ACLU of Wyoming legislative resources"
+      ]
+    },
+    "next_elections": {
+      "general_2028": {
+        "date": "2028-11-07",
+        "note": "Tuesday after the first Monday in November (W.S. 22-2-104(a)). Presidential election year; U.S. House seat, all 60 state House seats, 16 state Senate seats (even-numbered districts — the SOS 2020 offices list shows even-numbered Senate districts on the presidential-year ballot, so the same parity holds for 2028; verify against the SOS 2028 offices list when published), Supreme Court retention (Boomgaarden, Gray). NO Wyoming U.S. Senate seat is on the 2028 ballot: Barrasso (Class I) was elected 2024, next up 2030; Hageman (Class II) was elected 2026, next up 2032. Statewide executive offices are not up in 2028 (four-year terms to Jan 2031).",
+        "sources": [
+          "W.S. 22-2-104(a)",
+          "Teton County Democrats election dates (Nov 7, 2028)",
+          "PollCheck Wyoming (Nov 7, 2028 general)",
+          "U.S. Senate class terms (Barrasso Class I to 2031; Hageman Class II to 2033)"
+        ]
+      },
+      "note": "No regular statewide elections in 2027. Next: 2028 primary and general.",
+      "primary_2028": {
+        "date": "2028-08-22",
+        "note": "First Tuesday after the third Monday in August (W.S. 22-2-104(b)). Computed and cross-checked: third Monday is Aug 21, 2028, so the primary is Tue Aug 22. WARNING: two secondary sources (Teton County Democrats; electioninformationhub.org) list Aug 15, 2028 — that is wrong under the statute (Aug 15 is the Tuesday after the SECOND Monday). Use Aug 22.",
+        "sources": [
+          "W.S. 22-2-104(b)",
+          "The Culper Network, Wyoming 2028 calendar (Aug 22, 2028)",
+          "ElectBase Wyoming filing deadlines (Aug 22, 2028)",
+          "isittimeforthe.com (Aug 22, 2028, citing W.S. 22-2-104(b))",
+          "PollCheck Wyoming (Aug 22, 2028)"
+        ]
+      }
+    },
+    "state_officers_take_office": {
+      "date": "2027-01-04",
+      "note": "First Monday in January 2027; elected state and county officers assume office. Inauguration Day.",
+      "sources": [
+        "WyoVote, Nov 11, 2026 (certified results set the calendar)",
+        "Kensington Sales Group, Wyoming 2027 guide (Barlow takes office Jan 4, 2027)"
+      ]
+    },
+    "voter_registration": {
+      "absentee_voting": "Begins 28 days before the election (45 days for military/overseas voters) and ends the day before the election. For the 2028 general: begins Oct 10, 2028. Any registered voter may request an absentee ballot (no excuse needed); the completed ballot must be received by the county clerk no later than 7:00 p.m. on Election Day. Polls open 7:00 a.m.–7:00 p.m.",
+      "party_affiliation_change": "To change party affiliation for the general election, file the Voter Registration Application & Change Form with the county clerk any time after the primary but no later than 14 days before the general election.",
+      "registration_deadline": "14 days before an election (W.S. 22-3-102(a)). For the 2028 primary: Aug 8, 2028. For the 2028 general: Oct 24, 2028.",
+      "same_day_registration": "Wyoming offers same-day registration: a voter may register and vote at the same time during the absentee voting period or at the polls on Election Day (bring proof of eligibility/ID). No online registration. No automatic (motor-voter) registration — Wyoming is exempt from the NVRA.",
+      "sources": [
+        "Wyoming SOS, Elections FAQs (sos.wyo.gov/FAQS.aspx?root=ELEC)",
+        "The Culper Network, Wyoming 2028 calendar (registration closes Aug 8 / Oct 24, 2028)",
+        "University of Wyoming Pokes Vote (2026 deadlines)",
+        "Vote.org, Wyoming registration deadlines"
+      ]
+    }
+  },
+  "scope_note": "This file covers the 2026 Wyoming statewide ballot, counties, and state trial courts only. The Wyoming State Legislature roster (60 House / 31 Senate seats — note: Wyoming Senate has 31 seats, not 30) was NOT part of this assignment and is not included. Federal courts are out of scope here (separate national 188-judge roster).",
+  "sources": [
+    "Wyoming Secretary of State, 2026 Official General Election Results — https://sos.wyo.gov/Elections/Docs/2026/2026GeneralResults.aspx (Statewide Candidates Official Summary; Statewide Judicial Retentions Official Summary; Statewide Ballot Proposition Official Summary; State Canvassing Board minutes/certification)",
+    "Wyoming SOS, Initiative and Referendum Summary (revised 11/2026) — https://sos.wyo.gov/Elections/Docs/IRSum.pdf",
+    "Wyoming SOS, 2026 Judges Standing for Retention (Sept 9, 2026) — https://sos.wyo.gov/Elections/Docs/2026/2026_Judges_Standing_for_Retention.pdf",
+    "Wyoming SOS, Elections FAQs — https://sos.wyo.gov/FAQS.aspx?root=ELEC",
+    "Wyoming SOS, 2024 Offices Up for Election (revised 4/26/2024) — https://sos.wyo.gov/Elections/Docs/2024/2024_Offices_Up_for_Election.pdf",
+    "Wikipedia: 2026 Wyoming elections — https://en.wikipedia.org/wiki/2026_Wyoming_elections",
+    "Wikipedia: 2026 United States Senate election in Wyoming — https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_Wyoming",
+    "Wikipedia: 2026 United States House of Representatives election in Wyoming — https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_election_in_Wyoming",
+    "Wikipedia: Wyoming Supreme Court — https://en.wikipedia.org/wiki/Wyoming_Supreme_Court",
+    "Wikipedia: List of counties in Wyoming — https://en.wikipedia.org/wiki/List_of_counties_in_Wyoming",
+    "Ballotpedia: Wyoming state executive official elections, 2026 — https://ballotpedia.org/Wyoming_state_executive_official_elections,_2026",
+    "Wyoming Judicial Branch (wyocourts.gov) — Supreme Court case-setting orders, April Term 2026; District Court Judges Conference minutes (Sept 2025, Dec 2025, Apr 2026); Wyoming Judicial Council page",
+    "Wyoming Legislature (wyoleg.gov) — 2027 General Session convenes Jan 12; 2027 Legislative Session Schedule (LSO)",
+    "W.S. 5-3-101, 5-3-102 (judicial districts; number of judges), W.S. 18-1-201 (county seats), W.S. 22-2-104 (election dates), W.S. 22-3-102 (registration deadline), W.S. 28-1-102 (session dates) — via Justia / wyoleg.gov",
+    "U.S. Senate, Class I senators (terms expire 2031) — https://www.senate.gov/senators/Class_I.htm",
+    "WyoVote — Nov 11, 2026 (certified results set the calendar); Nov 30, 2026 (2027 session calendar)",
+    "Wyoming Tribune Eagle, Nov 2026 — statewide offices sweep; Harshman/Meier/Racines results",
+    "AARP, State Ballot Issues Affecting Older Americans (2026) — Proposition One 57–43 rejection",
+    "The Culper Network, How to run for local office in Wyoming — 2028 calendar dates",
+    "Crook County Clerk of District Court FAQ; Campbell County / Crook County court pages (wyomingcourt.us) — Sixth District judges",
+    "Puzzle Group county court pages (reviewed Nov 27–29, 2026) — First, Third, Ninth District judge notes; Mark Klaassen appointment",
+    "Sheridan County elected officials list, May 26, 2026 — circuit judge Sheryl Smith Bunting"
+  ],
+  "state": "Wyoming",
+  "statewide_officers_2027": {
+    "note": "Elected state officers take office Jan 4, 2027 (first Monday in January).",
+    "officers": [
+      {
+        "name": "Eric Barlow",
+        "office": "Governor",
+        "party": "R",
+        "term": "2027–2031"
+      },
+      {
+        "name": "Robert Short",
+        "office": "Secretary of State",
+        "party": "R",
+        "term": "2027–2031"
+      },
+      {
+        "incumbent": true,
+        "name": "Kristi Racines",
+        "office": "State Auditor",
+        "party": "R",
+        "term": "2027–2031"
+      },
+      {
+        "incumbent": true,
+        "name": "Curt Meier",
+        "office": "State Treasurer",
+        "party": "R",
+        "term": "2027–2031"
+      },
+      {
+        "name": "Steve Harshman",
+        "office": "Superintendent of Public Instruction",
+        "party": "R",
+        "term": "2027–2031"
+      }
+    ],
+    "sources": [
+      "Wyoming SOS, Statewide Candidates Official Summary, Nov 3, 2026",
+      "WyoVote, Nov 11, 2026 — 'Elected state and county officers assume office on Jan. 4, 2027'"
+    ]
+  },
+  "statewide_races": [
+    {
+      "candidates": [
+        {
+          "name": "Harriet Hageman",
+          "party": "R",
+          "pct": 64.88,
+          "votes": 122174,
+          "winner": true
+        },
+        {
+          "name": "James Byrd",
+          "party": "D",
+          "pct": 34.57,
+          "votes": 65105,
+          "winner": false
+        },
+        {
+          "name": "Write-in",
+          "party": null,
+          "pct": 0.55,
+          "votes": 1039,
+          "winner": false
+        }
+      ],
+      "note": "Class II seat; incumbent Cynthia Lummis (R) did not seek re-election.",
+      "office": "United States Senator",
+      "sources": [
+        "Wyoming SOS, Statewide Candidates Official Summary, Nov 3, 2026 (p.1)",
+        "Wikipedia: 2026 United States Senate election in Wyoming",
+        "Civic / Luminary Wyoming U.S. Senate page (SOS certified results)"
+      ],
+      "total_votes": 188318
+    },
+    {
+      "candidates": [
+        {
+          "name": "Chuck Gray",
+          "party": "R",
+          "pct": 54.22,
+          "votes": 99906,
+          "winner": true
+        },
+        {
+          "name": "Lisa Kinney",
+          "party": "D",
+          "pct": 33.48,
+          "votes": 61689,
+          "winner": false
+        },
+        {
+          "name": "Shawn Johnson",
+          "party": "L",
+          "pct": 7.42,
+          "votes": 13667,
+          "winner": false
+        },
+        {
+          "name": "Jeffrey Haggit",
+          "party": "C",
+          "pct": 4.32,
+          "votes": 7961,
+          "winner": false
+        },
+        {
+          "name": "Write-in",
+          "party": null,
+          "pct": 0.56,
+          "votes": 1031,
+          "winner": false
+        }
+      ],
+      "note": "Open seat; incumbent Harriet Hageman (R) ran for U.S. Senate instead.",
+      "office": "United States Representative (at-large)",
+      "sources": [
+        "Wyoming SOS, Statewide Candidates Official Summary, Nov 3, 2026 (p.2)",
+        "Wikipedia: 2026 United States House of Representatives election in Wyoming"
+      ],
+      "total_votes": 184254
+    },
+    {
+      "candidates": [
+        {
+          "name": "Eric Barlow",
+          "party": "R",
+          "pct": 68.12,
+          "votes": 128496,
+          "winner": true
+        },
+        {
+          "name": "Rebecca Bextel",
+          "party": "C",
+          "pct": 16.67,
+          "votes": 31444,
+          "winner": false
+        },
+        {
+          "name": "Kenneth R. Casner",
+          "party": "D",
+          "pct": 14.56,
+          "votes": 27472,
+          "winner": false
+        },
+        {
+          "name": "Write-in",
+          "party": null,
+          "pct": 0.64,
+          "votes": 1212,
+          "winner": false
+        }
+      ],
+      "note": "Open seat; incumbent Mark Gordon (R) term-limited / did not seek re-election. No incumbent in the race.",
+      "office": "Governor",
+      "sources": [
+        "Wyoming SOS, Statewide Candidates Official Summary, Nov 3, 2026 (p.3)",
+        "Wikipedia: 2026 Wyoming elections",
+        "Ballotpedia: Wyoming state executive official elections, 2026"
+      ],
+      "total_votes": 188624
+    },
+    {
+      "candidates": [
+        {
+          "name": "Robert Short",
+          "party": "R",
+          "pct": 67.62,
+          "votes": 124940,
+          "winner": true
+        },
+        {
+          "name": "Bryan McCarty",
+          "party": "D",
+          "pct": 23.75,
+          "votes": 43877,
+          "winner": false
+        },
+        {
+          "name": "Tamara Trujillo",
+          "party": "C",
+          "pct": 8.39,
+          "votes": 15507,
+          "winner": false
+        },
+        {
+          "name": "Write-in",
+          "party": null,
+          "pct": 0.24,
+          "votes": 452,
+          "winner": false
+        }
+      ],
+      "note": "Open seat; incumbent Chuck Gray (R) ran for U.S. House instead.",
+      "office": "Secretary of State",
+      "sources": [
+        "Wyoming SOS, Statewide Candidates Official Summary, Nov 3, 2026 (p.4)",
+        "Wikipedia: 2026 Wyoming elections",
+        "Ballotpedia: Wyoming state executive official elections, 2026"
+      ],
+      "total_votes": 184776
+    },
+    {
+      "candidates": [
+        {
+          "incumbent": true,
+          "name": "Kristi Racines",
+          "party": "R",
+          "pct": 98.41,
+          "votes": 155806,
+          "winner": true
+        },
+        {
+          "name": "Write-in",
+          "party": null,
+          "pct": 1.59,
+          "votes": 2522,
+          "winner": false
+        }
+      ],
+      "note": "Incumbent Kristi Racines (R) re-elected; unopposed on the ballot (write-ins only).",
+      "office": "State Auditor",
+      "sources": [
+        "Wyoming SOS, Statewide Candidates Official Summary, Nov 3, 2026 (p.5)",
+        "Ballotpedia: Wyoming state executive official elections, 2026"
+      ],
+      "total_votes": 158328
+    },
+    {
+      "candidates": [
+        {
+          "incumbent": true,
+          "name": "Curt Meier",
+          "party": "R",
+          "pct": 97.96,
+          "votes": 155028,
+          "winner": true
+        },
+        {
+          "name": "Write-in",
+          "party": null,
+          "pct": 2.04,
+          "votes": 3230,
+          "winner": false
+        }
+      ],
+      "note": "Incumbent Curt Meier (R) re-elected; unopposed on the ballot (write-ins only).",
+      "office": "State Treasurer",
+      "sources": [
+        "Wyoming SOS, Statewide Candidates Official Summary, Nov 3, 2026 (p.6)",
+        "Wyoming Tribune Eagle, Nov 2026 (Meier 155,009 votes in early returns; certified total 155,028)"
+      ],
+      "total_votes": 158258
+    },
+    {
+      "candidates": [
+        {
+          "name": "Steve Harshman",
+          "party": "R",
+          "pct": 74.44,
+          "votes": 136763,
+          "winner": true
+        },
+        {
+          "name": "Ana Cordova",
+          "party": "D",
+          "pct": 24.67,
+          "votes": 45322,
+          "winner": false
+        },
+        {
+          "name": "Write-in",
+          "party": null,
+          "pct": 0.9,
+          "votes": 1649,
+          "winner": false
+        }
+      ],
+      "note": "Open seat; incumbent Megan Degenfelder (R) ran for governor and lost the August Republican primary. Ballot spelling of the Democratic candidate is 'Cordova' per the SOS official summary (some press reports spelled it 'Cardova' — those are wrong).",
+      "office": "Superintendent of Public Instruction",
+      "sources": [
+        "Wyoming SOS, Statewide Candidates Official Summary, Nov 3, 2026 (p.7)",
+        "Wyoming USA Wire, Nov 4, 2026 (Harshman winner; Degenfelder primary loss)"
+      ],
+      "total_votes": 183734
+    }
+  ],
+  "trial_courts": {
+    "chancery_court": {
+      "judge": "Ben Burningham",
+      "note": "Wyoming Chancery Court is a specialized statewide business court (chancery/business cases). One judge: Ben Burningham, retained Nov 3, 2026 (77.38% yes). Term length not verified in sources checked (a Sheridan County document says 4-year term; not confirmed against statute).",
+      "sources": [
+        "Wyoming SOS, Statewide Judicial Retentions Official Summary, Nov 3, 2026",
+        "Wyoming SOS, 2026 Judges Standing for Retention"
+      ]
+    },
+    "circuit_courts": {
+      "note": "Circuit courts are the limited-jurisdiction trial courts (misdemeanors, small claims, civil cases up to $50,000, felony first appearances). One circuit court per county; judges are assigned by judicial district and serve 4-year terms. The full current circuit bench is THIN — the names below combine (a) the 10 circuit judges confirmed retained Nov 3, 2026 and (b) names from the SOS April 2024 offices list and the Judicial Branch Judicial Council page, whose currency is not fully confirmed. Do not publish this as a complete verified roster without a Judicial Branch directory check.",
+      "other_names_requiring_verification": [
+        {
+          "district": "First Judicial District",
+          "name": "Antoinette Williams",
+          "status": "Listed in SOS 2024 offices doc; current status unverified"
+        },
+        {
+          "district": "First Judicial District",
+          "name": "Thomas Lee",
+          "status": "Listed in SOS 2024 offices doc; current status unverified"
+        },
+        {
+          "district": "Second Judicial District",
+          "name": "Susan K. Stipe",
+          "status": "Listed in SOS 2024 offices doc; current status unverified"
+        },
+        {
+          "district": "Third Judicial District",
+          "name": "Michael L. Greer",
+          "status": "Listed in SOS 2024 offices doc; current status unverified"
+        },
+        {
+          "district": "Third Judicial District",
+          "name": "Gregory S. Corpening",
+          "status": "Listed in SOS 2024 offices doc; current status unverified"
+        },
+        {
+          "district": "Third Judicial District",
+          "name": "Thayne L. Peterson",
+          "status": "Circuit judge in Evanston (Uinta Co.) per Wyoming Judicial Council page; current"
+        },
+        {
+          "district": "Third Judicial District",
+          "name": "Thomas Deering",
+          "status": "Circuit judge in Kemmerer (Lincoln Co.) per Wyoming Judicial Council page; current"
+        },
+        {
+          "district": "Fourth Judicial District",
+          "name": "Sheryl Smith Bunting",
+          "status": "Circuit judge (Sheridan Co.) per Sheridan County elected-officials doc, May 26, 2026"
+        },
+        {
+          "district": "Fourth Judicial District",
+          "name": "Shelley A. Cundiff",
+          "status": "Listed in SOS 2022 offices doc; current status unverified"
+        },
+        {
+          "district": "Fifth Judicial District",
+          "name": "Edward G. Luhm",
+          "status": "Circuit judge in Worland (Washakie Co.) per Wyoming Judicial Council page; current"
+        },
+        {
+          "district": "Fifth Judicial District",
+          "name": "S. Joseph Darrah",
+          "status": "Listed in SOS 2024 offices doc; current status unverified"
+        },
+        {
+          "district": "Sixth Judicial District",
+          "name": "Paul S. Phillips",
+          "status": "Circuit judge in Gillette per Wyoming Judicial Council page; also appears on the Campbell County 2026 sample ballot as a retention question, but does NOT appear in the SOS official judicial-retention summary — see SOURCES.md discrepancy note"
+        },
+        {
+          "district": "Sixth Judicial District",
+          "name": "Lynda Bush",
+          "status": "Circuit judge in Sundance (Crook Co.) per Wyoming Judicial Council page; current"
+        },
+        {
+          "district": "Sixth Judicial District",
+          "name": "Wendy M. Bartlett",
+          "status": "Listed in SOS 2024 offices doc; current status unverified"
+        },
+        {
+          "district": "Seventh Judicial District",
+          "name": "Nichole Collier",
+          "status": "Circuit judge in Casper (Natrona Co.) per Wyoming Judicial Council page; current"
+        },
+        {
+          "district": "Seventh Judicial District",
+          "name": "Brian D. Christensen",
+          "status": "Listed in SOS 2024 offices doc; current status unverified"
+        },
+        {
+          "district": "Seventh Judicial District",
+          "name": "Kevin D. Taheri",
+          "status": "Listed in SOS 2024 offices doc; current status unverified"
+        },
+        {
+          "district": "Ninth Judicial District",
+          "name": "John LaBuda",
+          "status": "Circuit judge in Pinedale (Sublette Co.) per Wyoming Judicial Council page; current"
+        },
+        {
+          "district": "Ninth Judicial District",
+          "name": "Daniel M. Stebner",
+          "status": "Listed in SOS 2024 offices doc; current status unverified"
+        }
+      ],
+      "retained_2026": [
+        {
+          "district": "First Judicial District",
+          "name": "Timothy (TJ) Forwood"
+        },
+        {
+          "district": "First Judicial District",
+          "name": "Sean C. Chambers"
+        },
+        {
+          "district": "Second Judicial District",
+          "name": "Robert J. Sanford"
+        },
+        {
+          "district": "Third Judicial District",
+          "name": "John R. Prokos"
+        },
+        {
+          "district": "Sixth Judicial District",
+          "name": "Greg R. Steward"
+        },
+        {
+          "district": "Seventh Judicial District",
+          "name": "Cynthia Sweet"
+        },
+        {
+          "district": "Eighth Judicial District",
+          "name": "Clark C. Allan"
+        },
+        {
+          "district": "Eighth Judicial District",
+          "name": "Jacqueline K. Brown"
+        },
+        {
+          "district": "Ninth Judicial District",
+          "name": "Jefferson Boone Coombs"
+        },
+        {
+          "district": "Ninth Judicial District",
+          "name": "Erin E. Weisman"
+        }
+      ],
+      "sources": [
+        "Wyoming SOS, Statewide Judicial Retentions Official Summary, Nov 3, 2026",
+        "Wyoming SOS, 2024 Offices Up for Election (revised 4/26/2024) — circuit judge names by district",
+        "Wyoming Judicial Branch, Wyoming Judicial Council page (wyocourts.gov) — committee rosters naming sitting circuit judges",
+        "Sheridan County elected officials list, May 26, 2026"
+      ]
+    },
+    "district_courts": {
+      "districts": [
+        {
+          "counties": [
+            "Laramie"
+          ],
+          "district": "First Judicial District",
+          "judges": [
+            "Catherine R. Rogers",
+            "Peter H. Froelicher",
+            "Robin S. Cooley (retained Nov 2026)",
+            "Nathaniel S. Hibben (retained Nov 2026)"
+          ],
+          "judges_authorized": 4,
+          "note": "Gov. Gordon appointed Mark Klaassen to the First District; he takes the bench Jan 4, 2027 (per Puzzle Group, Nov 29, 2026). Which seat he fills is UNVERIFIED — the district already lists four judges, so one sitting judge must be departing; do not publish Klaassen as a fifth judge without confirming the vacancy."
+        },
+        {
+          "counties": [
+            "Albany",
+            "Carbon"
+          ],
+          "district": "Second Judicial District",
+          "judges": [
+            "Dawnessa Snyder (Judge A)",
+            "Misha Westby (Judge B)"
+          ],
+          "judges_authorized": 2
+        },
+        {
+          "counties": [
+            "Sweetwater",
+            "Lincoln",
+            "Uinta"
+          ],
+          "district": "Third Judicial District",
+          "judges": [
+            "Joseph B. Bluemel (position letter unverified)",
+            "Richard L. Lavery (Judge B)",
+            "Suzannah G. Robinson (Judge C; retained Nov 2026)",
+            "James C. Kaste (Judge D)"
+          ],
+          "judges_authorized": 4
+        },
+        {
+          "counties": [
+            "Johnson",
+            "Sheridan"
+          ],
+          "district": "Fourth Judicial District",
+          "judges": [
+            "Darci Phillips (Judge A)",
+            "Benjamin Kirven (Judge B)"
+          ],
+          "judges_authorized": 2
+        },
+        {
+          "counties": [
+            "Big Horn",
+            "Hot Springs",
+            "Park",
+            "Washakie"
+          ],
+          "district": "Fifth Judicial District",
+          "judges": [
+            "Bobbi Overfield (Judge A; retained Nov 2026)",
+            "William L. Simpson (Judge B)"
+          ],
+          "judges_authorized": 2
+        },
+        {
+          "counties": [
+            "Campbell",
+            "Crook",
+            "Weston"
+          ],
+          "district": "Sixth Judicial District",
+          "judges": [
+            "Matthew F. G. Castano (Judge A)",
+            "James Michael Causey (Judge B)",
+            "Stuart S. Healy III (Judge C)",
+            "Michael J. McGrady (Judge D; retained Nov 2026)"
+          ],
+          "judges_authorized": 4
+        },
+        {
+          "counties": [
+            "Natrona"
+          ],
+          "district": "Seventh Judicial District",
+          "judges": [
+            "Daniel Forgey (Judge A; retained Nov 2026)",
+            "Kerri M. Johnson (Judge B; retained Nov 2026)",
+            "Catherine E. Wilking (Judge C)",
+            "Joshua Eames (Judge D)"
+          ],
+          "judges_authorized": 4
+        },
+        {
+          "counties": [
+            "Converse",
+            "Goshen",
+            "Niobrara",
+            "Platte"
+          ],
+          "district": "Eighth Judicial District",
+          "judges": [
+            "Edward A. Buchanan (Judge A)",
+            "F. Scott Peasley (Judge B)"
+          ],
+          "judges_authorized": 2
+        },
+        {
+          "counties": [
+            "Fremont",
+            "Sublette",
+            "Teton"
+          ],
+          "district": "Ninth Judicial District",
+          "judges": [
+            "Jason M. Conder (Judge A; retained Nov 2026)",
+            "Melissa M. Owens (Judge B)",
+            "Kate G. McKay (Judge C)"
+          ],
+          "judges_authorized": 3
+        }
+      ],
+      "sources": [
+        "W.S. 5-3-101 (judicial districts enumerated) and W.S. 5-3-102 (2025) (number of judges per district)",
+        "Wyoming SOS, 2024 Offices Up for Election (revised 4/26/2024) — district judge names by district and seat",
+        "Wyoming Judicial Branch, District Court Judges Conference minutes (Sept 17, 2025; Dec 11–12, 2025; Apr 24, 2026) — active-judge attendance lists",
+        "Crook County Clerk of District Court FAQ + Campbell/Crook County court pages (wyomingcourt.us) — Sixth District four-judge roster",
+        "Puzzle Group county court pages (reviewed Nov 27–29, 2026) — First District (Rogers, Cooley, Hibben; Klaassen Jan 4, 2027), Ninth District Teton (Owens), Third District Lincoln (Bluemel)",
+        "Wyoming SOS, Statewide Judicial Retentions Official Summary, Nov 3, 2026 — 2026 retention results"
+      ]
+    },
+    "note": "These are WYOMING STATE courts. The federal 188-judge roster (U.S. Supreme Court + circuit courts of appeals) is separate and already national — no federal judge sits in this section.",
+    "structure": "Wyoming has a unified state court system: the Supreme Court (court of last resort, 5 justices), 9 District Courts (general-jurisdiction trial courts, 27 judges under W.S. 5-3-102 (2025)), Circuit Courts (limited-jurisdiction trial courts, one per county, 4-year terms), and the statewide Chancery Court (specialized business court, 1 judge). Judges are appointed by the governor from a Judicial Nominating Commission list and then stand for retention election (Supreme Court 8-year terms, district 6-year, circuit 4-year).",
+    "supreme_court": {
+      "justices": [
+        {
+          "name": "Lynne Boomgaarden",
+          "note": "Chief Justice since May 28, 2025. Next retention: Nov 2028.",
+          "role": "Chief Justice",
+          "since": "2018-02-20",
+          "sources": [
+            "wyocourts.gov case-setting orders (April Term 2026)",
+            "Wikipedia: Wyoming Supreme Court (as of Sept 14, 2026)"
+          ],
+          "term_ends": "2029"
+        },
+        {
+          "name": "Kari Jo Gray",
+          "note": "Next retention: Nov 2028.",
+          "role": "Justice",
+          "since": "2018-10-09",
+          "sources": [
+            "wyocourts.gov case-setting orders (April Term 2026)",
+            "Wikipedia: Wyoming Supreme Court (as of Sept 14, 2026)"
+          ],
+          "term_ends": "2029"
+        },
+        {
+          "name": "John G. Fenn",
+          "note": "Retained Nov 2024.",
+          "role": "Justice",
+          "since": "2022-01-17",
+          "sources": [
+            "wyocourts.gov case-setting orders (April Term 2026)",
+            "Wikipedia: Wyoming Supreme Court (as of Sept 14, 2026)"
+          ],
+          "term_ends": "2033"
+        },
+        {
+          "name": "Robert C. Jarosh",
+          "note": "Retained Nov 3, 2026 (75.51% yes). Term-end year per Wikipedia Sept 2026 table.",
+          "role": "Justice",
+          "since": "2024-03-27",
+          "sources": [
+            "Wyoming SOS, Statewide Judicial Retentions Official Summary, Nov 3, 2026",
+            "Wikipedia: Wyoming Supreme Court (as of Sept 14, 2026)"
+          ],
+          "term_ends": "2035"
+        },
+        {
+          "name": "Bridget Hill",
+          "note": "Retained Nov 3, 2026 (76.04% yes). Succeeded Kate M. Fox. THIN: Wikipedia's Sept 2026 table lists her term ending 2029, which is inconsistent with a fresh 8-year retention term from 2026; the correct post-retention term end needs verification against the Judicial Branch or SOS before publishing.",
+          "role": "Justice",
+          "since": "2025-05-28",
+          "sources": [
+            "Wyoming SOS, Statewide Judicial Retentions Official Summary, Nov 3, 2026",
+            "Wikipedia: Wyoming Supreme Court (as of Sept 14, 2026)",
+            "Wikipedia: Bridget Hill (politician)"
+          ],
+          "term_ends": "2029 (UNVERIFIED — see note)"
+        }
+      ]
+    }
+  },
+  "unverified_or_thin": [
+    "Bridget Hill's post-retention term-end year: Wikipedia's Sept 2026 table says 2029, inconsistent with an 8-year term from the Nov 2026 retention. Needs a Judicial Branch or SOS check before publishing.",
+    "First Judicial District: Mark Klaassen takes the bench Jan 4, 2027, but the district already lists four judges (the statutory number). Which seat he fills / who departs is unverified.",
+    "Third Judicial District: Joseph B. Bluemel's seat letter (presumably Judge A) is unverified.",
+    "Full current Circuit Court roster: names beyond the 10 retained in 2026 come from the SOS April 2024 offices list or the Judicial Council committee page; several names (Williams, Lee, Stipe, Greer, Corpening, Darrah, Bartlett, Christensen, Taheri, Stebner, Cundiff) are stale-dated and need a Judicial Branch directory check.",
+    "Campbell County sample-ballot tool showed a 2026 retention question for 6th District Circuit Judge Paul S. Phillips, but Phillips appears in NEITHER the SOS 'Judges Standing for Retention' list NOR the SOS official judicial-retention summary (21 judges). Treated as a tool discrepancy, not a 22nd retention; needs an SOS check.",
+    "Chancery Court judge term length (a Sheridan County document says 4 years) not confirmed against statute.",
+    "Referendum county-distribution rule: whether the two-thirds-county signature distribution applies to referendums as it does to initiatives was not confirmed.",
+    "2027 session convening TIME: wyoleg.gov calendar says 2:00 p.m., LSO schedule says noon. Date (Jan 12, 2027) is solid; time is not.",
+    "2028 primary date: Aug 22, 2028 is computed from statute and confirmed by 4+ sources; two secondary sources say Aug 15, 2028 and are wrong under W.S. 22-2-104(b).",
+    "2028 state Senate seats on the ballot: 16 even-numbered-district seats, inferred from the SOS 2020 offices list (even districts on the presidential-year ballot); verify against the SOS 2028 offices list when published."
+  ]
+}
