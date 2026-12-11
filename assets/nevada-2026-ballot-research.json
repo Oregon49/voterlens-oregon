@@ -1,0 +1,65 @@
+{
+  "generated": "2026-12-11",
+  "election_date": "2026-11-03",
+  "certification": "OFFICIAL, canvassed 2026-11-24 (NRS 293.395). Vote figures are SOS final count (Nov 13); Dec 6 source quoting SOS abstract says certified figures match for governor/AG/LtGov/SOS/Q6/Q7. CAVEAT: abstract PDF not read directly (403). AP/NBC December totals are LOWER and incomplete - do not use.",
+  "statewide": {
+    "governor": {
+      "winner": "Aaron Ford (D)",
+      "pct": 51.72,
+      "votes": 568433,
+      "runner_up": "Joe Lombardo (R, inc.) 43.89%",
+      "flip": "R to D"
+    },
+    "lt_governor": {
+      "winner": "Sandra Jauregui (D)",
+      "pct": 54.53,
+      "runner_up": "Stavros Anthony (R, inc.) 40.91%",
+      "flip": "R to D"
+    },
+    "secretary_of_state": {
+      "winner": "Francisco Aguilar (D, inc.)",
+      "pct": 57.09,
+      "runner_up": "Jim Marchant (R) 39.15%"
+    },
+    "attorney_general": {
+      "winner": "Nicole Cannizzaro (D)",
+      "pct": 56.49,
+      "runner_up": "Adriana Guzman Fralick (R) 41.28%"
+    },
+    "treasurer": {
+      "winner": "Tya Mathis-Coleman (D)",
+      "pct": 55.23,
+      "runner_up": "Drew Johnson (R) 42.80%"
+    },
+    "controller": {
+      "winner": "Michael MacDougall (D)",
+      "pct": 54.48,
+      "runner_up": "Andy Matthews (R, inc.) 43.25%",
+      "flip": "R to D"
+    }
+  },
+  "us_house": {
+    "NV-1": "Dina Titus (D, inc.) 59.31%",
+    "NV-2": "Teresa Benitez-Thompson (D) 50.41% - flip R to D, open seat",
+    "NV-3": "Susie Lee (D, inc.) 59.63%",
+    "NV-4": "Steven Horsford (D, inc.) 60.47%"
+  },
+  "us_senate": "No seat on 2026 ballot. Cortez Masto next 2028, Rosen next 2030.",
+  "questions": {
+    "Q6_abortion": {
+      "result": "Passed 63.57% Yes (678152/388571)",
+      "note": "Second approval (2024: 64.36%); amendment complete"
+    },
+    "Q7_voter_id": {
+      "result": "Passed 62.14% Yes (667463/406720)",
+      "note": "Second approval (2024: 73.23%); amendment complete; implementation legislation 2027, effective 2028 cycle"
+    }
+  },
+  "supreme_court": {
+    "Seat B": "Kristina Pickering (inc., unopposed) ~75.9% vs NOTC - Nov 13 count, not abstract-confirmed",
+    "Seat D": "Douglas Herndon (inc. Chief Justice, unopposed) ~76.0% vs NOTC - same caveat",
+    "court_of_appeals": "No seats up 2026; terms expire 2028"
+  },
+  "turnout": "CONFLICTING denominators: ~1.103M ballots, 52.44% of 2,103,563 active registered (Strategies 360/SOS) vs 53.2% on 2,084,377 base. Publish range or verify denominator.",
+  "sources_file": "assets/nevada-2026-ballot-research-SOURCES.md"
+}

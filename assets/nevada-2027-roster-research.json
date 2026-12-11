@@ -1,0 +1,68 @@
+{
+  "generated": "2026-12-11",
+  "election_date": "2026-11-03",
+  "session": "84th Legislature convenes 2027-02-01",
+  "certification": "OFFICIAL. Statewide canvass Nov 24, 2026 (NRS 293.395, fourth Tuesday of November; county canvasses by Nov 13). Evidence: Dec 6, 2026 source quoting the SOS official abstract ('as canvassed by the Justices of the Supreme Court on Tuesday, November 24, 2026'); Ballotpedia lists 11/24/2026. CAVEAT: SOS abstract PDF not read directly (nvsos.gov 403 to automated fetch) - visually confirm before publishing.",
+  "summary": {
+    "senate": {
+      "total": 21,
+      "election_result": {
+        "democrat": 13,
+        "republican": 8
+      },
+      "seated_as_of_2026_12_11": {
+        "democrat": 12,
+        "republican": 8,
+        "vacant": 1
+      },
+      "flips": 0,
+      "districts_up_2026": [
+        2,
+        8,
+        9,
+        10,
+        12,
+        13,
+        14,
+        16,
+        17,
+        20,
+        21
+      ]
+    },
+    "assembly": {
+      "total": 42,
+      "democrat": 32,
+      "republican": 10,
+      "vacant": 0,
+      "flips_to_democrat": [
+        2,
+        4,
+        13,
+        22,
+        35
+      ]
+    }
+  },
+  "vacancies": [
+    {
+      "seat": "Senate District 6",
+      "detail": "Nicole Cannizzaro (D) resigned 2026-11-20 after election as Attorney General; Clark County Commission appoints same-party replacement; Shea Backus (D, AD37) recommended; recheck after 2026-12-15"
+    },
+    {
+      "seat": "Assembly District 3",
+      "detail": "Selena Torres-Fossett (D) re-elected then resigned; Natalia Jordan (D) appointed 2026-12-01"
+    }
+  ],
+  "leadership": {
+    "senate_majority_leader": "Edgar Flores (D, SD2)",
+    "senate_minority_leader": "Robin L. Titus (R, SD17)",
+    "senate_president_pro_tempore": "Roberta Lange (D, SD7) - designate; NCSL page stale/conflicting",
+    "assembly_speaker_designate": "Elaine Marzola (D, AD21) - formally elected at convening",
+    "assembly_majority_leader": "Erica Mosca (D, AD14)",
+    "assembly_minority_leader": "Rich DeLong (R, AD26)"
+  },
+  "terms": "Terms began 2026-11-04 (day after election); formal oath ordinarily first day of session, 2027-02-01.",
+  "recounts": "No recount or contest found in sources reviewed; reported request deadlines (Nov 18 non-statewide, Dec 1 statewide) passed. Closest race AD22 margin 148 votes.",
+  "sources_file": "assets/nevada-2027-roster-research-SOURCES.md"
+}

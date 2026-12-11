@@ -1,0 +1,72 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nevada Counties &amp; Courts | VoterLens</title><style>
+  :root{--navy:#16265c;--navy-dark:#101d47;--red:#c8102e;--ink:#1a1a1a;--muted:#555;
+  --card:#ffffff;--page:#f2f4f7;--border:#e2e6ea}
+  *{box-sizing:border-box}
+  body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:var(--page);color:var(--ink);line-height:1.6}
+  header{background:var(--navy);color:#fff;padding:22px 16px 20px;text-align:center}
+  header .kicker{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#bcd0e4;margin:0 0 6px}
+  header h1{margin:0;font-size:26px;line-height:1.25}
+  header p{margin:8px auto 0;max-width:640px;color:#d7e2ee;font-size:15px}
+  .accent{height:3px;background:var(--red)}
+  main{max-width:720px;margin:0 auto;padding:16px 14px 48px}
+  .card{background:var(--card);border:1px solid var(--border);border-radius:14px;padding:20px 18px;margin:0 0 16px;box-shadow:0 1px 3px rgba(0,0,0,.06)}
+  h2{font-size:21px;line-height:1.3;margin:0 0 10px;color:var(--navy)}
+  h3{font-size:17px;margin:18px 0 8px;color:var(--navy)}
+  p{margin:0 0 12px} ul,ol{margin:0 0 12px;padding-left:22px} li{margin-bottom:6px}
+  .notice{background:#fff3cd;border:2px solid #8a6d00;border-radius:10px;padding:14px;margin:0 0 14px;font-weight:600}
+  .pending{background:#eef4fb;border:1px solid #c9d9ec;border-radius:10px;padding:14px;margin:14px 0}
+  .sources{font-size:13px;color:var(--muted)}
+  .door{display:block;border:2px solid var(--navy);border-radius:12px;padding:16px 18px;margin:0 0 12px;background:#fff;color:var(--ink);text-decoration:none}
+  .door strong{display:block;font-size:18px;color:var(--navy)}
+  .door span{color:var(--ink)}
+  .door.disabled{border-color:#999;background:#f4f4f4}
+  .door.disabled strong{color:#555}
+  .tag{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;background:#fff3cd;border:1px solid #8a6d00;border-radius:4px;padding:2px 6px;margin-left:6px;vertical-align:middle}
+  table{border-collapse:collapse;width:100%;margin:0 0 12px;font-size:15px}
+  th,td{border:1px solid var(--border);padding:8px 10px;text-align:left;vertical-align:top}
+  th{background:#f6f8fb;color:var(--navy)}
+  .result-pass{color:#145a1e;font-weight:700}.result-fail{color:#8d261d;font-weight:700}
+  .fig{font-size:13px;color:var(--muted)}
+  .search-wrap{margin:0 0 14px}.search-wrap label{font-weight:700;display:block;margin-bottom:4px}
+  .search-wrap input{width:100%;max-width:480px;padding:10px 12px;font-size:1rem;border:2px solid var(--navy);border-radius:6px;box-sizing:border-box}
+  .row{padding:12px;border:1px solid var(--border);border-radius:10px;margin:0 0 10px;background:#fff}
+  .row-name{font-weight:800;font-size:1.05rem}.row-sub{display:block;color:#333}
+  .row-note{display:block;color:#444;font-size:.92rem}
+  #no-match{display:none;font-weight:700;padding:12px;background:#fdecea;border:2px solid #8d261d;border-radius:6px}
+  footer{max-width:720px;margin:0 auto;padding:0 14px 40px;color:var(--muted);font-size:13px;text-align:center}
+</style></head><body>
+<header><p class="kicker">VoterLens &middot; Nevada</p><h1>Nevada Counties &amp; Courts</h1>
+<p>All 17 county-equivalents &mdash; county seat, population, and judicial district.</p></header>
+<div class="accent" aria-hidden="true"></div>
+<main>
+<p><a href="nevada.html?v=20261211">&larr; Back to Nevada front door</a> &middot; <a href="../index.html">VoterLens home</a></p>
+<div class="notice">Nevada has 16 counties plus Carson City, an independent city. Clark County (Las Vegas)
+holds about 73% of the state&rsquo;s population; Esmeralda County, at 729 people, is the smallest.
+Populations are Census Bureau July 1, 2025 estimates; Nevada&rsquo;s State Demographer publishes a different,
+generally higher series &mdash; the two are not mixed here.</div>
+<div class="search-wrap"><label for="county-search">Find your county</label>
+<input id="county-search" type="search" placeholder="Search by county or county seat &mdash; try &lsquo;Washoe&rsquo; or &lsquo;Ely&rsquo;" autocomplete="off">
+<p id="county-count" role="status">Showing 17 of 17 county-equivalents.</p></div>
+<p id="no-match">No counties match that search. Try a county name or a county seat.</p>
+<div class="row county-row" data-name="carson city" data-seat="independent city (state capital)"><span class="row-name">Carson City</span><span class="row-sub">Consolidated city-county; state capital</span><span class="row-sub">Population: 58,571 (Census Bureau estimate, July 1, 2025)</span><span class="row-sub">Judicial district: 1st</span></div><div class="row county-row" data-name="churchill" data-seat="fallon"><span class="row-name">Churchill County</span><span class="row-sub">County seat: Fallon</span><span class="row-sub">Population: 25,851 (Census Bureau estimate, July 1, 2025)</span><span class="row-sub">Judicial district: 10th</span></div><div class="row county-row" data-name="clark" data-seat="las vegas"><span class="row-name">Clark County</span><span class="row-sub">County seat: Las Vegas</span><span class="row-sub">Population: 2,407,226 (Census Bureau estimate, July 1, 2025)</span><span class="row-sub">Judicial district: 8th</span></div><div class="row county-row" data-name="douglas" data-seat="minden"><span class="row-name">Douglas County</span><span class="row-sub">County seat: Minden</span><span class="row-sub">Population: 50,111 (Census Bureau estimate, July 1, 2025)</span><span class="row-sub">Judicial district: 9th</span></div><div class="row county-row" data-name="elko" data-seat="elko"><span class="row-name">Elko County</span><span class="row-sub">County seat: Elko</span><span class="row-sub">Population: 54,815 (Census Bureau estimate, July 1, 2025)</span><span class="row-sub">Judicial district: 4th</span></div><div class="row county-row" data-name="esmeralda" data-seat="goldfield"><span class="row-name">Esmeralda County</span><span class="row-sub">County seat: Goldfield</span><span class="row-sub">Population: 729 (Census Bureau estimate, July 1, 2025)</span><span class="row-sub">Judicial district: 5th</span></div><div class="row county-row" data-name="eureka" data-seat="eureka"><span class="row-name">Eureka County</span><span class="row-sub">County seat: Eureka</span><span class="row-sub">Population: 1,867 (Census Bureau estimate, July 1, 2025)</span><span class="row-sub">Judicial district: 7th</span></div><div class="row county-row" data-name="humboldt" data-seat="winnemucca"><span class="row-name">Humboldt County</span><span class="row-sub">County seat: Winnemucca</span><span class="row-sub">Population: 17,267 (Census Bureau estimate, July 1, 2025)</span><span class="row-sub">Judicial district: 6th</span></div><div class="row county-row" data-name="lander" data-seat="battle mountain"><span class="row-name">Lander County</span><span class="row-sub">County seat: Battle Mountain</span><span class="row-sub">Population: 5,872 (Census Bureau estimate, July 1, 2025)</span><span class="row-sub">Judicial district: 11th</span></div><div class="row county-row" data-name="lincoln" data-seat="pioche"><span class="row-name">Lincoln County</span><span class="row-sub">County seat: Pioche</span><span class="row-sub">Population: 4,320 (Census Bureau estimate, July 1, 2025)</span><span class="row-sub">Judicial district: 7th</span></div><div class="row county-row" data-name="lyon" data-seat="yerington"><span class="row-name">Lyon County</span><span class="row-sub">County seat: Yerington</span><span class="row-sub">Population: 65,088 (Census Bureau estimate, July 1, 2025)</span><span class="row-sub">Judicial district: 3rd</span></div><div class="row county-row" data-name="mineral" data-seat="hawthorne"><span class="row-name">Mineral County</span><span class="row-sub">County seat: Hawthorne</span><span class="row-sub">Population: 4,407 (Census Bureau estimate, July 1, 2025)</span><span class="row-sub">Judicial district: 11th</span></div><div class="row county-row" data-name="nye" data-seat="tonopah"><span class="row-name">Nye County</span><span class="row-sub">County seat: Tonopah</span><span class="row-sub">Population: 57,336 (Census Bureau estimate, July 1, 2025)</span><span class="row-sub">Judicial district: 5th</span></div><div class="row county-row" data-name="pershing" data-seat="lovelock"><span class="row-name">Pershing County</span><span class="row-sub">County seat: Lovelock</span><span class="row-sub">Population: 6,421 (Census Bureau estimate, July 1, 2025)</span><span class="row-sub">Judicial district: 11th</span></div><div class="row county-row" data-name="storey" data-seat="virginia city"><span class="row-name">Storey County</span><span class="row-sub">County seat: Virginia City</span><span class="row-sub">Population: 4,260 (Census Bureau estimate, July 1, 2025)</span><span class="row-sub">Judicial district: 1st</span></div><div class="row county-row" data-name="washoe" data-seat="reno"><span class="row-name">Washoe County</span><span class="row-sub">County seat: Reno</span><span class="row-sub">Population: 509,386 (Census Bureau estimate, July 1, 2025)</span><span class="row-sub">Judicial district: 2nd</span></div><div class="row county-row" data-name="white pine" data-seat="ely"><span class="row-name">White Pine County</span><span class="row-sub">County seat: Ely</span><span class="row-sub">Population: 8,661 (Census Bureau estimate, July 1, 2025)</span><span class="row-sub">Judicial district: 7th</span></div><section class="card"><h2>How Nevada courts are organized</h2>
+<p><strong>Supreme Court:</strong> 7 justices, elected statewide in nonpartisan elections to staggered 6-year terms.</p>
+<p><strong>Court of Appeals:</strong> 3 judges, elected statewide to 6-year terms. Created by a voter-approved
+constitutional amendment in 2014; it hears cases the Supreme Court assigns to it (roughly one-third of appeals).</p>
+<p><strong>District Courts:</strong> 11 judicial districts (shown with each county above), 90 judges authorized by
+statute, 6-year terms. General jurisdiction: felonies, civil cases over $15,000, family and juvenile matters.
+Some older judiciary material still prints 82 judges; that figure predates 2019 judgeship increases.</p>
+<p><strong>Justice Courts</strong> (40 courts, township-based) handle misdemeanors, traffic, evictions, and small
+claims. <strong>Municipal Courts</strong> (17 courts) handle city-ordinance and traffic cases.</p>
+<p>Nevada elects essentially all of its judges in nonpartisan elections &mdash; there is no merit-selection or
+retention system. Midterm vacancies on the higher courts are filled by the Governor from three nominees sent by
+the Commission on Judicial Selection, until the next general election.</p></section>
+<section class="card"><h2>Sources</h2><p class="sources">County list, seats, and July 1, 2025 Census estimates via
+Wikipedia&rsquo;s List of counties in Nevada cross-checked against county tables; judicial districts per NRS 3.010
+(leg.state.nv.us); court structure per nvcourts.gov and NRS chapter 3. Full source record:
+<code>assets/nevada-counties.json</code>.</p></section>
+</main>
+<footer>VoterLens &middot; Nevada preview &mdash; built Dec 11, 2026. Factual and nonpartisan; no lawmaker grades exist yet for Nevada.</footer>
+<script>(function(){var input=document.getElementById('county-search'),count=document.getElementById('county-count'),noMatch=document.getElementById('no-match'),rows=Array.prototype.slice.call(document.querySelectorAll('.county-row'));function apply(){var q=input.value.trim().toLowerCase().replace(/\s+/g,''),shown=0;rows.forEach(function(r){var hit=!q||r.getAttribute('data-name').replace(/\s+/g,'').indexOf(q)>=0||r.getAttribute('data-seat').replace(/\s+/g,'').indexOf(q)>=0;r.style.display=hit?'':'none';if(hit)shown++;});count.textContent='Showing '+shown+' of 17 county-equivalents.';noMatch.style.display=shown===0?'block':'none';}input.addEventListener('input',apply);})();</script>
+<script>window.addEventListener('pageshow',function(e){if(e.persisted){window.location.reload();}});</script></body></html>

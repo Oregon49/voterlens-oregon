@@ -1,0 +1,121 @@
+{
+  "generated": "2026-12-11",
+  "population_series": "Census Bureau July 1, 2025 estimates (do not mix with NV State Demographer series, which runs higher)",
+  "counties": [
+    {
+      "name": "Carson City",
+      "seat": "independent city (capital)",
+      "population": 58571,
+      "judicial_district": "1st"
+    },
+    {
+      "name": "Churchill",
+      "seat": "Fallon",
+      "population": 25851,
+      "judicial_district": "10th"
+    },
+    {
+      "name": "Clark",
+      "seat": "Las Vegas",
+      "population": 2407226,
+      "judicial_district": "8th"
+    },
+    {
+      "name": "Douglas",
+      "seat": "Minden",
+      "population": 50111,
+      "judicial_district": "9th"
+    },
+    {
+      "name": "Elko",
+      "seat": "Elko",
+      "population": 54815,
+      "judicial_district": "4th"
+    },
+    {
+      "name": "Esmeralda",
+      "seat": "Goldfield",
+      "population": 729,
+      "judicial_district": "5th"
+    },
+    {
+      "name": "Eureka",
+      "seat": "Eureka",
+      "population": 1867,
+      "judicial_district": "7th"
+    },
+    {
+      "name": "Humboldt",
+      "seat": "Winnemucca",
+      "population": 17267,
+      "judicial_district": "6th"
+    },
+    {
+      "name": "Lander",
+      "seat": "Battle Mountain",
+      "population": 5872,
+      "judicial_district": "11th"
+    },
+    {
+      "name": "Lincoln",
+      "seat": "Pioche",
+      "population": 4320,
+      "judicial_district": "7th"
+    },
+    {
+      "name": "Lyon",
+      "seat": "Yerington",
+      "population": 65088,
+      "judicial_district": "3rd"
+    },
+    {
+      "name": "Mineral",
+      "seat": "Hawthorne",
+      "population": 4407,
+      "judicial_district": "11th"
+    },
+    {
+      "name": "Nye",
+      "seat": "Tonopah",
+      "population": 57336,
+      "judicial_district": "5th"
+    },
+    {
+      "name": "Pershing",
+      "seat": "Lovelock",
+      "population": 6421,
+      "judicial_district": "11th"
+    },
+    {
+      "name": "Storey",
+      "seat": "Virginia City",
+      "population": 4260,
+      "judicial_district": "1st"
+    },
+    {
+      "name": "Washoe",
+      "seat": "Reno",
+      "population": 509386,
+      "judicial_district": "2nd"
+    },
+    {
+      "name": "White Pine",
+      "seat": "Ely",
+      "population": 8661,
+      "judicial_district": "7th"
+    }
+  ],
+  "courts": {
+    "supreme_court": "7 justices, nonpartisan election, staggered 6-year terms",
+    "court_of_appeals": "3 judges, 6-year terms, created 2014 amendment, deflective model",
+    "district_courts": "11 districts, 90 judges authorized by statute (older judiciary material says 82 - outdated)",
+    "justice_courts": "40 courts, 67 JPs",
+    "municipal_courts": "17 courts, 30 judges",
+    "selection": "Nonpartisan elections; no retention. Vacancies: Commission on Judicial Selection sends 3 nominees, Governor appoints until next general election."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/List_of_counties_in_Nevada",
+    "https://www.leg.state.nv.us/nrs/NRS-003.html",
+    "https://nvcourts.gov/supreme/court_information/about_the_nevada_judiciary"
+  ]
+}
