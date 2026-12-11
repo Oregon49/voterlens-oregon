@@ -1,0 +1,33 @@
+{
+  "generated": "2026-12-11",
+  "election_date": "2026-11-03",
+  "certification": "OFFICIAL. Statewide canvass signed Nov 23, 2026. Turnout 2,608,915 of 4,374,827 (59.63%). CAVEAT: statewide canvass PDF URL not captured verbatim; linked from azsos.gov/news/1092 - pull exact link and visually confirm before publishing.",
+  "statewide": "Democratic sweep: Hobbs/Giles Gov 55.6 (Giles first Lt. Gov, PND label - no party assigned), Fontes SOS 54.9, Mayes AG 55.5, Mansour Treasurer 53.9 (flip), Leyba Ruiz Supt 53.2 (flip), Pratte 27.2 + Hill 26.1 Corp Comm (both flips), Matlock Mine Inspector 52.7 (flip).",
+  "us_house": {
+    "split": "5D-4R (was 6R-3D)",
+    "flips_to_democrat": [
+      "AZ-01 Shah",
+      "AZ-06 Mendoza"
+    ],
+    "closest": "AZ-02 Crane (R) 49.6 over Nez (D) 48.5"
+  },
+  "propositions": {
+    "total": 8,
+    "passed": [
+      141,
+      316,
+      317,
+      318,
+      319
+    ],
+    "failed": [
+      142,
+      144,
+      320
+    ],
+    "note": "All legislatively referred; no citizen initiative qualified. Props 143/145/212 removed by courts pre-election."
+  },
+  "judicial_retention": "Lopez IV (Supreme Court) retained 59.26% yes. Court of Appeals 14 up, 13 retained, Anni Hill Foster not retained (No 50.25%). Superior Court 72 up; Maricopa Mata + Rassas not retained.",
+  "recounts": "LD27 House second seat only; Fink confirmed, margin 312.",
+  "sources_file": "assets/arizona-2026-ballot-research-SOURCES.md"
+}

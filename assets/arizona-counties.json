@@ -1,0 +1,111 @@
+{
+  "generated": "2026-12-11",
+  "population_series": "Census Bureau Vintage 2025 estimates, July 1, 2025, via Census-derived tables (secondary; pull CO-EST2025 directly from Census before publishing)",
+  "counties": [
+    {
+      "name": "Apache",
+      "seat": "St. Johns",
+      "population": 64445,
+      "court_of_appeals_division": "I (Phoenix)",
+      "superior_court_judges": 1
+    },
+    {
+      "name": "Cochise",
+      "seat": "Bisbee",
+      "population": 126332,
+      "court_of_appeals_division": "II (Tucson)",
+      "superior_court_judges": 6
+    },
+    {
+      "name": "Coconino",
+      "seat": "Flagstaff",
+      "population": 144368,
+      "court_of_appeals_division": "I (Phoenix)",
+      "superior_court_judges": 7
+    },
+    {
+      "name": "Gila",
+      "seat": "Globe",
+      "population": 53801,
+      "court_of_appeals_division": "II (Tucson)",
+      "superior_court_judges": 2
+    },
+    {
+      "name": "Graham",
+      "seat": "Safford",
+      "population": 40157,
+      "court_of_appeals_division": "II (Tucson)",
+      "superior_court_judges": 1
+    },
+    {
+      "name": "Greenlee",
+      "seat": "Clifton",
+      "population": 9312,
+      "court_of_appeals_division": "II (Tucson)",
+      "superior_court_judges": 1
+    },
+    {
+      "name": "La Paz",
+      "seat": "Parker",
+      "population": 16711,
+      "court_of_appeals_division": "I (Phoenix)",
+      "superior_court_judges": 1
+    },
+    {
+      "name": "Maricopa",
+      "seat": "Phoenix",
+      "population": 4689558,
+      "court_of_appeals_division": "I (Phoenix)",
+      "superior_court_judges": 98
+    },
+    {
+      "name": "Mohave",
+      "seat": "Kingman",
+      "population": 228102,
+      "court_of_appeals_division": "I (Phoenix)",
+      "superior_court_judges": 8
+    },
+    {
+      "name": "Navajo",
+      "seat": "Holbrook",
+      "population": 109946,
+      "court_of_appeals_division": "I (Phoenix)",
+      "superior_court_judges": 4
+    },
+    {
+      "name": "Pima",
+      "seat": "Tucson",
+      "population": 1074685,
+      "court_of_appeals_division": "II (Tucson)",
+      "superior_court_judges": 30
+    },
+    {
+      "name": "Pinal",
+      "seat": "Florence",
+      "population": 539380,
+      "court_of_appeals_division": "II (Tucson)",
+      "superior_court_judges": 10
+    },
+    {
+      "name": "Santa Cruz",
+      "seat": "Nogales",
+      "population": 50020,
+      "court_of_appeals_division": "II (Tucson)",
+      "superior_court_judges": 2
+    },
+    {
+      "name": "Yavapai",
+      "seat": "Prescott",
+      "population": 252552,
+      "court_of_appeals_division": "I (Phoenix)",
+      "superior_court_judges": 8
+    },
+    {
+      "name": "Yuma",
+      "seat": "Yuma",
+      "population": 224449,
+      "court_of_appeals_division": "I (Phoenix)",
+      "superior_court_judges": 7
+    }
+  ]
+}

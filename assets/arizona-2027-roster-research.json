@@ -1,0 +1,39 @@
+{
+  "generated": "2026-12-11",
+  "election_date": "2026-11-03",
+  "session": "58th Legislature convenes 2027-01-11 (second Monday in January, A.R.S. 41-1101); all 90 members-elect, oath that day",
+  "certification": "OFFICIAL. Statewide canvass signed Nov 23, 2026 (A.R.S. 16-648). CAVEATS: signed canvass PDF not text-extracted in this pass - visually confirm before publishing; azleg.gov still showed 57th Legislature Dec 11, 2026 - re-verify roster against azleg 58th pages in January.",
+  "summary": {
+    "senate": {
+      "total": 30,
+      "democrat": 20,
+      "republican": 10,
+      "vacant": 0,
+      "flips_to_democrat": [
+        2,
+        4,
+        13,
+        14,
+        16,
+        17,
+        27
+      ]
+    },
+    "house": {
+      "total": 60,
+      "democrat": 37,
+      "republican": 23,
+      "vacant": 0
+    },
+    "note": "Democrats flipped both chambers, first time since 1966 (AP/Ballotpedia)."
+  },
+  "vacancies": "None among 2026 winners found in sources searched as of Dec 11, 2026 (absence of report; re-check January).",
+  "leadership": {
+    "senate_president": "Priya Sundareshan (D, LD18)",
+    "house_speaker": "Oscar De Los Santos (D, LD11)",
+    "senate_minority_leader": "John Kavanagh (R, LD3)",
+    "house_minority_leader": "Steve Montenegro (R, LD29)"
+  },
+  "recounts": "Only automatic recount statewide: LD27 House second seat, Fink (R) confirmed over Rivero (R), final margin 312.",
+  "sources_file": "assets/arizona-2027-roster-research-SOURCES.md"
+}

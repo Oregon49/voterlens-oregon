@@ -1,0 +1,65 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Arizona Counties & Courts | VoterLens</title><style>
+  :root{--navy:#16265c;--navy-dark:#101d47;--red:#c8102e;--ink:#1a1a1a;--muted:#555;
+  --card:#ffffff;--page:#f2f4f7;--border:#e2e6ea}
+  *{box-sizing:border-box}
+  body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:var(--page);color:var(--ink);line-height:1.6}
+  header{background:var(--navy);color:#fff;padding:22px 16px 20px;text-align:center}
+  header .kicker{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#bcd0e4;margin:0 0 6px}
+  header h1{margin:0;font-size:26px;line-height:1.25}
+  header p{margin:8px auto 0;max-width:640px;color:#d7e2ee;font-size:15px}
+  .accent{height:3px;background:var(--red)}
+  main{max-width:720px;margin:0 auto;padding:16px 14px 48px}
+  .card{background:var(--card);border:1px solid var(--border);border-radius:14px;padding:20px 18px;margin:0 0 16px;box-shadow:0 1px 3px rgba(0,0,0,.06)}
+  h2{font-size:21px;line-height:1.3;margin:0 0 10px;color:var(--navy)}
+  h3{font-size:17px;margin:18px 0 8px;color:var(--navy)}
+  p{margin:0 0 12px} ul,ol{margin:0 0 12px;padding-left:22px} li{margin-bottom:6px}
+  .notice{background:#fff3cd;border:2px solid #8a6d00;border-radius:10px;padding:14px;margin:0 0 14px;font-weight:600}
+  .pending{background:#eef4fb;border:1px solid #c9d9ec;border-radius:10px;padding:14px;margin:14px 0}
+  .sources{font-size:13px;color:var(--muted)}
+  .door{display:block;border:2px solid var(--navy);border-radius:12px;padding:16px 18px;margin:0 0 12px;background:#fff;color:var(--ink);text-decoration:none}
+  .door strong{display:block;font-size:18px;color:var(--navy)}
+  .door span{color:var(--ink)}
+  .door.disabled{border-color:#999;background:#f4f4f4}
+  .door.disabled strong{color:#555}
+  .tag{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;background:#fff3cd;border:1px solid #8a6d00;border-radius:4px;padding:2px 6px;margin-left:6px;vertical-align:middle}
+  table{border-collapse:collapse;width:100%;margin:0 0 12px;font-size:15px}
+  th,td{border:1px solid var(--border);padding:8px 10px;text-align:left;vertical-align:top}
+  th{background:#f6f8fb;color:var(--navy)}
+  .result-pass{color:#145a1e;font-weight:700}.result-fail{color:#8d261d;font-weight:700}
+  .fig{font-size:13px;color:var(--muted)}
+  .search-wrap{margin:0 0 14px}.search-wrap label{font-weight:700;display:block;margin-bottom:4px}
+  .search-wrap input{width:100%;max-width:480px;padding:10px 12px;font-size:1rem;border:2px solid var(--navy);border-radius:6px;box-sizing:border-box}
+  .row{padding:12px;border:1px solid var(--border);border-radius:10px;margin:0 0 10px;background:#fff}
+  .row-name{font-weight:800;font-size:1.05rem}.row-sub{display:block;color:#333}
+  .row-note{display:block;color:#444;font-size:.92rem}
+  #no-match{display:none;font-weight:700;padding:12px;background:#fdecea;border:2px solid #8d261d;border-radius:6px}
+  footer{max-width:720px;margin:0 auto;padding:0 14px 40px;color:var(--muted);font-size:13px;text-align:center}
+</style></head><body>
+<header><p class="kicker">VoterLens &middot; Arizona</p><h1>Arizona Counties &amp; Courts</h1>
+<p>All 15 counties &mdash; county seat, population, and how Arizona courts are organized.</p></header>
+<div class="accent" aria-hidden="true"></div>
+<main>
+<p><a href="arizona.html?v=20261211">&larr; Back to Arizona front door</a> &middot; <a href="../index.html">VoterLens home</a></p>
+<section class="card"><h2>Arizona&rsquo;s 15 counties</h2>
+<p>Maricopa and Pima counties hold about three-quarters of Arizona&rsquo;s roughly 7.6 million people. Arizona&rsquo;s Superior Court is legally one statewide court with a location in each county &mdash; there are no multi-county Superior Court districts. The two Court of Appeals divisions split the state: Division I (Phoenix) covers 8 counties, Division II (Tucson) covers 7.</p>
+<div class="search-wrap"><label for="county-search">Find your county</label>
+<input id="county-search" type="search" placeholder="Search by county or county seat &mdash; try &lsquo;Pinal&rsquo; or &lsquo;Flagstaff&rsquo;" autocomplete="off">
+<p id="county-count" role="status">Showing 15 of 15 counties.</p></div>
+<p id="no-match">No county matches that search.</p>
+<div class="row county-row" data-name="apache" data-seat="st. johns"><span class="row-name">Apache County</span><span class="row-sub">County seat: St. Johns</span><span class="row-sub">Population: 64,445 (Census Bureau estimate, July 1, 2025)</span><span class="row-sub">Superior Court judges: 1 &middot; Court of Appeals Division I (Phoenix)</span></div><div class="row county-row" data-name="cochise" data-seat="bisbee"><span class="row-name">Cochise County</span><span class="row-sub">County seat: Bisbee</span><span class="row-sub">Population: 126,332 (Census Bureau estimate, July 1, 2025)</span><span class="row-sub">Superior Court judges: 6 &middot; Court of Appeals Division II (Tucson)</span></div><div class="row county-row" data-name="coconino" data-seat="flagstaff"><span class="row-name">Coconino County</span><span class="row-sub">County seat: Flagstaff</span><span class="row-sub">Population: 144,368 (Census Bureau estimate, July 1, 2025)</span><span class="row-sub">Superior Court judges: 7 &middot; Court of Appeals Division I (Phoenix)</span></div><div class="row county-row" data-name="gila" data-seat="globe"><span class="row-name">Gila County</span><span class="row-sub">County seat: Globe</span><span class="row-sub">Population: 53,801 (Census Bureau estimate, July 1, 2025)</span><span class="row-sub">Superior Court judges: 2 &middot; Court of Appeals Division II (Tucson)</span></div><div class="row county-row" data-name="graham" data-seat="safford"><span class="row-name">Graham County</span><span class="row-sub">County seat: Safford</span><span class="row-sub">Population: 40,157 (Census Bureau estimate, July 1, 2025)</span><span class="row-sub">Superior Court judges: 1 &middot; Court of Appeals Division II (Tucson)</span></div><div class="row county-row" data-name="greenlee" data-seat="clifton"><span class="row-name">Greenlee County</span><span class="row-sub">County seat: Clifton</span><span class="row-sub">Population: 9,312 (Census Bureau estimate, July 1, 2025)</span><span class="row-sub">Superior Court judges: 1 &middot; Court of Appeals Division II (Tucson)</span></div><div class="row county-row" data-name="la paz" data-seat="parker"><span class="row-name">La Paz County</span><span class="row-sub">County seat: Parker</span><span class="row-sub">Population: 16,711 (Census Bureau estimate, July 1, 2025)</span><span class="row-sub">Superior Court judges: 1 &middot; Court of Appeals Division I (Phoenix)</span></div><div class="row county-row" data-name="maricopa" data-seat="phoenix"><span class="row-name">Maricopa County</span><span class="row-sub">County seat: Phoenix</span><span class="row-sub">Population: 4,689,558 (Census Bureau estimate, July 1, 2025)</span><span class="row-sub">Superior Court judges: 98 &middot; Court of Appeals Division I (Phoenix)</span></div><div class="row county-row" data-name="mohave" data-seat="kingman"><span class="row-name">Mohave County</span><span class="row-sub">County seat: Kingman</span><span class="row-sub">Population: 228,102 (Census Bureau estimate, July 1, 2025)</span><span class="row-sub">Superior Court judges: 8 &middot; Court of Appeals Division I (Phoenix)</span></div><div class="row county-row" data-name="navajo" data-seat="holbrook"><span class="row-name">Navajo County</span><span class="row-sub">County seat: Holbrook</span><span class="row-sub">Population: 109,946 (Census Bureau estimate, July 1, 2025)</span><span class="row-sub">Superior Court judges: 4 &middot; Court of Appeals Division I (Phoenix)</span></div><div class="row county-row" data-name="pima" data-seat="tucson"><span class="row-name">Pima County</span><span class="row-sub">County seat: Tucson</span><span class="row-sub">Population: 1,074,685 (Census Bureau estimate, July 1, 2025)</span><span class="row-sub">Superior Court judges: 30 &middot; Court of Appeals Division II (Tucson)</span></div><div class="row county-row" data-name="pinal" data-seat="florence"><span class="row-name">Pinal County</span><span class="row-sub">County seat: Florence</span><span class="row-sub">Population: 539,380 (Census Bureau estimate, July 1, 2025)</span><span class="row-sub">Superior Court judges: 10 &middot; Court of Appeals Division II (Tucson)</span></div><div class="row county-row" data-name="santa cruz" data-seat="nogales"><span class="row-name">Santa Cruz County</span><span class="row-sub">County seat: Nogales</span><span class="row-sub">Population: 50,020 (Census Bureau estimate, July 1, 2025)</span><span class="row-sub">Superior Court judges: 2 &middot; Court of Appeals Division II (Tucson)</span></div><div class="row county-row" data-name="yavapai" data-seat="prescott"><span class="row-name">Yavapai County</span><span class="row-sub">County seat: Prescott</span><span class="row-sub">Population: 252,552 (Census Bureau estimate, July 1, 2025)</span><span class="row-sub">Superior Court judges: 8 &middot; Court of Appeals Division I (Phoenix)</span></div><div class="row county-row" data-name="yuma" data-seat="yuma"><span class="row-name">Yuma County</span><span class="row-sub">County seat: Yuma</span><span class="row-sub">Population: 224,449 (Census Bureau estimate, July 1, 2025)</span><span class="row-sub">Superior Court judges: 7 &middot; Court of Appeals Division I (Phoenix)</span></div></section>
+<section class="card"><h2>How Arizona courts are organized</h2>
+<p><strong>Supreme Court:</strong> 7 justices, 6-year terms, mandatory retirement at 70. The court of last resort; it also supervises all state courts and directly reviews death-penalty judgments.</p>
+<p><strong>Court of Appeals:</strong> 28 judges in two divisions &mdash; Division I in Phoenix (8 counties) and Division II in Tucson (7 counties) &mdash; 6-year terms. It hears most appeals from Superior Court.</p>
+<p><strong>Superior Court:</strong> the general-jurisdiction trial court, with a location in each of the 15 counties and about 185 judges statewide, 4-year terms. Felonies, general civil, family, probate, and juvenile cases, plus appeals from justice and municipal courts.</p>
+<p><strong>Justice courts</strong> (80 precincts, elected justices of the peace) handle smaller civil claims, landlord-tenant, traffic, and misdemeanors. <strong>Municipal courts</strong> handle city ordinance, traffic, and misdemeanor cases within city limits.</p>
+<h3>How judges get their jobs</h3>
+<p>Arizona uses <strong>merit selection plus retention elections</strong> for the Supreme Court, the Court of Appeals, and Superior Court in the largest counties. A nominating commission screens applicants, the governor appoints from its list, and voters later decide yes-or-no whether the judge stays &mdash; every 6 years for appellate judges, every 4 for Superior Court. Merit selection is required in counties over 250,000 people by census count: today that is Maricopa, Pima, and Pinal, and Coconino County voted to opt in. The other 11 counties elect their Superior Court judges in nonpartisan elections.</p>
+<p>In 2024, Proposition 137 would have ended regular retention elections for appellate judges and large-county Superior Court judges. Voters defeated it decisively &mdash; about 78% no &mdash; so the retention system above is unchanged.</p></section>
+<section class="card"><h2>Sources</h2>
+<p class="sources">Arizona Judicial Branch court-organization and merit-selection pages (azcourts.gov); Census Bureau July 1, 2025 population estimates via Census-derived tables (flagged: pull the Census release directly before publishing); Ballotpedia for Proposition 137&rsquo;s certified 2024 result. Judgeship counts are authorized positions from the Judicial Branch chart updated from its 2025 annual report. Data record: <code>assets/arizona-counties.json</code>.</p></section>
+<script>(function(){var input=document.getElementById('county-search'),count=document.getElementById('county-count'),noMatch=document.getElementById('no-match'),rows=Array.prototype.slice.call(document.querySelectorAll('.county-row'));function apply(){var q=input.value.trim().toLowerCase(),shown=0;rows.forEach(function(r){var hit=!q||r.getAttribute('data-name').indexOf(q)>=0||r.getAttribute('data-seat').indexOf(q)>=0;r.style.display=hit?'':'none';if(hit)shown++;});count.textContent='Showing '+shown+' of 15 counties.';noMatch.style.display=shown===0?'block':'none';}input.addEventListener('input',apply);})();</script>
+</main>
+<footer>VoterLens &middot; Arizona preview &mdash; built Dec 11, 2026. Factual and nonpartisan; no lawmaker grades exist yet for Arizona.</footer>
+<script>window.addEventListener('pageshow',function(e){if(e.persisted){window.location.reload();}});</script></body></html>
