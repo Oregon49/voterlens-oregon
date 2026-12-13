@@ -1,0 +1,240 @@
+{
+ "generated": "2026-12-13",
+ "population_series": "Census Bureau Vintage 2025 estimates, July 1, 2025, via Census-derived tables (secondary; pull CO-EST2025 directly from Census before publishing). State total 8,001,020.",
+ "counties": [
+  {
+   "name": "Adams",
+   "seat": "Ritzville",
+   "population": 21488,
+   "court_of_appeals_division": 3
+  },
+  {
+   "name": "Asotin",
+   "seat": "Asotin",
+   "population": 22545,
+   "court_of_appeals_division": 3
+  },
+  {
+   "name": "Benton",
+   "seat": "Prosser",
+   "population": 221722,
+   "court_of_appeals_division": 3
+  },
+  {
+   "name": "Chelan",
+   "seat": "Wenatchee",
+   "population": 81941,
+   "court_of_appeals_division": 3
+  },
+  {
+   "name": "Clallam",
+   "seat": "Port Angeles",
+   "population": 78202,
+   "court_of_appeals_division": 2
+  },
+  {
+   "name": "Clark",
+   "seat": "Vancouver",
+   "population": 532119,
+   "court_of_appeals_division": 2
+  },
+  {
+   "name": "Columbia",
+   "seat": "Dayton",
+   "population": 4141,
+   "court_of_appeals_division": 3
+  },
+  {
+   "name": "Cowlitz",
+   "seat": "Kelso",
+   "population": 114885,
+   "court_of_appeals_division": 2
+  },
+  {
+   "name": "Douglas",
+   "seat": "Waterville",
+   "population": 46473,
+   "court_of_appeals_division": 3
+  },
+  {
+   "name": "Ferry",
+   "seat": "Republic",
+   "population": 7517,
+   "court_of_appeals_division": 3
+  },
+  {
+   "name": "Franklin",
+   "seat": "Pasco",
+   "population": 102612,
+   "court_of_appeals_division": 3
+  },
+  {
+   "name": "Garfield",
+   "seat": "Pomeroy",
+   "population": 2416,
+   "court_of_appeals_division": 3
+  },
+  {
+   "name": "Grant",
+   "seat": "Ephrata",
+   "population": 105727,
+   "court_of_appeals_division": 3
+  },
+  {
+   "name": "Grays Harbor",
+   "seat": "Montesano",
+   "population": 78144,
+   "court_of_appeals_division": 2
+  },
+  {
+   "name": "Island",
+   "seat": "Coupeville",
+   "population": 85657,
+   "court_of_appeals_division": 1
+  },
+  {
+   "name": "Jefferson",
+   "seat": "Port Townsend",
+   "population": 33970,
+   "court_of_appeals_division": 2
+  },
+  {
+   "name": "King",
+   "seat": "Seattle",
+   "population": 2344939,
+   "court_of_appeals_division": 1
+  },
+  {
+   "name": "Kitsap",
+   "seat": "Port Orchard",
+   "population": 283374,
+   "court_of_appeals_division": 2
+  },
+  {
+   "name": "Kittitas",
+   "seat": "Ellensburg",
+   "population": 48803,
+   "court_of_appeals_division": 3
+  },
+  {
+   "name": "Klickitat",
+   "seat": "Goldendale",
+   "population": 24331,
+   "court_of_appeals_division": 3
+  },
+  {
+   "name": "Lewis",
+   "seat": "Chehalis",
+   "population": 88062,
+   "court_of_appeals_division": 2
+  },
+  {
+   "name": "Lincoln",
+   "seat": "Davenport",
+   "population": 11982,
+   "court_of_appeals_division": 3
+  },
+  {
+   "name": "Mason",
+   "seat": "Shelton",
+   "population": 71165,
+   "court_of_appeals_division": 2
+  },
+  {
+   "name": "Okanogan",
+   "seat": "Okanogan",
+   "population": 45230,
+   "court_of_appeals_division": 3
+  },
+  {
+   "name": "Pacific",
+   "seat": "South Bend",
+   "population": 24357,
+   "court_of_appeals_division": 2
+  },
+  {
+   "name": "Pend Oreille",
+   "seat": "Newport",
+   "population": 14457,
+   "court_of_appeals_division": 3
+  },
+  {
+   "name": "Pierce",
+   "seat": "Tacoma",
+   "population": 946288,
+   "court_of_appeals_division": 2
+  },
+  {
+   "name": "San Juan",
+   "seat": "Friday Harbor",
+   "population": 18577,
+   "court_of_appeals_division": 1
+  },
+  {
+   "name": "Skagit",
+   "seat": "Mount Vernon",
+   "population": 132975,
+   "court_of_appeals_division": 1
+  },
+  {
+   "name": "Skamania",
+   "seat": "Stevenson",
+   "population": 12669,
+   "court_of_appeals_division": 2
+  },
+  {
+   "name": "Snohomish",
+   "seat": "Everett",
+   "population": 870656,
+   "court_of_appeals_division": 1
+  },
+  {
+   "name": "Spokane",
+   "seat": "Spokane",
+   "population": 558344,
+   "court_of_appeals_division": 3
+  },
+  {
+   "name": "Stevens",
+   "seat": "Colville",
+   "population": 49668,
+   "court_of_appeals_division": 3
+  },
+  {
+   "name": "Thurston",
+   "seat": "Olympia",
+   "population": 304261,
+   "court_of_appeals_division": 2
+  },
+  {
+   "name": "Wahkiakum",
+   "seat": "Cathlamet",
+   "population": 4873,
+   "court_of_appeals_division": 2
+  },
+  {
+   "name": "Walla Walla",
+   "seat": "Walla Walla",
+   "population": 62361,
+   "court_of_appeals_division": 3
+  },
+  {
+   "name": "Whatcom",
+   "seat": "Bellingham",
+   "population": 236392,
+   "court_of_appeals_division": 1
+  },
+  {
+   "name": "Whitman",
+   "seat": "Colfax",
+   "population": 48512,
+   "court_of_appeals_division": 3
+  },
+  {
+   "name": "Yakima",
+   "seat": "Yakima",
+   "population": 259185,
+   "court_of_appeals_division": 3
+  }
+ ]
+}

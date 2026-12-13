@@ -1,0 +1,1032 @@
+{
+ "generated": "2026-12-13",
+ "election_date": "2026-11-03",
+ "session": "2027-28 Legislature. 2027 session convenes Jan 11, 2027. Newly elected members are members-elect until sworn in Jan 11, except appointee Colin Hastings (sworn Dec 1, 2026).",
+ "certification": "OFFICIAL. Counties certified Nov 24, 2026; Secretary of State certified statewide results Dec 3, 2026. >3.2M ballots, 62.98% turnout.",
+ "summary": {
+  "senate": {
+   "total": 49,
+   "democrat": 30,
+   "republican": 19,
+   "vacant": 0,
+   "seats_up_2026": 24,
+   "holdovers": 25,
+   "flips": 0
+  },
+  "house": {
+   "total": 98,
+   "democrat": 69,
+   "republican": 29,
+   "vacant_from_2026_12_31": 1,
+   "seats_up_2026": 98,
+   "flips_to_democrat": [
+    "12-1",
+    "14-1",
+    "14-2",
+    "17-1",
+    "17-2",
+    "18-1",
+    "18-2",
+    "25-1",
+    "25-2",
+    "26-2"
+   ]
+  },
+  "note": "House Democrats +10, first supermajority since 1958 (66 = two-thirds). Senate unchanged."
+ },
+ "vacancies": "House 16-2: Skyler Rude (R) resigned Oct 31, 2026, won re-election Nov 3 anyway; Colin Hastings (R) appointed Dec 1, 2026 for remainder of old term, reappointment for new term planned Jan 12, 2027, special election Nov 2027. House 15-1: Chris Corry (R) re-elected, resigns Dec 31, 2026; replacement TBD by Benton/Yakima commissioners from 3 Republican nominees. No Senate vacancy found as of Dec 13, 2026 (absence of report; re-check).",
+ "leadership": {
+  "senate_majority_leader": "Jamie Pedersen (D, District 43)",
+  "senate_minority_leader": "John Braun (R, District 20)",
+  "house_speaker": "Laurie Jinkins (D, District 27) - caucus choice, formal vote Jan 11, 2027",
+  "house_majority_leader": "Joe Fitzgibbon (D, District 34)",
+  "house_minority_leader": "April Connors (R, District 8 Pos 2) - chosen Dec 11-12, 2026, succeeding Drew Stokesbary",
+  "note": "Senate president pro tem: NCSL lists Steve Conway, who retired - successor not verified in this pass (thin spot)."
+ },
+ "recounts": "Senate 35: MacEwen (R) over Mejia (D) by 284 in certified count (39,491-39,212 in SOS canvass listing; 39,483-39,199 in recount-confirmed tally - 8-vote variance between listings, winner unchanged); machine recounts Thurston Dec 2, Mason Dec 3, Kitsap Dec 4, no change. House 25-2: Strickling (D) over Jacobsen (R) 80 votes, 79 after Dec 4 hand recount, certified Dec 7 by Pierce County.",
+ "senate_roster": [
+  {
+   "district": 1,
+   "name": "Derek Stanford",
+   "party": "D",
+   "note": "holdover (next election 2028)"
+  },
+  {
+   "district": 2,
+   "name": "Jim McCune",
+   "party": "R",
+   "note": "holdover"
+  },
+  {
+   "district": 3,
+   "name": "Marcus Riccelli",
+   "party": "D",
+   "note": "holdover"
+  },
+  {
+   "district": 4,
+   "name": "Leonard Christian",
+   "party": "R",
+   "note": "holdover"
+  },
+  {
+   "district": 5,
+   "name": "Victoria Hunt",
+   "party": "D",
+   "note": "holdover"
+  },
+  {
+   "district": 6,
+   "name": "Jeff Holy",
+   "party": "R",
+   "note": "re-elected 2026"
+  },
+  {
+   "district": 7,
+   "name": "Shelly Short",
+   "party": "R",
+   "note": "re-elected 2026"
+  },
+  {
+   "district": 8,
+   "name": "Nikki Torres",
+   "party": "R",
+   "note": "elected 2026 (moved from District 15)"
+  },
+  {
+   "district": 9,
+   "name": "Mark Schoesler",
+   "party": "R",
+   "note": "holdover"
+  },
+  {
+   "district": 10,
+   "name": "Ron Muzzall",
+   "party": "R",
+   "note": "holdover"
+  },
+  {
+   "district": 11,
+   "name": "Bob Hasegawa",
+   "party": "D",
+   "note": "holdover"
+  },
+  {
+   "district": 12,
+   "name": "Keith Goehner",
+   "party": "R",
+   "note": "holdover"
+  },
+  {
+   "district": 13,
+   "name": "Alex Ybarra",
+   "party": "R",
+   "note": "elected 2026"
+  },
+  {
+   "district": 14,
+   "name": "Curtis King",
+   "party": "R",
+   "note": "holdover"
+  },
+  {
+   "district": 15,
+   "name": "Jeremie Dufault",
+   "party": "R",
+   "note": "elected 2026"
+  },
+  {
+   "district": 16,
+   "name": "Perry Dozier",
+   "party": "R",
+   "note": "holdover"
+  },
+  {
+   "district": 17,
+   "name": "Paul Harris",
+   "party": "R",
+   "note": "holdover"
+  },
+  {
+   "district": 18,
+   "name": "Adrian Cortes",
+   "party": "D",
+   "note": "holdover"
+  },
+  {
+   "district": 19,
+   "name": "Jeff Wilson",
+   "party": "R",
+   "note": "holdover"
+  },
+  {
+   "district": 20,
+   "name": "John Braun",
+   "party": "R",
+   "note": "holdover; Senate Minority Leader"
+  },
+  {
+   "district": 21,
+   "name": "Marko Liias",
+   "party": "D",
+   "note": "re-elected 2026"
+  },
+  {
+   "district": 22,
+   "name": "Jessica Bateman",
+   "party": "D",
+   "note": "holdover"
+  },
+  {
+   "district": 23,
+   "name": "Drew Hansen",
+   "party": "D",
+   "note": "holdover"
+  },
+  {
+   "district": 24,
+   "name": "Mike Chapman",
+   "party": "D",
+   "note": "holdover"
+  },
+  {
+   "district": 25,
+   "name": "Chris Gildon",
+   "party": "R",
+   "note": "holdover"
+  },
+  {
+   "district": 26,
+   "name": "Deborah Krishnadasan",
+   "party": "D",
+   "note": "re-elected 2026"
+  },
+  {
+   "district": 27,
+   "name": "Yasmin Trudeau",
+   "party": "D",
+   "note": "holdover"
+  },
+  {
+   "district": 28,
+   "name": "T'wina Nobles",
+   "party": "D",
+   "note": "holdover"
+  },
+  {
+   "district": 29,
+   "name": "Sharlett Mena",
+   "party": "D",
+   "note": "elected 2026"
+  },
+  {
+   "district": 30,
+   "name": "Claire Wilson",
+   "party": "D",
+   "note": "re-elected 2026"
+  },
+  {
+   "district": 31,
+   "name": "Phil Fortunato",
+   "party": "R",
+   "note": "re-elected 2026"
+  },
+  {
+   "district": 32,
+   "name": "Cindy Ryu",
+   "party": "D",
+   "note": "elected 2026 (defeated incumbent Jesse Salomon, D)"
+  },
+  {
+   "district": 33,
+   "name": "Tina Orwall",
+   "party": "D",
+   "note": "re-elected 2026"
+  },
+  {
+   "district": 34,
+   "name": "Emily Alvarado",
+   "party": "D",
+   "note": "re-elected 2026"
+  },
+  {
+   "district": 35,
+   "name": "Drew MacEwen",
+   "party": "R",
+   "note": "re-elected 2026; machine recount confirmed, margin 284 votes in certified count"
+  },
+  {
+   "district": 36,
+   "name": "Noel Frame",
+   "party": "D",
+   "note": "re-elected 2026"
+  },
+  {
+   "district": 37,
+   "name": "Chipalo Street",
+   "party": "D",
+   "note": "elected 2026"
+  },
+  {
+   "district": 38,
+   "name": "June Robinson",
+   "party": "D",
+   "note": "re-elected 2026"
+  },
+  {
+   "district": 39,
+   "name": "Keith Wagoner",
+   "party": "R",
+   "note": "holdover"
+  },
+  {
+   "district": 40,
+   "name": "Liz Lovelett",
+   "party": "D",
+   "note": "holdover"
+  },
+  {
+   "district": 41,
+   "name": "Lisa Wellman",
+   "party": "D",
+   "note": "holdover"
+  },
+  {
+   "district": 42,
+   "name": "Michael Shepard",
+   "party": "D",
+   "note": "elected 2026"
+  },
+  {
+   "district": 43,
+   "name": "Jamie Pedersen",
+   "party": "D",
+   "note": "re-elected 2026; Senate Majority Leader"
+  },
+  {
+   "district": 44,
+   "name": "John Lovick",
+   "party": "D",
+   "note": "re-elected 2026"
+  },
+  {
+   "district": 45,
+   "name": "Manka Dhingra",
+   "party": "D",
+   "note": "re-elected 2026"
+  },
+  {
+   "district": 46,
+   "name": "Javier Valdez",
+   "party": "D",
+   "note": "re-elected 2026"
+  },
+  {
+   "district": 47,
+   "name": "Claudia Kauffman",
+   "party": "D",
+   "note": "re-elected 2026"
+  },
+  {
+   "district": 48,
+   "name": "Vandana Slatter",
+   "party": "D",
+   "note": "re-elected 2026"
+  },
+  {
+   "district": 49,
+   "name": "Annette Cleveland",
+   "party": "D",
+   "note": "holdover"
+  }
+ ],
+ "house_roster": [
+  {
+   "district": 1,
+   "position": 1,
+   "name": "Davina Duerr",
+   "party": "D",
+   "note": "elected 2026"
+  },
+  {
+   "district": 1,
+   "position": 2,
+   "name": "Shelley Kloba",
+   "party": "D",
+   "note": "elected 2026"
+  },
+  {
+   "district": 2,
+   "position": 1,
+   "name": "Andrew Barkis",
+   "party": "R",
+   "note": "elected 2026"
+  },
+  {
+   "district": 2,
+   "position": 2,
+   "name": "Matt Marshall",
+   "party": "R",
+   "note": "elected 2026"
+  },
+  {
+   "district": 3,
+   "position": 1,
+   "name": "Natasha Hill",
+   "party": "D",
+   "note": "elected 2026"
+  },
+  {
+   "district": 3,
+   "position": 2,
+   "name": "Luc Jasmin III",
+   "party": "D",
+   "note": "elected 2026"
+  },
+  {
+   "district": 4,
+   "position": 1,
+   "name": "Hillary Pham",
+   "party": "R",
+   "note": "elected 2026"
+  },
+  {
+   "district": 4,
+   "position": 2,
+   "name": "Rob Chase",
+   "party": "R",
+   "note": "elected 2026"
+  },
+  {
+   "district": 5,
+   "position": 1,
+   "name": "Zach Hall",
+   "party": "D",
+   "note": "elected 2026"
+  },
+  {
+   "district": 5,
+   "position": 2,
+   "name": "Lisa Callan",
+   "party": "D",
+   "note": "elected 2026"
+  },
+  {
+   "district": 6,
+   "position": 1,
+   "name": "Alan Nolan",
+   "party": "R",
+   "note": "elected 2026"
+  },
+  {
+   "district": 6,
+   "position": 2,
+   "name": "Jonathan Bingle",
+   "party": "R",
+   "note": "elected 2026"
+  },
+  {
+   "district": 7,
+   "position": 1,
+   "name": "Andrew Engell",
+   "party": "R",
+   "note": "elected 2026"
+  },
+  {
+   "district": 7,
+   "position": 2,
+   "name": "Hunter Abell",
+   "party": "R",
+   "note": "elected 2026"
+  },
+  {
+   "district": 8,
+   "position": 1,
+   "name": "Stephanie Barnard",
+   "party": "R",
+   "note": "elected 2026"
+  },
+  {
+   "district": 8,
+   "position": 2,
+   "name": "April Connors",
+   "party": "R",
+   "note": "House Minority Leader (chosen Dec 11-12, 2026)"
+  },
+  {
+   "district": 9,
+   "position": 1,
+   "name": "Mary Dye",
+   "party": "R",
+   "note": "elected 2026"
+  },
+  {
+   "district": 9,
+   "position": 2,
+   "name": "Joe Schmick",
+   "party": "R",
+   "note": "elected 2026"
+  },
+  {
+   "district": 10,
+   "position": 1,
+   "name": "Clyde Shavers",
+   "party": "D",
+   "note": "elected 2026"
+  },
+  {
+   "district": 10,
+   "position": 2,
+   "name": "Dave Paul",
+   "party": "D",
+   "note": "elected 2026"
+  },
+  {
+   "district": 11,
+   "position": 1,
+   "name": "David Hackney",
+   "party": "D",
+   "note": "elected 2026"
+  },
+  {
+   "district": 11,
+   "position": 2,
+   "name": "Steve Bergquist",
+   "party": "D",
+   "note": "elected 2026"
+  },
+  {
+   "district": 12,
+   "position": 1,
+   "name": "Stacy Willoughby",
+   "party": "D",
+   "note": "elected 2026"
+  },
+  {
+   "district": 12,
+   "position": 2,
+   "name": "Mike Steele",
+   "party": "R",
+   "note": "elected 2026"
+  },
+  {
+   "district": 13,
+   "position": 1,
+   "name": "Tom Dent",
+   "party": "R",
+   "note": "elected 2026"
+  },
+  {
+   "district": 13,
+   "position": 2,
+   "name": "Joshua Thompson",
+   "party": "R",
+   "note": "elected 2026"
+  },
+  {
+   "district": 14,
+   "position": 1,
+   "name": "Chelsea Dimas",
+   "party": "D",
+   "note": "elected 2026"
+  },
+  {
+   "district": 14,
+   "position": 2,
+   "name": "Ezequiel Morf\u00edn",
+   "party": "D",
+   "note": "elected 2026"
+  },
+  {
+   "district": 15,
+   "position": 1,
+   "name": "VACANT \u2014 Chris Corry (R) elected, resigns Dec 31, 2026; replacement TBD by Benton/Yakima commissioners",
+   "party": "R",
+   "note": "seat counts Republican; occupant TBD"
+  },
+  {
+   "district": 15,
+   "position": 2,
+   "name": "Reedy Berg",
+   "party": "R",
+   "note": "elected 2026"
+  },
+  {
+   "district": 16,
+   "position": 1,
+   "name": "Mark Klicker",
+   "party": "R",
+   "note": "elected 2026"
+  },
+  {
+   "district": 16,
+   "position": 2,
+   "name": "Colin Hastings",
+   "party": "R",
+   "note": "appointed Dec 1, 2026 after Skyler Rude (R, re-elected) resigned Oct 31; reappointment for new term planned Jan 12, 2027; special election Nov 2027"
+  },
+  {
+   "district": 17,
+   "position": 1,
+   "name": "Ben Christly",
+   "party": "D",
+   "note": "elected 2026"
+  },
+  {
+   "district": 17,
+   "position": 2,
+   "name": "Diana Perez",
+   "party": "D",
+   "note": "elected 2026"
+  },
+  {
+   "district": 18,
+   "position": 1,
+   "name": "Randi Knott",
+   "party": "D",
+   "note": "elected 2026"
+  },
+  {
+   "district": 18,
+   "position": 2,
+   "name": "Deken Letinich",
+   "party": "D",
+   "note": "elected 2026"
+  },
+  {
+   "district": 19,
+   "position": 1,
+   "name": "Jim Walsh",
+   "party": "R",
+   "note": "elected 2026"
+  },
+  {
+   "district": 19,
+   "position": 2,
+   "name": "Joel McEntire",
+   "party": "R",
+   "note": "elected 2026"
+  },
+  {
+   "district": 20,
+   "position": 1,
+   "name": "Peter Abbarno",
+   "party": "R",
+   "note": "elected 2026"
+  },
+  {
+   "district": 20,
+   "position": 2,
+   "name": "Ed Orcutt",
+   "party": "R",
+   "note": "elected 2026"
+  },
+  {
+   "district": 21,
+   "position": 1,
+   "name": "Strom Peterson",
+   "party": "D",
+   "note": "elected 2026"
+  },
+  {
+   "district": 21,
+   "position": 2,
+   "name": "Lillian Ortiz-Self",
+   "party": "D",
+   "note": "elected 2026"
+  },
+  {
+   "district": 22,
+   "position": 1,
+   "name": "Beth Doglio",
+   "party": "D",
+   "note": "elected 2026"
+  },
+  {
+   "district": 22,
+   "position": 2,
+   "name": "Lisa Parshley",
+   "party": "D",
+   "note": "elected 2026"
+  },
+  {
+   "district": 23,
+   "position": 1,
+   "name": "Tarra Simmons",
+   "party": "D",
+   "note": "elected 2026"
+  },
+  {
+   "district": 23,
+   "position": 2,
+   "name": "Greg Nance",
+   "party": "D",
+   "note": "elected 2026"
+  },
+  {
+   "district": 24,
+   "position": 1,
+   "name": "Adam Bernbaum",
+   "party": "D",
+   "note": "elected 2026"
+  },
+  {
+   "district": 24,
+   "position": 2,
+   "name": "Kaylee Kuehn",
+   "party": "D",
+   "note": "elected 2026"
+  },
+  {
+   "district": 25,
+   "position": 1,
+   "name": "David Berg",
+   "party": "D",
+   "note": "elected 2026"
+  },
+  {
+   "district": 25,
+   "position": 2,
+   "name": "Jenn Marie Strickling",
+   "party": "D",
+   "note": "hand recount certified Dec 7, 2026; margin 79 votes (was 80)"
+  },
+  {
+   "district": 26,
+   "position": 1,
+   "name": "Adison Richards",
+   "party": "D",
+   "note": "elected 2026"
+  },
+  {
+   "district": 26,
+   "position": 2,
+   "name": "Renee Hernandez Greenfield",
+   "party": "D",
+   "note": "elected 2026"
+  },
+  {
+   "district": 27,
+   "position": 1,
+   "name": "Laurie Jinkins",
+   "party": "D",
+   "note": "Speaker (caucus choice; formal House vote Jan 11, 2027)"
+  },
+  {
+   "district": 27,
+   "position": 2,
+   "name": "Jake Fey",
+   "party": "D",
+   "note": "elected 2026"
+  },
+  {
+   "district": 28,
+   "position": 1,
+   "name": "Mari Leavitt",
+   "party": "D",
+   "note": "elected 2026"
+  },
+  {
+   "district": 28,
+   "position": 2,
+   "name": "Dan Bronoske",
+   "party": "D",
+   "note": "elected 2026"
+  },
+  {
+   "district": 29,
+   "position": 1,
+   "name": "Krista Perez",
+   "party": "D",
+   "note": "elected 2026"
+  },
+  {
+   "district": 29,
+   "position": 2,
+   "name": "Patrick Stickney",
+   "party": "D",
+   "note": "elected 2026"
+  },
+  {
+   "district": 30,
+   "position": 1,
+   "name": "Jamila Taylor",
+   "party": "D",
+   "note": "elected 2026"
+  },
+  {
+   "district": 30,
+   "position": 2,
+   "name": "Kristine Reeves",
+   "party": "D",
+   "note": "elected 2026"
+  },
+  {
+   "district": 31,
+   "position": 1,
+   "name": "Drew Stokesbary",
+   "party": "R",
+   "note": "elected 2026"
+  },
+  {
+   "district": 31,
+   "position": 2,
+   "name": "Josh Penner",
+   "party": "R",
+   "note": "elected 2026"
+  },
+  {
+   "district": 32,
+   "position": 1,
+   "name": "Danica Noble",
+   "party": "D",
+   "note": "elected 2026"
+  },
+  {
+   "district": 32,
+   "position": 2,
+   "name": "Lauren Davis",
+   "party": "D",
+   "note": "elected 2026"
+  },
+  {
+   "district": 33,
+   "position": 1,
+   "name": "Edwin Obras",
+   "party": "D",
+   "note": "elected 2026"
+  },
+  {
+   "district": 33,
+   "position": 2,
+   "name": "Mia Gregerson",
+   "party": "D",
+   "note": "elected 2026"
+  },
+  {
+   "district": 34,
+   "position": 1,
+   "name": "Brianna Thomas",
+   "party": "D",
+   "note": "elected 2026"
+  },
+  {
+   "district": 34,
+   "position": 2,
+   "name": "Joe Fitzgibbon",
+   "party": "D",
+   "note": "elected 2026"
+  },
+  {
+   "district": 35,
+   "position": 1,
+   "name": "Dan Griffey",
+   "party": "R",
+   "note": "elected 2026"
+  },
+  {
+   "district": 35,
+   "position": 2,
+   "name": "Travis Couture",
+   "party": "R",
+   "note": "elected 2026"
+  },
+  {
+   "district": 36,
+   "position": 1,
+   "name": "Julia Reed",
+   "party": "D",
+   "note": "elected 2026"
+  },
+  {
+   "district": 36,
+   "position": 2,
+   "name": "Liz Berry",
+   "party": "D",
+   "note": "elected 2026"
+  },
+  {
+   "district": 37,
+   "position": 1,
+   "name": "Kelabe Tewolde",
+   "party": "D",
+   "note": "elected 2026"
+  },
+  {
+   "district": 37,
+   "position": 2,
+   "name": "Jaelynn Scott",
+   "party": "D",
+   "note": "elected 2026"
+  },
+  {
+   "district": 38,
+   "position": 1,
+   "name": "Julio Cortes",
+   "party": "D",
+   "note": "elected 2026"
+  },
+  {
+   "district": 38,
+   "position": 2,
+   "name": "Mary Fosse",
+   "party": "D",
+   "note": "elected 2026"
+  },
+  {
+   "district": 39,
+   "position": 1,
+   "name": "Sam Low",
+   "party": "R",
+   "note": "elected 2026"
+  },
+  {
+   "district": 39,
+   "position": 2,
+   "name": "Steve Ewing",
+   "party": "R",
+   "note": "elected 2026"
+  },
+  {
+   "district": 40,
+   "position": 1,
+   "name": "Debra Lekanoff",
+   "party": "D",
+   "note": "elected 2026"
+  },
+  {
+   "district": 40,
+   "position": 2,
+   "name": "Alex Ramel",
+   "party": "D",
+   "note": "elected 2026"
+  },
+  {
+   "district": 41,
+   "position": 1,
+   "name": "Janice Zahn",
+   "party": "D",
+   "note": "elected 2026"
+  },
+  {
+   "district": 41,
+   "position": 2,
+   "name": "My-Linh Thai",
+   "party": "D",
+   "note": "elected 2026"
+  },
+  {
+   "district": 42,
+   "position": 1,
+   "name": "Alicia Rule",
+   "party": "D",
+   "note": "elected 2026"
+  },
+  {
+   "district": 42,
+   "position": 2,
+   "name": "Joe Timmons",
+   "party": "D",
+   "note": "elected 2026"
+  },
+  {
+   "district": 43,
+   "position": 1,
+   "name": "Nicole Macri",
+   "party": "D",
+   "note": "elected 2026"
+  },
+  {
+   "district": 43,
+   "position": 2,
+   "name": "Shaun Scott",
+   "party": "D",
+   "note": "elected 2026"
+  },
+  {
+   "district": 44,
+   "position": 1,
+   "name": "Brandy Donaghy",
+   "party": "D",
+   "note": "elected 2026"
+  },
+  {
+   "district": 44,
+   "position": 2,
+   "name": "April Berg",
+   "party": "D",
+   "note": "elected 2026"
+  },
+  {
+   "district": 45,
+   "position": 1,
+   "name": "Roger Goodman",
+   "party": "D",
+   "note": "elected 2026"
+  },
+  {
+   "district": 45,
+   "position": 2,
+   "name": "Vanessa Kritzer",
+   "party": "D",
+   "note": "elected 2026"
+  },
+  {
+   "district": 46,
+   "position": 1,
+   "name": "Gerry Pollet",
+   "party": "D",
+   "note": "elected 2026"
+  },
+  {
+   "district": 46,
+   "position": 2,
+   "name": "Darya Farivar",
+   "party": "D",
+   "note": "elected 2026"
+  },
+  {
+   "district": 47,
+   "position": 1,
+   "name": "Debra Entenman",
+   "party": "D",
+   "note": "elected 2026"
+  },
+  {
+   "district": 47,
+   "position": 2,
+   "name": "Chris Stearns",
+   "party": "D",
+   "note": "elected 2026"
+  },
+  {
+   "district": 48,
+   "position": 1,
+   "name": "Osman Salahuddin",
+   "party": "D",
+   "note": "elected 2026"
+  },
+  {
+   "district": 48,
+   "position": 2,
+   "name": "Jessica Forsythe",
+   "party": "D",
+   "note": "elected 2026"
+  },
+  {
+   "district": 49,
+   "position": 1,
+   "name": "Kim Harless",
+   "party": "D",
+   "note": "elected 2026"
+  },
+  {
+   "district": 49,
+   "position": 2,
+   "name": "Monica Stonier",
+   "party": "D",
+   "note": "elected 2026"
+  }
+ ],
+ "sources_file": "washington-2027-roster-research-SOURCES.md"
+}
