@@ -1,0 +1,20 @@
+{
+  "generated": "2026-12-14",
+  "election_date": "2026-11-03",
+  "certification": "Board of Canvassers state canvass Nov 10, 2026 (SOS canvass/certificate listed at sdsos.gov election history). FLAG: signed signature page NOT visually confirmed. 310,298 ballots, 49.37% turnout, 671/671 precincts.",
+  "federal": "U.S. Senate: Mike Rounds (R) 184,590 (60.50%) over Brian Bengs (I) 120,513. U.S. House at-large: Marty Jackley (R) 195,589 (64.00%) over Nikki Gronli (D) 109,997.",
+  "statewide": "Governor Rhoden/Venhuizen (R) 193,335 (63.49%) over Ahlers/McCleerey (D) 111,161. AG Lance Russell (R) unopposed 193,279. SOS Heather Baxter (R) 172,366 (58.39%). Auditor Catherine Barranco (R) 182,695. Treasurer Melissa Hull (R) 182,363. School/Public Lands Brock Greenfield (R) 179,746. PUC Don Haggar (R) 174,568. Republican sweep.",
+  "legislature": "Senate 33R-2D (was 32-3); House 59R-10D-1I (was 65-5). Closest: SD11 Karr (R) over Matson (D) by 35 votes; Nov 19 recount reportedly unchanged, no state recount certificate located - flag.",
+  "ballot_measures": {
+    "passed": [
+      "Amendment J citizenship to vote 61.52% (183,766-114,928)",
+      "Amendment K unclaimed property trust fund 60.94% (178,579-114,481)"
+    ],
+    "failed": [
+      "Amendment I Medicaid expansion/federal funding 44.2% yes (131,203-165,420)",
+      "Amendment L 60% threshold for amendments 42.41% yes (126,176-171,362)"
+    ]
+  },
+  "judicial": "THIN: judicial retention/election results not compiled in this pass.",
+  "sources_file": "assets/south-dakota-2026-ballot-research-SOURCES.md"
+}

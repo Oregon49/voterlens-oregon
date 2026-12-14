@@ -1,0 +1,336 @@
+{
+  "generated": "2026-12-14",
+  "population_series": "Census Bureau Vintage 2025 estimates, July 1, 2025, via secondary compilation (simplemaplab/plaincities); pull CO-EST2025 directly before publishing. Largest Minnehaha 212,691; smallest Jones 913.",
+  "counties": [
+    {
+      "name": "Aurora",
+      "seat": "Plankinton",
+      "population": 2801
+    },
+    {
+      "name": "Beadle",
+      "seat": "Huron",
+      "population": 19624
+    },
+    {
+      "name": "Bennett",
+      "seat": "Martin",
+      "population": 3307
+    },
+    {
+      "name": "Bon Homme",
+      "seat": "Tyndall",
+      "population": 7244
+    },
+    {
+      "name": "Brookings",
+      "seat": "Brookings",
+      "population": 37635
+    },
+    {
+      "name": "Brown",
+      "seat": "Aberdeen",
+      "population": 37561
+    },
+    {
+      "name": "Brule",
+      "seat": "Chamberlain",
+      "population": 5278
+    },
+    {
+      "name": "Buffalo",
+      "seat": "Gann Valley",
+      "population": 1802
+    },
+    {
+      "name": "Butte",
+      "seat": "Belle Fourche",
+      "population": 10856
+    },
+    {
+      "name": "Campbell",
+      "seat": "Mound City",
+      "population": 1377
+    },
+    {
+      "name": "Charles Mix",
+      "seat": "Lake Andes",
+      "population": 9303
+    },
+    {
+      "name": "Clark",
+      "seat": "Clark",
+      "population": 4031
+    },
+    {
+      "name": "Clay",
+      "seat": "Vermillion",
+      "population": 15031
+    },
+    {
+      "name": "Codington",
+      "seat": "Watertown",
+      "population": 29562
+    },
+    {
+      "name": "Corson",
+      "seat": "McIntosh",
+      "population": 3781
+    },
+    {
+      "name": "Custer",
+      "seat": "Custer",
+      "population": 9431
+    },
+    {
+      "name": "Davison",
+      "seat": "Mitchell",
+      "population": 20069
+    },
+    {
+      "name": "Day",
+      "seat": "Webster",
+      "population": 5484
+    },
+    {
+      "name": "Deuel",
+      "seat": "Clear Lake",
+      "population": 4408
+    },
+    {
+      "name": "Dewey",
+      "seat": "Timber Lake",
+      "population": 5419
+    },
+    {
+      "name": "Douglas",
+      "seat": "Armour",
+      "population": 2888
+    },
+    {
+      "name": "Edmunds",
+      "seat": "Ipswich",
+      "population": 4022
+    },
+    {
+      "name": "Fall River",
+      "seat": "Hot Springs",
+      "population": 7467
+    },
+    {
+      "name": "Faulk",
+      "seat": "Faulkton",
+      "population": 2178
+    },
+    {
+      "name": "Grant",
+      "seat": "Milbank",
+      "population": 7534
+    },
+    {
+      "name": "Gregory",
+      "seat": "Burke",
+      "population": 4037
+    },
+    {
+      "name": "Haakon",
+      "seat": "Philip",
+      "population": 1802
+    },
+    {
+      "name": "Hamlin",
+      "seat": "Hayti",
+      "population": 6900
+    },
+    {
+      "name": "Hand",
+      "seat": "Miller",
+      "population": 3121
+    },
+    {
+      "name": "Hanson",
+      "seat": "Alexandria",
+      "population": 3456
+    },
+    {
+      "name": "Harding",
+      "seat": "Buffalo",
+      "population": 1331
+    },
+    {
+      "name": "Hughes",
+      "seat": "Pierre",
+      "population": 17570
+    },
+    {
+      "name": "Hutchinson",
+      "seat": "Olivet",
+      "population": 7413
+    },
+    {
+      "name": "Hyde",
+      "seat": "Highmore",
+      "population": 1191
+    },
+    {
+      "name": "Jackson",
+      "seat": "Kadoka",
+      "population": 2666
+    },
+    {
+      "name": "Jerauld",
+      "seat": "Wessington Springs",
+      "population": 1654
+    },
+    {
+      "name": "Jones",
+      "seat": "Murdo",
+      "population": 913
+    },
+    {
+      "name": "Kingsbury",
+      "seat": "De Smet",
+      "population": 5284
+    },
+    {
+      "name": "Lake",
+      "seat": "Madison",
+      "population": 10993
+    },
+    {
+      "name": "Lawrence",
+      "seat": "Deadwood",
+      "population": 29459
+    },
+    {
+      "name": "Lincoln",
+      "seat": "Canton",
+      "population": 77145
+    },
+    {
+      "name": "Lyman",
+      "seat": "Kennebec",
+      "population": 3694
+    },
+    {
+      "name": "Marshall",
+      "seat": "Britton",
+      "population": 4426
+    },
+    {
+      "name": "McCook",
+      "seat": "Salem",
+      "population": 5964
+    },
+    {
+      "name": "McPherson",
+      "seat": "Leola",
+      "population": 2347
+    },
+    {
+      "name": "Meade",
+      "seat": "Sturgis",
+      "population": 30711
+    },
+    {
+      "name": "Mellette",
+      "seat": "White River",
+      "population": 2137
+    },
+    {
+      "name": "Miner",
+      "seat": "Howard",
+      "population": 2281
+    },
+    {
+      "name": "Minnehaha",
+      "seat": "Sioux Falls",
+      "population": 212691
+    },
+    {
+      "name": "Moody",
+      "seat": "Flandreau",
+      "population": 6632
+    },
+    {
+      "name": "Oglala Lakota",
+      "seat": "Pine Ridge",
+      "population": 13338
+    },
+    {
+      "name": "Pennington",
+      "seat": "Rapid City",
+      "population": 116792
+    },
+    {
+      "name": "Perkins",
+      "seat": "Bison",
+      "population": 2853
+    },
+    {
+      "name": "Potter",
+      "seat": "Gettysburg",
+      "population": 2377
+    },
+    {
+      "name": "Roberts",
+      "seat": "Sisseton",
+      "population": 10255
+    },
+    {
+      "name": "Sanborn",
+      "seat": "Woonsocket",
+      "population": 2388
+    },
+    {
+      "name": "Spink",
+      "seat": "Redfield",
+      "population": 6155
+    },
+    {
+      "name": "Stanley",
+      "seat": "Fort Pierre",
+      "population": 3018
+    },
+    {
+      "name": "Sully",
+      "seat": "Onida",
+      "population": 1479
+    },
+    {
+      "name": "Todd",
+      "seat": "Mission",
+      "population": 8863
+    },
+    {
+      "name": "Tripp",
+      "seat": "Winner",
+      "population": 5708
+    },
+    {
+      "name": "Turner",
+      "seat": "Parker",
+      "population": 9314
+    },
+    {
+      "name": "Union",
+      "seat": "Elk Point",
+      "population": 17402
+    },
+    {
+      "name": "Walworth",
+      "seat": "Selby",
+      "population": 5217
+    },
+    {
+      "name": "Yankton",
+      "seat": "Yankton",
+      "population": 23635
+    },
+    {
+      "name": "Ziebach",
+      "seat": "Dupree",
+      "population": 2389
+    }
+  ]
+}

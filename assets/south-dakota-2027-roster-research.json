@@ -1,0 +1,543 @@
+{
+  "generated": "2026-12-14",
+  "election_date": "2026-11-03",
+  "session": "102nd Legislature convenes Jan 12, 2027. All 35 Senate and 70 House seats up in 2026 (two-year terms). House Districts 26 and 28 split into 26A/26B and 28A/28B single-member subdistricts (37 House districts).",
+  "certification": "Board of Canvassers state canvass Nov 10, 2026 (SOS 2026 General Election State Canvass and Certificate listed at sdsos.gov). FLAG: signed canvass signature page NOT visually confirmed in this pass. 310,298 ballots, 49.37% turnout (SOS Nov 4 release, unofficial turnout). District 11 Senate recount Nov 19 reportedly unchanged (35-vote margin); no state recount certificate located - flag.",
+  "summary": {
+    "senate": "33R-2D",
+    "house": "59R-10D-1I",
+    "total_seats": 105
+  },
+  "vacancies": "None found as of Dec 14, 2026: official 2027 Legislators roster lists 35 senators + 70 representatives.",
+  "leadership": "Not compiled in this pass (leadership selection was pending in post-election reporting) - thin spot.",
+  "senate": [
+    {
+      "district": 1,
+      "name": "Michael H. Rohl",
+      "party": "R"
+    },
+    {
+      "district": 2,
+      "name": "John Sjaarda",
+      "party": "R"
+    },
+    {
+      "district": 3,
+      "name": "Katie Washnok",
+      "party": "R"
+    },
+    {
+      "district": 4,
+      "name": "Stephanie Sauder",
+      "party": "R"
+    },
+    {
+      "district": 5,
+      "name": "Glen Vilhauer",
+      "party": "R"
+    },
+    {
+      "district": 6,
+      "name": "Ernie Otten",
+      "party": "R"
+    },
+    {
+      "district": 7,
+      "name": "Tim S. Reed",
+      "party": "R"
+    },
+    {
+      "district": 8,
+      "name": "Casey Crabtree",
+      "party": "R"
+    },
+    {
+      "district": 9,
+      "name": "Joy A. Hohn",
+      "party": "R"
+    },
+    {
+      "district": 10,
+      "name": "Liz Larson",
+      "party": "D"
+    },
+    {
+      "district": 11,
+      "name": "Chris Karr",
+      "party": "R"
+    },
+    {
+      "district": 12,
+      "name": "Kari Shanard-Koenders",
+      "party": "R"
+    },
+    {
+      "district": 13,
+      "name": "Sue Peterson",
+      "party": "R"
+    },
+    {
+      "district": 14,
+      "name": "Larry P. Zikmund",
+      "party": "R"
+    },
+    {
+      "district": 15,
+      "name": "Erik W. Muckey",
+      "party": "D"
+    },
+    {
+      "district": 16,
+      "name": "Kevin D. Jensen",
+      "party": "R"
+    },
+    {
+      "district": 17,
+      "name": "Sydney Davis",
+      "party": "R"
+    },
+    {
+      "district": 18,
+      "name": "Lauren Nelson",
+      "party": "R"
+    },
+    {
+      "district": 19,
+      "name": "Kyle Schoenfish",
+      "party": "R"
+    },
+    {
+      "district": 20,
+      "name": "Paul R. Miskimins",
+      "party": "R"
+    },
+    {
+      "district": 21,
+      "name": "Mykala Voita",
+      "party": "R"
+    },
+    {
+      "district": 22,
+      "name": "Brandon Wipf",
+      "party": "R"
+    },
+    {
+      "district": 23,
+      "name": "Mark Lapka",
+      "party": "R"
+    },
+    {
+      "district": 24,
+      "name": "Jim Mehlhaff",
+      "party": "R"
+    },
+    {
+      "district": 25,
+      "name": "Bart L. Sample",
+      "party": "R"
+    },
+    {
+      "district": 26,
+      "name": "Rebecca Reimer",
+      "party": "R"
+    },
+    {
+      "district": 27,
+      "name": "Anthony Kathol",
+      "party": "R"
+    },
+    {
+      "district": 28,
+      "name": "Sam Marty",
+      "party": "R"
+    },
+    {
+      "district": 29,
+      "name": "William Meirose",
+      "party": "R"
+    },
+    {
+      "district": 30,
+      "name": "Amber Hulse",
+      "party": "R"
+    },
+    {
+      "district": 31,
+      "name": "Randy Deibert",
+      "party": "R"
+    },
+    {
+      "district": 32,
+      "name": "Helene Duhamel",
+      "party": "R"
+    },
+    {
+      "district": 33,
+      "name": "David Johnson",
+      "party": "R"
+    },
+    {
+      "district": 34,
+      "name": "Taffy Howard",
+      "party": "R"
+    },
+    {
+      "district": 35,
+      "name": "Greg Blanc",
+      "party": "R"
+    }
+  ],
+  "house": [
+    {
+      "district": "1",
+      "name": "Nick Fosness",
+      "party": "R"
+    },
+    {
+      "district": "1",
+      "name": "Danny Kjos",
+      "party": "R"
+    },
+    {
+      "district": "2",
+      "name": "Adam Long",
+      "party": "R"
+    },
+    {
+      "district": "2",
+      "name": "Manuel Luschas",
+      "party": "R"
+    },
+    {
+      "district": "3",
+      "name": "Tim Hanigan",
+      "party": "R"
+    },
+    {
+      "district": "3",
+      "name": "Spencer Sommers",
+      "party": "R"
+    },
+    {
+      "district": "4",
+      "name": "Fred Deutsch",
+      "party": "R"
+    },
+    {
+      "district": "4",
+      "name": "Ryan Kohl",
+      "party": "R"
+    },
+    {
+      "district": "5",
+      "name": "Byron I. Callies",
+      "party": "R"
+    },
+    {
+      "district": "5",
+      "name": "Matt Roby",
+      "party": "R"
+    },
+    {
+      "district": "6",
+      "name": "Jerry Jongeling",
+      "party": "R"
+    },
+    {
+      "district": "6",
+      "name": "Elliott Neff",
+      "party": "R"
+    },
+    {
+      "district": "7",
+      "name": "Roger DeGroot",
+      "party": "R"
+    },
+    {
+      "district": "7",
+      "name": "Mellissa Heermann",
+      "party": "R"
+    },
+    {
+      "district": "8",
+      "name": "Jon Nelson",
+      "party": "R"
+    },
+    {
+      "district": "8",
+      "name": "Todd Wilkinson",
+      "party": "R"
+    },
+    {
+      "district": "9",
+      "name": "Tesa Schwans",
+      "party": "R"
+    },
+    {
+      "district": "9",
+      "name": "Megan Tschetter",
+      "party": "R"
+    },
+    {
+      "district": "10",
+      "name": "Adam Bair",
+      "party": "D"
+    },
+    {
+      "district": "10",
+      "name": "Kathleen Brudvig",
+      "party": "D"
+    },
+    {
+      "district": "11",
+      "name": "Sonja Mentzer",
+      "party": "D"
+    },
+    {
+      "district": "11",
+      "name": "Brian Mulder",
+      "party": "R"
+    },
+    {
+      "district": "12",
+      "name": "Amber Arlint",
+      "party": "R"
+    },
+    {
+      "district": "12",
+      "name": "Stephanie Arne",
+      "party": "D"
+    },
+    {
+      "district": "13",
+      "name": "Ali Horsted",
+      "party": "D"
+    },
+    {
+      "district": "13",
+      "name": "Jack R. Kolbeck",
+      "party": "R"
+    },
+    {
+      "district": "14",
+      "name": "Taylor Rehfeldt",
+      "party": "R"
+    },
+    {
+      "district": "14",
+      "name": "Erinn Williams",
+      "party": "D"
+    },
+    {
+      "district": "15",
+      "name": "June CopperStad",
+      "party": "D"
+    },
+    {
+      "district": "15",
+      "name": "Kadyn Wittman",
+      "party": "D"
+    },
+    {
+      "district": "16",
+      "name": "Lisa Bogue",
+      "party": "R"
+    },
+    {
+      "district": "16",
+      "name": "John Shubeck",
+      "party": "R"
+    },
+    {
+      "district": "17",
+      "name": "Chris Kassin",
+      "party": "R"
+    },
+    {
+      "district": "17",
+      "name": "Troy Redler",
+      "party": "R"
+    },
+    {
+      "district": "18",
+      "name": "John Marquardt",
+      "party": "R"
+    },
+    {
+      "district": "18",
+      "name": "Mike Stevens",
+      "party": "R"
+    },
+    {
+      "district": "19",
+      "name": "Jessica Bahmuller",
+      "party": "R"
+    },
+    {
+      "district": "19",
+      "name": "Drew Peterson",
+      "party": "R"
+    },
+    {
+      "district": "20",
+      "name": "Jeff Bathke",
+      "party": "R"
+    },
+    {
+      "district": "20",
+      "name": "Terry Sabers",
+      "party": "R"
+    },
+    {
+      "district": "21",
+      "name": "Jim Halverson",
+      "party": "R"
+    },
+    {
+      "district": "21",
+      "name": "Marty Overweg",
+      "party": "R"
+    },
+    {
+      "district": "22",
+      "name": "Lana J. Greenfield",
+      "party": "R"
+    },
+    {
+      "district": "22",
+      "name": "Kevin Van Diepen",
+      "party": "R"
+    },
+    {
+      "district": "23",
+      "name": "Spencer Gosch",
+      "party": "R"
+    },
+    {
+      "district": "23",
+      "name": "Dick Werner",
+      "party": "R"
+    },
+    {
+      "district": "24",
+      "name": "Laurie Gill",
+      "party": "R"
+    },
+    {
+      "district": "24",
+      "name": "Mike Weisgram",
+      "party": "R"
+    },
+    {
+      "district": "25",
+      "name": "Nick Buchholz",
+      "party": "R"
+    },
+    {
+      "district": "25",
+      "name": "Carrie Sanderson",
+      "party": "R"
+    },
+    {
+      "district": "26A",
+      "name": "Eric E. Emery",
+      "party": "D"
+    },
+    {
+      "district": "26B",
+      "name": "Angi Hanzlik",
+      "party": "R"
+    },
+    {
+      "district": "27",
+      "name": "Liz M. May",
+      "party": "R"
+    },
+    {
+      "district": "27",
+      "name": "Evangeline Poor Bear",
+      "party": "I"
+    },
+    {
+      "district": "28A",
+      "name": "Jana Hunt",
+      "party": "R"
+    },
+    {
+      "district": "28B",
+      "name": "Travis Ismay",
+      "party": "R"
+    },
+    {
+      "district": "29",
+      "name": "Gary L. Cammack",
+      "party": "R"
+    },
+    {
+      "district": "29",
+      "name": "Gary Deering",
+      "party": "R"
+    },
+    {
+      "district": "30",
+      "name": "Tim Goodwin",
+      "party": "R"
+    },
+    {
+      "district": "30",
+      "name": "Trish Ladner",
+      "party": "R"
+    },
+    {
+      "district": "31",
+      "name": "Mary J. Fitzgerald",
+      "party": "R"
+    },
+    {
+      "district": "31",
+      "name": "Scott Odenbach",
+      "party": "R"
+    },
+    {
+      "district": "32",
+      "name": "Steve Duffy",
+      "party": "R"
+    },
+    {
+      "district": "32",
+      "name": "Nicole Uhre-Balk",
+      "party": "D"
+    },
+    {
+      "district": "33",
+      "name": "Phil Jensen",
+      "party": "R"
+    },
+    {
+      "district": "33",
+      "name": "Curt Massie",
+      "party": "R"
+    },
+    {
+      "district": "34",
+      "name": "Mike Derby",
+      "party": "R"
+    },
+    {
+      "district": "34",
+      "name": "Becky J. Drury",
+      "party": "R"
+    },
+    {
+      "district": "35",
+      "name": "Dale Bartscher",
+      "party": "R"
+    },
+    {
+      "district": "35",
+      "name": "Jason Fleming",
+      "party": "R"
+    }
+  ],
+  "sources_file": "assets/south-dakota-2027-roster-research-SOURCES.md"
+}
