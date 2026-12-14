@@ -1,0 +1,271 @@
+{
+ "generated": "2026-12-14",
+ "population_series": "Census Bureau Vintage 2025 estimates, July 1, 2025, via Wikipedia list of counties in North Dakota (secondary; pull CO-EST2025 directly from Census before publishing)",
+ "counties": [
+  {
+   "name": "Adams",
+   "seat": "Hettinger",
+   "population": 2275
+  },
+  {
+   "name": "Barnes",
+   "seat": "Valley City",
+   "population": 10573
+  },
+  {
+   "name": "Benson",
+   "seat": "Minnewaukan",
+   "population": 5759
+  },
+  {
+   "name": "Billings",
+   "seat": "Medora",
+   "population": 1071
+  },
+  {
+   "name": "Bottineau",
+   "seat": "Bottineau",
+   "population": 6284
+  },
+  {
+   "name": "Bowman",
+   "seat": "Bowman",
+   "population": 2762
+  },
+  {
+   "name": "Burke",
+   "seat": "Bowbells",
+   "population": 2132
+  },
+  {
+   "name": "Burleigh",
+   "seat": "Bismarck",
+   "population": 103251
+  },
+  {
+   "name": "Cass",
+   "seat": "Fargo",
+   "population": 201794
+  },
+  {
+   "name": "Cavalier",
+   "seat": "Langdon",
+   "population": 3497
+  },
+  {
+   "name": "Dickey",
+   "seat": "Ellendale",
+   "population": 4895
+  },
+  {
+   "name": "Divide",
+   "seat": "Crosby",
+   "population": 2110
+  },
+  {
+   "name": "Dunn",
+   "seat": "Manning",
+   "population": 4058
+  },
+  {
+   "name": "Eddy",
+   "seat": "New Rockford",
+   "population": 2329
+  },
+  {
+   "name": "Emmons",
+   "seat": "Linton",
+   "population": 3215
+  },
+  {
+   "name": "Foster",
+   "seat": "Carrington",
+   "population": 3212
+  },
+  {
+   "name": "Golden Valley",
+   "seat": "Beach",
+   "population": 1808
+  },
+  {
+   "name": "Grand Forks",
+   "seat": "Grand Forks",
+   "population": 74501
+  },
+  {
+   "name": "Grant",
+   "seat": "Carson",
+   "population": 2206
+  },
+  {
+   "name": "Griggs",
+   "seat": "Cooperstown",
+   "population": 2239
+  },
+  {
+   "name": "Hettinger",
+   "seat": "Mott",
+   "population": 2492
+  },
+  {
+   "name": "Kidder",
+   "seat": "Steele",
+   "population": 2393
+  },
+  {
+   "name": "LaMoure",
+   "seat": "LaMoure",
+   "population": 4135
+  },
+  {
+   "name": "Logan",
+   "seat": "Napoleon",
+   "population": 1859
+  },
+  {
+   "name": "McHenry",
+   "seat": "Towner",
+   "population": 5130
+  },
+  {
+   "name": "McIntosh",
+   "seat": "Ashley",
+   "population": 2451
+  },
+  {
+   "name": "McKenzie",
+   "seat": "Watford City",
+   "population": 15192
+  },
+  {
+   "name": "McLean",
+   "seat": "Washburn",
+   "population": 9740
+  },
+  {
+   "name": "Mercer",
+   "seat": "Stanton",
+   "population": 8441
+  },
+  {
+   "name": "Morton",
+   "seat": "Mandan",
+   "population": 34601
+  },
+  {
+   "name": "Mountrail",
+   "seat": "Stanley",
+   "population": 9395
+  },
+  {
+   "name": "Nelson",
+   "seat": "Lakota",
+   "population": 2963
+  },
+  {
+   "name": "Oliver",
+   "seat": "Center",
+   "population": 1898
+  },
+  {
+   "name": "Pembina",
+   "seat": "Cavalier",
+   "population": 6568
+  },
+  {
+   "name": "Pierce",
+   "seat": "Rugby",
+   "population": 3838
+  },
+  {
+   "name": "Ramsey",
+   "seat": "Devils Lake",
+   "population": 11530
+  },
+  {
+   "name": "Ransom",
+   "seat": "Lisbon",
+   "population": 5617
+  },
+  {
+   "name": "Renville",
+   "seat": "Mohall",
+   "population": 2331
+  },
+  {
+   "name": "Richland",
+   "seat": "Wahpeton",
+   "population": 16731
+  },
+  {
+   "name": "Rolette",
+   "seat": "Rolla",
+   "population": 11688
+  },
+  {
+   "name": "Sargent",
+   "seat": "Forman",
+   "population": 3711
+  },
+  {
+   "name": "Sheridan",
+   "seat": "McClusky",
+   "population": 1296
+  },
+  {
+   "name": "Sioux",
+   "seat": "Fort Yates",
+   "population": 3667
+  },
+  {
+   "name": "Slope",
+   "seat": "Amidon",
+   "population": 628
+  },
+  {
+   "name": "Stark",
+   "seat": "Dickinson",
+   "population": 34013
+  },
+  {
+   "name": "Steele",
+   "seat": "Finley",
+   "population": 1797
+  },
+  {
+   "name": "Stutsman",
+   "seat": "Jamestown",
+   "population": 21414
+  },
+  {
+   "name": "Towner",
+   "seat": "Cando",
+   "population": 2040
+  },
+  {
+   "name": "Traill",
+   "seat": "Hillsboro",
+   "population": 7920
+  },
+  {
+   "name": "Walsh",
+   "seat": "Grafton",
+   "population": 10179
+  },
+  {
+   "name": "Ward",
+   "seat": "Minot",
+   "population": 68233
+  },
+  {
+   "name": "Wells",
+   "seat": "Fessenden",
+   "population": 3729
+  },
+  {
+   "name": "Williams",
+   "seat": "Williston",
+   "population": 41767
+  }
+ ]
+}

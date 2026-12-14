@@ -1,0 +1,740 @@
+{
+ "generated": "2026-12-14",
+ "election_date": "2026-11-03",
+ "session": "70th Legislative Assembly; terms began Dec 1, 2026; organizational session Dec 1-3, 2026; regular session convenes Jan 5, 2027. Odd-numbered districts up in 2026 (24 Senate, 48 House) plus unexpired-term House elections in Districts 20, 26, 42; even-district members are holdovers. Four-year staggered terms.",
+ "certification": "State Canvassing Board certified Nov 18, 2026 (Secretary of State release). FLAG: signed canvass certificate NOT visually confirmed. District 41 House demand recount: none requested by Nov 21 deadline; certified results stand (ND Monitor/Fargo Herald). 239,445 ballots, 39.8% turnout.",
+ "summary": {
+  "senate": {
+   "total": 47,
+   "republican": 41,
+   "democratic_npl": 6,
+   "vacant": 0
+  },
+  "house": {
+   "total": 94,
+   "republican": 80,
+   "democratic_npl": 14,
+   "vacant": 0
+  },
+  "note": "Democrats +1 Senate (D43 Adams over Barta), net +3 House. Closest: HD41 Heidenreich over Benson by 36 votes for second seat."
+ },
+ "vacancies": "None found as of Dec 14, 2026.",
+ "leadership": {
+  "house_speaker": "Brandy Pyle (R, D22)",
+  "house_majority_leader": "Robin Weisz (R, D14)",
+  "house_minority_leader": "Austin Foss (D, D44)",
+  "senate_majority_leader": "David Hogue (R, D38)",
+  "senate_minority_leader": "Jamie Selzler (D, D44)",
+  "senate_president_pro_tem": "Diane Larson (R, D30)"
+ },
+ "senate": [
+  {
+   "district": 1,
+   "name": "Brad Bekkedahl",
+   "party": "Republican (R)"
+  },
+  {
+   "district": 2,
+   "name": "Mark Enget",
+   "party": "Republican (R)"
+  },
+  {
+   "district": 3,
+   "name": "Bob Paulson",
+   "party": "Republican (R)"
+  },
+  {
+   "district": 4,
+   "name": "Chuck Walen",
+   "party": "Republican (R)"
+  },
+  {
+   "district": 5,
+   "name": "Jay Fisher",
+   "party": "Republican (R)"
+  },
+  {
+   "district": 6,
+   "name": "Paul Thomas",
+   "party": "Republican (R)"
+  },
+  {
+   "district": 7,
+   "name": "Michelle Axtman",
+   "party": "Republican (R)"
+  },
+  {
+   "district": 8,
+   "name": "Jeff Magrum",
+   "party": "Republican (R)"
+  },
+  {
+   "district": 9,
+   "name": "Jayme Davis",
+   "party": "Democratic-NPL (D)"
+  },
+  {
+   "district": 10,
+   "name": "Ryan Braunberger",
+   "party": "Democratic-NPL (D)"
+  },
+  {
+   "district": 11,
+   "name": "Tim Mathern",
+   "party": "Democratic-NPL (D)"
+  },
+  {
+   "district": 12,
+   "name": "Cole Conley",
+   "party": "Republican (R)"
+  },
+  {
+   "district": 13,
+   "name": "Judy Lee",
+   "party": "Republican (R)"
+  },
+  {
+   "district": 14,
+   "name": "Jerry Klein",
+   "party": "Republican (R)"
+  },
+  {
+   "district": 15,
+   "name": "Kristin Kenner",
+   "party": "Republican (R)"
+  },
+  {
+   "district": 16,
+   "name": "David Clemens",
+   "party": "Republican (R)"
+  },
+  {
+   "district": 17,
+   "name": "Jonathan Sickler",
+   "party": "Republican (R)"
+  },
+  {
+   "district": 18,
+   "name": "Scott Meyer",
+   "party": "Republican (R)"
+  },
+  {
+   "district": 19,
+   "name": "Janne Myrdal",
+   "party": "Republican (R)"
+  },
+  {
+   "district": 20,
+   "name": "Randy Lemm",
+   "party": "Republican (R)"
+  },
+  {
+   "district": 21,
+   "name": "Mary Schneider",
+   "party": "Democratic-NPL (D)"
+  },
+  {
+   "district": 22,
+   "name": "Mark Weber",
+   "party": "Republican (R)"
+  },
+  {
+   "district": 23,
+   "name": "Todd Beard",
+   "party": "Republican (R)"
+  },
+  {
+   "district": 24,
+   "name": "Mike Wobbema",
+   "party": "Republican (R)"
+  },
+  {
+   "district": 25,
+   "name": "Larry Luick",
+   "party": "Republican (R)"
+  },
+  {
+   "district": 26,
+   "name": "Dale Patten",
+   "party": "Republican (R)"
+  },
+  {
+   "district": 27,
+   "name": "Kristin Roers",
+   "party": "Republican (R)"
+  },
+  {
+   "district": 28,
+   "name": "Robert Erbele",
+   "party": "Republican (R)"
+  },
+  {
+   "district": 29,
+   "name": "Terry Wanzek",
+   "party": "Republican (R)"
+  },
+  {
+   "district": 30,
+   "name": "Diane Larson",
+   "party": "Republican (R)"
+  },
+  {
+   "district": 31,
+   "name": "Donald Schaible",
+   "party": "Republican (R)"
+  },
+  {
+   "district": 32,
+   "name": "Dick Dever",
+   "party": "Republican (R)"
+  },
+  {
+   "district": 33,
+   "name": "Keith Boehm",
+   "party": "Republican (R)"
+  },
+  {
+   "district": 34,
+   "name": "Justin Gerhardt",
+   "party": "Republican (R)"
+  },
+  {
+   "district": 35,
+   "name": "Sean Cleary",
+   "party": "Republican (R)"
+  },
+  {
+   "district": 36,
+   "name": "Desiree Van Oosting",
+   "party": "Republican (R)"
+  },
+  {
+   "district": 37,
+   "name": "Dean Rummel",
+   "party": "Republican (R)"
+  },
+  {
+   "district": 38,
+   "name": "David Hogue",
+   "party": "Republican (R)"
+  },
+  {
+   "district": 39,
+   "name": "Greg Kessel",
+   "party": "Republican (R)"
+  },
+  {
+   "district": 40,
+   "name": "Jose Castaneda",
+   "party": "Republican (R)"
+  },
+  {
+   "district": 41,
+   "name": "Kyle Davison",
+   "party": "Republican (R)"
+  },
+  {
+   "district": 42,
+   "name": "Claire Cory",
+   "party": "Republican (R)"
+  },
+  {
+   "district": 43,
+   "name": "Mary K. Adams",
+   "party": "Democratic-NPL (D)"
+  },
+  {
+   "district": 44,
+   "name": "Jamie Selzler",
+   "party": "Democratic-NPL (D)"
+  },
+  {
+   "district": 45,
+   "name": "Ronald Sorvaag",
+   "party": "Republican (R)"
+  },
+  {
+   "district": 46,
+   "name": "Michelle Powers",
+   "party": "Republican (R)"
+  },
+  {
+   "district": 47,
+   "name": "Michael Dwyer",
+   "party": "Republican (R)"
+  }
+ ],
+ "house": [
+  {
+   "district": "1",
+   "name": "Laurie Garbel",
+   "party": "Republican (R)"
+  },
+  {
+   "district": "1",
+   "name": "David Richter",
+   "party": "Republican (R)"
+  },
+  {
+   "district": "2",
+   "name": "Bert Anderson",
+   "party": "Republican (R)"
+  },
+  {
+   "district": "2",
+   "name": "Donald Longmuir",
+   "party": "Republican (R)"
+  },
+  {
+   "district": "3",
+   "name": "Blaine DesLauriers",
+   "party": "Republican (R)"
+  },
+  {
+   "district": "3",
+   "name": "Timothy Mihalick",
+   "party": "Republican (R)"
+  },
+  {
+   "district": "4A",
+   "name": "Lisa Finley-DeVille",
+   "party": "Democratic-NPL (D)"
+  },
+  {
+   "district": "4B",
+   "name": "Clayton Fegley",
+   "party": "Republican (R)"
+  },
+  {
+   "district": "5",
+   "name": "Roger Brabandt",
+   "party": "Republican (R)"
+  },
+  {
+   "district": "5",
+   "name": "Scott Louser",
+   "party": "Republican (R)"
+  },
+  {
+   "district": "6",
+   "name": "Dan Vollmer",
+   "party": "Republican (R)"
+  },
+  {
+   "district": "6",
+   "name": "Dick Anderson",
+   "party": "Republican (R)"
+  },
+  {
+   "district": "7",
+   "name": "Steve Sauter",
+   "party": "Republican (R)"
+  },
+  {
+   "district": "7",
+   "name": "Greg Vetter",
+   "party": "Republican (R)"
+  },
+  {
+   "district": "8",
+   "name": "Mike Berg",
+   "party": "Republican (R)"
+  },
+  {
+   "district": "8",
+   "name": "SuAnn Olson",
+   "party": "Republican (R)"
+  },
+  {
+   "district": "9",
+   "name": "Collette Brown",
+   "party": "Democratic-NPL (D)"
+  },
+  {
+   "district": "9",
+   "name": "Duane Poitra",
+   "party": "Democratic-NPL (D)"
+  },
+  {
+   "district": "10",
+   "name": "Jared Hendrix",
+   "party": "Republican (R)"
+  },
+  {
+   "district": "10",
+   "name": "Steve Swiontek",
+   "party": "Republican (R)"
+  },
+  {
+   "district": "11",
+   "name": "Anastassiya Andrianova",
+   "party": "Democratic-NPL (D)"
+  },
+  {
+   "district": "11",
+   "name": "Doug Sharbono",
+   "party": "Republican (R)"
+  },
+  {
+   "district": "12",
+   "name": "Bernie Satrom",
+   "party": "Republican (R)"
+  },
+  {
+   "district": "12",
+   "name": "Mitch Ostlie",
+   "party": "Republican (R)"
+  },
+  {
+   "district": "13",
+   "name": "Jim Jonas",
+   "party": "Republican (R)"
+  },
+  {
+   "district": "13",
+   "name": "Austen Schauer",
+   "party": "Republican (R)"
+  },
+  {
+   "district": "14",
+   "name": "Jon Nelson",
+   "party": "Republican (R)"
+  },
+  {
+   "district": "14",
+   "name": "Robin Weisz",
+   "party": "Republican (R)"
+  },
+  {
+   "district": "15",
+   "name": "Kathy Frelich",
+   "party": "Republican (R)"
+  },
+  {
+   "district": "15",
+   "name": "Corry Kenner",
+   "party": "Republican (R)"
+  },
+  {
+   "district": "16",
+   "name": "Andrew Marschall",
+   "party": "Republican (R)"
+  },
+  {
+   "district": "16",
+   "name": "Ben Koppelman",
+   "party": "Republican (R)"
+  },
+  {
+   "district": "17",
+   "name": "Reed Johnson",
+   "party": "Republican (R)"
+  },
+  {
+   "district": "17",
+   "name": "Mark Sanford",
+   "party": "Republican (R)"
+  },
+  {
+   "district": "18",
+   "name": "Nels Christianson",
+   "party": "Republican (R)"
+  },
+  {
+   "district": "18",
+   "name": "Steve Vetter",
+   "party": "Republican (R)"
+  },
+  {
+   "district": "19",
+   "name": "Karen Anderson",
+   "party": "Republican (R)"
+  },
+  {
+   "district": "19",
+   "name": "David Monson",
+   "party": "Republican (R)"
+  },
+  {
+   "district": "20",
+   "name": "Mike Beltz",
+   "party": "Republican (R)"
+  },
+  {
+   "district": "20",
+   "name": "David Rustebakke",
+   "party": "Republican (R)"
+  },
+  {
+   "district": "21",
+   "name": "LaurieBeth Hager",
+   "party": "Democratic-NPL (D)"
+  },
+  {
+   "district": "21",
+   "name": "Laura Dronen",
+   "party": "Democratic-NPL (D)"
+  },
+  {
+   "district": "22",
+   "name": "Brandy Pyle",
+   "party": "Republican (R)"
+  },
+  {
+   "district": "22",
+   "name": "Jonathan Warrey",
+   "party": "Republican (R)"
+  },
+  {
+   "district": "23",
+   "name": "Dennis Nehring",
+   "party": "Republican (R)"
+  },
+  {
+   "district": "23",
+   "name": "Corey Johnson",
+   "party": "Republican (R)"
+  },
+  {
+   "district": "24",
+   "name": "Dan Johnston",
+   "party": "Republican (R)"
+  },
+  {
+   "district": "24",
+   "name": "Dwight Kiefert",
+   "party": "Republican (R)"
+  },
+  {
+   "district": "25",
+   "name": "Alisa Mitskog",
+   "party": "Democratic-NPL (D)"
+  },
+  {
+   "district": "25",
+   "name": "Terry Goerger",
+   "party": "Republican (R)"
+  },
+  {
+   "district": "26",
+   "name": "Roger Maki",
+   "party": "Republican (R)"
+  },
+  {
+   "district": "26",
+   "name": "Brent Schwan",
+   "party": "Republican (R)"
+  },
+  {
+   "district": "27",
+   "name": "Shawn Kessel",
+   "party": "Republican (R)"
+  },
+  {
+   "district": "27",
+   "name": "Greg Stemen",
+   "party": "Republican (R)"
+  },
+  {
+   "district": "28",
+   "name": "Jim Grueneich",
+   "party": "Republican (R)"
+  },
+  {
+   "district": "28",
+   "name": "Mike Brandenburg",
+   "party": "Republican (R)"
+  },
+  {
+   "district": "29",
+   "name": "Craig Headland",
+   "party": "Republican (R)"
+  },
+  {
+   "district": "29",
+   "name": "Kevin Wolsky",
+   "party": "Republican (R)"
+  },
+  {
+   "district": "30",
+   "name": "Glenn Bosch",
+   "party": "Republican (R)"
+  },
+  {
+   "district": "30",
+   "name": "Mike Nathe",
+   "party": "Republican (R)"
+  },
+  {
+   "district": "31",
+   "name": "Dawson Holle",
+   "party": "Republican (R)"
+  },
+  {
+   "district": "31",
+   "name": "Karen Rohr",
+   "party": "Republican (R)"
+  },
+  {
+   "district": "32",
+   "name": "Lisa Meier",
+   "party": "Republican (R)"
+  },
+  {
+   "district": "32",
+   "name": "Pat Heinert",
+   "party": "Republican (R)"
+  },
+  {
+   "district": "33",
+   "name": "Anna Novak",
+   "party": "Republican (R)"
+  },
+  {
+   "district": "33",
+   "name": "Mike Heger",
+   "party": "Republican (R)"
+  },
+  {
+   "district": "34",
+   "name": "Nathan Toman",
+   "party": "Republican (R)"
+  },
+  {
+   "district": "34",
+   "name": "Todd Porter",
+   "party": "Republican (R)"
+  },
+  {
+   "district": "35",
+   "name": "Karen Karls",
+   "party": "Republican (R)"
+  },
+  {
+   "district": "35",
+   "name": "Bob Martinson",
+   "party": "Republican (R)"
+  },
+  {
+   "district": "36",
+   "name": "Dori Hauck",
+   "party": "Republican (R)"
+  },
+  {
+   "district": "36",
+   "name": "Ty Dressler",
+   "party": "Republican (R)"
+  },
+  {
+   "district": "37",
+   "name": "Kylan Klauzer",
+   "party": "Republican (R)"
+  },
+  {
+   "district": "37",
+   "name": "Vicky Steiner",
+   "party": "Republican (R)"
+  },
+  {
+   "district": "38",
+   "name": "Christina Wolff",
+   "party": "Republican (R)"
+  },
+  {
+   "district": "38",
+   "name": "Dan Ruby",
+   "party": "Republican (R)"
+  },
+  {
+   "district": "39",
+   "name": "Keith Kempenich",
+   "party": "Republican (R)"
+  },
+  {
+   "district": "39",
+   "name": "Mike Schatz",
+   "party": "Republican (R)"
+  },
+  {
+   "district": "40",
+   "name": "Macy Bolinske",
+   "party": "Republican (R)"
+  },
+  {
+   "district": "40",
+   "name": "Matt Ruby",
+   "party": "Republican (R)"
+  },
+  {
+   "district": "41",
+   "name": "Chris Tiongson",
+   "party": "Democratic-NPL (D)"
+  },
+  {
+   "district": "41",
+   "name": "Stacy Heidenreich",
+   "party": "Democratic-NPL (D)"
+  },
+  {
+   "district": "42",
+   "name": "Doug Osowski",
+   "party": "Republican (R)"
+  },
+  {
+   "district": "42",
+   "name": "Nicole Derenne",
+   "party": "Democratic-NPL (D)"
+  },
+  {
+   "district": "43",
+   "name": "Lukas Maughan",
+   "party": "Democratic-NPL (D)"
+  },
+  {
+   "district": "43",
+   "name": "Tyler York",
+   "party": "Democratic-NPL (D)"
+  },
+  {
+   "district": "44",
+   "name": "Austin Foss",
+   "party": "Democratic-NPL (D)"
+  },
+  {
+   "district": "44",
+   "name": "Karla Rose Hanson",
+   "party": "Democratic-NPL (D)"
+  },
+  {
+   "district": "45",
+   "name": "Carrie McLeod",
+   "party": "Republican (R)"
+  },
+  {
+   "district": "45",
+   "name": "Scott Wagner",
+   "party": "Republican (R)"
+  },
+  {
+   "district": "46",
+   "name": "Desiree Morton",
+   "party": "Republican (R)"
+  },
+  {
+   "district": "46",
+   "name": "Jim Kasper",
+   "party": "Republican (R)"
+  },
+  {
+   "district": "47",
+   "name": "Jon Lee",
+   "party": "Republican (R)"
+  },
+  {
+   "district": "47",
+   "name": "Mike Motschenbacher",
+   "party": "Republican (R)"
+  }
+ ],
+ "sources_file": "assets/north-dakota-2027-roster-research-SOURCES.md"
+}

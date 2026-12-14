@@ -1,0 +1,17 @@
+{
+ "generated": "2026-12-14",
+ "election_date": "2026-11-03",
+ "certification": "State Canvassing Board certified Nov 18, 2026 (SOS release); signed certificate NOT visually confirmed - flag. 239,445 ballots, 39.8% turnout.",
+ "federal": "U.S. House at-large: Julie Fedorchak (R) 134,636 (57.3%) over Trygve Hammer (D-NPL) 86,088 (36.6%), Charles Tuttle (I) 9,294, Helene Neville (I) 4,610. No U.S. Senate or governor race.",
+ "statewide": "SOS Michael Howe (R); AG Drew Wrigley (R); Agriculture Commissioner Doug Goehring (R); Tax Commissioner Brian Kroshus (R); PSC Sheri Haugen-Hoffart (R) and Jill Kringstad (R, unexpired); SPI (nonpartisan) Levi Bachmeier.",
+ "legislature": "Senate 41R-6D; House 80R-14D. Closest HD41 margin 36 votes; no recount requested.",
+ "ballot_measures": {
+  "total": 2,
+  "failed": [
+   "Constitutional Measure 1 (60% threshold for amendments) Yes 101,798 (43.5%) No 132,169 (56.5%)",
+   "Initiated Constitutional Measure 2 (free school breakfast/lunch) Yes 116,477 (49.4%) No 119,309 (50.6%)"
+  ]
+ },
+ "judicial": "THIN SPOT: judicial election results not compiled in this pass.",
+ "sources_file": "assets/north-dakota-2026-ballot-research-SOURCES.md"
+}
