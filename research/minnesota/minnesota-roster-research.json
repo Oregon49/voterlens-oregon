@@ -1,0 +1,1027 @@
+{
+ "state": "Minnesota",
+ "preview": true,
+ "built": "2026-12-14",
+ "legislature": "95th Minnesota Legislature, convenes Jan 12, 2027 (terms from Jan 4, 2027)",
+ "senate_composition": "39 DFL-28 R",
+ "house_composition": "77 DFL-57 R",
+ "vacancies_as_elected": 0,
+ "leadership_preliminary": {
+  "senate_president": "Bobby Joe Champion (DFL)",
+  "senate_majority_leader": "Erin Murphy (DFL)",
+  "senate_minority_leader": "Jordan Rasmusson (R)",
+  "house_speaker_designate": "Zack Stephenson (DFL)",
+  "house_majority_leader": "Jamie Long (DFL)",
+  "house_minority_leader": "Harry Niska (R)"
+ },
+ "senate": [
+  {
+   "district": 1,
+   "name": "Mark Johnson",
+   "party": "R"
+  },
+  {
+   "district": 2,
+   "name": "Steve Green",
+   "party": "R"
+  },
+  {
+   "district": 3,
+   "name": "Grant Hauschild",
+   "party": "DFL"
+  },
+  {
+   "district": 4,
+   "name": "Austin Peterson",
+   "party": "R"
+  },
+  {
+   "district": 5,
+   "name": "Mike Wiener",
+   "party": "R"
+  },
+  {
+   "district": 6,
+   "name": "Keri Heintzeman",
+   "party": "R"
+  },
+  {
+   "district": 7,
+   "name": "Robert Farnsworth",
+   "party": "R"
+  },
+  {
+   "district": 8,
+   "name": "Jen McEwen",
+   "party": "DFL"
+  },
+  {
+   "district": 9,
+   "name": "Jordan Rasmusson",
+   "party": "R"
+  },
+  {
+   "district": 10,
+   "name": "Nathan Wesenberg",
+   "party": "R"
+  },
+  {
+   "district": 11,
+   "name": "Jason Rarick",
+   "party": "R"
+  },
+  {
+   "district": 12,
+   "name": "Torrey Westrom",
+   "party": "R"
+  },
+  {
+   "district": 13,
+   "name": "Jared Gapinski",
+   "party": "R"
+  },
+  {
+   "district": 14,
+   "name": "Aric Putnam",
+   "party": "DFL"
+  },
+  {
+   "district": 15,
+   "name": "Braxton Seifert",
+   "party": "R"
+  },
+  {
+   "district": 16,
+   "name": "Andrew Lang",
+   "party": "R"
+  },
+  {
+   "district": 17,
+   "name": "Glenn Gruenhagen",
+   "party": "R"
+  },
+  {
+   "district": 18,
+   "name": "Nick Frentz",
+   "party": "DFL"
+  },
+  {
+   "district": 19,
+   "name": "John Jasinski",
+   "party": "R"
+  },
+  {
+   "district": 20,
+   "name": "Steven Jacob",
+   "party": "R"
+  },
+  {
+   "district": 21,
+   "name": "Chris Knoll",
+   "party": "R"
+  },
+  {
+   "district": 22,
+   "name": "Jeremy Munson",
+   "party": "R"
+  },
+  {
+   "district": 23,
+   "name": "Gene Dornink",
+   "party": "R"
+  },
+  {
+   "district": 24,
+   "name": "Simon Glaser",
+   "party": "DFL"
+  },
+  {
+   "district": 25,
+   "name": "Liz Boldon",
+   "party": "DFL"
+  },
+  {
+   "district": 26,
+   "name": "Cherie Johnson",
+   "party": "R"
+  },
+  {
+   "district": 27,
+   "name": "Andrew Mathews",
+   "party": "R"
+  },
+  {
+   "district": 28,
+   "name": "Mark Koran",
+   "party": "R"
+  },
+  {
+   "district": 29,
+   "name": "Michael Holmstrom Jr.",
+   "party": "R"
+  },
+  {
+   "district": 30,
+   "name": "Eric Lucero",
+   "party": "R"
+  },
+  {
+   "district": 31,
+   "name": "Cal Bahr",
+   "party": "R"
+  },
+  {
+   "district": 32,
+   "name": "Chris Ford",
+   "party": "DFL"
+  },
+  {
+   "district": 33,
+   "name": "Karin Housley",
+   "party": "R"
+  },
+  {
+   "district": 34,
+   "name": "John Hoffman",
+   "party": "DFL"
+  },
+  {
+   "district": 35,
+   "name": "Angela Nelson",
+   "party": "DFL"
+  },
+  {
+   "district": 36,
+   "name": "Heather Gustafson",
+   "party": "DFL"
+  },
+  {
+   "district": 37,
+   "name": "Kristy Janigo",
+   "party": "DFL"
+  },
+  {
+   "district": 38,
+   "name": "Susan Pha",
+   "party": "DFL"
+  },
+  {
+   "district": 39,
+   "name": "Mary Kunesh",
+   "party": "DFL"
+  },
+  {
+   "district": 40,
+   "name": "John Marty",
+   "party": "DFL"
+  },
+  {
+   "district": 41,
+   "name": "Judy Seeberger",
+   "party": "DFL"
+  },
+  {
+   "district": 42,
+   "name": "Bonnie Westlin",
+   "party": "DFL"
+  },
+  {
+   "district": 43,
+   "name": "Mike Freiberg",
+   "party": "DFL"
+  },
+  {
+   "district": 44,
+   "name": "Sam Rosemark",
+   "party": "DFL"
+  },
+  {
+   "district": 45,
+   "name": "Ann Johnson Stewart",
+   "party": "DFL"
+  },
+  {
+   "district": 46,
+   "name": "Ron Latz",
+   "party": "DFL"
+  },
+  {
+   "district": 47,
+   "name": "Amanda Hemmingsen-Jaeger",
+   "party": "DFL"
+  },
+  {
+   "district": 48,
+   "name": "Julia Coleman",
+   "party": "R"
+  },
+  {
+   "district": 49,
+   "name": "Krish Subrahmanian",
+   "party": "DFL"
+  },
+  {
+   "district": 50,
+   "name": "Karla Hult",
+   "party": "DFL"
+  },
+  {
+   "district": 51,
+   "name": "Simon Trautmann Cordova",
+   "party": "DFL"
+  },
+  {
+   "district": 52,
+   "name": "Liz Reyer",
+   "party": "DFL"
+  },
+  {
+   "district": 53,
+   "name": "Paul Cumings",
+   "party": "DFL"
+  },
+  {
+   "district": 54,
+   "name": "Rick Olson",
+   "party": "DFL"
+  },
+  {
+   "district": 55,
+   "name": "Lindsey Port",
+   "party": "DFL"
+  },
+  {
+   "district": 56,
+   "name": "Erin Maye Quade",
+   "party": "DFL"
+  },
+  {
+   "district": 57,
+   "name": "Zach Duckworth",
+   "party": "R"
+  },
+  {
+   "district": 58,
+   "name": "Mark Legvold",
+   "party": "DFL"
+  },
+  {
+   "district": 59,
+   "name": "Bobby Joe Champion",
+   "party": "DFL"
+  },
+  {
+   "district": 60,
+   "name": "Doron Clark",
+   "party": "DFL"
+  },
+  {
+   "district": 61,
+   "name": "Scott Dibble",
+   "party": "DFL"
+  },
+  {
+   "district": 62,
+   "name": "Omar Fateh",
+   "party": "DFL"
+  },
+  {
+   "district": 63,
+   "name": "Zaynab Mohamed",
+   "party": "DFL"
+  },
+  {
+   "district": 64,
+   "name": "Erin Murphy",
+   "party": "DFL"
+  },
+  {
+   "district": 65,
+   "name": "Robyn Gulley",
+   "party": "DFL"
+  },
+  {
+   "district": 66,
+   "name": "Clare Oumou Verbeten",
+   "party": "DFL"
+  },
+  {
+   "district": 67,
+   "name": "Foung Hawj",
+   "party": "DFL"
+  }
+ ],
+ "house": [
+  {
+   "district": "1A",
+   "name": "John Burkel",
+   "party": "R"
+  },
+  {
+   "district": "1B",
+   "name": "Steve Gander",
+   "party": "R"
+  },
+  {
+   "district": "2A",
+   "name": "Bidal Duran Jr.",
+   "party": "R"
+  },
+  {
+   "district": "2B",
+   "name": "Matt Bliss",
+   "party": "R"
+  },
+  {
+   "district": "3A",
+   "name": "Roger Skraba",
+   "party": "R"
+  },
+  {
+   "district": "3B",
+   "name": "Aaron Schweiger",
+   "party": "DFL"
+  },
+  {
+   "district": "4A",
+   "name": "Erika Yoney",
+   "party": "DFL"
+  },
+  {
+   "district": "4B",
+   "name": "Jim Joy",
+   "party": "R"
+  },
+  {
+   "district": "5A",
+   "name": "Krista Knudsen",
+   "party": "R"
+  },
+  {
+   "district": "5B",
+   "name": "Jonathan Claussen",
+   "party": "R"
+  },
+  {
+   "district": "6A",
+   "name": "Ben Davis",
+   "party": "R"
+  },
+  {
+   "district": "6B",
+   "name": "Josh Heintzeman",
+   "party": "R"
+  },
+  {
+   "district": "7A",
+   "name": "Spencer Igo",
+   "party": "R"
+  },
+  {
+   "district": "7B",
+   "name": "Cal Warwas",
+   "party": "R"
+  },
+  {
+   "district": "8A",
+   "name": "Peter Johnson",
+   "party": "DFL"
+  },
+  {
+   "district": "8B",
+   "name": "Liish Kozlowski",
+   "party": "DFL"
+  },
+  {
+   "district": "9A",
+   "name": "Jeff Backer",
+   "party": "R"
+  },
+  {
+   "district": "9B",
+   "name": "Tom Murphy",
+   "party": "R"
+  },
+  {
+   "district": "10A",
+   "name": "Mark Striemer",
+   "party": "R"
+  },
+  {
+   "district": "10B",
+   "name": "Isaac Schultz",
+   "party": "R"
+  },
+  {
+   "district": "11A",
+   "name": "Chris Swanson",
+   "party": "DFL"
+  },
+  {
+   "district": "11B",
+   "name": "Nathan Nelson",
+   "party": "R"
+  },
+  {
+   "district": "12A",
+   "name": "Paul Anderson",
+   "party": "R"
+  },
+  {
+   "district": "12B",
+   "name": "Mary Franson",
+   "party": "R"
+  },
+  {
+   "district": "13A",
+   "name": "Tanja Goering",
+   "party": "R"
+  },
+  {
+   "district": "13B",
+   "name": "Dawn Loberg",
+   "party": "R"
+  },
+  {
+   "district": "14A",
+   "name": "Abdi Daisane",
+   "party": "DFL"
+  },
+  {
+   "district": "14B",
+   "name": "Zach Dorholt",
+   "party": "DFL"
+  },
+  {
+   "district": "15A",
+   "name": "Brad Hennen",
+   "party": "R"
+  },
+  {
+   "district": "15B",
+   "name": "Geri Theis",
+   "party": "R"
+  },
+  {
+   "district": "16A",
+   "name": "Scott Van Binsbergen",
+   "party": "R"
+  },
+  {
+   "district": "16B",
+   "name": "Dave Baker",
+   "party": "R"
+  },
+  {
+   "district": "17A",
+   "name": "Dawn Gillman",
+   "party": "R"
+  },
+  {
+   "district": "17B",
+   "name": "Bobbie Harder",
+   "party": "R"
+  },
+  {
+   "district": "18A",
+   "name": "Leah Hanson",
+   "party": "DFL"
+  },
+  {
+   "district": "18B",
+   "name": "Luke Frederick",
+   "party": "DFL"
+  },
+  {
+   "district": "19A",
+   "name": "Keith Allen",
+   "party": "R"
+  },
+  {
+   "district": "19B",
+   "name": "Thomas Sexton",
+   "party": "R"
+  },
+  {
+   "district": "20A",
+   "name": "Pam Altendorf",
+   "party": "R"
+  },
+  {
+   "district": "20B",
+   "name": "Sara Bertschinger",
+   "party": "R"
+  },
+  {
+   "district": "21A",
+   "name": "Krist Wollum",
+   "party": "R"
+  },
+  {
+   "district": "21B",
+   "name": "Marj Fogelman",
+   "party": "R"
+  },
+  {
+   "district": "22A",
+   "name": "Bjorn Olson",
+   "party": "R"
+  },
+  {
+   "district": "22B",
+   "name": "Terry Stier",
+   "party": "R"
+  },
+  {
+   "district": "23A",
+   "name": "Nick Ronnenberg",
+   "party": "R"
+  },
+  {
+   "district": "23B",
+   "name": "Patricia Mueller",
+   "party": "R"
+  },
+  {
+   "district": "24A",
+   "name": "Duane Quam",
+   "party": "R"
+  },
+  {
+   "district": "24B",
+   "name": "Tina Liebling",
+   "party": "DFL"
+  },
+  {
+   "district": "25A",
+   "name": "Kim Hicks",
+   "party": "DFL"
+  },
+  {
+   "district": "25B",
+   "name": "Andy Smith",
+   "party": "DFL"
+  },
+  {
+   "district": "26A",
+   "name": "Dan Wilson",
+   "party": "DFL"
+  },
+  {
+   "district": "26B",
+   "name": "Greg Davids",
+   "party": "R"
+  },
+  {
+   "district": "27A",
+   "name": "Shane Mekeland",
+   "party": "R"
+  },
+  {
+   "district": "27B",
+   "name": "Bryan Lawrence",
+   "party": "R"
+  },
+  {
+   "district": "28A",
+   "name": "Jimmy Gordon",
+   "party": "R"
+  },
+  {
+   "district": "28B",
+   "name": "Max Rymer",
+   "party": "R"
+  },
+  {
+   "district": "29A",
+   "name": "Joe McDonald",
+   "party": "R"
+  },
+  {
+   "district": "29B",
+   "name": "Marion O'Neill",
+   "party": "R"
+  },
+  {
+   "district": "30A",
+   "name": "Walter Hudson",
+   "party": "R"
+  },
+  {
+   "district": "30B",
+   "name": "Chad Westberg",
+   "party": "R"
+  },
+  {
+   "district": "31A",
+   "name": "Harry Niska",
+   "party": "R"
+  },
+  {
+   "district": "31B",
+   "name": "Peggy Scott",
+   "party": "R"
+  },
+  {
+   "district": "32A",
+   "name": "Nolan West",
+   "party": "R"
+  },
+  {
+   "district": "32B",
+   "name": "Matt Norris",
+   "party": "DFL"
+  },
+  {
+   "district": "33A",
+   "name": "Stacey Stout",
+   "party": "R"
+  },
+  {
+   "district": "33B",
+   "name": "Josiah Hill",
+   "party": "DFL"
+  },
+  {
+   "district": "34A",
+   "name": "Jason Heaser",
+   "party": "DFL"
+  },
+  {
+   "district": "34B",
+   "name": "Xp Lee",
+   "party": "DFL"
+  },
+  {
+   "district": "35A",
+   "name": "Zack Stephenson",
+   "party": "DFL"
+  },
+  {
+   "district": "35B",
+   "name": "Kari Rehrauer",
+   "party": "DFL"
+  },
+  {
+   "district": "36A",
+   "name": "Jim DeMay",
+   "party": "DFL"
+  },
+  {
+   "district": "36B",
+   "name": "Brion Curran",
+   "party": "DFL"
+  },
+  {
+   "district": "37A",
+   "name": "Tom McKee",
+   "party": "R"
+  },
+  {
+   "district": "37B",
+   "name": "Kristin Bahner",
+   "party": "DFL"
+  },
+  {
+   "district": "38A",
+   "name": "Huldah Hiltsley",
+   "party": "DFL"
+  },
+  {
+   "district": "38B",
+   "name": "Samantha Vang",
+   "party": "DFL"
+  },
+  {
+   "district": "39A",
+   "name": "Aaron Klemz",
+   "party": "DFL"
+  },
+  {
+   "district": "39B",
+   "name": "Amáda Márquez Simula",
+   "party": "DFL"
+  },
+  {
+   "district": "40A",
+   "name": "Aisha Elmquist",
+   "party": "DFL"
+  },
+  {
+   "district": "40B",
+   "name": "David Gottfried",
+   "party": "DFL"
+  },
+  {
+   "district": "41A",
+   "name": "Cole Birkeland",
+   "party": "DFL"
+  },
+  {
+   "district": "41B",
+   "name": "Jen Fox",
+   "party": "DFL"
+  },
+  {
+   "district": "42A",
+   "name": "Ned Carroll",
+   "party": "DFL"
+  },
+  {
+   "district": "42B",
+   "name": "Ginny Klevorn",
+   "party": "DFL"
+  },
+  {
+   "district": "43A",
+   "name": "Kyrstin Schuette",
+   "party": "DFL"
+  },
+  {
+   "district": "43B",
+   "name": "Jess Lewis",
+   "party": "DFL"
+  },
+  {
+   "district": "44A",
+   "name": "Peter Fischer",
+   "party": "DFL"
+  },
+  {
+   "district": "44B",
+   "name": "Leon Lillie",
+   "party": "DFL"
+  },
+  {
+   "district": "45A",
+   "name": "Andrew Myers",
+   "party": "R"
+  },
+  {
+   "district": "45B",
+   "name": "Patty Acomb",
+   "party": "DFL"
+  },
+  {
+   "district": "46A",
+   "name": "Larry Kraft",
+   "party": "DFL"
+  },
+  {
+   "district": "46B",
+   "name": "Cheryl Youakim",
+   "party": "DFL"
+  },
+  {
+   "district": "47A",
+   "name": "Shelley Buck",
+   "party": "DFL"
+  },
+  {
+   "district": "47B",
+   "name": "Ethan Cha",
+   "party": "DFL"
+  },
+  {
+   "district": "48A",
+   "name": "Jim Nash",
+   "party": "R"
+  },
+  {
+   "district": "48B",
+   "name": "Lucy Rehm",
+   "party": "DFL"
+  },
+  {
+   "district": "49A",
+   "name": "Alex Falconer",
+   "party": "DFL"
+  },
+  {
+   "district": "49B",
+   "name": "Carlie Kotyza-Witthuhn",
+   "party": "DFL"
+  },
+  {
+   "district": "50A",
+   "name": "Julie Greene",
+   "party": "DFL"
+  },
+  {
+   "district": "50B",
+   "name": "Steve Elkins",
+   "party": "DFL"
+  },
+  {
+   "district": "51A",
+   "name": "Michael Howard",
+   "party": "DFL"
+  },
+  {
+   "district": "51B",
+   "name": "Nathan Coulter",
+   "party": "DFL"
+  },
+  {
+   "district": "52A",
+   "name": "Christos Jensen",
+   "party": "DFL"
+  },
+  {
+   "district": "52B",
+   "name": "Bianca Virnig",
+   "party": "DFL"
+  },
+  {
+   "district": "53A",
+   "name": "Mary Frances Clardy",
+   "party": "DFL"
+  },
+  {
+   "district": "53B",
+   "name": "Rick Hansen",
+   "party": "DFL"
+  },
+  {
+   "district": "54A",
+   "name": "Brad Tabke",
+   "party": "DFL"
+  },
+  {
+   "district": "54B",
+   "name": "Natalie Barnes",
+   "party": "R"
+  },
+  {
+   "district": "55A",
+   "name": "Jessica Hanson",
+   "party": "DFL"
+  },
+  {
+   "district": "55B",
+   "name": "Hunter Cantrell",
+   "party": "DFL"
+  },
+  {
+   "district": "56A",
+   "name": "Robert Bierman",
+   "party": "DFL"
+  },
+  {
+   "district": "56B",
+   "name": "John Huot",
+   "party": "DFL"
+  },
+  {
+   "district": "57A",
+   "name": "Jon Koznick",
+   "party": "R"
+  },
+  {
+   "district": "57B",
+   "name": "Brian Cohn",
+   "party": "DFL"
+  },
+  {
+   "district": "58A",
+   "name": "Kristi Pursell",
+   "party": "DFL"
+  },
+  {
+   "district": "58B",
+   "name": "Drew Roach",
+   "party": "R"
+  },
+  {
+   "district": "59A",
+   "name": "Fue Lee",
+   "party": "DFL"
+  },
+  {
+   "district": "59B",
+   "name": "Esther Agbaje",
+   "party": "DFL"
+  },
+  {
+   "district": "60A",
+   "name": "Sydney Jordan",
+   "party": "DFL"
+  },
+  {
+   "district": "60B",
+   "name": "Mohamud Noor",
+   "party": "DFL"
+  },
+  {
+   "district": "61A",
+   "name": "Katie Jones",
+   "party": "DFL"
+  },
+  {
+   "district": "61B",
+   "name": "Jamie Long",
+   "party": "DFL"
+  },
+  {
+   "district": "62A",
+   "name": "Anquam Mahamoud",
+   "party": "DFL"
+  },
+  {
+   "district": "62B",
+   "name": "Aisha Gomez",
+   "party": "DFL"
+  },
+  {
+   "district": "63A",
+   "name": "Samantha Sencer-Mura",
+   "party": "DFL"
+  },
+  {
+   "district": "63B",
+   "name": "Emma Greenman",
+   "party": "DFL"
+  },
+  {
+   "district": "64A",
+   "name": "Meg Luger-Nikolai",
+   "party": "DFL"
+  },
+  {
+   "district": "64B",
+   "name": "Dave Pinto",
+   "party": "DFL"
+  },
+  {
+   "district": "65A",
+   "name": "Samakab Hussein",
+   "party": "DFL"
+  },
+  {
+   "district": "65B",
+   "name": "Sebastian Ellefson",
+   "party": "DFL"
+  },
+  {
+   "district": "66A",
+   "name": "Leigh Finke",
+   "party": "DFL"
+  },
+  {
+   "district": "66B",
+   "name": "Athena Hollins",
+   "party": "DFL"
+  },
+  {
+   "district": "67A",
+   "name": "Liz Lee",
+   "party": "DFL"
+  },
+  {
+   "district": "67B",
+   "name": "Jay Xiong",
+   "party": "DFL"
+  }
+ ],
+ "caveat": "Names/districts cross-checked LRL official 95th-session records vs certified winners; party from election results. Striemer (10A) spelling per official sources. Leadership preliminary until session begins. No grades."
+}

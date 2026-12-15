@@ -1,0 +1,445 @@
+{
+ "state": "Minnesota",
+ "preview": true,
+ "built": "2026-12-14",
+ "county_count": 87,
+ "population_source": "2020 Census (PL 94-171)",
+ "state_population_2020": 5706494,
+ "counties": [
+  {
+   "name": "Aitkin",
+   "seat": "Aitkin",
+   "population_2020": 15697
+  },
+  {
+   "name": "Anoka",
+   "seat": "Anoka",
+   "population_2020": 363887
+  },
+  {
+   "name": "Becker",
+   "seat": "Detroit Lakes",
+   "population_2020": 35183
+  },
+  {
+   "name": "Beltrami",
+   "seat": "Bemidji",
+   "population_2020": 46228
+  },
+  {
+   "name": "Benton",
+   "seat": "Foley",
+   "population_2020": 41379
+  },
+  {
+   "name": "Big Stone",
+   "seat": "Ortonville",
+   "population_2020": 5166
+  },
+  {
+   "name": "Blue Earth",
+   "seat": "Mankato",
+   "population_2020": 69112
+  },
+  {
+   "name": "Brown",
+   "seat": "New Ulm",
+   "population_2020": 25912
+  },
+  {
+   "name": "Carlton",
+   "seat": "Carlton",
+   "population_2020": 36207
+  },
+  {
+   "name": "Carver",
+   "seat": "Chaska",
+   "population_2020": 106922
+  },
+  {
+   "name": "Cass",
+   "seat": "Walker",
+   "population_2020": 30066
+  },
+  {
+   "name": "Chippewa",
+   "seat": "Montevideo",
+   "population_2020": 12598
+  },
+  {
+   "name": "Chisago",
+   "seat": "Center City",
+   "population_2020": 56621
+  },
+  {
+   "name": "Clay",
+   "seat": "Moorhead",
+   "population_2020": 65318
+  },
+  {
+   "name": "Clearwater",
+   "seat": "Bagley",
+   "population_2020": 8524
+  },
+  {
+   "name": "Cook",
+   "seat": "Grand Marais",
+   "population_2020": 5600
+  },
+  {
+   "name": "Cottonwood",
+   "seat": "Windom",
+   "population_2020": 11517
+  },
+  {
+   "name": "Crow Wing",
+   "seat": "Brainerd",
+   "population_2020": 66123
+  },
+  {
+   "name": "Dakota",
+   "seat": "Hastings",
+   "population_2020": 439882
+  },
+  {
+   "name": "Dodge",
+   "seat": "Mantorville",
+   "population_2020": 20867
+  },
+  {
+   "name": "Douglas",
+   "seat": "Alexandria",
+   "population_2020": 39006
+  },
+  {
+   "name": "Faribault",
+   "seat": "Blue Earth",
+   "population_2020": 13921
+  },
+  {
+   "name": "Fillmore",
+   "seat": "Preston",
+   "population_2020": 21228
+  },
+  {
+   "name": "Freeborn",
+   "seat": "Albert Lea",
+   "population_2020": 30895
+  },
+  {
+   "name": "Goodhue",
+   "seat": "Red Wing",
+   "population_2020": 47582
+  },
+  {
+   "name": "Grant",
+   "seat": "Elbow Lake",
+   "population_2020": 6074
+  },
+  {
+   "name": "Hennepin",
+   "seat": "Minneapolis",
+   "population_2020": 1281565
+  },
+  {
+   "name": "Houston",
+   "seat": "Caledonia",
+   "population_2020": 18843
+  },
+  {
+   "name": "Hubbard",
+   "seat": "Park Rapids",
+   "population_2020": 21344
+  },
+  {
+   "name": "Isanti",
+   "seat": "Cambridge",
+   "population_2020": 41135
+  },
+  {
+   "name": "Itasca",
+   "seat": "Grand Rapids",
+   "population_2020": 45014
+  },
+  {
+   "name": "Jackson",
+   "seat": "Jackson",
+   "population_2020": 9989
+  },
+  {
+   "name": "Kanabec",
+   "seat": "Mora",
+   "population_2020": 16032
+  },
+  {
+   "name": "Kandiyohi",
+   "seat": "Willmar",
+   "population_2020": 43732
+  },
+  {
+   "name": "Kittson",
+   "seat": "Hallock",
+   "population_2020": 4207
+  },
+  {
+   "name": "Koochiching",
+   "seat": "International Falls",
+   "population_2020": 12062
+  },
+  {
+   "name": "Lac qui Parle",
+   "seat": "Madison",
+   "population_2020": 6719
+  },
+  {
+   "name": "Lake",
+   "seat": "Two Harbors",
+   "population_2020": 10905
+  },
+  {
+   "name": "Lake of the Woods",
+   "seat": "Baudette",
+   "population_2020": 3763
+  },
+  {
+   "name": "Le Sueur",
+   "seat": "Le Center",
+   "population_2020": 28674
+  },
+  {
+   "name": "Lincoln",
+   "seat": "Ivanhoe",
+   "population_2020": 5640
+  },
+  {
+   "name": "Lyon",
+   "seat": "Marshall",
+   "population_2020": 25269
+  },
+  {
+   "name": "Mahnomen",
+   "seat": "Mahnomen",
+   "population_2020": 5411
+  },
+  {
+   "name": "Marshall",
+   "seat": "Warren",
+   "population_2020": 9040
+  },
+  {
+   "name": "Martin",
+   "seat": "Fairmont",
+   "population_2020": 20025
+  },
+  {
+   "name": "McLeod",
+   "seat": "Glencoe",
+   "population_2020": 36771
+  },
+  {
+   "name": "Meeker",
+   "seat": "Litchfield",
+   "population_2020": 23400
+  },
+  {
+   "name": "Mille Lacs",
+   "seat": "Milaca",
+   "population_2020": 26459
+  },
+  {
+   "name": "Morrison",
+   "seat": "Little Falls",
+   "population_2020": 34010
+  },
+  {
+   "name": "Mower",
+   "seat": "Austin",
+   "population_2020": 40029
+  },
+  {
+   "name": "Murray",
+   "seat": "Slayton",
+   "population_2020": 8179
+  },
+  {
+   "name": "Nicollet",
+   "seat": "St. Peter",
+   "population_2020": 34454
+  },
+  {
+   "name": "Nobles",
+   "seat": "Worthington",
+   "population_2020": 22290
+  },
+  {
+   "name": "Norman",
+   "seat": "Ada",
+   "population_2020": 6441
+  },
+  {
+   "name": "Olmsted",
+   "seat": "Rochester",
+   "population_2020": 162847
+  },
+  {
+   "name": "Otter Tail",
+   "seat": "Fergus Falls",
+   "population_2020": 60081
+  },
+  {
+   "name": "Pennington",
+   "seat": "Thief River Falls",
+   "population_2020": 13992
+  },
+  {
+   "name": "Pine",
+   "seat": "Pine City",
+   "population_2020": 28876
+  },
+  {
+   "name": "Pipestone",
+   "seat": "Pipestone",
+   "population_2020": 9424
+  },
+  {
+   "name": "Polk",
+   "seat": "Crookston",
+   "population_2020": 31192
+  },
+  {
+   "name": "Pope",
+   "seat": "Glenwood",
+   "population_2020": 11308
+  },
+  {
+   "name": "Ramsey",
+   "seat": "Saint Paul",
+   "population_2020": 552352
+  },
+  {
+   "name": "Red Lake",
+   "seat": "Red Lake Falls",
+   "population_2020": 3935
+  },
+  {
+   "name": "Redwood",
+   "seat": "Redwood Falls",
+   "population_2020": 15425
+  },
+  {
+   "name": "Renville",
+   "seat": "Olivia",
+   "population_2020": 14723
+  },
+  {
+   "name": "Rice",
+   "seat": "Faribault",
+   "population_2020": 67097
+  },
+  {
+   "name": "Rock",
+   "seat": "Luverne",
+   "population_2020": 9704
+  },
+  {
+   "name": "Roseau",
+   "seat": "Roseau",
+   "population_2020": 15331
+  },
+  {
+   "name": "Scott",
+   "seat": "Shakopee",
+   "population_2020": 150928
+  },
+  {
+   "name": "Sherburne",
+   "seat": "Elk River",
+   "population_2020": 97183
+  },
+  {
+   "name": "Sibley",
+   "seat": "Gaylord",
+   "population_2020": 14836
+  },
+  {
+   "name": "St. Louis",
+   "seat": "Duluth",
+   "population_2020": 200231
+  },
+  {
+   "name": "Stearns",
+   "seat": "St. Cloud",
+   "population_2020": 158292
+  },
+  {
+   "name": "Steele",
+   "seat": "Owatonna",
+   "population_2020": 37406
+  },
+  {
+   "name": "Stevens",
+   "seat": "Morris",
+   "population_2020": 9671
+  },
+  {
+   "name": "Swift",
+   "seat": "Benson",
+   "population_2020": 9838
+  },
+  {
+   "name": "Todd",
+   "seat": "Long Prairie",
+   "population_2020": 25262
+  },
+  {
+   "name": "Traverse",
+   "seat": "Wheaton",
+   "population_2020": 3360
+  },
+  {
+   "name": "Wabasha",
+   "seat": "Wabasha",
+   "population_2020": 21387
+  },
+  {
+   "name": "Wadena",
+   "seat": "Wadena",
+   "population_2020": 14065
+  },
+  {
+   "name": "Waseca",
+   "seat": "Waseca",
+   "population_2020": 18968
+  },
+  {
+   "name": "Washington",
+   "seat": "Stillwater",
+   "population_2020": 267568
+  },
+  {
+   "name": "Watonwan",
+   "seat": "St. James",
+   "population_2020": 11253
+  },
+  {
+   "name": "Wilkin",
+   "seat": "Breckenridge",
+   "population_2020": 6506
+  },
+  {
+   "name": "Winona",
+   "seat": "Winona",
+   "population_2020": 49671
+  },
+  {
+   "name": "Wright",
+   "seat": "Buffalo",
+   "population_2020": 141337
+  },
+  {
+   "name": "Yellow Medicine",
+   "seat": "Granite Falls",
+   "population_2020": 9528
+  }
+ ]
+}

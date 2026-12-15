@@ -1,0 +1,150 @@
+{
+ "state": "Minnesota",
+ "preview": true,
+ "built": "2026-12-14",
+ "election": "2026-11-03",
+ "certification": "State Canvassing Board certified Nov 19, 2026; Congressional District 1 and Senate District 4 recounts certified Dec 8, 2026, no winners changed. Ballots cast 2,851,615 (64.74% of eligible voters).",
+ "governor": {
+  "winner": "Amy Klobuchar / Ben Schierer (DFL)",
+  "votes": 1570672,
+  "share": 55.48,
+  "runner_up": "Lisa Demuth / Ryan Wilson (R)",
+  "runner_up_votes": 1206705,
+  "runner_up_share": 42.62,
+  "third": "Steven Young / Jane Kirby (Green) 51,432, 1.82%",
+  "note": "Open seat; Tim Walz (DFL) did not seek a third term. Term begins Jan 4, 2027. Klobuchar's U.S. Senate seat to be filled under vacancy statute; no appointee named in sources checked Dec 14."
+ },
+ "us_senate": {
+  "up_in_2026": true,
+  "winner": "Peggy Flanagan (DFL)",
+  "votes": 1521835,
+  "share": 53.72,
+  "runner_up": "Michele Tafoya (R)",
+  "runner_up_votes": 1233592,
+  "runner_up_share": 43.55,
+  "note": "Class 2 seat; Tina Smith (DFL) did not seek re-election. DFL hold."
+ },
+ "statewide": [
+  {
+   "office": "Secretary of State",
+   "winner": "Steve Simon (DFL, incumbent)",
+   "votes": 1530090,
+   "share": 54.72,
+   "runner_up": "Tad Jude (R)",
+   "runner_up_votes": 1168719,
+   "runner_up_share": 41.8
+  },
+  {
+   "office": "State Auditor",
+   "winner": "Zack Filipovich (DFL)",
+   "votes": 1474891,
+   "share": 52.94,
+   "runner_up": "Scott Jensen (R)",
+   "runner_up_votes": 1230300,
+   "runner_up_share": 44.16
+  },
+  {
+   "office": "Attorney General",
+   "winner": "Keith Ellison (DFL, incumbent)",
+   "votes": 1521927,
+   "share": 54.31,
+   "runner_up": "Ronald J. Schutz (R)",
+   "runner_up_votes": 1276321,
+   "runner_up_share": 45.54
+  }
+ ],
+ "us_house": {
+  "composition_after": "5 DFL-3 R",
+  "composition_before": "4-4",
+  "districts": [
+   {
+    "district": 1,
+    "winner": "Jake Johnson (DFL)",
+    "votes": 163154,
+    "share": 50.0,
+    "runner_up": "Brad Finstad (R, incumbent)",
+    "runner_up_votes": 162837,
+    "note": "DFL gain; recount certified Dec 8, 2026, margin 317"
+   },
+   {
+    "district": 2,
+    "winner": "Matt Little (DFL)",
+    "share": 57.1,
+    "runner_up": "Eric Pratt (R)",
+    "runner_up_share": 42.8
+   },
+   {
+    "district": 3,
+    "winner": "Kelly Morrison (DFL, incumbent)",
+    "share": 64.0,
+    "runner_up": "Tyler Bass (R)",
+    "runner_up_share": 35.9
+   },
+   {
+    "district": 4,
+    "winner": "Betty McCollum (DFL, incumbent)",
+    "share": 73.1,
+    "runner_up": "Paul Wikstrom (R)",
+    "runner_up_share": 26.8
+   },
+   {
+    "district": 5,
+    "winner": "Ilhan Omar (DFL, incumbent)",
+    "share": 76.5,
+    "runner_up": "Nagel (R)",
+    "runner_up_share": 16.2,
+    "note": "Runner-up first name differed between secondary sources; surname only."
+   },
+   {
+    "district": 6,
+    "winner": "Tom Emmer (R, incumbent)",
+    "share": 55.7,
+    "runner_up": "Doug Chapin (DFL)",
+    "runner_up_share": 44.2
+   },
+   {
+    "district": 7,
+    "winner": "Michelle Fischbach (R, incumbent)",
+    "share": 64.9,
+    "runner_up": "Erik Osberg (DFL)",
+    "runner_up_share": 35.0
+   },
+   {
+    "district": 8,
+    "winner": "Pete Stauber (R, incumbent)",
+    "share": 53.0,
+    "runner_up": "Trina Swanson (DFL)",
+    "runner_up_share": 46.9
+   }
+  ]
+ },
+ "amendments": [
+  {
+   "name": "Constitutional Amendment 1 - Increasing funding to school districts (permanent school fund, effective July 1, 2027)",
+   "result": "passed",
+   "yes": 2069087,
+   "no": 666712,
+   "blank": 115816,
+   "yes_share_of_question": 75.63,
+   "yes_share_of_all_ballots": 72.56,
+   "total_ballots": 2851615,
+   "referred_by": "House File 3900, Laws 2026 Chapter 114; House 134-0, Senate 43-24, May 16, 2026"
+  }
+ ],
+ "legislature": {
+  "body": "95th Minnesota Legislature, convenes Jan 12, 2027",
+  "senate": "39 DFL-28 R (was 34-33)",
+  "house": "77 DFL-57 R (was 67-67)",
+  "recounts": "SD4 Peterson (R) over Kupec (DFL) by 5 after recount, certified Dec 8; SD33 Housley (R) certified Nov 19; HD32A West (R) over Matchett (DFL) by 13 after recount"
+ },
+ "judicial": {
+  "supreme_court": "2 seats up, both uncontested incumbents re-elected: Sarah Hennesy (Seat 1, 98.94%), Paul Thissen (Seat 4, 99.00%)",
+  "court_of_appeals": "5 seats up, all uncontested incumbents re-elected: Bentley (1), Bond (7), Cochran (13), Ross (15), Harris (18)",
+  "note": "District court races not listed in preview."
+ },
+ "caveats": [
+  "U.S. House shares other than District 1 are rounded cross-checked shares, not re-pulled vote totals.",
+  "Local offices and district court judges not listed.",
+  "No lawmaker grades exist for Minnesota."
+ ]
+}
