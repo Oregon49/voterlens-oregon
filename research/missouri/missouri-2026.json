@@ -1,0 +1,1279 @@
+{
+ "state": "Missouri",
+ "preview": true,
+ "built": "2026-12-14",
+ "certification": "Board of Canvassers certified Nov 3, 2026 general election Dec 4, 2026 (MO SOS)",
+ "us_senate_2026": "No election \u2014 Hawley next 2030, Schmitt next 2028",
+ "statewide": {
+  "auditor": {
+   "winner": "Scott Fitzpatrick (R, incumbent)",
+   "pct": 50.9,
+   "others": "Quentin Wilson (D) 46.5%; Dustin Coffell (L) 2.6%"
+  }
+ },
+ "us_house": [
+  {
+   "district": 1,
+   "winner": "Wesley Bell (D)",
+   "pct": 81.5
+  },
+  {
+   "district": 2,
+   "winner": "Fred Wellman (D) \u2014 flip",
+   "pct": 51.1
+  },
+  {
+   "district": 3,
+   "winner": "Bob Onder (R)",
+   "pct": 52.9
+  },
+  {
+   "district": 4,
+   "winner": "Mark Alford (R)",
+   "pct": 61.5
+  },
+  {
+   "district": 5,
+   "winner": "Emanuel Cleaver (D)",
+   "pct": 69.5
+  },
+  {
+   "district": 6,
+   "winner": "Chris Stigall (R)",
+   "pct": 58.7
+  },
+  {
+   "district": 7,
+   "winner": "Eric Burlison (R)",
+   "pct": 62.2
+  },
+  {
+   "district": 8,
+   "winner": "Jason Smith (R)",
+   "pct": 67.7
+  }
+ ],
+ "legislature": {
+  "senate": {
+   "seats": 34,
+   "composition": "22R-12D",
+   "before": "24R-10D"
+  },
+  "house": {
+   "seats": 163,
+   "composition": "95R-68D",
+   "before": "111R-52D"
+  },
+  "supermajority": "Lost in both chambers (needs 23 Senate / 109 House to override)"
+ },
+ "measures_2026": [
+  {
+   "election": "2026-08-04",
+   "name": "Amendment 1 \u2014 parks/soil & water sales tax renewal (0.1%, 10 yrs)",
+   "result": "Passed",
+   "yes_pct": 82.3
+  },
+  {
+   "election": "2026-08-04",
+   "name": "Amendment 2 \u2014 elected charter-county assessors",
+   "result": "Passed",
+   "yes_pct": 76.9
+  },
+  {
+   "election": "2026-08-04",
+   "name": "Amendment 4 \u2014 congressional-district majority for citizen amendments",
+   "result": "Failed",
+   "yes_pct": 19.7
+  },
+  {
+   "election": "2026-08-04",
+   "name": "Amendment 5 \u2014 income-tax phase-out / sales-tax changes",
+   "result": "Failed",
+   "yes_pct": 16.7
+  },
+  {
+   "election": "2026-11-03",
+   "name": "Amendment 3 \u2014 prohibit abortion in most cases; bar gender-transition procedures for minors",
+   "result": "Failed",
+   "yes_pct": 44.6
+  },
+  {
+   "election": "2026-11-03",
+   "name": "Amendment 6 \u2014 initiative/referendum protections; 80% + voter approval to change voter-approved initiatives",
+   "result": "Passed",
+   "yes_pct": 59.9
+  },
+  {
+   "election": "2026-11-03",
+   "name": "Amendment 7 \u2014 Show-Me Prosperity Fund endowment to replace state taxes",
+   "result": "Failed",
+   "yes_pct": 39.5
+  },
+  {
+   "election": "2026-11-03",
+   "name": "Amendment 8 \u2014 elected county sheriffs; removal limits",
+   "result": "Passed",
+   "yes_pct": 51.0
+  },
+  {
+   "election": "2026-11-03",
+   "name": "Proposition A \u2014 referendum on 2025 congressional map (HB 1)",
+   "result": "Failed (map rejected; 2022 map stays)",
+   "yes_pct": 38.2
+  }
+ ],
+ "retention_2026": [
+  {
+   "judge": "Paul C. Wilson",
+   "court": "Supreme Court",
+   "yes_pct": 62.8,
+   "result": "Retained"
+  },
+  {
+   "judge": "Virginia W. Lay",
+   "court": "Court of Appeals, Eastern",
+   "yes_pct": 63.3,
+   "result": "Retained"
+  },
+  {
+   "judge": "Rebeca Navarro-McKelvey",
+   "court": "Court of Appeals, Eastern",
+   "yes_pct": 64.4,
+   "result": "Retained"
+  },
+  {
+   "judge": "Angela Turner Quigless",
+   "court": "Court of Appeals, Eastern",
+   "yes_pct": 66.3,
+   "result": "Retained"
+  },
+  {
+   "judge": "Lisa White Hardwick",
+   "court": "Court of Appeals, Western",
+   "yes_pct": null,
+   "result": "Retained (district % not verified in preview)"
+  },
+  {
+   "judge": "Matthew P. Hamner",
+   "court": "Court of Appeals, Southern",
+   "yes_pct": 72.6,
+   "result": "Retained"
+  }
+ ],
+ "counties": [
+  "Adair",
+  "Andrew",
+  "Atchison",
+  "Audrain",
+  "Barry",
+  "Barton",
+  "Bates",
+  "Benton",
+  "Bollinger",
+  "Boone",
+  "Buchanan",
+  "Butler",
+  "Caldwell",
+  "Callaway",
+  "Camden",
+  "Cape Girardeau",
+  "Carroll",
+  "Carter",
+  "Cass",
+  "Cedar",
+  "Chariton",
+  "Christian",
+  "Clark",
+  "Clay",
+  "Clinton",
+  "Cole",
+  "Cooper",
+  "Crawford",
+  "Dade",
+  "Dallas",
+  "Daviess",
+  "DeKalb",
+  "Dent",
+  "Douglas",
+  "Dunklin",
+  "Franklin",
+  "Gasconade",
+  "Gentry",
+  "Greene",
+  "Grundy",
+  "Harrison",
+  "Henry",
+  "Hickory",
+  "Holt",
+  "Howard",
+  "Howell",
+  "Iron",
+  "Jackson",
+  "Jasper",
+  "Jefferson",
+  "Johnson",
+  "Knox",
+  "Laclede",
+  "Lafayette",
+  "Lawrence",
+  "Lewis",
+  "Lincoln",
+  "Linn",
+  "Livingston",
+  "McDonald",
+  "Macon",
+  "Madison",
+  "Maries",
+  "Marion",
+  "Mercer",
+  "Miller",
+  "Mississippi",
+  "Moniteau",
+  "Monroe",
+  "Montgomery",
+  "Morgan",
+  "New Madrid",
+  "Newton",
+  "Nodaway",
+  "Oregon",
+  "Osage",
+  "Ozark",
+  "Pemiscot",
+  "Perry",
+  "Pettis",
+  "Phelps",
+  "Pike",
+  "Platte",
+  "Polk",
+  "Pulaski",
+  "Putnam",
+  "Ralls",
+  "Randolph",
+  "Ray",
+  "Reynolds",
+  "Ripley",
+  "St. Charles",
+  "St. Clair",
+  "St. Francois",
+  "Ste. Genevieve",
+  "St. Louis",
+  "Saline",
+  "Schuyler",
+  "Scotland",
+  "Scott",
+  "Shannon",
+  "Shelby",
+  "Stoddard",
+  "Stone",
+  "Sullivan",
+  "Taney",
+  "Texas",
+  "Vernon",
+  "Warren",
+  "Washington",
+  "Wayne",
+  "Webster",
+  "Worth",
+  "Wright"
+ ],
+ "independent_city": "City of St. Louis",
+ "courts": "Supreme Court 7 judges; Court of Appeals 32 judges, 3 districts (Eastern/St. Louis, Western/Kansas City, Southern/Springfield); 46 judicial circuits covering 114 counties + St. Louis City; Nonpartisan Court Plan retention for appellate + 6 circuits",
+ "initiative_referendum": "Mo. Const. Art. III \u00a7\u00a749-53: constitutional amendment initiative 8%, statutory initiative 5%, referendum 5% \u2014 of legal voters (basis: last gubernatorial vote) in each of two-thirds of congressional districts (6 of 8); initiative filed \u22656 months before election; referendum \u226490 days after adjournment; simple statewide majority passes. Amendment 6 (2026) adds fundamental-right/80% protections.",
+ "roster": {
+  "senate": [
+   {
+    "district": 1,
+    "name": "Doug Beck",
+    "party": "D"
+   },
+   {
+    "district": 2,
+    "name": "Nick Schroer",
+    "party": "R"
+   },
+   {
+    "district": 3,
+    "name": "Mike Henderson",
+    "party": "R"
+   },
+   {
+    "district": 4,
+    "name": "Gina Mitten",
+    "party": "D"
+   },
+   {
+    "district": 5,
+    "name": "Steven Roberts",
+    "party": "D"
+   },
+   {
+    "district": 6,
+    "name": "Jake Vogel",
+    "party": "R"
+   },
+   {
+    "district": 7,
+    "name": "Patty Lewis",
+    "party": "D"
+   },
+   {
+    "district": 8,
+    "name": "Keri Ingle",
+    "party": "D"
+   },
+   {
+    "district": 9,
+    "name": "Barbara Washington",
+    "party": "D"
+   },
+   {
+    "district": 10,
+    "name": "Mike Deering",
+    "party": "R"
+   },
+   {
+    "district": 11,
+    "name": "Joe Nicola",
+    "party": "R"
+   },
+   {
+    "district": 12,
+    "name": "Rusty Black",
+    "party": "R"
+   },
+   {
+    "district": 13,
+    "name": "Angela Mosley",
+    "party": "D"
+   },
+   {
+    "district": 14,
+    "name": "Raychel Proudie",
+    "party": "D"
+   },
+   {
+    "district": 15,
+    "name": "David Gregory",
+    "party": "R"
+   },
+   {
+    "district": 16,
+    "name": "Bill Hardwick",
+    "party": "R"
+   },
+   {
+    "district": 17,
+    "name": "Maggie Nurrenbern",
+    "party": "D"
+   },
+   {
+    "district": 18,
+    "name": "Greg Sharpe",
+    "party": "R"
+   },
+   {
+    "district": 19,
+    "name": "Stephen Webber",
+    "party": "D"
+   },
+   {
+    "district": 20,
+    "name": "Lori Rook",
+    "party": "R"
+   },
+   {
+    "district": 21,
+    "name": "Kurtis Gregory",
+    "party": "R"
+   },
+   {
+    "district": 22,
+    "name": "Jim Avery",
+    "party": "R"
+   },
+   {
+    "district": 23,
+    "name": "Adam Schnelting",
+    "party": "R"
+   },
+   {
+    "district": 24,
+    "name": "Tracy McCreery",
+    "party": "D"
+   },
+   {
+    "district": 25,
+    "name": "Jason Bean",
+    "party": "R"
+   },
+   {
+    "district": 26,
+    "name": "Ben Brown",
+    "party": "R"
+   },
+   {
+    "district": 27,
+    "name": "Jamie Burger",
+    "party": "R"
+   },
+   {
+    "district": 28,
+    "name": "Sam Alexander",
+    "party": "R"
+   },
+   {
+    "district": 29,
+    "name": "Mike Moon",
+    "party": "R"
+   },
+   {
+    "district": 30,
+    "name": "Betsy Fogle",
+    "party": "D"
+   },
+   {
+    "district": 31,
+    "name": "Rick Brattin",
+    "party": "R"
+   },
+   {
+    "district": 32,
+    "name": "Jill Carter",
+    "party": "R"
+   },
+   {
+    "district": 33,
+    "name": "Brad Hudson",
+    "party": "R"
+   },
+   {
+    "district": 34,
+    "name": "Mike Jones",
+    "party": "R"
+   }
+  ],
+  "house": [
+   {
+    "district": 1,
+    "name": "Jeff Farnan",
+    "party": "R"
+   },
+   {
+    "district": 2,
+    "name": "Phillip Fox",
+    "party": "R"
+   },
+   {
+    "district": 3,
+    "name": "Jeremy Mosley",
+    "party": "R"
+   },
+   {
+    "district": 4,
+    "name": "Keith Gudehus",
+    "party": "R"
+   },
+   {
+    "district": 5,
+    "name": "Roth McElvain",
+    "party": "R"
+   },
+   {
+    "district": 6,
+    "name": "Kelly Gatts",
+    "party": "R"
+   },
+   {
+    "district": 7,
+    "name": "Jeremy Clevenger",
+    "party": "R"
+   },
+   {
+    "district": 8,
+    "name": "Josh Hurlbert",
+    "party": "R"
+   },
+   {
+    "district": 9,
+    "name": "Dean Van Schoiack",
+    "party": "R"
+   },
+   {
+    "district": 10,
+    "name": "Paul Gatewood",
+    "party": "R"
+   },
+   {
+    "district": 11,
+    "name": "Taylor Crouse",
+    "party": "R"
+   },
+   {
+    "district": 12,
+    "name": "Tracey Steele",
+    "party": "D"
+   },
+   {
+    "district": 13,
+    "name": "John Elliott",
+    "party": "R"
+   },
+   {
+    "district": 14,
+    "name": "Ashley Aune",
+    "party": "D"
+   },
+   {
+    "district": 15,
+    "name": "Ken Jamison",
+    "party": "D"
+   },
+   {
+    "district": 16,
+    "name": "Dan Kinate",
+    "party": "D"
+   },
+   {
+    "district": 17,
+    "name": "Susan Hoisington",
+    "party": "D"
+   },
+   {
+    "district": 18,
+    "name": "Eric Woods",
+    "party": "D"
+   },
+   {
+    "district": 19,
+    "name": "Wick Thomas",
+    "party": "D"
+   },
+   {
+    "district": 20,
+    "name": "Jeff Spicer",
+    "party": "D"
+   },
+   {
+    "district": 21,
+    "name": "Will Jobe",
+    "party": "D"
+   },
+   {
+    "district": 22,
+    "name": "Yolanda Young",
+    "party": "D"
+   },
+   {
+    "district": 23,
+    "name": "Tony Van Trece",
+    "party": "D"
+   },
+   {
+    "district": 24,
+    "name": "Kevin Garner",
+    "party": "D"
+   },
+   {
+    "district": 25,
+    "name": "Pattie Mansur",
+    "party": "D"
+   },
+   {
+    "district": 26,
+    "name": "Tiffany Price",
+    "party": "D"
+   },
+   {
+    "district": 27,
+    "name": "Melissa Douglas",
+    "party": "D"
+   },
+   {
+    "district": 28,
+    "name": "Donna Barnes",
+    "party": "D"
+   },
+   {
+    "district": 29,
+    "name": "Tedi Rowland",
+    "party": "D"
+   },
+   {
+    "district": 30,
+    "name": "Kevin Grover",
+    "party": "D"
+   },
+   {
+    "district": 31,
+    "name": "Justin Geiser",
+    "party": "D"
+   },
+   {
+    "district": 32,
+    "name": "Mike Todd",
+    "party": "R"
+   },
+   {
+    "district": 33,
+    "name": "Carolyn Caton",
+    "party": "R"
+   },
+   {
+    "district": 34,
+    "name": "Kemp Strickler",
+    "party": "D"
+   },
+   {
+    "district": 35,
+    "name": "Michael Scott",
+    "party": "D"
+   },
+   {
+    "district": 36,
+    "name": "Anthony Ealy",
+    "party": "D"
+   },
+   {
+    "district": 37,
+    "name": "Karissa Varga",
+    "party": "D"
+   },
+   {
+    "district": 38,
+    "name": "Martin Jacobs",
+    "party": "D"
+   },
+   {
+    "district": 39,
+    "name": "Mark Meirath",
+    "party": "R"
+   },
+   {
+    "district": 40,
+    "name": "Chad Perkins",
+    "party": "R"
+   },
+   {
+    "district": 41,
+    "name": "Doyle Justus",
+    "party": "R"
+   },
+   {
+    "district": 42,
+    "name": "Jeff Myers",
+    "party": "R"
+   },
+   {
+    "district": 43,
+    "name": "Brendan Webber",
+    "party": "R"
+   },
+   {
+    "district": 44,
+    "name": "John Martin",
+    "party": "R"
+   },
+   {
+    "district": 45,
+    "name": "Kathy Steinhoff",
+    "party": "D"
+   },
+   {
+    "district": 46,
+    "name": "David Tyson Smith",
+    "party": "D"
+   },
+   {
+    "district": 47,
+    "name": "Adrian Plank",
+    "party": "D"
+   },
+   {
+    "district": 48,
+    "name": "Tim Taylor",
+    "party": "R"
+   },
+   {
+    "district": 49,
+    "name": "Jim Schulte",
+    "party": "R"
+   },
+   {
+    "district": 50,
+    "name": "Gregg Bush",
+    "party": "D"
+   },
+   {
+    "district": 51,
+    "name": "Stephanie Gooden",
+    "party": "R"
+   },
+   {
+    "district": 52,
+    "name": "Israel Baeza",
+    "party": "R"
+   },
+   {
+    "district": 53,
+    "name": "Terry Thompson",
+    "party": "R"
+   },
+   {
+    "district": 54,
+    "name": "Brandon Phelps",
+    "party": "R"
+   },
+   {
+    "district": 55,
+    "name": "Bill Irwin",
+    "party": "R"
+   },
+   {
+    "district": 56,
+    "name": "Staci Czar",
+    "party": "D"
+   },
+   {
+    "district": 57,
+    "name": "Matt Sergent",
+    "party": "R"
+   },
+   {
+    "district": 58,
+    "name": "Willard Haley",
+    "party": "R"
+   },
+   {
+    "district": 59,
+    "name": "Carrie Tergin",
+    "party": "R"
+   },
+   {
+    "district": 60,
+    "name": "Suzanne Luther",
+    "party": "D"
+   },
+   {
+    "district": 61,
+    "name": "Bruce Sassmann",
+    "party": "R"
+   },
+   {
+    "district": 62,
+    "name": "Sherri Gallick",
+    "party": "R"
+   },
+   {
+    "district": 63,
+    "name": "Tony Lovasco",
+    "party": "R"
+   },
+   {
+    "district": 64,
+    "name": "Deanna Self",
+    "party": "R"
+   },
+   {
+    "district": 65,
+    "name": "Wendy Hausman",
+    "party": "R"
+   },
+   {
+    "district": 66,
+    "name": "Marlene Terry",
+    "party": "D"
+   },
+   {
+    "district": 67,
+    "name": "Tonya Rush",
+    "party": "D"
+   },
+   {
+    "district": 68,
+    "name": "Kem Smith",
+    "party": "D"
+   },
+   {
+    "district": 69,
+    "name": "Scott Miller",
+    "party": "R"
+   },
+   {
+    "district": 70,
+    "name": "Stephanie Boykin",
+    "party": "D"
+   },
+   {
+    "district": 71,
+    "name": "Nicole Greer",
+    "party": "D"
+   },
+   {
+    "district": 72,
+    "name": "Patrick Wroblewski",
+    "party": "D"
+   },
+   {
+    "district": 73,
+    "name": "Kennedy Moore",
+    "party": "D"
+   },
+   {
+    "district": 74,
+    "name": "Marla Smith",
+    "party": "D"
+   },
+   {
+    "district": 75,
+    "name": "Chanel Mosley",
+    "party": "D"
+   },
+   {
+    "district": 76,
+    "name": "Marlon Anderson",
+    "party": "D"
+   },
+   {
+    "district": 77,
+    "name": "Kimberly-Ann Collins",
+    "party": "D"
+   },
+   {
+    "district": 78,
+    "name": "Marty Murray",
+    "party": "D"
+   },
+   {
+    "district": 79,
+    "name": "Rachel D'Souza",
+    "party": "D"
+   },
+   {
+    "district": 80,
+    "name": "Elizabeth Fuchs",
+    "party": "D"
+   },
+   {
+    "district": 81,
+    "name": "Jimmy Lappe",
+    "party": "D"
+   },
+   {
+    "district": 82,
+    "name": "Nick Kimble",
+    "party": "D"
+   },
+   {
+    "district": 83,
+    "name": "Ray Reed",
+    "party": "D"
+   },
+   {
+    "district": 84,
+    "name": "Del Taylor",
+    "party": "D"
+   },
+   {
+    "district": 85,
+    "name": "Yolonda Fountain Henderson",
+    "party": "D"
+   },
+   {
+    "district": 86,
+    "name": "Jeff Hales",
+    "party": "D"
+   },
+   {
+    "district": 87,
+    "name": "Connie Steinmetz",
+    "party": "D"
+   },
+   {
+    "district": 88,
+    "name": "Holly Jones",
+    "party": "R"
+   },
+   {
+    "district": 89,
+    "name": "George Hruza",
+    "party": "R"
+   },
+   {
+    "district": 90,
+    "name": "Mark Boyko",
+    "party": "D"
+   },
+   {
+    "district": 91,
+    "name": "Jo Doll",
+    "party": "D"
+   },
+   {
+    "district": 92,
+    "name": "Michael Burton",
+    "party": "D"
+   },
+   {
+    "district": 93,
+    "name": "Bridget Walsh Moore",
+    "party": "D"
+   },
+   {
+    "district": 94,
+    "name": "Cathy Summers",
+    "party": "D"
+   },
+   {
+    "district": 95,
+    "name": "Bob Mahacek",
+    "party": "R"
+   },
+   {
+    "district": 96,
+    "name": "Matt Vitale",
+    "party": "D"
+   },
+   {
+    "district": 97,
+    "name": "David Robertson",
+    "party": "R"
+   },
+   {
+    "district": 98,
+    "name": "Jaclyn Zimmermann",
+    "party": "D"
+   },
+   {
+    "district": 99,
+    "name": "Tori Schafer",
+    "party": "D"
+   },
+   {
+    "district": 100,
+    "name": "Mary Ann Perkins",
+    "party": "D"
+   },
+   {
+    "district": 101,
+    "name": "Paul Lentz",
+    "party": "D"
+   },
+   {
+    "district": 102,
+    "name": "Richard West",
+    "party": "R"
+   },
+   {
+    "district": 103,
+    "name": "Dave Hinman",
+    "party": "R"
+   },
+   {
+    "district": 104,
+    "name": "Tara Murray",
+    "party": "D"
+   },
+   {
+    "district": 105,
+    "name": "Cat Clayton",
+    "party": "D"
+   },
+   {
+    "district": 106,
+    "name": "Jewel Kelly",
+    "party": "D"
+   },
+   {
+    "district": 107,
+    "name": "Mark Matthiesen",
+    "party": "R"
+   },
+   {
+    "district": 108,
+    "name": "Mike Costlow",
+    "party": "R"
+   },
+   {
+    "district": 109,
+    "name": "John Simmons",
+    "party": "R"
+   },
+   {
+    "district": 110,
+    "name": "Niles Stephens",
+    "party": "R"
+   },
+   {
+    "district": 111,
+    "name": "Cecelie Williams",
+    "party": "R"
+   },
+   {
+    "district": 112,
+    "name": "Ed Callahan",
+    "party": "R"
+   },
+   {
+    "district": 113,
+    "name": "Phil Amato",
+    "party": "R"
+   },
+   {
+    "district": 114,
+    "name": "Ann Moloney",
+    "party": "R"
+   },
+   {
+    "district": 115,
+    "name": "Bill Lucas",
+    "party": "R"
+   },
+   {
+    "district": 116,
+    "name": "Jason Green",
+    "party": "R"
+   },
+   {
+    "district": 117,
+    "name": "Becky Laubinger",
+    "party": "R"
+   },
+   {
+    "district": 118,
+    "name": "Amy DeClue",
+    "party": "R"
+   },
+   {
+    "district": 119,
+    "name": "Brad Banderman",
+    "party": "R"
+   },
+   {
+    "district": 120,
+    "name": "John Hewkin",
+    "party": "R"
+   },
+   {
+    "district": 121,
+    "name": "Keith Pritchard",
+    "party": "R"
+   },
+   {
+    "district": 122,
+    "name": "Tara Peters",
+    "party": "R"
+   },
+   {
+    "district": 123,
+    "name": "Jeff Vernetti",
+    "party": "R"
+   },
+   {
+    "district": 124,
+    "name": "Kevin Onstott",
+    "party": "R"
+   },
+   {
+    "district": 125,
+    "name": "Dane Diehl",
+    "party": "R"
+   },
+   {
+    "district": 126,
+    "name": "Jim Kalberloh",
+    "party": "R"
+   },
+   {
+    "district": 127,
+    "name": "Brenden Kelley",
+    "party": "R"
+   },
+   {
+    "district": 128,
+    "name": "Christopher Warwick",
+    "party": "R"
+   },
+   {
+    "district": 129,
+    "name": "Will Worsham",
+    "party": "R"
+   },
+   {
+    "district": 130,
+    "name": "Bishop Davidson",
+    "party": "R"
+   },
+   {
+    "district": 131,
+    "name": "Bill Owen",
+    "party": "R"
+   },
+   {
+    "district": 132,
+    "name": "Jeremy Dean",
+    "party": "D"
+   },
+   {
+    "district": 133,
+    "name": "Katelyn Zach",
+    "party": "D"
+   },
+   {
+    "district": 134,
+    "name": "Alex Riley",
+    "party": "R"
+   },
+   {
+    "district": 135,
+    "name": "John Chiles",
+    "party": "D"
+   },
+   {
+    "district": 136,
+    "name": "Stephanie Hein",
+    "party": "D"
+   },
+   {
+    "district": 137,
+    "name": "Darin Chappell",
+    "party": "R"
+   },
+   {
+    "district": 138,
+    "name": "Burt Whaley",
+    "party": "R"
+   },
+   {
+    "district": 139,
+    "name": "Bob Titus",
+    "party": "R"
+   },
+   {
+    "district": 140,
+    "name": "Jamie Ray Gragg",
+    "party": "R"
+   },
+   {
+    "district": 141,
+    "name": "Melissa Schmidt",
+    "party": "R"
+   },
+   {
+    "district": 142,
+    "name": "Jeff Brown",
+    "party": "R"
+   },
+   {
+    "district": 143,
+    "name": "Bennie Cook",
+    "party": "R"
+   },
+   {
+    "district": 144,
+    "name": "Chris Dinkins",
+    "party": "R"
+   },
+   {
+    "district": 145,
+    "name": "Bryant Wolfin",
+    "party": "R"
+   },
+   {
+    "district": 146,
+    "name": "Lucas Green",
+    "party": "R"
+   },
+   {
+    "district": 147,
+    "name": "John Voss",
+    "party": "R"
+   },
+   {
+    "district": 148,
+    "name": "David Dolan",
+    "party": "R"
+   },
+   {
+    "district": 149,
+    "name": "Scott Crumpecker",
+    "party": "R"
+   },
+   {
+    "district": 150,
+    "name": "Cameron Parker",
+    "party": "R"
+   },
+   {
+    "district": 151,
+    "name": "Steve Jordan",
+    "party": "R"
+   },
+   {
+    "district": 152,
+    "name": "Jeff Shawan",
+    "party": "R"
+   },
+   {
+    "district": 153,
+    "name": "Keith Elliott",
+    "party": "R"
+   },
+   {
+    "district": 154,
+    "name": "Lisa Durnell",
+    "party": "R"
+   },
+   {
+    "district": 155,
+    "name": "Matthew Overcast",
+    "party": "R"
+   },
+   {
+    "district": 156,
+    "name": "Brian Seitz",
+    "party": "R"
+   },
+   {
+    "district": 157,
+    "name": "Mitch Boggs",
+    "party": "R"
+   },
+   {
+    "district": 158,
+    "name": "Scott Cupps",
+    "party": "R"
+   },
+   {
+    "district": 159,
+    "name": "Joel Mace",
+    "party": "R"
+   },
+   {
+    "district": 160,
+    "name": "Cheryle Perkins",
+    "party": "R"
+   },
+   {
+    "district": 161,
+    "name": "Louise Secker",
+    "party": "R"
+   },
+   {
+    "district": 162,
+    "name": "Roger Koch",
+    "party": "R"
+   },
+   {
+    "district": 163,
+    "name": "Cathy Jo Loy",
+    "party": "R"
+   }
+  ]
+ },
+ "caveats": [
+  "Vote %s are certified-election figures as reported by 2+ sources; exact certified vote totals should be re-pulled from MO SOS before publish (sources differ by small provisional/write-in amounts).",
+  "House names cross-checked winner list vs official 2027 house.mo.gov roster party filters (68D/95R tally by code); Senate odd-district holdovers from official senate.mo.gov 103rd GA roster + even-district 2026 winners.",
+  "Hardwick retention district % unverified \u2014 flagged, not filled in.",
+  "No grades in this preview."
+ ]
+}

@@ -1,1 +1,76 @@
-{"headers":[{"headers":[{"key":"Cache-Control","value":"no-cache"}],"source":"/"},{"headers":[{"key":"Cache-Control","value":"no-cache"}],"source":"/index.html"},{"headers":[{"key":"Cache-Control","value":"no-cache"}],"source":"/sw.js"}]}
+{
+ "headers": [
+  {
+   "headers": [
+    {
+     "key": "Cache-Control",
+     "value": "no-cache"
+    }
+   ],
+   "source": "/"
+  },
+  {
+   "headers": [
+    {
+     "key": "Cache-Control",
+     "value": "no-cache"
+    }
+   ],
+   "source": "/index.html"
+  },
+  {
+   "headers": [
+    {
+     "key": "Cache-Control",
+     "value": "no-cache"
+    }
+   ],
+   "source": "/sw.js"
+  },
+  {
+   "headers": [
+    {
+     "key": "Cache-Control",
+     "value": "no-cache"
+    }
+   ],
+   "source": "/assets/missouri.html"
+  },
+  {
+   "headers": [
+    {
+     "key": "Cache-Control",
+     "value": "no-cache"
+    }
+   ],
+   "source": "/assets/missouri-ballot.html"
+  },
+  {
+   "headers": [
+    {
+     "key": "Cache-Control",
+     "value": "no-cache"
+    }
+   ],
+   "source": "/assets/missouri-lawmaker-roster.html"
+  },
+  {
+   "headers": [
+    {
+     "key": "Cache-Control",
+     "value": "no-cache"
+    }
+   ],
+   "source": "/assets/missouri-counties.html"
+  },
+  {
+   "headers": [
+    {
+     "key": "Cache-Control",
+     "value": "no-cache"
+    }
+   ],
+   "source": "/assets/missouri-referendum.html"
+  }
+ ]
+}
