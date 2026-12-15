@@ -1,0 +1,86 @@
+{
+  "generated": "2026-12-14",
+  "population_source": "U.S. Census Bureau Vintage 2025 estimates, July 1, 2025; state total 1,414,874; county sum matches. FLAG: secondary compilation prints Kennebec 129,607 vs QuickFacts 129,067 used here; pull CO-EST2025 before publishing.",
+  "counties": [
+    {
+      "name": "Androscoggin",
+      "seat": "Auburn",
+      "population": 116487
+    },
+    {
+      "name": "Aroostook",
+      "seat": "Houlton",
+      "population": 66609
+    },
+    {
+      "name": "Cumberland",
+      "seat": "Portland",
+      "population": 317222
+    },
+    {
+      "name": "Franklin",
+      "seat": "Farmington",
+      "population": 30824
+    },
+    {
+      "name": "Hancock",
+      "seat": "Ellsworth",
+      "population": 57171
+    },
+    {
+      "name": "Kennebec",
+      "seat": "Augusta",
+      "population": 129067
+    },
+    {
+      "name": "Knox",
+      "seat": "Rockland",
+      "population": 41117
+    },
+    {
+      "name": "Lincoln",
+      "seat": "Wiscasset",
+      "population": 36595
+    },
+    {
+      "name": "Oxford",
+      "seat": "South Paris",
+      "population": 60346
+    },
+    {
+      "name": "Penobscot",
+      "seat": "Bangor",
+      "population": 157967
+    },
+    {
+      "name": "Piscataquis",
+      "seat": "Dover-Foxcroft",
+      "population": 17409
+    },
+    {
+      "name": "Sagadahoc",
+      "seat": "Bath",
+      "population": 37979
+    },
+    {
+      "name": "Somerset",
+      "seat": "Skowhegan",
+      "population": 51620
+    },
+    {
+      "name": "Waldo",
+      "seat": "Belfast",
+      "population": 40693
+    },
+    {
+      "name": "Washington",
+      "seat": "Machias",
+      "population": 31334
+    },
+    {
+      "name": "York",
+      "seat": "Alfred",
+      "population": 222434
+    }
+  ]
+}

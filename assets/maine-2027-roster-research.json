@@ -1,0 +1,1311 @@
+{
+  "generated": "2026-12-14",
+  "legislature": "133rd Maine Legislature, sworn in Dec 2, 2026",
+  "certification": "Official tabulation communicated to Governor Nov 23, 2026 (Secretary of State). FLAG: signed certification page NOT visually confirmed in this pass.",
+  "composition_elected": {
+    "senate": "24D-11R",
+    "house": "87D-61R-3I"
+  },
+  "composition_seated": {
+    "senate": "23D-11R-1 vacant (SD29 Anne Carney D elected, not seated, chosen Attorney General Dec 2, 2026; special election required, reported likely March 2027, date unconfirmed)",
+    "house": "87D-61R-3I plus 4 nonvoting tribal representatives"
+  },
+  "tally_caveat": "House independents Saindon (44), Collamore (45), Frost (58) coded Independent on Legislature member list; some reports count them with Democrats (90), one tally codes House 88D-61R-2I. Legislature coding adopted.",
+  "senate": [
+    {
+      "district": 1,
+      "name": "Lucien Daigle",
+      "party": "R",
+      "grade": null
+    },
+    {
+      "district": 2,
+      "name": "Trey Stewart",
+      "party": "R",
+      "grade": null
+    },
+    {
+      "district": 3,
+      "name": "Joel Stetkis",
+      "party": "R",
+      "grade": null
+    },
+    {
+      "district": 4,
+      "name": "Chad R. Perkins",
+      "party": "R",
+      "grade": null
+    },
+    {
+      "district": 5,
+      "name": "Elizabeth Caruso",
+      "party": "R",
+      "grade": null
+    },
+    {
+      "district": 6,
+      "name": "Billy Bob Faulkingham",
+      "party": "R",
+      "grade": null
+    },
+    {
+      "district": 7,
+      "name": "Nicole Grohoski",
+      "party": "D",
+      "grade": null
+    },
+    {
+      "district": 8,
+      "name": "Mike Tipping",
+      "party": "D",
+      "grade": null
+    },
+    {
+      "district": 9,
+      "name": "Amy Roeder",
+      "party": "D",
+      "grade": null
+    },
+    {
+      "district": 10,
+      "name": "David Haggan",
+      "party": "R",
+      "grade": null
+    },
+    {
+      "district": 11,
+      "name": "Chip Curry",
+      "party": "D",
+      "grade": null
+    },
+    {
+      "district": 12,
+      "name": "Ann Matlack",
+      "party": "D",
+      "grade": null
+    },
+    {
+      "district": 13,
+      "name": "Cameron Reny",
+      "party": "D",
+      "grade": null
+    },
+    {
+      "district": 14,
+      "name": "Craig Hickman",
+      "party": "D",
+      "grade": null
+    },
+    {
+      "district": 15,
+      "name": "Amanda Heath",
+      "party": "D",
+      "grade": null
+    },
+    {
+      "district": 16,
+      "name": "Patric Moore",
+      "party": "D",
+      "grade": null
+    },
+    {
+      "district": 17,
+      "name": "Rick Mason",
+      "party": "R",
+      "grade": null
+    },
+    {
+      "district": 18,
+      "name": "Elizabeth Bosworth",
+      "party": "D",
+      "grade": null
+    },
+    {
+      "district": 19,
+      "name": "Joseph Martin",
+      "party": "R",
+      "grade": null
+    },
+    {
+      "district": 20,
+      "name": "Michael R. Scott",
+      "party": "D",
+      "grade": null
+    },
+    {
+      "district": 21,
+      "name": "Shanna Cox",
+      "party": "D",
+      "grade": null
+    },
+    {
+      "district": 22,
+      "name": "Kimberly Pomerleau",
+      "party": "R",
+      "grade": null
+    },
+    {
+      "district": 23,
+      "name": "Mattie Daughtry",
+      "party": "D",
+      "grade": null
+    },
+    {
+      "district": 24,
+      "name": "Denise Tepler",
+      "party": "D",
+      "grade": null
+    },
+    {
+      "district": 25,
+      "name": "Teresa Pierce",
+      "party": "D",
+      "grade": null
+    },
+    {
+      "district": 26,
+      "name": "Tim Nangle",
+      "party": "D",
+      "grade": null
+    },
+    {
+      "district": 27,
+      "name": "Jill Duson",
+      "party": "D",
+      "grade": null
+    },
+    {
+      "district": 28,
+      "name": "Rachel Talbot Ross",
+      "party": "D",
+      "grade": null
+    },
+    {
+      "district": 29,
+      "name": "Vacant \u2014 Anne Carney (D) elected, not seated; chosen Attorney General Dec 2, 2026",
+      "party": "Vacant",
+      "grade": null
+    },
+    {
+      "district": 30,
+      "name": "Sophia Warren",
+      "party": "D",
+      "grade": null
+    },
+    {
+      "district": 31,
+      "name": "Donna Bailey",
+      "party": "D",
+      "grade": null
+    },
+    {
+      "district": 32,
+      "name": "Henry Ingwersen",
+      "party": "D",
+      "grade": null
+    },
+    {
+      "district": 33,
+      "name": "Matthew Harrington",
+      "party": "R",
+      "grade": null
+    },
+    {
+      "district": 34,
+      "name": "Daniel Sayre",
+      "party": "D",
+      "grade": null
+    },
+    {
+      "district": 35,
+      "name": "Michele Meyer",
+      "party": "D",
+      "grade": null
+    }
+  ],
+  "house": [
+    {
+      "district": 1,
+      "name": "Austin Theriault",
+      "party": "R",
+      "residence": "Fort Kent",
+      "grade": null
+    },
+    {
+      "district": 2,
+      "name": "Roger Albert",
+      "party": "R",
+      "residence": "Madawaska",
+      "grade": null
+    },
+    {
+      "district": 3,
+      "name": "Sue Bernard",
+      "party": "R",
+      "residence": "Fort Fairfield",
+      "grade": null
+    },
+    {
+      "district": 4,
+      "name": "Timothy Guerrette",
+      "party": "R",
+      "residence": "Caribou",
+      "grade": null
+    },
+    {
+      "district": 5,
+      "name": "Douglas Carlisle",
+      "party": "R",
+      "residence": "Presque Isle",
+      "grade": null
+    },
+    {
+      "district": 6,
+      "name": "Donald Ardell",
+      "party": "R",
+      "residence": "Monticello",
+      "grade": null
+    },
+    {
+      "district": 7,
+      "name": "Jantzen Craine",
+      "party": "R",
+      "residence": "Houlton",
+      "grade": null
+    },
+    {
+      "district": 8,
+      "name": "Tracy Quint",
+      "party": "R",
+      "residence": "Hodgdon",
+      "grade": null
+    },
+    {
+      "district": 9,
+      "name": "Arthur Mingo",
+      "party": "R",
+      "residence": "Calais",
+      "grade": null
+    },
+    {
+      "district": 10,
+      "name": "William Tuell",
+      "party": "R",
+      "residence": "East Machias",
+      "grade": null
+    },
+    {
+      "district": 11,
+      "name": "Tiffany Strout",
+      "party": "R",
+      "residence": "Harrington",
+      "grade": null
+    },
+    {
+      "district": 12,
+      "name": "Thomas Hart",
+      "party": "R",
+      "residence": "Gouldsboro",
+      "grade": null
+    },
+    {
+      "district": 13,
+      "name": "Russell White",
+      "party": "R",
+      "residence": "Ellsworth",
+      "grade": null
+    },
+    {
+      "district": 14,
+      "name": "Gary Friedmann",
+      "party": "D",
+      "residence": "Bar Harbor",
+      "grade": null
+    },
+    {
+      "district": 15,
+      "name": "Holly Eaton",
+      "party": "D",
+      "residence": "Deer Isle",
+      "grade": null
+    },
+    {
+      "district": 16,
+      "name": "Nina Milliken",
+      "party": "D",
+      "residence": "Blue Hill",
+      "grade": null
+    },
+    {
+      "district": 17,
+      "name": "Steven Bishop",
+      "party": "R",
+      "residence": "Bucksport",
+      "grade": null
+    },
+    {
+      "district": 18,
+      "name": "Mathew McIntyre",
+      "party": "R",
+      "residence": "Lowell",
+      "grade": null
+    },
+    {
+      "district": 19,
+      "name": "Richard Campbell",
+      "party": "R",
+      "residence": "Orrington",
+      "grade": null
+    },
+    {
+      "district": 20,
+      "name": "Dani O'Halloran",
+      "party": "D",
+      "residence": "Brewer",
+      "grade": null
+    },
+    {
+      "district": 21,
+      "name": "Ambureen Rana",
+      "party": "D",
+      "residence": "Bangor",
+      "grade": null
+    },
+    {
+      "district": 22,
+      "name": "Laura Supica",
+      "party": "D",
+      "residence": "Bangor",
+      "grade": null
+    },
+    {
+      "district": 23,
+      "name": "Victoria Kornfield",
+      "party": "D",
+      "residence": "Bangor",
+      "grade": null
+    },
+    {
+      "district": 24,
+      "name": "Sean Faircloth",
+      "party": "D",
+      "residence": "Bangor",
+      "grade": null
+    },
+    {
+      "district": 25,
+      "name": "Laurie Osher",
+      "party": "D",
+      "residence": "Orono",
+      "grade": null
+    },
+    {
+      "district": 26,
+      "name": "James Dill",
+      "party": "D",
+      "residence": "Old Town",
+      "grade": null
+    },
+    {
+      "district": 27,
+      "name": "David Giles",
+      "party": "R",
+      "residence": "Corinth",
+      "grade": null
+    },
+    {
+      "district": 28,
+      "name": "Irene Gifford",
+      "party": "R",
+      "residence": "Lincoln",
+      "grade": null
+    },
+    {
+      "district": 29,
+      "name": "Nancy Theriault",
+      "party": "R",
+      "residence": "Millinocket",
+      "grade": null
+    },
+    {
+      "district": 30,
+      "name": "James White",
+      "party": "R",
+      "residence": "Guilford",
+      "grade": null
+    },
+    {
+      "district": 31,
+      "name": "Andrew Torbett",
+      "party": "R",
+      "residence": "Atkinson Township",
+      "grade": null
+    },
+    {
+      "district": 32,
+      "name": "Shawn Lancaster",
+      "party": "R",
+      "residence": "Garland",
+      "grade": null
+    },
+    {
+      "district": 33,
+      "name": "Kenneth Fredette",
+      "party": "R",
+      "residence": "Newport",
+      "grade": null
+    },
+    {
+      "district": 34,
+      "name": "Stacey Guerin",
+      "party": "R",
+      "residence": "Glenburn",
+      "grade": null
+    },
+    {
+      "district": 35,
+      "name": "James Thorne",
+      "party": "R",
+      "residence": "Carmel",
+      "grade": null
+    },
+    {
+      "district": 36,
+      "name": "Kimberly Haggan",
+      "party": "R",
+      "residence": "Hampden",
+      "grade": null
+    },
+    {
+      "district": 37,
+      "name": "Reagan Paul",
+      "party": "R",
+      "residence": "Winterport",
+      "grade": null
+    },
+    {
+      "district": 38,
+      "name": "Benjamin Hymes",
+      "party": "R",
+      "residence": "Waldo",
+      "grade": null
+    },
+    {
+      "district": 39,
+      "name": "Madison Cook",
+      "party": "D",
+      "residence": "Belfast",
+      "grade": null
+    },
+    {
+      "district": 40,
+      "name": "Michael Ray",
+      "party": "D",
+      "residence": "Lincolnville",
+      "grade": null
+    },
+    {
+      "district": 41,
+      "name": "Joshua Gerritsen",
+      "party": "D",
+      "residence": "Rockport",
+      "grade": null
+    },
+    {
+      "district": 42,
+      "name": "Valli Geiger",
+      "party": "D",
+      "residence": "Rockland",
+      "grade": null
+    },
+    {
+      "district": 43,
+      "name": "Rhiannon Hampson",
+      "party": "D",
+      "residence": "Thomaston",
+      "grade": null
+    },
+    {
+      "district": 44,
+      "name": "Shawn Saindon",
+      "party": "I",
+      "residence": "Warren",
+      "grade": null
+    },
+    {
+      "district": 45,
+      "name": "Clinton Collamore",
+      "party": "I",
+      "residence": "Waldoboro",
+      "grade": null
+    },
+    {
+      "district": 46,
+      "name": "Jennifer Mayher",
+      "party": "D",
+      "residence": "Newcastle",
+      "grade": null
+    },
+    {
+      "district": 47,
+      "name": "Wayne Farrin",
+      "party": "D",
+      "residence": "Jefferson",
+      "grade": null
+    },
+    {
+      "district": 48,
+      "name": "Charlotte Nutt",
+      "party": "D",
+      "residence": "Edgecomb",
+      "grade": null
+    },
+    {
+      "district": 49,
+      "name": "Trent Vellella",
+      "party": "D",
+      "residence": "West Bath",
+      "grade": null
+    },
+    {
+      "district": 50,
+      "name": "David Sinclair",
+      "party": "D",
+      "residence": "Bath",
+      "grade": null
+    },
+    {
+      "district": 51,
+      "name": "Rafael Macias",
+      "party": "D",
+      "residence": "Topsham",
+      "grade": null
+    },
+    {
+      "district": 52,
+      "name": "Sally Cluchey",
+      "party": "D",
+      "residence": "Bowdoinham",
+      "grade": null
+    },
+    {
+      "district": 53,
+      "name": "Michael Lemelin",
+      "party": "R",
+      "residence": "Chelsea",
+      "grade": null
+    },
+    {
+      "district": 54,
+      "name": "Karen Montell",
+      "party": "D",
+      "residence": "Gardiner",
+      "grade": null
+    },
+    {
+      "district": 55,
+      "name": "Maureen AuCoin",
+      "party": "D",
+      "residence": "Hallowell",
+      "grade": null
+    },
+    {
+      "district": 56,
+      "name": "Randall Greenwood",
+      "party": "R",
+      "residence": "Wales",
+      "grade": null
+    },
+    {
+      "district": 57,
+      "name": "Tavis Hasenfus",
+      "party": "D",
+      "residence": "Readfield",
+      "grade": null
+    },
+    {
+      "district": 58,
+      "name": "Sharon Frost",
+      "party": "I",
+      "residence": "Belgrade",
+      "grade": null
+    },
+    {
+      "district": 59,
+      "name": "Katrina Ray-Saulis",
+      "party": "D",
+      "residence": "Augusta",
+      "grade": null
+    },
+    {
+      "district": 60,
+      "name": "William Bridgeo",
+      "party": "D",
+      "residence": "Augusta",
+      "grade": null
+    },
+    {
+      "district": 61,
+      "name": "Alicia Collins",
+      "party": "R",
+      "residence": "Sidney",
+      "grade": null
+    },
+    {
+      "district": 62,
+      "name": "Katrina Smith",
+      "party": "R",
+      "residence": "Palermo",
+      "grade": null
+    },
+    {
+      "district": 63,
+      "name": "Paul Flynn",
+      "party": "R",
+      "residence": "Albion",
+      "grade": null
+    },
+    {
+      "district": 64,
+      "name": "Flavia DeBrito",
+      "party": "D",
+      "residence": "Waterville",
+      "grade": null
+    },
+    {
+      "district": 65,
+      "name": "Cassie Julia",
+      "party": "D",
+      "residence": "Waterville",
+      "grade": null
+    },
+    {
+      "district": 66,
+      "name": "Michael Perkins",
+      "party": "R",
+      "residence": "Oakland",
+      "grade": null
+    },
+    {
+      "district": 67,
+      "name": "Shawn Dixon",
+      "party": "R",
+      "residence": "Benton",
+      "grade": null
+    },
+    {
+      "district": 68,
+      "name": "Amanda Collamore",
+      "party": "R",
+      "residence": "Pittsfield",
+      "grade": null
+    },
+    {
+      "district": 69,
+      "name": "Dean Cray",
+      "party": "R",
+      "residence": "Palmyra",
+      "grade": null
+    },
+    {
+      "district": 70,
+      "name": "Jennifer Poirier",
+      "party": "R",
+      "residence": "Skowhegan",
+      "grade": null
+    },
+    {
+      "district": 71,
+      "name": "Jack Ducharme",
+      "party": "R",
+      "residence": "Madison",
+      "grade": null
+    },
+    {
+      "district": 72,
+      "name": "Doug Thomas",
+      "party": "R",
+      "residence": "Ripley",
+      "grade": null
+    },
+    {
+      "district": 73,
+      "name": "Michael Soboleski",
+      "party": "R",
+      "residence": "Phillips",
+      "grade": null
+    },
+    {
+      "district": 74,
+      "name": "Russell Black",
+      "party": "R",
+      "residence": "Wilton",
+      "grade": null
+    },
+    {
+      "district": 75,
+      "name": "H. Landry",
+      "party": "D",
+      "residence": "Farmington",
+      "grade": null
+    },
+    {
+      "district": 76,
+      "name": "Sheila Lyman",
+      "party": "R",
+      "residence": "Livermore Falls",
+      "grade": null
+    },
+    {
+      "district": 77,
+      "name": "Tammy Schmersal-Burgess",
+      "party": "R",
+      "residence": "Mexico",
+      "grade": null
+    },
+    {
+      "district": 78,
+      "name": "Rachel Henderson",
+      "party": "R",
+      "residence": "Rumford",
+      "grade": null
+    },
+    {
+      "district": 79,
+      "name": "Michael Lance",
+      "party": "R",
+      "residence": "Paris",
+      "grade": null
+    },
+    {
+      "district": 80,
+      "name": "Ernest Fitts",
+      "party": "R",
+      "residence": "Oxford",
+      "grade": null
+    },
+    {
+      "district": 81,
+      "name": "Christopher Easton",
+      "party": "D",
+      "residence": "Waterford",
+      "grade": null
+    },
+    {
+      "district": 82,
+      "name": "Christopher Lewey",
+      "party": "D",
+      "residence": "Fryeburg",
+      "grade": null
+    },
+    {
+      "district": 83,
+      "name": "Timothy Becker",
+      "party": "D",
+      "residence": "Bridgton",
+      "grade": null
+    },
+    {
+      "district": 84,
+      "name": "Mark Walker",
+      "party": "R",
+      "residence": "Naples",
+      "grade": null
+    },
+    {
+      "district": 85,
+      "name": "Adrienne Volpe",
+      "party": "R",
+      "residence": "Standish",
+      "grade": null
+    },
+    {
+      "district": 86,
+      "name": "Abigail Geer",
+      "party": "D",
+      "residence": "Raymond",
+      "grade": null
+    },
+    {
+      "district": 87,
+      "name": "David Boyer",
+      "party": "R",
+      "residence": "Poland",
+      "grade": null
+    },
+    {
+      "district": 88,
+      "name": "Dana Staples",
+      "party": "D",
+      "residence": "Auburn",
+      "grade": null
+    },
+    {
+      "district": 89,
+      "name": "Adam Lee",
+      "party": "D",
+      "residence": "Auburn",
+      "grade": null
+    },
+    {
+      "district": 90,
+      "name": "Pamela Hart",
+      "party": "D",
+      "residence": "Auburn",
+      "grade": null
+    },
+    {
+      "district": 91,
+      "name": "Jeffrey Timberlake",
+      "party": "R",
+      "residence": "Turner",
+      "grade": null
+    },
+    {
+      "district": 92,
+      "name": "Stephen Wood",
+      "party": "R",
+      "residence": "Greene",
+      "grade": null
+    },
+    {
+      "district": 93,
+      "name": "Julia McCabe",
+      "party": "D",
+      "residence": "Lewiston",
+      "grade": null
+    },
+    {
+      "district": 94,
+      "name": "Scott Harriman",
+      "party": "D",
+      "residence": "Lewiston",
+      "grade": null
+    },
+    {
+      "district": 95,
+      "name": "Kiernan Majerus-Collins",
+      "party": "D",
+      "residence": "Lewiston",
+      "grade": null
+    },
+    {
+      "district": 96,
+      "name": "Kerryl Clement",
+      "party": "R",
+      "residence": "Lewiston",
+      "grade": null
+    },
+    {
+      "district": 97,
+      "name": "Dale Crafts",
+      "party": "R",
+      "residence": "Lisbon",
+      "grade": null
+    },
+    {
+      "district": 98,
+      "name": "Kilton Webb",
+      "party": "D",
+      "residence": "Durham",
+      "grade": null
+    },
+    {
+      "district": 99,
+      "name": "Cheryl Golek",
+      "party": "D",
+      "residence": "Harpswell",
+      "grade": null
+    },
+    {
+      "district": 100,
+      "name": "Daniel Ankeles",
+      "party": "D",
+      "residence": "Brunswick",
+      "grade": null
+    },
+    {
+      "district": 101,
+      "name": "Poppy Arford",
+      "party": "D",
+      "residence": "Brunswick",
+      "grade": null
+    },
+    {
+      "district": 102,
+      "name": "Maura Pillsbury",
+      "party": "D",
+      "residence": "Freeport",
+      "grade": null
+    },
+    {
+      "district": 103,
+      "name": "Karin Orenstein",
+      "party": "D",
+      "residence": "Yarmouth",
+      "grade": null
+    },
+    {
+      "district": 104,
+      "name": "R. Winslow",
+      "party": "R",
+      "residence": "New Gloucester",
+      "grade": null
+    },
+    {
+      "district": 105,
+      "name": "Anne Graham",
+      "party": "D",
+      "residence": "North Yarmouth",
+      "grade": null
+    },
+    {
+      "district": 106,
+      "name": "Bradley Youngs",
+      "party": "D",
+      "residence": "Windham",
+      "grade": null
+    },
+    {
+      "district": 107,
+      "name": "Joseph Campbell",
+      "party": "D",
+      "residence": "Windham",
+      "grade": null
+    },
+    {
+      "district": 108,
+      "name": "Parnell Terry",
+      "party": "D",
+      "residence": "Gorham",
+      "grade": null
+    },
+    {
+      "district": 109,
+      "name": "Seven Siegel",
+      "party": "D",
+      "residence": "Gorham",
+      "grade": null
+    },
+    {
+      "district": 110,
+      "name": "Christina Mitchell",
+      "party": "D",
+      "residence": "Cumberland",
+      "grade": null
+    },
+    {
+      "district": 111,
+      "name": "Amy Kuhn",
+      "party": "D",
+      "residence": "Falmouth",
+      "grade": null
+    },
+    {
+      "district": 112,
+      "name": "Sean Mahoney",
+      "party": "D",
+      "residence": "Falmouth",
+      "grade": null
+    },
+    {
+      "district": 113,
+      "name": "Grayson Lookner",
+      "party": "D",
+      "residence": "Portland",
+      "grade": null
+    },
+    {
+      "district": 114,
+      "name": "April Fournier",
+      "party": "D",
+      "residence": "Portland",
+      "grade": null
+    },
+    {
+      "district": 115,
+      "name": "Andrew J. Zarro",
+      "party": "D",
+      "residence": "Portland",
+      "grade": null
+    },
+    {
+      "district": 116,
+      "name": "Samuel Zager",
+      "party": "D",
+      "residence": "Portland",
+      "grade": null
+    },
+    {
+      "district": 117,
+      "name": "Matt Moonen",
+      "party": "D",
+      "residence": "Portland",
+      "grade": null
+    },
+    {
+      "district": 118,
+      "name": "Yusuf Yusuf",
+      "party": "D",
+      "residence": "Portland",
+      "grade": null
+    },
+    {
+      "district": 119,
+      "name": "Michael Dixon",
+      "party": "D",
+      "residence": "Portland",
+      "grade": null
+    },
+    {
+      "district": 120,
+      "name": "Jason Shedlock",
+      "party": "D",
+      "residence": "South Portland",
+      "grade": null
+    },
+    {
+      "district": 121,
+      "name": "Lucy Perkins",
+      "party": "D",
+      "residence": "South Portland",
+      "grade": null
+    },
+    {
+      "district": 122,
+      "name": "Matthew Beck",
+      "party": "D",
+      "residence": "South Portland",
+      "grade": null
+    },
+    {
+      "district": 123,
+      "name": "Michelle Boyer",
+      "party": "D",
+      "residence": "Cape Elizabeth",
+      "grade": null
+    },
+    {
+      "district": 124,
+      "name": "Eric Nathanson",
+      "party": "D",
+      "residence": "Scarborough",
+      "grade": null
+    },
+    {
+      "district": 125,
+      "name": "Kelly Murphy",
+      "party": "D",
+      "residence": "Scarborough",
+      "grade": null
+    },
+    {
+      "district": 126,
+      "name": "Drew Gattine",
+      "party": "D",
+      "residence": "Westbrook",
+      "grade": null
+    },
+    {
+      "district": 127,
+      "name": "Morgan Rielly",
+      "party": "D",
+      "residence": "Westbrook",
+      "grade": null
+    },
+    {
+      "district": 128,
+      "name": "Suzanne Salisbury",
+      "party": "D",
+      "residence": "Westbrook",
+      "grade": null
+    },
+    {
+      "district": 129,
+      "name": "Marshall Archer",
+      "party": "D",
+      "residence": "Saco",
+      "grade": null
+    },
+    {
+      "district": 130,
+      "name": "Lynn Copeland",
+      "party": "D",
+      "residence": "Saco",
+      "grade": null
+    },
+    {
+      "district": 131,
+      "name": "Robert Kelly",
+      "party": "D",
+      "residence": "Old Orchard Beach",
+      "grade": null
+    },
+    {
+      "district": 132,
+      "name": "Ryan Fecteau",
+      "party": "D",
+      "residence": "Biddeford",
+      "grade": null
+    },
+    {
+      "district": 133,
+      "name": "Marc Malon",
+      "party": "D",
+      "residence": "Biddeford",
+      "grade": null
+    },
+    {
+      "district": 134,
+      "name": "Traci Gere",
+      "party": "D",
+      "residence": "Kennebunkport",
+      "grade": null
+    },
+    {
+      "district": 135,
+      "name": "Lisa Pratt",
+      "party": "D",
+      "residence": "Kennebunk",
+      "grade": null
+    },
+    {
+      "district": 136,
+      "name": "John Eder",
+      "party": "R",
+      "residence": "Waterboro",
+      "grade": null
+    },
+    {
+      "district": 137,
+      "name": "Charles Tilburg",
+      "party": "D",
+      "residence": "Buxton",
+      "grade": null
+    },
+    {
+      "district": 138,
+      "name": "Jonathan Kinney",
+      "party": "R",
+      "residence": "Buxton",
+      "grade": null
+    },
+    {
+      "district": 139,
+      "name": "Jamie Newton",
+      "party": "R",
+      "residence": "Waterboro",
+      "grade": null
+    },
+    {
+      "district": 140,
+      "name": "Wayne Parry",
+      "party": "R",
+      "residence": "Arundel",
+      "grade": null
+    },
+    {
+      "district": 141,
+      "name": "Marc Boisse",
+      "party": "R",
+      "residence": "Shapleigh",
+      "grade": null
+    },
+    {
+      "district": 142,
+      "name": "Ayn Hanselmann",
+      "party": "D",
+      "residence": "Sanford",
+      "grade": null
+    },
+    {
+      "district": 143,
+      "name": "John Henkelman",
+      "party": "D",
+      "residence": "Sanford",
+      "grade": null
+    },
+    {
+      "district": 144,
+      "name": "Karen Gerrish",
+      "party": "R",
+      "residence": "Lebanon",
+      "grade": null
+    },
+    {
+      "district": 145,
+      "name": "Kristin Davis",
+      "party": "D",
+      "residence": "Wells",
+      "grade": null
+    },
+    {
+      "district": 146,
+      "name": "Walter Runte",
+      "party": "D",
+      "residence": "York",
+      "grade": null
+    },
+    {
+      "district": 147,
+      "name": "Holly Sargent",
+      "party": "D",
+      "residence": "York",
+      "grade": null
+    },
+    {
+      "district": 148,
+      "name": "Marissa Tasker",
+      "party": "D",
+      "residence": "Berwick",
+      "grade": null
+    },
+    {
+      "district": 149,
+      "name": "Mallory Cook",
+      "party": "D",
+      "residence": "South Berwick",
+      "grade": null
+    },
+    {
+      "district": 150,
+      "name": "Alexandros Orestis",
+      "party": "D",
+      "residence": "Eliot",
+      "grade": null
+    },
+    {
+      "district": 151,
+      "name": "Kristi Mathieson",
+      "party": "D",
+      "residence": "Kittery",
+      "grade": null
+    }
+  ],
+  "tribal_representatives_nonvoting": [
+    {
+      "name": "Anthony Bouchard",
+      "nation": "Mi'kmaq Nation",
+      "grade": null
+    },
+    {
+      "name": "Brian Reynolds",
+      "nation": "Houlton Band of Maliseet Indians",
+      "grade": null
+    },
+    {
+      "name": "Rena Newell",
+      "nation": "Passamaquoddy Tribe",
+      "grade": null
+    },
+    {
+      "name": "Jim Sappier",
+      "nation": "Penobscot Nation",
+      "grade": null
+    }
+  ],
+  "flags": [
+    "House District 75 listed as 'H. Landry' and District 104 as 'R. Winslow' on Legislature list; initials not expanded by guess.",
+    "No grades exist for any Maine lawmaker; grade fields are null."
+  ]
+}

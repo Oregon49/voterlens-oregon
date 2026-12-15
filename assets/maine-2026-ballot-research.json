@@ -1,0 +1,12 @@
+{
+  "generated": "2026-12-14",
+  "election_date": "2026-11-03",
+  "certification": "Secretary of State official tabulation communicated to Governor Nov 23, 2026; 731,486 ballots, ~63.8% of citizen voting-age population, midterm record. FLAG: signed certification page NOT visually confirmed.",
+  "governor": "Hannah Pingree (D) 391,364 (54.17%) over Robert B. Charles (R) 272,710 (37.75%), Rick Bennett (I) 58,241 (8.06%), others 109, blank 9,062. Takes office Jan 6, 2027, 76th governor. Plurality, not ranked-choice.",
+  "federal": "U.S. Senate: Troy Jackson (D) 379,629 (52.82%) over Susan Collins (R inc) 338,596 (47.11%). CD1: Chellie Pingree (D inc) 252,194 (65.96%) over Ronald Russell (R) 130,155. CD2 RCV final (tabulation Nov 12): Paul LePage (R) 170,890 (50.81%) over Matthew Dunlap (D) 165,432 (49.18%); first choices LePage 170,263, Dunlap 164,845, declared write-ins 123, blank 6,017.",
+  "legislature": "Elected Senate 24D-11R (was 20D-14R-1I), House 87D-61R-3I. Sworn in Dec 2, 2026. SD29 Anne Carney (D) not seated, chosen AG; seated Senate 23D-11R-1 vacant. Recounts unchanged: SD18 Bosworth +53, HD96 Clement +24, HD106 Youngs.",
+  "ballot_questions": "None statewide. School sports/facilities initiative ruled ineligible May 2026: 67,150 valid vs 67,682 required (short 532); SJC affirmed July 2026; U.S. Supreme Court declined review.",
+  "rcv": "Ranked: state/federal primaries + federal general. Not ranked: governor/state senator/state representative general & special. LD 1666 would have extended RCV; SJC advisory opinion Apr 6, 2026 unanimous that it would violate plurality clauses; bill died. Constitutional amendment required.",
+  "initiative": "Citizen initiative + people's veto: signatures >=10% of last gubernatorial vote; 72,242 following Nov 3, 2026 (SOS). People's veto application within 10 business days after adjournment, petition by 90th day.",
+  "sources_file": "assets/maine-2026-ballot-research-SOURCES.md"
+}
