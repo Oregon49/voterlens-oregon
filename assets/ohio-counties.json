@@ -1,0 +1,360 @@
+{
+  "generated": "2026-12-14",
+  "state": "Ohio",
+  "county_count": 88,
+  "counties": [
+    {
+      "name": "Adams",
+      "seat": "West Union"
+    },
+    {
+      "name": "Allen",
+      "seat": "Lima"
+    },
+    {
+      "name": "Ashland",
+      "seat": "Ashland"
+    },
+    {
+      "name": "Ashtabula",
+      "seat": "Jefferson"
+    },
+    {
+      "name": "Athens",
+      "seat": "Athens"
+    },
+    {
+      "name": "Auglaize",
+      "seat": "Wapakoneta"
+    },
+    {
+      "name": "Belmont",
+      "seat": "St. Clairsville"
+    },
+    {
+      "name": "Brown",
+      "seat": "Georgetown"
+    },
+    {
+      "name": "Butler",
+      "seat": "Hamilton"
+    },
+    {
+      "name": "Carroll",
+      "seat": "Carrollton"
+    },
+    {
+      "name": "Champaign",
+      "seat": "Urbana"
+    },
+    {
+      "name": "Clark",
+      "seat": "Springfield"
+    },
+    {
+      "name": "Clermont",
+      "seat": "Batavia"
+    },
+    {
+      "name": "Clinton",
+      "seat": "Wilmington"
+    },
+    {
+      "name": "Columbiana",
+      "seat": "Lisbon"
+    },
+    {
+      "name": "Coshocton",
+      "seat": "Coshocton"
+    },
+    {
+      "name": "Crawford",
+      "seat": "Bucyrus"
+    },
+    {
+      "name": "Cuyahoga",
+      "seat": "Cleveland"
+    },
+    {
+      "name": "Darke",
+      "seat": "Greenville"
+    },
+    {
+      "name": "Defiance",
+      "seat": "Defiance"
+    },
+    {
+      "name": "Delaware",
+      "seat": "Delaware"
+    },
+    {
+      "name": "Erie",
+      "seat": "Sandusky"
+    },
+    {
+      "name": "Fairfield",
+      "seat": "Lancaster"
+    },
+    {
+      "name": "Fayette",
+      "seat": "Washington Court House"
+    },
+    {
+      "name": "Franklin",
+      "seat": "Columbus"
+    },
+    {
+      "name": "Fulton",
+      "seat": "Wauseon"
+    },
+    {
+      "name": "Gallia",
+      "seat": "Gallipolis"
+    },
+    {
+      "name": "Geauga",
+      "seat": "Chardon"
+    },
+    {
+      "name": "Greene",
+      "seat": "Xenia"
+    },
+    {
+      "name": "Guernsey",
+      "seat": "Cambridge"
+    },
+    {
+      "name": "Hamilton",
+      "seat": "Cincinnati"
+    },
+    {
+      "name": "Hancock",
+      "seat": "Findlay"
+    },
+    {
+      "name": "Hardin",
+      "seat": "Kenton"
+    },
+    {
+      "name": "Harrison",
+      "seat": "Cadiz"
+    },
+    {
+      "name": "Henry",
+      "seat": "Napoleon"
+    },
+    {
+      "name": "Highland",
+      "seat": "Hillsboro"
+    },
+    {
+      "name": "Hocking",
+      "seat": "Logan"
+    },
+    {
+      "name": "Holmes",
+      "seat": "Millersburg"
+    },
+    {
+      "name": "Huron",
+      "seat": "Norwalk"
+    },
+    {
+      "name": "Jackson",
+      "seat": "Jackson"
+    },
+    {
+      "name": "Jefferson",
+      "seat": "Steubenville"
+    },
+    {
+      "name": "Knox",
+      "seat": "Mount Vernon"
+    },
+    {
+      "name": "Lake",
+      "seat": "Painesville"
+    },
+    {
+      "name": "Lawrence",
+      "seat": "Ironton"
+    },
+    {
+      "name": "Licking",
+      "seat": "Newark"
+    },
+    {
+      "name": "Logan",
+      "seat": "Bellefontaine"
+    },
+    {
+      "name": "Lorain",
+      "seat": "Elyria"
+    },
+    {
+      "name": "Lucas",
+      "seat": "Toledo"
+    },
+    {
+      "name": "Madison",
+      "seat": "London"
+    },
+    {
+      "name": "Mahoning",
+      "seat": "Youngstown"
+    },
+    {
+      "name": "Marion",
+      "seat": "Marion"
+    },
+    {
+      "name": "Medina",
+      "seat": "Medina"
+    },
+    {
+      "name": "Meigs",
+      "seat": "Pomeroy"
+    },
+    {
+      "name": "Mercer",
+      "seat": "Celina"
+    },
+    {
+      "name": "Miami",
+      "seat": "Troy"
+    },
+    {
+      "name": "Monroe",
+      "seat": "Woodsfield"
+    },
+    {
+      "name": "Montgomery",
+      "seat": "Dayton"
+    },
+    {
+      "name": "Morgan",
+      "seat": "McConnelsville"
+    },
+    {
+      "name": "Morrow",
+      "seat": "Mount Gilead"
+    },
+    {
+      "name": "Muskingum",
+      "seat": "Zanesville"
+    },
+    {
+      "name": "Noble",
+      "seat": "Caldwell"
+    },
+    {
+      "name": "Ottawa",
+      "seat": "Port Clinton"
+    },
+    {
+      "name": "Paulding",
+      "seat": "Paulding"
+    },
+    {
+      "name": "Perry",
+      "seat": "New Lexington"
+    },
+    {
+      "name": "Pickaway",
+      "seat": "Circleville"
+    },
+    {
+      "name": "Pike",
+      "seat": "Waverly"
+    },
+    {
+      "name": "Portage",
+      "seat": "Ravenna"
+    },
+    {
+      "name": "Preble",
+      "seat": "Eaton"
+    },
+    {
+      "name": "Putnam",
+      "seat": "Ottawa"
+    },
+    {
+      "name": "Richland",
+      "seat": "Mansfield"
+    },
+    {
+      "name": "Ross",
+      "seat": "Chillicothe"
+    },
+    {
+      "name": "Sandusky",
+      "seat": "Fremont"
+    },
+    {
+      "name": "Scioto",
+      "seat": "Portsmouth"
+    },
+    {
+      "name": "Seneca",
+      "seat": "Tiffin"
+    },
+    {
+      "name": "Shelby",
+      "seat": "Sidney"
+    },
+    {
+      "name": "Stark",
+      "seat": "Canton"
+    },
+    {
+      "name": "Summit",
+      "seat": "Akron"
+    },
+    {
+      "name": "Trumbull",
+      "seat": "Warren"
+    },
+    {
+      "name": "Tuscarawas",
+      "seat": "New Philadelphia"
+    },
+    {
+      "name": "Union",
+      "seat": "Marysville"
+    },
+    {
+      "name": "Van Wert",
+      "seat": "Van Wert"
+    },
+    {
+      "name": "Vinton",
+      "seat": "McArthur"
+    },
+    {
+      "name": "Warren",
+      "seat": "Lebanon"
+    },
+    {
+      "name": "Washington",
+      "seat": "Marietta"
+    },
+    {
+      "name": "Wayne",
+      "seat": "Wooster"
+    },
+    {
+      "name": "Williams",
+      "seat": "Bryan"
+    },
+    {
+      "name": "Wood",
+      "seat": "Bowling Green"
+    },
+    {
+      "name": "Wyandot",
+      "seat": "Upper Sandusky"
+    }
+  ],
+  "courts": "Supreme Court of Ohio (chief justice + 6 justices); 12 Courts of Appeals districts, 3-judge panels; Court of Common Pleas in each of 88 counties; municipal/county courts, Court of Claims below. Source: supremecourt.ohio.gov judicial system structure; Ohio Const. Art. IV."
+}

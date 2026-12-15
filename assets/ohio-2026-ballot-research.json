@@ -1,0 +1,15 @@
+{
+  "generated": "2026-12-14",
+  "election_date": "2026-11-03",
+  "certification": "Secretary of State Frank LaRose certified Dec 4, 2026; 4,745,127 ballots, 59.2% of 8,018,054 registered. FLAG: certified canvass totals differ from election-night totals on many trackers; page uses rounded shares, not election-night counts as certified counts.",
+  "federal": "U.S. Senate special: Sherrod Brown (D) ~50.0% over Jon Husted (R) ~45.2%, remainder term to Jan 3, 2029. U.S. House 8D-7R (was 5D-10R); flips OH-07 Poindexter (D), OH-10 Knickerbocker (D), OH-15 Leonard (D).",
+  "statewide": "Governor Acton/Pepper (D) ~52.3% over Ramaswamy/McColley (R) ~44.4%, term from Jan 11, 2027. AG Kulewicz (D) ~50.3%; SOS Russo (D) ~50.3%; Treasurer Walsh (D) ~50.5%; Auditor LaRose (R) ~50.8% (only R statewide executive win).",
+  "legislature": "Senate 22R-11D (was 24R-9D); House 53R-46D (was 65R-34D). Nov 4 incomplete 56R-43D House count superseded after HD-29/37/75 resolved D, HD-44 R.",
+  "judicial": "Supreme Court: Brunner (D) retained ~51.4%; Zayas (D) beat Hawkins (R) ~51.0%; balance 6R-1D -> 5R-2D.",
+  "ballot_measures": {
+    "passed": [
+      "State Issue 3 photo-ID constitutional amendment (SJR 10), ~65.3% yes, only statewide issue"
+    ]
+  },
+  "sources_file": "assets/ohio-2026-ballot-research-SOURCES.md"
+}
