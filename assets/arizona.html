@@ -4,7 +4,7 @@
   :root{--navy:#16265c;--navy-dark:#101d47;--red:#c8102e;--ink:#1a1a1a;--muted:#555;
   --card:#ffffff;--page:#f2f4f7;--border:#e2e6ea}
   *{box-sizing:border-box}
-  body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:var(--page);color:var(--ink);line-height:1.6}
+  body{margin:0;overflow-x:hidden;overflow-wrap:break-word;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:var(--page);color:var(--ink);line-height:1.6}
   header{background:var(--navy);color:#fff;padding:22px 16px 20px;text-align:center}
   header .kicker{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#bcd0e4;margin:0 0 6px}
   header h1{margin:0;font-size:26px;line-height:1.25}
@@ -24,7 +24,7 @@
   .door.disabled{border-color:#999;background:#f4f4f4}
   .door.disabled strong{color:#555}
   .tag{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;background:#fff3cd;border:1px solid #8a6d00;border-radius:4px;padding:2px 6px;margin-left:6px;vertical-align:middle}
-  table{border-collapse:collapse;width:100%;margin:0 0 12px;font-size:15px}
+  table{display:block;overflow-x:auto;border-collapse:collapse;width:100%;max-width:100%;margin:0 0 12px;font-size:15px}
   th,td{border:1px solid var(--border);padding:8px 10px;text-align:left;vertical-align:top}
   th{background:#f6f8fb;color:var(--navy)}
   .result-pass{color:#145a1e;font-weight:700}.result-fail{color:#8d261d;font-weight:700}
@@ -38,27 +38,24 @@
   footer{max-width:720px;margin:0 auto;padding:0 14px 40px;color:var(--muted);font-size:13px;text-align:center}
 </style></head><body>
 <header><p class="kicker">VoterLens &middot; Arizona</p><h1>Arizona</h1>
-<p>Your Arizona ballot in plain English &mdash; every race and measure, checked against official sources.</p></header>
+<p>Arizona races and measures in plain English, with sources linked on each page.</p></header>
 <div class="accent" aria-hidden="true"></div>
 <main>
 <div class="notice">2027 session roster &mdash; official results, statewide canvass signed Nov 23, 2026. The 58th Legislature convenes Jan 11, 2027; all 90 members are members-elect until sworn that day.</div>
 <section aria-label="What are you here for?">
 <h2>What are you here for?</h2>
-<a class="door" href="arizona-ballot.html?v=20261211"><strong>My ballot</strong><span>Your Nov 3, 2026 Arizona ballot &mdash; statewide contests, U.S. House, ballot propositions, and judicial retention. Results official, canvassed Nov 23, 2026.</span></a>
-<a class="door" href="arizona-lawmaker-roster.html?v=20261211"><strong>Lawmaker roster</strong><span>All 90 lawmakers in the 2027 session &mdash; Senate and House, searchable by name or district.</span></a>
+<a class="door" href="arizona-ballot.html?v=20261214"><strong>My ballot</strong><span>Your Nov 3, 2026 Arizona ballot &mdash; statewide contests, U.S. House, ballot propositions, and judicial retention. Results official, canvassed Nov 23, 2026.</span></a>
+<a class="door" href="arizona-lawmaker-roster.html?v=20261214"><strong>Lawmaker roster</strong><span>All 90 lawmakers in the 2027 session &mdash; Senate and House, searchable by name or district.</span></a>
 <div class="door disabled"><strong>Lawmaker grades<span class="tag">Not yet built</span></strong><span>Arizona lawmaker grades do not exist yet. No grades or scores are shown anywhere on this site for Arizona lawmakers.</span></div>
-<a class="door" href="arizona-referendum.html?v=20261211"><strong>Referendum &amp; initiatives</strong><span>How Arizonans put a law or a constitutional amendment on the ballot &mdash; or vote to keep or repeal a law. The Arizona process, in plain words.</span></a>
-<a class="door" href="arizona-counties.html?v=20261211"><strong>Counties &amp; courts</strong><span>All 15 counties &mdash; county seat, population, and court structure.</span></a>
+<a class="door" href="arizona-referendum.html?v=20261214"><strong>Referendum &amp; initiatives</strong><span>How Arizonans put a law or a constitutional amendment on the ballot &mdash; or vote to keep or repeal a law. The Arizona process, in plain words.</span></a>
+<a class="door" href="arizona-counties.html?v=20261214"><strong>Counties &amp; courts</strong><span>All 15 counties &mdash; county seat, population, and court structure.</span></a>
 </section>
 <section class="card">
 <h2>About this preview</h2>
 <p>VoterLens is building out state by state. Arizona is a preview: the roster, ballot guide, counties, and
-referendum pages are built from research verified Dec 11, 2026. The Nov 3, 2026 results were canvassed
-Nov 23, 2026 and are official. Thin spots are flagged on each page &mdash; including that the Legislature&rsquo;s
-own website had not yet flipped to the new roster when checked, and the signed canvass document still needs
-a visual confirmation before publishing.</p>
-<p><a href="../index.html">VoterLens home (Oregon)</a></p>
+referendum pages are built from the official canvass and linked sources, updated Dec 14, 2026.</p>
+<p><a href="../index.html?v=20261214">VoterLens home (Oregon)</a></p>
 </section>
 </main>
-<footer>VoterLens &middot; Arizona preview &mdash; built Dec 11, 2026. Factual and nonpartisan; no lawmaker grades exist yet for Arizona.</footer>
-<script>window.addEventListener('pageshow',function(e){if(e.persisted){window.location.reload();}});</script></body></html>
+<footer>VoterLens &middot; Arizona preview &mdash; updated Dec 14, 2026. Factual and nonpartisan; no lawmaker grades exist yet for Arizona.</footer>
+<script>window.addEventListener('pageshow',function(e){if(e.persisted){window.location.reload();}});</script><script>if('serviceWorker' in navigator){navigator.serviceWorker.register('../sw.js').then(function(r){if(r.update)r.update();}).catch(function(){});}</script></body></html>

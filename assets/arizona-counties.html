@@ -4,7 +4,7 @@
   :root{--navy:#16265c;--navy-dark:#101d47;--red:#c8102e;--ink:#1a1a1a;--muted:#555;
   --card:#ffffff;--page:#f2f4f7;--border:#e2e6ea}
   *{box-sizing:border-box}
-  body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:var(--page);color:var(--ink);line-height:1.6}
+  body{margin:0;overflow-x:hidden;overflow-wrap:break-word;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:var(--page);color:var(--ink);line-height:1.6}
   header{background:var(--navy);color:#fff;padding:22px 16px 20px;text-align:center}
   header .kicker{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#bcd0e4;margin:0 0 6px}
   header h1{margin:0;font-size:26px;line-height:1.25}
@@ -24,7 +24,7 @@
   .door.disabled{border-color:#999;background:#f4f4f4}
   .door.disabled strong{color:#555}
   .tag{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;background:#fff3cd;border:1px solid #8a6d00;border-radius:4px;padding:2px 6px;margin-left:6px;vertical-align:middle}
-  table{border-collapse:collapse;width:100%;margin:0 0 12px;font-size:15px}
+  table{display:block;overflow-x:auto;border-collapse:collapse;width:100%;max-width:100%;margin:0 0 12px;font-size:15px}
   th,td{border:1px solid var(--border);padding:8px 10px;text-align:left;vertical-align:top}
   th{background:#f6f8fb;color:var(--navy)}
   .result-pass{color:#145a1e;font-weight:700}.result-fail{color:#8d261d;font-weight:700}
@@ -41,7 +41,7 @@
 <p>All 15 counties &mdash; county seat, population, and how Arizona courts are organized.</p></header>
 <div class="accent" aria-hidden="true"></div>
 <main>
-<p><a href="arizona.html?v=20261211">&larr; Back to Arizona front door</a> &middot; <a href="../index.html">VoterLens home</a></p>
+<p><a href="arizona.html?v=20261214">&larr; Back to Arizona front door</a> &middot; <a href="../index.html?v=20261214">VoterLens home</a></p>
 <section class="card"><h2>Arizona&rsquo;s 15 counties</h2>
 <p>Maricopa and Pima counties hold about three-quarters of Arizona&rsquo;s roughly 7.6 million people. Arizona&rsquo;s Superior Court is legally one statewide court with a location in each county &mdash; there are no multi-county Superior Court districts. The two Court of Appeals divisions split the state: Division I (Phoenix) covers 8 counties, Division II (Tucson) covers 7.</p>
 <div class="search-wrap"><label for="county-search">Find your county</label>
@@ -52,14 +52,13 @@
 <section class="card"><h2>How Arizona courts are organized</h2>
 <p><strong>Supreme Court:</strong> 7 justices, 6-year terms, mandatory retirement at 70. The court of last resort; it also supervises all state courts and directly reviews death-penalty judgments.</p>
 <p><strong>Court of Appeals:</strong> 28 judges in two divisions &mdash; Division I in Phoenix (8 counties) and Division II in Tucson (7 counties) &mdash; 6-year terms. It hears most appeals from Superior Court.</p>
-<p><strong>Superior Court:</strong> the general-jurisdiction trial court, with a location in each of the 15 counties and about 185 judges statewide, 4-year terms. Felonies, general civil, family, probate, and juvenile cases, plus appeals from justice and municipal courts.</p>
+<p><strong>Superior Court:</strong> the general-jurisdiction trial court, with a location in each of the 15 counties and 185 judges statewide by the Judicial Branch chart headline (its county-by-county figures, shown above, add to 186 &mdash; the chart is internally inconsistent by one; both figures are shown here rather than choosing one), 4-year terms. Felonies, general civil, family, probate, and juvenile cases, plus appeals from justice and municipal courts.</p>
 <p><strong>Justice courts</strong> (80 precincts, elected justices of the peace) handle smaller civil claims, landlord-tenant, traffic, and misdemeanors. <strong>Municipal courts</strong> handle city ordinance, traffic, and misdemeanor cases within city limits.</p>
 <h3>How judges get their jobs</h3>
-<p>Arizona uses <strong>merit selection plus retention elections</strong> for the Supreme Court, the Court of Appeals, and Superior Court in the largest counties. A nominating commission screens applicants, the governor appoints from its list, and voters later decide yes-or-no whether the judge stays &mdash; every 6 years for appellate judges, every 4 for Superior Court. Merit selection is required in counties over 250,000 people by census count: today that is Maricopa, Pima, and Pinal, and Coconino County voted to opt in. The other 11 counties elect their Superior Court judges in nonpartisan elections.</p>
+<p>Arizona uses <strong>merit selection plus retention elections</strong> for the Supreme Court, the Court of Appeals, and Superior Court in the largest counties. A nominating commission screens applicants, the governor appoints from its list, and voters later decide yes-or-no whether the judge stays &mdash; every 6 years for appellate judges, every 4 for Superior Court. Merit selection is required in counties over 250,000 people by census count: today that is Maricopa, Pima, and Pinal, and Coconino County voted to opt in. The other 11 counties (Apache, Cochise, Gila, Graham, Greenlee, La Paz, Mohave, Navajo, Santa Cruz, Yavapai, and Yuma) elect their Superior Court judges through <strong>partisan primaries</strong>; in the general election the candidates&rsquo; names appear on the ballot <strong>without party designation</strong> (Arizona Constitution, Art. VI, sec. 12).</p>
 <p>In 2024, Proposition 137 would have ended regular retention elections for appellate judges and large-county Superior Court judges. Voters defeated it decisively &mdash; about 78% no &mdash; so the retention system above is unchanged.</p></section>
-<section class="card"><h2>Sources</h2>
-<p class="sources">Arizona Judicial Branch court-organization and merit-selection pages (azcourts.gov); Census Bureau July 1, 2025 population estimates via Census-derived tables (flagged: pull the Census release directly before publishing); Ballotpedia for Proposition 137&rsquo;s certified 2024 result. Judgeship counts are authorized positions from the Judicial Branch chart updated from its 2025 annual report. Data record: <code>assets/arizona-counties.json</code>.</p></section>
+<section class="card"><h2>Sources</h2><p class="sources">How this page was gathered: <a href="https://www.azcourts.gov/guidetoazcourts/How-Arizona-Courts-are-Organized" target="_blank" rel="noopener">Arizona Judicial Branch court-organization chart</a> (updated from its 2025 annual report; headline 185 judges, county figures summing to 186) and <a href="https://www.azcourts.gov/jnc/Frequently-Asked-Questions" target="_blank" rel="noopener">merit-selection FAQ</a> (Coconino adopted merit selection by vote in Nov 2018); partisan-primary / no-party-designation general ballot per Arizona Constitution Art. VI, sec. 12 and sec. 37/40. Census Bureau July 1, 2025 population estimates.</p></section>
 <script>(function(){var input=document.getElementById('county-search'),count=document.getElementById('county-count'),noMatch=document.getElementById('no-match'),rows=Array.prototype.slice.call(document.querySelectorAll('.county-row'));function apply(){var q=input.value.trim().toLowerCase(),shown=0;rows.forEach(function(r){var hit=!q||r.getAttribute('data-name').indexOf(q)>=0||r.getAttribute('data-seat').indexOf(q)>=0;r.style.display=hit?'':'none';if(hit)shown++;});count.textContent='Showing '+shown+' of 15 counties.';noMatch.style.display=shown===0?'block':'none';}input.addEventListener('input',apply);})();</script>
 </main>
-<footer>VoterLens &middot; Arizona preview &mdash; built Dec 11, 2026. Factual and nonpartisan; no lawmaker grades exist yet for Arizona.</footer>
-<script>window.addEventListener('pageshow',function(e){if(e.persisted){window.location.reload();}});</script></body></html>
+<footer>VoterLens &middot; Arizona preview &mdash; updated Dec 14, 2026. Factual and nonpartisan; no lawmaker grades exist yet for Arizona.</footer>
+<script>window.addEventListener('pageshow',function(e){if(e.persisted){window.location.reload();}});</script><script>if('serviceWorker' in navigator){navigator.serviceWorker.register('../sw.js').then(function(r){if(r.update)r.update();}).catch(function(){});}</script></body></html>

@@ -4,7 +4,7 @@
   :root{--navy:#16265c;--navy-dark:#101d47;--red:#c8102e;--ink:#1a1a1a;--muted:#555;
   --card:#ffffff;--page:#f2f4f7;--border:#e2e6ea}
   *{box-sizing:border-box}
-  body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:var(--page);color:var(--ink);line-height:1.6}
+  body{margin:0;overflow-x:hidden;overflow-wrap:break-word;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:var(--page);color:var(--ink);line-height:1.6}
   header{background:var(--navy);color:#fff;padding:22px 16px 20px;text-align:center}
   header .kicker{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#bcd0e4;margin:0 0 6px}
   header h1{margin:0;font-size:26px;line-height:1.25}
@@ -24,7 +24,7 @@
   .door.disabled{border-color:#999;background:#f4f4f4}
   .door.disabled strong{color:#555}
   .tag{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;background:#fff3cd;border:1px solid #8a6d00;border-radius:4px;padding:2px 6px;margin-left:6px;vertical-align:middle}
-  table{border-collapse:collapse;width:100%;margin:0 0 12px;font-size:15px}
+  table{display:block;overflow-x:auto;border-collapse:collapse;width:100%;max-width:100%;margin:0 0 12px;font-size:15px}
   th,td{border:1px solid var(--border);padding:8px 10px;text-align:left;vertical-align:top}
   th{background:#f6f8fb;color:var(--navy)}
   .result-pass{color:#145a1e;font-weight:700}.result-fail{color:#8d261d;font-weight:700}
@@ -41,8 +41,8 @@
 <p>Statewide contests, U.S. House, ballot propositions, and judicial retention &mdash; results official, canvassed Nov 23, 2026.</p></header>
 <div class="accent" aria-hidden="true"></div>
 <main>
-<p><a href="arizona.html?v=20261211">&larr; Back to Arizona front door</a> &middot; <a href="../index.html">VoterLens home</a></p>
-<div class="notice">Results are <strong>official</strong>: the statewide canvass of the Nov 3, 2026 general election was signed <strong>Nov 23, 2026</strong>. Turnout was 2,608,915 ballots of 4,374,827 eligible voters (59.63%). Percentages below are shares of votes cast in each race; sources differ by a tenth of a point depending on whether write-ins are counted, so treat the last decimal as approximate. The signed canvass document is linked from the Secretary of State&rsquo;s Nov 23 release and should be visually confirmed before publishing.</div>
+<p><a href="arizona.html?v=20261214">&larr; Back to Arizona front door</a> &middot; <a href="../index.html?v=20261214">VoterLens home</a></p>
+<div class="notice">Results are <strong>official</strong>: the statewide canvass of the Nov 3, 2026 general election was signed <strong>Nov 23, 2026</strong>. Turnout was 2,608,915 ballots of 4,374,827 eligible voters (59.63%). Percentages below are shares of votes cast in each race; sources differ by a tenth of a point depending on whether write-ins are counted, so treat the last decimal as approximate. The <a href="https://apps.azsos.gov/election/2026/canvass/2026-GE-Canvass-Signed.pdf" target="_blank" rel="noopener">signed statewide canvass (PDF)</a> is posted by the Secretary of State.</div>
 <section class="card"><h2>Statewide contests</h2>
 <p>Democrats won every statewide office on the ballot, including four Republican-held offices.</p>
 <table><tr><th>Office</th><th>Winner</th><th>Runner-up</th><th>Result</th></tr>
@@ -71,16 +71,15 @@
 <tr><td>141</td><td>Bar state and local taxes or fees based on vehicle miles traveled, and bar monitoring or limiting mileage without the owner&rsquo;s consent (constitutional amendment)</td><td class="result-pass">Passed</td><td>51.0%</td></tr>
 <tr><td>142</td><td>Bar government and public-education preferential treatment based on race or ethnicity, including requiring endorsement of such treatment or related DEI courses or offices (constitutional amendment)</td><td class="result-fail">Failed</td><td>40.1%</td></tr>
 <tr><td>144</td><td>Elections package: only citizens may register and vote, bar foreign-national election contributions, require government-issued ID to vote, guarantee tabulation at the voting location (constitutional amendment)</td><td class="result-fail">Failed</td><td>46.7%</td></tr>
-<tr><td>316</td><td>Require voter approval for new or higher local taxes on food for home consumption; cap such grocery taxes at 2%</td><td class="result-pass">Passed</td><td>62.1%</td></tr>
+<tr><td>316</td><td>Retroactively bar local governments from adopting or increasing a tax on groceries from July 1, 2025 through June 30, 2027; after that, require voter approval for a new or increased local grocery tax and cap any new or increased tax at 2% (existing taxes not increased are not capped by this measure)</td><td class="result-pass">Passed</td><td>62.1%</td></tr>
 <tr><td>317</td><td>Declare drug cartels terrorist organizations under Arizona law and direct the state Department of Homeland Security to act within its authority</td><td class="result-pass">Passed</td><td>56.7%</td></tr>
 <tr><td>318</td><td>Require schools and athletic associations to designate sports teams and private spaces (restrooms, locker rooms, showers) by sex as recorded on the original birth certificate</td><td class="result-pass">Passed</td><td>58.7%</td></tr>
 <tr><td>319</td><td>Bar state and local photo traffic enforcement; existing systems need voter approval to continue, renewed every 10 years</td><td class="result-pass">Passed</td><td>62.4%</td></tr>
-<tr><td>320</td><td>Require school districts with more than 7,500 students (or in large counties) to spend at least 60% of operational spending on direct instruction</td><td class="result-fail">Failed</td><td>48.1%</td></tr></table></section>
+<tr><td>320</td><td>Require school districts with 7,500 or more students, or operating in a county of 500,000 or more people, to spend at least 60% of operational spending on direct instructional expenses as defined by the Auditor General; non-compliant districts must adjust gradually each year, and the Department of Education must reduce their Classroom Site Fund funding by 25% each year, subject to limited waivers by the Superintendent of Public Instruction</td><td class="result-fail">Failed</td><td>48.1%</td></tr></table></section>
 <section class="card"><h2>Judicial retention</h2>
 <p>Arizona appellate judges face yes-or-no retention votes. One Supreme Court justice was up: <strong>John Lopez IV was retained</strong>, 59.3% yes. Fourteen Court of Appeals judges were up; thirteen were retained and one was not: <strong>Anni Hill Foster (Division I) was not retained</strong>, 50.3% no to 49.8% yes, a margin of 5,246 votes. Seventy-two Superior Court judges were also up; in Maricopa County, Julie Mata and Michael Rassas were not retained.</p>
 <p>The only automatic recount in the state was for the second State House seat in Legislative District 27; it confirmed Lisa Fink (R) by 312 votes. No statewide, federal, proposition, or judicial race fell within the recount threshold.</p></section>
-<section class="card"><h2>Sources</h2>
-<p class="sources">Arizona Secretary of State canvass release, Nov 23, 2026 (azsos.gov/news/1092) and official results portal; county canvass documents (apps.azsos.gov); AP reporting via FOX 10 Phoenix and AZ Free News; Ballotpedia; Triadvocates and Rose Law Group post-election summaries; Bridge News AZ and Oro Valley Sun proposition tallies. Winners and proposition outcomes agree across the official canvass reporting and at least two independent tallies. Thin spots: percentage denominators vary slightly by source; the signed statewide canvass PDF link should be pulled from the Secretary of State release and visually confirmed before publishing. Full source record: <code>assets/arizona-2026-ballot-research.json</code> and <code>assets/arizona-2026-ballot-research-SOURCES.md</code>.</p></section>
+<section class="card"><h2>Sources</h2><p class="sources">How this page was gathered: <a href="https://azsos.gov/news/1092" target="_blank" rel="noopener">Arizona Secretary of State canvass release, Nov 23, 2026</a>, the <a href="https://apps.azsos.gov/election/2026/canvass/2026-GE-Canvass-Signed.pdf" target="_blank" rel="noopener">signed statewide canvass</a>, and proposition wording from the <a href="https://azsos.gov/sites/default/files/docs/2026-Ballot-Language-FINAL_0.pdf" target="_blank" rel="noopener">official 2026 ballot language</a>, cross-checked against independent tallies. Percentages are shares of votes cast in each race; last decimals can vary by denominator.</p></section>
 </main>
-<footer>VoterLens &middot; Arizona preview &mdash; built Dec 11, 2026. Factual and nonpartisan; no lawmaker grades exist yet for Arizona.</footer>
-<script>window.addEventListener('pageshow',function(e){if(e.persisted){window.location.reload();}});</script></body></html>
+<footer>VoterLens &middot; Arizona preview &mdash; updated Dec 14, 2026. Factual and nonpartisan; no lawmaker grades exist yet for Arizona.</footer>
+<script>window.addEventListener('pageshow',function(e){if(e.persisted){window.location.reload();}});</script><script>if('serviceWorker' in navigator){navigator.serviceWorker.register('../sw.js').then(function(r){if(r.update)r.update();}).catch(function(){});}</script></body></html>
