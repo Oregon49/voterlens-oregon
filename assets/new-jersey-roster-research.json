@@ -1,0 +1,634 @@
+{
+  "state": "New Jersey",
+  "preview": true,
+  "built": "2026-12-14",
+  "legislature": "222nd",
+  "convened": "2026-01-13",
+  "runs_to": "2028-01-11",
+  "senate": {
+    "seats": 40,
+    "tally": {
+      "R": 15,
+      "D": 25
+    },
+    "elected": "2023 (four-year terms)",
+    "members": [
+      {
+        "district": 1,
+        "name": "Mike Testa",
+        "party": "R"
+      },
+      {
+        "district": 2,
+        "name": "Vincent J. Polistina",
+        "party": "R"
+      },
+      {
+        "district": 3,
+        "name": "John Burzichelli",
+        "party": "D"
+      },
+      {
+        "district": 4,
+        "name": "Paul D. Moriarty",
+        "party": "D"
+      },
+      {
+        "district": 5,
+        "name": "Nilsa Cruz-Perez",
+        "party": "D"
+      },
+      {
+        "district": 6,
+        "name": "James Beach",
+        "party": "D"
+      },
+      {
+        "district": 7,
+        "name": "Troy Singleton",
+        "party": "D"
+      },
+      {
+        "district": 8,
+        "name": "Latham Tiver",
+        "party": "R"
+      },
+      {
+        "district": 9,
+        "name": "Carmen Amato",
+        "party": "R"
+      },
+      {
+        "district": 10,
+        "name": "James W. Holzapfel",
+        "party": "R"
+      },
+      {
+        "district": 11,
+        "name": "Vin Gopal",
+        "party": "D"
+      },
+      {
+        "district": 12,
+        "name": "Owen Henry",
+        "party": "R"
+      },
+      {
+        "district": 13,
+        "name": "Declan O'Scanlon",
+        "party": "R"
+      },
+      {
+        "district": 14,
+        "name": "Linda R. Greenstein",
+        "party": "D"
+      },
+      {
+        "district": 15,
+        "name": "Shirley Turner",
+        "party": "D"
+      },
+      {
+        "district": 16,
+        "name": "Andrew Zwicker",
+        "party": "D"
+      },
+      {
+        "district": 17,
+        "name": "Bob Smith",
+        "party": "D"
+      },
+      {
+        "district": 18,
+        "name": "Patrick J. Diegnan",
+        "party": "D"
+      },
+      {
+        "district": 19,
+        "name": "Joe F. Vitale",
+        "party": "D"
+      },
+      {
+        "district": 20,
+        "name": "Joseph Cryan",
+        "party": "D"
+      },
+      {
+        "district": 21,
+        "name": "Jon Bramnick",
+        "party": "R"
+      },
+      {
+        "district": 22,
+        "name": "Nicholas Scutari",
+        "party": "D"
+      },
+      {
+        "district": 23,
+        "name": "Doug Steinhardt",
+        "party": "R"
+      },
+      {
+        "district": 24,
+        "name": "Parker Space",
+        "party": "R"
+      },
+      {
+        "district": 25,
+        "name": "Anthony M. Bucco",
+        "party": "R"
+      },
+      {
+        "district": 26,
+        "name": "Joseph Pennacchio",
+        "party": "R"
+      },
+      {
+        "district": 27,
+        "name": "John F. McKeon",
+        "party": "D"
+      },
+      {
+        "district": 28,
+        "name": "Renee Burgess",
+        "party": "D"
+      },
+      {
+        "district": 29,
+        "name": "Teresa Ruiz",
+        "party": "D"
+      },
+      {
+        "district": 30,
+        "name": "Robert W. Singer",
+        "party": "R"
+      },
+      {
+        "district": 31,
+        "name": "Angela V. McKnight",
+        "party": "D"
+      },
+      {
+        "district": 32,
+        "name": "Raj Mukherji",
+        "party": "D"
+      },
+      {
+        "district": 33,
+        "name": "Brian P. Stack",
+        "party": "D"
+      },
+      {
+        "district": 34,
+        "name": "Britnee Timberlake",
+        "party": "D"
+      },
+      {
+        "district": 35,
+        "name": "Benjie Wimberly",
+        "party": "D"
+      },
+      {
+        "district": 36,
+        "name": "Paul Sarlo",
+        "party": "D"
+      },
+      {
+        "district": 37,
+        "name": "Gordon M. Johnson",
+        "party": "D"
+      },
+      {
+        "district": 38,
+        "name": "Joseph Lagana",
+        "party": "D"
+      },
+      {
+        "district": 39,
+        "name": "Holly Schepisi",
+        "party": "R"
+      },
+      {
+        "district": 40,
+        "name": "Kristin Corrado",
+        "party": "R"
+      }
+    ]
+  },
+  "assembly": {
+    "seats": 80,
+    "tally": {
+      "R": 23,
+      "D": 57
+    },
+    "elected": "2025-11-04 (two-year terms)",
+    "members": [
+      {
+        "district": 1,
+        "name": "Antwan McClellan",
+        "party": "R"
+      },
+      {
+        "district": 1,
+        "name": "Erik Simonsen",
+        "party": "R"
+      },
+      {
+        "district": 2,
+        "name": "Don Guardian",
+        "party": "R"
+      },
+      {
+        "district": 2,
+        "name": "Maureen Rowan",
+        "party": "D"
+      },
+      {
+        "district": 3,
+        "name": "David Bailey",
+        "party": "D"
+      },
+      {
+        "district": 3,
+        "name": "Heather Simmons",
+        "party": "D"
+      },
+      {
+        "district": 4,
+        "name": "Dan Hutchison",
+        "party": "D"
+      },
+      {
+        "district": 4,
+        "name": "Cody Miller",
+        "party": "D"
+      },
+      {
+        "district": 5,
+        "name": "Bill Moen",
+        "party": "D"
+      },
+      {
+        "district": 5,
+        "name": "William Spearman",
+        "party": "D"
+      },
+      {
+        "district": 6,
+        "name": "Louis Greenwald",
+        "party": "D"
+      },
+      {
+        "district": 6,
+        "name": "Melinda Kane",
+        "party": "D"
+      },
+      {
+        "district": 7,
+        "name": "Carol A. Murphy",
+        "party": "D"
+      },
+      {
+        "district": 7,
+        "name": "Balvir Singh",
+        "party": "D"
+      },
+      {
+        "district": 8,
+        "name": "Anthony Angelozzi",
+        "party": "D"
+      },
+      {
+        "district": 8,
+        "name": "Andrea Katz",
+        "party": "D"
+      },
+      {
+        "district": 9,
+        "name": "Greg Myhre",
+        "party": "R"
+      },
+      {
+        "district": 9,
+        "name": "Brian E. Rumpf",
+        "party": "R"
+      },
+      {
+        "district": 10,
+        "name": "Paul Kanitra",
+        "party": "R"
+      },
+      {
+        "district": 10,
+        "name": "Gregory P. McGuckin",
+        "party": "R"
+      },
+      {
+        "district": 11,
+        "name": "Margie Donlon",
+        "party": "D"
+      },
+      {
+        "district": 11,
+        "name": "Luanne Peterpaul",
+        "party": "D"
+      },
+      {
+        "district": 12,
+        "name": "Robert D. Clifton",
+        "party": "R"
+      },
+      {
+        "district": 12,
+        "name": "Alex Sauickie",
+        "party": "R"
+      },
+      {
+        "district": 13,
+        "name": "Vicky Flynn",
+        "party": "R"
+      },
+      {
+        "district": 13,
+        "name": "Gerard Scharfenberger",
+        "party": "R"
+      },
+      {
+        "district": 14,
+        "name": "Wayne DeAngelo",
+        "party": "D"
+      },
+      {
+        "district": 14,
+        "name": "Tennille McCoy",
+        "party": "D"
+      },
+      {
+        "district": 15,
+        "name": "Verlina Reynolds-Jackson",
+        "party": "D"
+      },
+      {
+        "district": 15,
+        "name": "Anthony Verrelli",
+        "party": "D"
+      },
+      {
+        "district": 16,
+        "name": "Mitchelle Drulis",
+        "party": "D"
+      },
+      {
+        "district": 16,
+        "name": "Roy Freiman",
+        "party": "D"
+      },
+      {
+        "district": 17,
+        "name": "Joseph Danielsen",
+        "party": "D"
+      },
+      {
+        "district": 17,
+        "name": "Kevin Egan",
+        "party": "D"
+      },
+      {
+        "district": 18,
+        "name": "Robert Karabinchak",
+        "party": "D"
+      },
+      {
+        "district": 18,
+        "name": "Sterley Stanley",
+        "party": "D"
+      },
+      {
+        "district": 19,
+        "name": "Craig Coughlin",
+        "party": "D"
+      },
+      {
+        "district": 19,
+        "name": "Yvonne Lopez",
+        "party": "D"
+      },
+      {
+        "district": 20,
+        "name": "Annette Quijano",
+        "party": "D"
+      },
+      {
+        "district": 20,
+        "name": "Ed Rodriguez",
+        "party": "D"
+      },
+      {
+        "district": 21,
+        "name": "Vincent Kearney",
+        "party": "D"
+      },
+      {
+        "district": 21,
+        "name": "Andrew Macurdy",
+        "party": "D"
+      },
+      {
+        "district": 22,
+        "name": "Linda S. Carter",
+        "party": "D"
+      },
+      {
+        "district": 22,
+        "name": "James J. Kennedy",
+        "party": "D"
+      },
+      {
+        "district": 23,
+        "name": "John DiMaio",
+        "party": "R"
+      },
+      {
+        "district": 23,
+        "name": "Erik Peterson",
+        "party": "R"
+      },
+      {
+        "district": 24,
+        "name": "Dawn Fantasia",
+        "party": "R"
+      },
+      {
+        "district": 24,
+        "name": "Mike Inganamort",
+        "party": "R"
+      },
+      {
+        "district": 25,
+        "name": "Aura K. Dunn",
+        "party": "R"
+      },
+      {
+        "district": 25,
+        "name": "Marisa Sweeney",
+        "party": "D"
+      },
+      {
+        "district": 26,
+        "name": "Brian Bergen",
+        "party": "R"
+      },
+      {
+        "district": 26,
+        "name": "Jay Webber",
+        "party": "R"
+      },
+      {
+        "district": 27,
+        "name": "Rosy Bagolie",
+        "party": "D"
+      },
+      {
+        "district": 27,
+        "name": "Alixon Collazos-Gill",
+        "party": "D"
+      },
+      {
+        "district": 28,
+        "name": "Chigozie Onyema",
+        "party": "D"
+      },
+      {
+        "district": 28,
+        "name": "Cleopatra Tucker",
+        "party": "D"
+      },
+      {
+        "district": 29,
+        "name": "Eliana Pintor Marin",
+        "party": "D"
+      },
+      {
+        "district": 29,
+        "name": "Shanique Speight",
+        "party": "D"
+      },
+      {
+        "district": 30,
+        "name": "Sean T. Kean",
+        "party": "R"
+      },
+      {
+        "district": 30,
+        "name": "Avi Schnall",
+        "party": "D"
+      },
+      {
+        "district": 31,
+        "name": "William Sampson",
+        "party": "D"
+      },
+      {
+        "district": 31,
+        "name": "Jerry Walker",
+        "party": "D"
+      },
+      {
+        "district": 32,
+        "name": "Ravinder Bhalla",
+        "party": "D"
+      },
+      {
+        "district": 32,
+        "name": "Katie Brennan",
+        "party": "D"
+      },
+      {
+        "district": 33,
+        "name": "Gabe Rodriguez",
+        "party": "D"
+      },
+      {
+        "district": 33,
+        "name": "Larry Wainstein",
+        "party": "D"
+      },
+      {
+        "district": 34,
+        "name": "Carmen Morales",
+        "party": "D"
+      },
+      {
+        "district": 34,
+        "name": "Michael Venezia",
+        "party": "D"
+      },
+      {
+        "district": 35,
+        "name": "Al Abdelaziz",
+        "party": "D"
+      },
+      {
+        "district": 35,
+        "name": "Kenyatta Stewart",
+        "party": "D"
+      },
+      {
+        "district": 36,
+        "name": "Clinton Calabrese",
+        "party": "D"
+      },
+      {
+        "district": 36,
+        "name": "Gary Schaer",
+        "party": "D"
+      },
+      {
+        "district": 37,
+        "name": "Shama Haider",
+        "party": "D"
+      },
+      {
+        "district": 37,
+        "name": "Ellen Park",
+        "party": "D"
+      },
+      {
+        "district": 38,
+        "name": "Lisa Swain",
+        "party": "D"
+      },
+      {
+        "district": 38,
+        "name": "Chris Tully",
+        "party": "D"
+      },
+      {
+        "district": 39,
+        "name": "Robert Auth",
+        "party": "R"
+      },
+      {
+        "district": 39,
+        "name": "John V. Azzariti",
+        "party": "R"
+      },
+      {
+        "district": 40,
+        "name": "Al Barlas",
+        "party": "R"
+      },
+      {
+        "district": 40,
+        "name": "Christopher DePhillips",
+        "party": "R"
+      }
+    ]
+  },
+  "vacancies_listed": 0,
+  "tally_method": "computed in code from member lists; asserted 40/80 and 25D-15R / 57D-23R",
+  "caveats": [
+    "Name forms from 222nd member list cross-checked to official printable roster party counts and Nov 10 2026 snapshot; re-verify spellings at njleg.gov",
+    "Dan Hutchison (D-4) reported intended Superior Court nominee late Nov 2026; no vacancy confirmed Dec 14"
+  ]
+}

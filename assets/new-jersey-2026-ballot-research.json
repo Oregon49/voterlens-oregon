@@ -1,0 +1,45 @@
+{
+  "state": "New Jersey",
+  "preview": true,
+  "built": "2026-12-14",
+  "election": "2026-11-03 general election",
+  "official_results_date": "2026-12-02 (NJ Division of Elections official PDFs)",
+  "turnout": {
+    "registered": 6686130,
+    "ballots_cast": 3057283,
+    "rejected": 14039,
+    "percent": 46
+  },
+  "us_senate": {
+    "winner": "Cory Booker (D, incumbent)",
+    "votes": {
+      "Booker": 1873538,
+      "Murphy (R)": 1038633,
+      "Fernandez": 50185,
+      "Kuniansky": 28485
+    },
+    "other_seat": "Andy Kim (D), next up 2030"
+  },
+  "us_house": {
+    "composition": "11D-1R",
+    "was": "9D-3R",
+    "flips": [
+      "NJ-02 Mullock (D) over Van Drew (R)",
+      "NJ-07 Bennett (D) over Kean Jr. (R)"
+    ],
+    "only_republican": "NJ-04 Christopher H. Smith",
+    "note": "No Republican nominee on official list in NJ-08; NJ-11 Mejia first won Apr 16 2026 special election"
+  },
+  "governor": {
+    "holder": "Mikie Sherrill (D), 57th, sworn in 2026-01-20",
+    "elected": "2025-11-04",
+    "next_election": "2029-11",
+    "lt_governor": "Shirley U. Emehelu, appointed effective 2026-11-09 after Dale Caldwell resigned 2026-09-25"
+  },
+  "legislature_on_2026_ballot": false,
+  "statewide_public_question_2026": null,
+  "caveats": [
+    "Election-night totals differ from official Dec 2 totals",
+    "No statewide public question listed on Division 2026 page; local questions varied"
+  ]
+}

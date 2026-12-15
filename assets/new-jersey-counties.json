@@ -1,0 +1,90 @@
+{
+  "state": "New Jersey",
+  "count": 21,
+  "counties": [
+    {
+      "county": "Atlantic",
+      "seat": "Mays Landing"
+    },
+    {
+      "county": "Bergen",
+      "seat": "Hackensack"
+    },
+    {
+      "county": "Burlington",
+      "seat": "Mount Holly"
+    },
+    {
+      "county": "Camden",
+      "seat": "Camden"
+    },
+    {
+      "county": "Cape May",
+      "seat": "Cape May Court House"
+    },
+    {
+      "county": "Cumberland",
+      "seat": "Bridgeton"
+    },
+    {
+      "county": "Essex",
+      "seat": "Newark"
+    },
+    {
+      "county": "Gloucester",
+      "seat": "Woodbury"
+    },
+    {
+      "county": "Hudson",
+      "seat": "Jersey City"
+    },
+    {
+      "county": "Hunterdon",
+      "seat": "Flemington"
+    },
+    {
+      "county": "Mercer",
+      "seat": "Trenton"
+    },
+    {
+      "county": "Middlesex",
+      "seat": "New Brunswick"
+    },
+    {
+      "county": "Monmouth",
+      "seat": "Freehold Borough"
+    },
+    {
+      "county": "Morris",
+      "seat": "Morristown"
+    },
+    {
+      "county": "Ocean",
+      "seat": "Toms River"
+    },
+    {
+      "county": "Passaic",
+      "seat": "Paterson"
+    },
+    {
+      "county": "Salem",
+      "seat": "Salem"
+    },
+    {
+      "county": "Somerset",
+      "seat": "Somerville"
+    },
+    {
+      "county": "Sussex",
+      "seat": "Newton"
+    },
+    {
+      "county": "Union",
+      "seat": "Elizabeth"
+    },
+    {
+      "county": "Warren",
+      "seat": "Belvidere"
+    }
+  ]
+}
