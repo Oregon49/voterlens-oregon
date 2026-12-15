@@ -1,0 +1,56 @@
+{
+ "state": "New Hampshire",
+ "verified": "2026-12-14",
+ "counties": [
+  {
+   "name": "Belknap",
+   "seat": "Laconia"
+  },
+  {
+   "name": "Carroll",
+   "seat": "Ossipee"
+  },
+  {
+   "name": "Cheshire",
+   "seat": "Keene"
+  },
+  {
+   "name": "Coos",
+   "seat": "Lancaster"
+  },
+  {
+   "name": "Grafton",
+   "seat": "Haverhill (North Haverhill)"
+  },
+  {
+   "name": "Hillsborough",
+   "seat": "Manchester and Nashua"
+  },
+  {
+   "name": "Merrimack",
+   "seat": "Concord"
+  },
+  {
+   "name": "Rockingham",
+   "seat": "Brentwood"
+  },
+  {
+   "name": "Strafford",
+   "seat": "Dover"
+  },
+  {
+   "name": "Sullivan",
+   "seat": "Newport"
+  }
+ ],
+ "courts": {
+  "supreme": "Chief justice + 4 associates; only appellate court",
+  "superior": "11 locations, all 10 counties, Hillsborough two (Manchester/Nashua); felony, larger civil, jury trials",
+  "circuit": "Unified 2011 (District+Probate+Family), 10 circuits, District/Family/Probate divisions",
+  "judges": "Appointed by governor with Executive Council approval; serve to age 70"
+ },
+ "notes": [
+  "203 House districts elect 400 members, many multi-member; 24 Senate districts; 5 Executive Council districts.",
+  "County offices on 2026 ballot not covered in preview."
+ ]
+}

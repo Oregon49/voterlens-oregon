@@ -1,0 +1,75 @@
+{
+ "state": "New Hampshire",
+ "body": "170th General Court (2027-2028)",
+ "verified": "2026-12-14",
+ "seats": {
+  "senate": 24,
+  "house": 400,
+  "total": 424
+ },
+ "organization_day": "2026-12-02",
+ "session_convenes": "2027-01-06",
+ "composition_after": {
+  "senate": {
+   "D": 15,
+   "R": 9
+  },
+  "house_elected": {
+   "D": 293,
+   "R": 106,
+   "I": 1
+  },
+  "total": {
+   "D": 308,
+   "R": 115,
+   "I": 1
+  }
+ },
+ "house_sworn_2026_12_02": {
+  "sworn": {
+   "D": 286,
+   "R": 99,
+   "I": 1
+  },
+  "elected_not_yet_sworn": {
+   "D": 7,
+   "R": 7
+  },
+  "note": "Status may have changed since Dec 2, 2026"
+ },
+ "house_ballot_label_alternative": {
+  "D": 291,
+  "I": 3,
+  "R": 106,
+  "note": "George Randell (Carroll 8) and William Fessenden (Strafford 5) independent petition + Democratic write-in nomination (fusion); Becky Berk (Merrimack 13) independent. Some reports 292-107-1 / 292 D: classification and recount-timing differences."
+ },
+ "composition_before": {
+  "senate": {
+   "R": 16,
+   "D": 8
+  },
+  "house_seats_before": {
+   "R": 220,
+   "D": 179,
+   "other": 1
+  },
+  "house_begin_2025_session": {
+   "R": 221,
+   "D": 177,
+   "I": 1,
+   "vacant": 1
+  },
+  "caveat": "Sitting House had multiple vacancies pre-election; no single sitting count asserted"
+ },
+ "leadership": {
+  "house_speaker": "Alexis Simpson (D, Exeter), 269 of 383 votes Dec 2, 2026",
+  "house_republican_leader": "Jason Osborne (R, Auburn)",
+  "senate_president": "Rebecca Perkins Kwoka (D, Portsmouth)"
+ },
+ "full_name_list": "WITHHELD in preview: gc.nh.gov directory still showed outgoing 2025-2026 leadership when checked 2026-12-14; no 2027 journal posted when checked 2026-12-06. Publish only after rebuilding from updated official directory and re-adding to 424.",
+ "tally_code": "assert 15+9==24; assert 293+106+1==400; assert 286+7==293 and 99+7==106; assert 291+3+106==400; assert (15+293)+(9+106)+1==424",
+ "caveats": [
+  "Signed certification signature page not visually confirmed.",
+  "House Clerk Dec 2 tally reached via secondary reporting; confirming journal/directory pending."
+ ]
+}

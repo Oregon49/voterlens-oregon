@@ -1,0 +1,91 @@
+{
+ "state": "New Hampshire",
+ "election": "2026-11-03 general",
+ "verified": "2026-12-14",
+ "caveats": [
+  "Signed certification signature page not visually confirmed.",
+  "SOS results page: tallies reflect clerk returns, subject to clerk amendments.",
+  "Percentages rounded; count-date differences of 0.1pt seen (governor 47.0 vs 47.1).",
+  "Question 1 exact totals differ between counts; share 64.8% consistent."
+ ],
+ "governor": {
+  "winner": "Kelly Ayotte (R, incumbent)",
+  "opponent": "Cinde Warmington (D)",
+  "approx_pct": "51.4 to 47.0-47.1",
+  "term": "2 years, no term limit; second term begins 2027-01-06"
+ },
+ "executive_council": {
+  "before": "4R-1D",
+  "after": "5D",
+  "members": [
+   {
+    "district": 1,
+    "winner": "Luz Bay (D)",
+    "defeated": "Joseph Kenney (R, incumbent)"
+   },
+   {
+    "district": 2,
+    "winner": "Karen Liot Hill (D, incumbent)"
+   },
+   {
+    "district": 3,
+    "winner": "Lisa Kennedy Sheldon (D)",
+    "defeated": "Janet Stevens (R, incumbent)"
+   },
+   {
+    "district": 4,
+    "winner": "Jim O'Connell (D)",
+    "defeated": "John Stephen (R, incumbent)"
+   },
+   {
+    "district": 5,
+    "winner": "Melanie Levesque (D)",
+    "defeated": "Dave Wheeler (R, incumbent)"
+   }
+  ],
+  "takes_office": "2027-01-06",
+  "role": "Approval of many gubernatorial appointments incl. judges, pardons, contracts >= $10,000"
+ },
+ "us_senate": {
+  "winner": "Chris Pappas (D)",
+  "defeated": "John E. Sununu (R)",
+  "seat": "Open, Jeanne Shaheen (D) retiring",
+  "approx_pct": "55.9 to 42.2",
+  "other_seat": "Maggie Hassan (D), not up 2026, next 2028"
+ },
+ "us_house": [
+  {
+   "district": 1,
+   "winner": "Stefany Shaheen (D)",
+   "defeated": "Anthony DiLorenzo (R)",
+   "approx_pct": "57 to 43"
+  },
+  {
+   "district": 2,
+   "winner": "Maggie Goodlander (D, incumbent)",
+   "defeated": "Lily Tang Williams (R)",
+   "approx_pct": "59 to 39"
+  }
+ ],
+ "legislature": {
+  "senate_before": "16R-8D",
+  "senate_after": "15D-9R",
+  "house_after_elected": "293D-106R-1I",
+  "organization_day": "2026-12-02",
+  "session_convenes": "2027-01-06",
+  "house_speaker": "Alexis Simpson (D)",
+  "senate_president": "Rebecca Perkins Kwoka (D)"
+ },
+ "question_1": {
+  "title": "Eliminate office of register of probate (CACR 13), amend Part II Arts. 71 and 81",
+  "result": "failed",
+  "yes_pct": 64.8,
+  "no_pct": 35.2,
+  "needed": "two-thirds of voters voting on question",
+  "totals_caveat": "365,359/198,791 in one count; 366,633/199,425 in another; both 64.8%",
+  "legislative_passage_reported": "House 325-15 (2026-02-05), Senate 23-1 (2026-03-26)"
+ },
+ "secretary_of_state": {
+  "note": "Chosen by legislature; Dec 2, 2026 vote 246-154 for Carleigh Beriont over David Scanlan, oath reported 2027-01-06; 2027 journal not posted when checked 2026-12-06"
+ }
+}
