@@ -36,6 +36,12 @@
   .row-note{display:block;color:#444;font-size:.92rem}
   #no-match{display:none;font-weight:700;padding:12px;background:#fdecea;border:2px solid #8d261d;border-radius:6px}
   footer{max-width:720px;margin:0 auto;padding:0 14px 40px;color:var(--muted);font-size:13px;text-align:center}
+
+  .table-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:0 0 12px}
+  .table-wrap table{margin:0;min-width:320px}
+  img,svg{max-width:100%;height:auto}
+  a{overflow-wrap:break-word}
+  @media (max-width:480px){table{font-size:13px}th,td{padding:6px}header h1{font-size:23px}}
 </style></head><body>
 <header><p class="kicker">VoterLens &middot; Vermont</p><h1>Referendum &amp; Initiatives in Vermont</h1></header><div class="accent" aria-hidden="true"></div><main>
 
@@ -48,9 +54,10 @@
 <li><strong>Ratification:</strong> a majority of voters voting on the question adopts it.</li></ol>
 <p>That is the path Proposals 3 and 4 took to the Nov 3, 2026 ballot, where both passed and were enrolled as Articles 23 and 24 of Chapter I. The next proposing biennium convenes in 2027, so the earliest a newly proposed amendment could reach voters is the 2030 general election.</p></section>
 <section class="card"><h2>Where petitions do work: towns</h2><p>At the town level, voters can petition to add an article to the town-meeting warning (signed by at least 5% of the town&rsquo;s voters, filed with the clerk at least 47 days before the meeting) and to propose charter changes. Town meeting is held on the first Tuesday in March in most towns.</p>
-<p>FLAG: town-petition figures above are from a secondary summary checked Dec 14, 2026; verify against 17 V.S.A. &sect; 2642 and the town&rsquo;s own charter before relying on them for a specific town.</p></section>
+<p>Note: town-petition figures above are from a secondary summary checked Dec 14, 2026; check against 17 V.S.A. &sect; 2642 and the town&rsquo;s own charter before relying on them for a specific town.</p></section>
 <section class="card"><h2>Official sources</h2><p>Vermont Constitution ch. II, &sect;&sect; 2, 6, 72; Secretary of State, &ldquo;Referendum&rdquo; history (sos.vermont.gov); Legislative Council, &ldquo;Overview of Procedure to Amend the Vermont Constitution&rdquo; (legislature.vermont.gov).</p>
-<p><a href="vermont.html?v=20261214">Vermont front door</a> &middot; <a href="../index.html">VoterLens home</a></p></section>
-</main>
+<p><a href="vermont.html?v=20261215">Vermont front door</a> &middot; <a href="../index.html?v=20261215">VoterLens home</a></p></section>
+<section class="card"><h2>Official sources</h2><p class="sources">Official sources (clickable), checked Dec 14&ndash;15, 2026. The signed canvass signature page has not yet been visually confirmed.</p><ul><li><a href="https://sos.vermont.gov/elections/election-info-resources/elections-results-data">Vermont Secretary of State — election results (official)</a></li><li><a href="https://outside.vermont.gov/dept/sos/Elections_Division/election_info_resources/elections_results_data/2026_general_election_official_report_canvassing_committee_vermont_statewide_public_questions.pdf">Vermont canvassing committee official report, 2026 general election (PDF)</a></li><li><a href="https://legislature.vermont.gov/assets/All-House-Documents/2026-General-Election-unofficial-Leg.-results-changes-in-Leg.-membership-and-dist.-lists-Leg.-website.pdf">Vermont Clerk of the House — 2026 membership changes and district lists (PDF)</a></li></ul></section></main>
 <footer>VoterLens &middot; Vermont preview &mdash; built Dec 14, 2026. Factual and nonpartisan; no lawmaker grades exist yet for Vermont.</footer>
-<script>window.addEventListener('pageshow',function(e){if(e.persisted){window.location.reload();}});</script></body></html>
+<script>window.addEventListener('pageshow',function(e){if(e.persisted){window.location.reload();}});
+if('serviceWorker' in navigator){navigator.serviceWorker.register('../sw.js').catch(function(){});}</script></body></html>
