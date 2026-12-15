@@ -33,3 +33,9 @@ assembled roster and checked against independent reporting.
 - Re-verify every name against the ndlegis.gov 70th Assembly roster before publishing;
   roster here is assembled from election results + holdovers, not copied from that page.
 - No lawmaker grades — none invented.
+
+## Fix pass Dec 14, 2026
+- Full 141-name comparison done against official ndlegis.gov 70th Assembly roster (members-by-district page + /api/assembly/70-2027/data/members.json, last_updated 2026-12-10): all 47 Senate + 94 House district/party assignments match. Name forms aligned to official: Jeffery Magrum, Dave Rustebakke, Daniel Johnston, Gregory Stemen, Lukas Arthur Maughan, Michael Motschenbacher, Mary Adams.
+- NEW: Rep. Jared Hendrix (R, District 10) died Dec 13, 2026 (ndlegis.gov "Deceased 12/13/2026"; governor.nd.gov/news/armstrong-issues-statement-passing-rep-jared-hendrix-flags-fly-half-staff-day-interment; North Dakota Monitor Dec 14). House seated 79R-14D + 1 vacant; District 10 Republican executive committee names replacement. Pages updated.
+- Courts: temporary Court of Appeals panels added (N.D.C.C. ch. 27-02.1, extended through Jan 1, 2034 by 2023 SB 2045; Admin Rule 27, ndcourts.gov/legal-resources/rules/ndsupctadminr/27).
+- Signed canvass: SOS certification release Nov 18, 2026 located (sos.nd.gov/news/state-canvassing-board-certifies-2026-general-election-results); signed certificate/abstract itself not visually confirmed Dec 14. Publish gate remains. County populations still via secondary compilation — pull Census CO-EST2025 directly before publishing.
