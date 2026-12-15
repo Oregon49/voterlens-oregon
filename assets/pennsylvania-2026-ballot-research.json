@@ -1,0 +1,101 @@
+{
+ "generated": "2026-12-14",
+ "election_date": "2026-11-03",
+ "certification": "Certified by Secretary of the Commonwealth Al Schmidt (pa.gov release; Dec 8, 2026 per district reporting). ~56% turnout.",
+ "governor": "Shapiro/Davis (D) 3,039,839 (60.56%) over Garrity/Richey (R) 1,914,502 (38.14%); Krawchuk/Thomas (Lib) 64,994 (1.29%). FLAG: late unofficial counts differed slightly (3,040,835/1,914,768 on Dec 6 read); re-pull official returns before publishing.",
+ "us_senate": "No race 2026. Fetterman (D, up 2028), McCormick (R, up 2030).",
+ "us_house": {
+  "summary": "11D-6R (was 10R-7D); flips PA-1, PA-7, PA-8, PA-10",
+  "winners": [
+   {
+    "district": 1,
+    "name": "Bob Harvie",
+    "party": "D"
+   },
+   {
+    "district": 2,
+    "name": "Brendan Boyle",
+    "party": "D"
+   },
+   {
+    "district": 3,
+    "name": "Chris Rabb",
+    "party": "D"
+   },
+   {
+    "district": 4,
+    "name": "Madeleine Dean",
+    "party": "D"
+   },
+   {
+    "district": 5,
+    "name": "Mary Gay Scanlon",
+    "party": "D"
+   },
+   {
+    "district": 6,
+    "name": "Chrissy Houlahan",
+    "party": "D"
+   },
+   {
+    "district": 7,
+    "name": "Bob Brooks",
+    "party": "D"
+   },
+   {
+    "district": 8,
+    "name": "Paige Cognetti",
+    "party": "D"
+   },
+   {
+    "district": 9,
+    "name": "Dan Meuser",
+    "party": "R"
+   },
+   {
+    "district": 10,
+    "name": "Janelle Stelson",
+    "party": "D"
+   },
+   {
+    "district": 11,
+    "name": "Lloyd Smucker",
+    "party": "R"
+   },
+   {
+    "district": 12,
+    "name": "Summer Lee",
+    "party": "D"
+   },
+   {
+    "district": 13,
+    "name": "John Joyce",
+    "party": "R"
+   },
+   {
+    "district": 14,
+    "name": "Guy Reschenthaler",
+    "party": "R"
+   },
+   {
+    "district": 15,
+    "name": "Glenn Thompson",
+    "party": "R"
+   },
+   {
+    "district": 16,
+    "name": "Mike Kelly",
+    "party": "R"
+   },
+   {
+    "district": 17,
+    "name": "Chris DeLuzio",
+    "party": "D"
+   }
+  ]
+ },
+ "legislature": "Senate 26D-24R (was 27R-23D); House 114D-89R (was 103D-100R). HD-41 recount Nov 24 confirmed Chambers (D) by 30 votes, finalizing 114-89.",
+ "ballot_measures": "None statewide Nov 3, 2026; local questions only.",
+ "judicial": "No judicial races/retention in 2026 (odd-year cycle). 2025 retention: Donohue, Dougherty, Wecht retained Nov 4, 2025.",
+ "sources_file": "assets/pennsylvania-2026-ballot-research-SOURCES.md"
+}

@@ -1,0 +1,11 @@
+# Pennsylvania Nov 3, 2026 ballot - sources (verified Dec 14, 2026)
+
+- Certification/turnout/audits: Department of State release, pa.gov (Secretary Al Schmidt; ~56% turnout; governor only contested statewide race; RLA counties listed). Official returns: electionreturns.pa.gov.
+- Governor totals 3,039,839 (60.56%) / 1,914,502 (38.14%) / 64,994 (1.29%): Wikipedia 2026 PA gubernatorial election (citing Dept. of State), Sondagio, MultiState, DecodeTheVote - four concordant sources. FLAG: Dec 6 unofficial read differed slightly (3,040,835 / 1,914,768 / 65,023, via drugpolicywatch.info citing Dept. of State returns); re-pull official returns before publishing.
+- U.S. House 11D-6R, flips PA-1/7/8/10, winners list: Erie Times-News/goerie.com Nov 4 (all 17 called); Sondagio PA House table (updated Dec 14); Wikipedia 2026 U.S. House elections in Pennsylvania (11-6, popular vote 2,832,651 D / 2,148,885 R). PA-13 Joyce (R), PA-14 Reschenthaler (R) confirmed in all three.
+- U.S. Senators Fetterman (D) / McCormick (R), neither up in 2026: fetterman.senate.gov, mccormick.senate.gov (Nov 2026 releases).
+- No statewide ballot measures: PA Dept. of State upcoming-elections listing via midterms.thefootnote.news (checked Oct 21); Rolling Out / AMAC ballot guides; nurse.org 50-state review (PA among 11 states with none).
+- Judicial: retention in odd years; 2025 retention Nov 4, 2025 (Donohue 61.80% yes, Dougherty 61.79%, Wecht 61.46% - Wikipedia 2025 PA Supreme Court election; AP via New Castle News). No judges on 2026 ballot (phillytalks.com, Oct 2026).
+- Courts structure 7/15/9, 60 Common Pleas districts: AOPC annual reports (pacourts.us); Superior Court history (superiorcourthistory.org).
+- Amendments: Pa. Const. art. XI sec. 1 text, legis.state.pa.us. https://www.legis.state.pa.us/WU01/LI/LI/CT/HTM/00/00.011..HTM - two successive General Assemblies, publication, majority of those voting; no citizen initiative (Ballotpedia PA General Assembly, concordant).
+- Counties: 67; Census QuickFacts Vintage 2025 (state 13,059,432; Philadelphia 1,574,281; Allegheny 1,225,035; Montgomery 877,643; Bucks 647,828; Delaware 580,937). Smallest Cameron 4,211, Lycoming largest land area 1,229 sq mi, Montour smallest 130 sq mi (Census-based compilations simplemaplab/plaincities - secondary; pull CO-EST2025 before publishing full table).

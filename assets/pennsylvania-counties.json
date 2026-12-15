@@ -1,0 +1,274 @@
+{
+ "generated": "2026-12-14",
+ "population_series": "Census Vintage 2025, July 1, 2025: state 13,059,432; Philadelphia 1,574,281; Allegheny 1,225,035; Montgomery 877,643; smallest Cameron 4,211. County-by-county table not yet pulled from CO-EST2025 - thin spot.",
+ "counties": [
+  {
+   "name": "Adams",
+   "seat": "Gettysburg"
+  },
+  {
+   "name": "Allegheny",
+   "seat": "Pittsburgh"
+  },
+  {
+   "name": "Armstrong",
+   "seat": "Kittanning"
+  },
+  {
+   "name": "Beaver",
+   "seat": "Beaver"
+  },
+  {
+   "name": "Bedford",
+   "seat": "Bedford"
+  },
+  {
+   "name": "Berks",
+   "seat": "Reading"
+  },
+  {
+   "name": "Blair",
+   "seat": "Hollidaysburg"
+  },
+  {
+   "name": "Bradford",
+   "seat": "Towanda"
+  },
+  {
+   "name": "Bucks",
+   "seat": "Doylestown"
+  },
+  {
+   "name": "Butler",
+   "seat": "Butler"
+  },
+  {
+   "name": "Cambria",
+   "seat": "Ebensburg"
+  },
+  {
+   "name": "Cameron",
+   "seat": "Emporium"
+  },
+  {
+   "name": "Carbon",
+   "seat": "Jim Thorpe"
+  },
+  {
+   "name": "Centre",
+   "seat": "Bellefonte"
+  },
+  {
+   "name": "Chester",
+   "seat": "West Chester"
+  },
+  {
+   "name": "Clarion",
+   "seat": "Clarion"
+  },
+  {
+   "name": "Clearfield",
+   "seat": "Clearfield"
+  },
+  {
+   "name": "Clinton",
+   "seat": "Lock Haven"
+  },
+  {
+   "name": "Columbia",
+   "seat": "Bloomsburg"
+  },
+  {
+   "name": "Crawford",
+   "seat": "Meadville"
+  },
+  {
+   "name": "Cumberland",
+   "seat": "Carlisle"
+  },
+  {
+   "name": "Dauphin",
+   "seat": "Harrisburg"
+  },
+  {
+   "name": "Delaware",
+   "seat": "Media"
+  },
+  {
+   "name": "Elk",
+   "seat": "Ridgway"
+  },
+  {
+   "name": "Erie",
+   "seat": "Erie"
+  },
+  {
+   "name": "Fayette",
+   "seat": "Uniontown"
+  },
+  {
+   "name": "Forest",
+   "seat": "Tionesta"
+  },
+  {
+   "name": "Franklin",
+   "seat": "Chambersburg"
+  },
+  {
+   "name": "Fulton",
+   "seat": "McConnellsburg"
+  },
+  {
+   "name": "Greene",
+   "seat": "Waynesburg"
+  },
+  {
+   "name": "Huntingdon",
+   "seat": "Huntingdon"
+  },
+  {
+   "name": "Indiana",
+   "seat": "Indiana"
+  },
+  {
+   "name": "Jefferson",
+   "seat": "Brookville"
+  },
+  {
+   "name": "Juniata",
+   "seat": "Mifflintown"
+  },
+  {
+   "name": "Lackawanna",
+   "seat": "Scranton"
+  },
+  {
+   "name": "Lancaster",
+   "seat": "Lancaster"
+  },
+  {
+   "name": "Lawrence",
+   "seat": "New Castle"
+  },
+  {
+   "name": "Lebanon",
+   "seat": "Lebanon"
+  },
+  {
+   "name": "Lehigh",
+   "seat": "Allentown"
+  },
+  {
+   "name": "Luzerne",
+   "seat": "Wilkes-Barre"
+  },
+  {
+   "name": "Lycoming",
+   "seat": "Williamsport"
+  },
+  {
+   "name": "McKean",
+   "seat": "Smethport"
+  },
+  {
+   "name": "Mercer",
+   "seat": "Mercer"
+  },
+  {
+   "name": "Mifflin",
+   "seat": "Lewistown"
+  },
+  {
+   "name": "Monroe",
+   "seat": "Stroudsburg"
+  },
+  {
+   "name": "Montgomery",
+   "seat": "Norristown"
+  },
+  {
+   "name": "Montour",
+   "seat": "Danville"
+  },
+  {
+   "name": "Northampton",
+   "seat": "Easton"
+  },
+  {
+   "name": "Northumberland",
+   "seat": "Sunbury"
+  },
+  {
+   "name": "Perry",
+   "seat": "New Bloomfield"
+  },
+  {
+   "name": "Philadelphia",
+   "seat": "Philadelphia"
+  },
+  {
+   "name": "Pike",
+   "seat": "Milford"
+  },
+  {
+   "name": "Potter",
+   "seat": "Coudersport"
+  },
+  {
+   "name": "Schuylkill",
+   "seat": "Pottsville"
+  },
+  {
+   "name": "Snyder",
+   "seat": "Middleburg"
+  },
+  {
+   "name": "Somerset",
+   "seat": "Somerset"
+  },
+  {
+   "name": "Sullivan",
+   "seat": "Laporte"
+  },
+  {
+   "name": "Susquehanna",
+   "seat": "Montrose"
+  },
+  {
+   "name": "Tioga",
+   "seat": "Wellsboro"
+  },
+  {
+   "name": "Union",
+   "seat": "Lewisburg"
+  },
+  {
+   "name": "Venango",
+   "seat": "Franklin"
+  },
+  {
+   "name": "Warren",
+   "seat": "Warren"
+  },
+  {
+   "name": "Washington",
+   "seat": "Washington"
+  },
+  {
+   "name": "Wayne",
+   "seat": "Honesdale"
+  },
+  {
+   "name": "Westmoreland",
+   "seat": "Greensburg"
+  },
+  {
+   "name": "Wyoming",
+   "seat": "Tunkhannock"
+  },
+  {
+   "name": "York",
+   "seat": "York"
+  }
+ ]
+}
