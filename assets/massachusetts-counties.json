@@ -1,0 +1,76 @@
+{
+ "state": "Massachusetts",
+ "counties": [
+  {
+   "county": "Barnstable",
+   "seat": "Barnstable",
+   "county_government": "Intact (Cape Cod Regional Government)"
+  },
+  {
+   "county": "Berkshire",
+   "seat": "Pittsfield",
+   "county_government": "Abolished 2000"
+  },
+  {
+   "county": "Bristol",
+   "seat": "Taunton",
+   "county_government": "Intact"
+  },
+  {
+   "county": "Dukes",
+   "seat": "Edgartown",
+   "county_government": "Intact"
+  },
+  {
+   "county": "Essex",
+   "seat": "Salem and Lawrence",
+   "county_government": "Abolished 1999"
+  },
+  {
+   "county": "Franklin",
+   "seat": "Greenfield",
+   "county_government": "Abolished 1997"
+  },
+  {
+   "county": "Hampden",
+   "seat": "Springfield",
+   "county_government": "Abolished 1998"
+  },
+  {
+   "county": "Hampshire",
+   "seat": "Northampton",
+   "county_government": "Abolished 1999"
+  },
+  {
+   "county": "Middlesex",
+   "seat": "Cambridge and Lowell",
+   "county_government": "Abolished 1997"
+  },
+  {
+   "county": "Nantucket",
+   "seat": "Nantucket",
+   "county_government": "Consolidated town-county"
+  },
+  {
+   "county": "Norfolk",
+   "seat": "Dedham",
+   "county_government": "Intact"
+  },
+  {
+   "county": "Plymouth",
+   "seat": "Plymouth and Brockton",
+   "county_government": "Intact"
+  },
+  {
+   "county": "Suffolk",
+   "seat": "Boston",
+   "county_government": "Abolished 1999"
+  },
+  {
+   "county": "Worcester",
+   "seat": "Worcester",
+   "county_government": "Abolished 1998"
+  }
+ ],
+ "researched": "2026-12-14"
+}

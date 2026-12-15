@@ -1,0 +1,116 @@
+{
+ "state": "Massachusetts",
+ "election": "2026-11-03",
+ "certified": "2026-12-01",
+ "turnout_ballots": 2749609,
+ "turnout_pct": 52.6,
+ "registered_voters": 5230765,
+ "governor": {
+  "winner": "Healey and Driscoll (D)",
+  "votes": 1691156,
+  "pct": 62.3,
+  "runner_up": "Minogue and Oliver (R)",
+  "runner_up_votes": 930508
+ },
+ "us_senate": {
+  "winner": "Edward J. Markey (D)",
+  "votes": 1718276,
+  "pct": 63.7,
+  "runner_up": "John Deaton (R)",
+  "runner_up_votes": 855969
+ },
+ "us_house": {
+  "D": 9,
+  "R": 0,
+  "new_member": "Dan Koh (MA-06), succeeding Seth Moulton"
+ },
+ "statewide": {
+  "attorney_general": "Andrea Joy Campbell (D) 1,758,655",
+  "secretary": "William Francis Galvin (D) 1,906,591",
+  "treasurer": "Deborah B. Goldberg (D) 1,742,791",
+  "auditor": "Diana DiZoglio (D) 2,049,359",
+  "governors_council": "8D-0R"
+ },
+ "legislature_incoming": {
+  "body": "195th General Court",
+  "convenes": "2027-01-06",
+  "senate": {
+   "D": 35,
+   "R": 5
+  },
+  "house": {
+   "D": 138,
+   "R": 21,
+   "I": 1
+  }
+ },
+ "ballot_questions": [
+  {
+   "q": 1,
+   "topic": "Public records for Legislature/Governor",
+   "result": "passed",
+   "yes": 2272677,
+   "no": 373149
+  },
+  {
+   "q": 2,
+   "topic": "CPCS collective bargaining",
+   "result": "passed",
+   "yes": 1680008,
+   "no": 933380
+  },
+  {
+   "q": 3,
+   "topic": "All-party top-two primaries",
+   "result": "rejected",
+   "yes": 1036345,
+   "no": 1613458
+  },
+  {
+   "q": 4,
+   "topic": "Election Day registration",
+   "result": "passed",
+   "yes": 1503168,
+   "no": 1147939
+  },
+  {
+   "q": 5,
+   "topic": "State revenue limit",
+   "result": "rejected",
+   "yes": 1245557,
+   "no": 1371170
+  },
+  {
+   "q": 6,
+   "topic": "Nature for All fund",
+   "result": "passed",
+   "yes": 1603716,
+   "no": 1023039
+  },
+  {
+   "q": 7,
+   "topic": "Single-family homes on 5,000 sq ft lots",
+   "result": "rejected",
+   "yes": 1303375,
+   "no": 1321207
+  },
+  {
+   "q": 8,
+   "topic": "Repeal recreational marijuana retail",
+   "result": "rejected",
+   "yes": 650351,
+   "no": 2021388
+  },
+  {
+   "q": 9,
+   "topic": "Referendum on 2024 firearms law",
+   "result": "law kept",
+   "yes": 1815693,
+   "no": 868201
+  }
+ ],
+ "caveats": [
+  "Election-night totals differ from certified PD43+ totals; certified used.",
+  "2nd Plymouth House recount concluded Dec 3, 2026, after Dec 1 certification; Hewins (D) by reported 57 votes; possible court challenge not verified."
+ ]
+}

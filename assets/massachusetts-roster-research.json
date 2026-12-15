@@ -1,0 +1,1223 @@
+{
+ "state": "Massachusetts",
+ "legislature": "195th General Court (elected Nov 3, 2026; convenes Jan 6, 2027)",
+ "researched": "2026-12-14",
+ "composition": {
+  "senate": {
+   "D": 35,
+   "R": 5
+  },
+  "house": {
+   "D": 138,
+   "R": 21,
+   "I": 1
+  }
+ },
+ "members": [
+  {
+   "chamber": "Senate",
+   "district": "Berkshire, Hampden, Franklin and Hampshire",
+   "name": "Paul Mark",
+   "party": "D"
+  },
+  {
+   "chamber": "Senate",
+   "district": "Bristol and Norfolk",
+   "name": "Paul Feeney",
+   "party": "D"
+  },
+  {
+   "chamber": "Senate",
+   "district": "1st Bristol and Plymouth",
+   "name": "Michael Rodrigues",
+   "party": "D"
+  },
+  {
+   "chamber": "Senate",
+   "district": "2nd Bristol and Plymouth",
+   "name": "Mark Montigny",
+   "party": "D"
+  },
+  {
+   "chamber": "Senate",
+   "district": "3rd Bristol and Plymouth",
+   "name": "Kelly Dooner",
+   "party": "R"
+  },
+  {
+   "chamber": "Senate",
+   "district": "Cape and Islands",
+   "name": "Julian Cyr",
+   "party": "D"
+  },
+  {
+   "chamber": "Senate",
+   "district": "1st Essex",
+   "name": "Pavel Payano",
+   "party": "D"
+  },
+  {
+   "chamber": "Senate",
+   "district": "2nd Essex",
+   "name": "Joan Lovely",
+   "party": "D"
+  },
+  {
+   "chamber": "Senate",
+   "district": "3rd Essex",
+   "name": "Brendan Crighton",
+   "party": "D"
+  },
+  {
+   "chamber": "Senate",
+   "district": "1st Essex and Middlesex",
+   "name": "Bruce Tarr",
+   "party": "R"
+  },
+  {
+   "chamber": "Senate",
+   "district": "2nd Essex and Middlesex",
+   "name": "Barry Finegold",
+   "party": "D"
+  },
+  {
+   "chamber": "Senate",
+   "district": "Hampden",
+   "name": "Adam Gomez",
+   "party": "D"
+  },
+  {
+   "chamber": "Senate",
+   "district": "Hampden, Hampshire and Worcester",
+   "name": "Jacob Oliveira",
+   "party": "D"
+  },
+  {
+   "chamber": "Senate",
+   "district": "Hampden and Hampshire",
+   "name": "John Velis",
+   "party": "D"
+  },
+  {
+   "chamber": "Senate",
+   "district": "Hampshire, Franklin and Worcester",
+   "name": "Jo Comerford",
+   "party": "D"
+  },
+  {
+   "chamber": "Senate",
+   "district": "1st Middlesex",
+   "name": "Vanna Howard",
+   "party": "D"
+  },
+  {
+   "chamber": "Senate",
+   "district": "2nd Middlesex",
+   "name": "Erika Uyterhoeven",
+   "party": "D"
+  },
+  {
+   "chamber": "Senate",
+   "district": "3rd Middlesex",
+   "name": "Michael Barrett",
+   "party": "D"
+  },
+  {
+   "chamber": "Senate",
+   "district": "4th Middlesex",
+   "name": "Cindy Friedman",
+   "party": "D"
+  },
+  {
+   "chamber": "Senate",
+   "district": "5th Middlesex",
+   "name": "Kate Lipper-Garabedian",
+   "party": "D"
+  },
+  {
+   "chamber": "Senate",
+   "district": "Norfolk and Middlesex",
+   "name": "Cynthia Creem",
+   "party": "D"
+  },
+  {
+   "chamber": "Senate",
+   "district": "Middlesex and Norfolk",
+   "name": "Karen Spilka",
+   "party": "D"
+  },
+  {
+   "chamber": "Senate",
+   "district": "Middlesex and Suffolk",
+   "name": "Sal DiDomenico",
+   "party": "D"
+  },
+  {
+   "chamber": "Senate",
+   "district": "Middlesex and Worcester",
+   "name": "James Eldridge",
+   "party": "D"
+  },
+  {
+   "chamber": "Senate",
+   "district": "Norfolk, Plymouth and Bristol",
+   "name": "William Driscoll",
+   "party": "D"
+  },
+  {
+   "chamber": "Senate",
+   "district": "Norfolk, Worcester and Middlesex",
+   "name": "Rebecca Rausch",
+   "party": "D"
+  },
+  {
+   "chamber": "Senate",
+   "district": "Norfolk and Plymouth",
+   "name": "John Keenan",
+   "party": "D"
+  },
+  {
+   "chamber": "Senate",
+   "district": "Norfolk and Suffolk",
+   "name": "Persis Yu",
+   "party": "D"
+  },
+  {
+   "chamber": "Senate",
+   "district": "Plymouth and Barnstable",
+   "name": "Dylan Fernandes",
+   "party": "D"
+  },
+  {
+   "chamber": "Senate",
+   "district": "1st Plymouth and Norfolk",
+   "name": "Patrick O'Connor",
+   "party": "R"
+  },
+  {
+   "chamber": "Senate",
+   "district": "2nd Plymouth and Norfolk",
+   "name": "Michael Brady",
+   "party": "D"
+  },
+  {
+   "chamber": "Senate",
+   "district": "1st Suffolk",
+   "name": "Nicholas Collins",
+   "party": "D"
+  },
+  {
+   "chamber": "Senate",
+   "district": "2nd Suffolk",
+   "name": "Liz Miranda",
+   "party": "D"
+  },
+  {
+   "chamber": "Senate",
+   "district": "3rd Suffolk",
+   "name": "Lydia Edwards",
+   "party": "D"
+  },
+  {
+   "chamber": "Senate",
+   "district": "Suffolk and Middlesex",
+   "name": "William Brownsberger",
+   "party": "D"
+  },
+  {
+   "chamber": "Senate",
+   "district": "1st Worcester",
+   "name": "Robyn Kennedy",
+   "party": "D"
+  },
+  {
+   "chamber": "Senate",
+   "district": "2nd Worcester",
+   "name": "Michael Moore",
+   "party": "D"
+  },
+  {
+   "chamber": "Senate",
+   "district": "Worcester and Hampshire",
+   "name": "Peter Durant",
+   "party": "R"
+  },
+  {
+   "chamber": "Senate",
+   "district": "Worcester and Middlesex",
+   "name": "John Cronin",
+   "party": "D"
+  },
+  {
+   "chamber": "Senate",
+   "district": "Worcester and Hampden",
+   "name": "Ryan Fattman",
+   "party": "R"
+  },
+  {
+   "chamber": "House",
+   "district": "1st Barnstable",
+   "name": "Chris Lambton",
+   "party": "D"
+  },
+  {
+   "chamber": "House",
+   "district": "2nd Barnstable",
+   "name": "Kip Diggs",
+   "party": "D"
+  },
+  {
+   "chamber": "House",
+   "district": "3rd Barnstable",
+   "name": "Jack Richardson",
+   "party": "D"
+  },
+  {
+   "chamber": "House",
+   "district": "4th Barnstable",
+   "name": "Hadley Luddy",
+   "party": "D"
+  },
+  {
+   "chamber": "House",
+   "district": "5th Barnstable",
+   "name": "Steven Xiarhos",
+   "party": "R"
+  },
+  {
+   "chamber": "House",
+   "district": "Barnstable, Dukes and Nantucket",
+   "name": "Thomas Moakley",
+   "party": "D"
+  },
+  {
+   "chamber": "House",
+   "district": "1st Berkshire",
+   "name": "John Barrett",
+   "party": "D"
+  },
+  {
+   "chamber": "House",
+   "district": "2nd Berkshire",
+   "name": "Tricia Farley-Bouvier",
+   "party": "D"
+  },
+  {
+   "chamber": "House",
+   "district": "3rd Berkshire",
+   "name": "Leigh Davis",
+   "party": "D"
+  },
+  {
+   "chamber": "House",
+   "district": "1st Bristol",
+   "name": "Michael Chaisson",
+   "party": "R"
+  },
+  {
+   "chamber": "House",
+   "district": "2nd Bristol",
+   "name": "James Hawkins",
+   "party": "D"
+  },
+  {
+   "chamber": "House",
+   "district": "3rd Bristol",
+   "name": "Lisa Field",
+   "party": "D"
+  },
+  {
+   "chamber": "House",
+   "district": "4th Bristol",
+   "name": "Steven Howitt",
+   "party": "R"
+  },
+  {
+   "chamber": "House",
+   "district": "5th Bristol",
+   "name": "Justin Thurber",
+   "party": "R"
+  },
+  {
+   "chamber": "House",
+   "district": "6th Bristol",
+   "name": "Carole Fiola",
+   "party": "D"
+  },
+  {
+   "chamber": "House",
+   "district": "7th Bristol",
+   "name": "Alan Silvia",
+   "party": "D"
+  },
+  {
+   "chamber": "House",
+   "district": "8th Bristol",
+   "name": "Jesse St. Gelais",
+   "party": "R"
+  },
+  {
+   "chamber": "House",
+   "district": "9th Bristol",
+   "name": "Ed Pacheco",
+   "party": "D"
+  },
+  {
+   "chamber": "House",
+   "district": "10th Bristol",
+   "name": "Mark Sylvia",
+   "party": "D"
+  },
+  {
+   "chamber": "House",
+   "district": "11th Bristol",
+   "name": "Christopher Hendricks",
+   "party": "D"
+  },
+  {
+   "chamber": "House",
+   "district": "12th Bristol",
+   "name": "Norman Orrall",
+   "party": "R"
+  },
+  {
+   "chamber": "House",
+   "district": "13th Bristol",
+   "name": "Antonio Cabral",
+   "party": "D"
+  },
+  {
+   "chamber": "House",
+   "district": "14th Bristol",
+   "name": "Adam Scanlon",
+   "party": "D"
+  },
+  {
+   "chamber": "House",
+   "district": "1st Essex",
+   "name": "Dawne Shand",
+   "party": "D"
+  },
+  {
+   "chamber": "House",
+   "district": "2nd Essex",
+   "name": "Kristin Kassner",
+   "party": "D"
+  },
+  {
+   "chamber": "House",
+   "district": "3rd Essex",
+   "name": "Andy Vargas",
+   "party": "D"
+  },
+  {
+   "chamber": "House",
+   "district": "4th Essex",
+   "name": "Estela Reyes",
+   "party": "D"
+  },
+  {
+   "chamber": "House",
+   "district": "5th Essex",
+   "name": "Andrew Tarr",
+   "party": "D"
+  },
+  {
+   "chamber": "House",
+   "district": "6th Essex",
+   "name": "Hannah Bowen",
+   "party": "D"
+  },
+  {
+   "chamber": "House",
+   "district": "7th Essex",
+   "name": "Manny Cruz",
+   "party": "D"
+  },
+  {
+   "chamber": "House",
+   "district": "8th Essex",
+   "name": "Jenny Armini",
+   "party": "D"
+  },
+  {
+   "chamber": "House",
+   "district": "9th Essex",
+   "name": "Donald Wong",
+   "party": "R"
+  },
+  {
+   "chamber": "House",
+   "district": "10th Essex",
+   "name": "Dan Cahill",
+   "party": "D"
+  },
+  {
+   "chamber": "House",
+   "district": "11th Essex",
+   "name": "Sean Reid",
+   "party": "D"
+  },
+  {
+   "chamber": "House",
+   "district": "12th Essex",
+   "name": "Thomas Walsh",
+   "party": "D"
+  },
+  {
+   "chamber": "House",
+   "district": "13th Essex",
+   "name": "Sally Kerans",
+   "party": "D"
+  },
+  {
+   "chamber": "House",
+   "district": "14th Essex",
+   "name": "Adrianne Ramos",
+   "party": "D"
+  },
+  {
+   "chamber": "House",
+   "district": "15th Essex",
+   "name": "Ryan Hamilton",
+   "party": "D"
+  },
+  {
+   "chamber": "House",
+   "district": "16th Essex",
+   "name": "Celina Reyes",
+   "party": "D"
+  },
+  {
+   "chamber": "House",
+   "district": "17th Essex",
+   "name": "Frank A. Moran",
+   "party": "D"
+  },
+  {
+   "chamber": "House",
+   "district": "18th Essex",
+   "name": "Connor Murray",
+   "party": "D"
+  },
+  {
+   "chamber": "House",
+   "district": "1st Franklin",
+   "name": "Lora Wondolowski",
+   "party": "D"
+  },
+  {
+   "chamber": "House",
+   "district": "2nd Franklin",
+   "name": "Susannah Whipps",
+   "party": "I"
+  },
+  {
+   "chamber": "House",
+   "district": "1st Hampden",
+   "name": "Todd Smola",
+   "party": "R"
+  },
+  {
+   "chamber": "House",
+   "district": "2nd Hampden",
+   "name": "Brian Ashe",
+   "party": "D"
+  },
+  {
+   "chamber": "House",
+   "district": "3rd Hampden",
+   "name": "Nicholas Boldyga",
+   "party": "R"
+  },
+  {
+   "chamber": "House",
+   "district": "4th Hampden",
+   "name": "Kelly Pease",
+   "party": "R"
+  },
+  {
+   "chamber": "House",
+   "district": "5th Hampden",
+   "name": "Patricia Duffy",
+   "party": "D"
+  },
+  {
+   "chamber": "House",
+   "district": "6th Hampden",
+   "name": "Michael Finn",
+   "party": "D"
+  },
+  {
+   "chamber": "House",
+   "district": "7th Hampden",
+   "name": "Aaron Saunders",
+   "party": "D"
+  },
+  {
+   "chamber": "House",
+   "district": "8th Hampden",
+   "name": "Shirley Arriaga",
+   "party": "D"
+  },
+  {
+   "chamber": "House",
+   "district": "9th Hampden",
+   "name": "Orlando Ramos",
+   "party": "D"
+  },
+  {
+   "chamber": "House",
+   "district": "10th Hampden",
+   "name": "Carlos González",
+   "party": "D"
+  },
+  {
+   "chamber": "House",
+   "district": "11th Hampden",
+   "name": "Bud Williams",
+   "party": "D"
+  },
+  {
+   "chamber": "House",
+   "district": "12th Hampden",
+   "name": "Angelo Puppolo",
+   "party": "D"
+  },
+  {
+   "chamber": "House",
+   "district": "1st Hampshire",
+   "name": "Lindsay Sabadosa",
+   "party": "D"
+  },
+  {
+   "chamber": "House",
+   "district": "2nd Hampshire",
+   "name": "Homar Gomez",
+   "party": "D"
+  },
+  {
+   "chamber": "House",
+   "district": "3rd Hampshire",
+   "name": "Mindy Domb",
+   "party": "D"
+  },
+  {
+   "chamber": "House",
+   "district": "1st Middlesex",
+   "name": "Margaret Scarsdale",
+   "party": "D"
+  },
+  {
+   "chamber": "House",
+   "district": "2nd Middlesex",
+   "name": "James Arciero",
+   "party": "D"
+  },
+  {
+   "chamber": "House",
+   "district": "3rd Middlesex",
+   "name": "Kate Hogan",
+   "party": "D"
+  },
+  {
+   "chamber": "House",
+   "district": "4th Middlesex",
+   "name": "Danielle Gregoire",
+   "party": "D"
+  },
+  {
+   "chamber": "House",
+   "district": "5th Middlesex",
+   "name": "David Linsky",
+   "party": "D"
+  },
+  {
+   "chamber": "House",
+   "district": "6th Middlesex",
+   "name": "Priscila Sousa",
+   "party": "D"
+  },
+  {
+   "chamber": "House",
+   "district": "7th Middlesex",
+   "name": "Jack Patrick Lewis",
+   "party": "D"
+  },
+  {
+   "chamber": "House",
+   "district": "8th Middlesex",
+   "name": "James Arena-DeRosa",
+   "party": "D"
+  },
+  {
+   "chamber": "House",
+   "district": "9th Middlesex",
+   "name": "Thomas Stanley",
+   "party": "D"
+  },
+  {
+   "chamber": "House",
+   "district": "10th Middlesex",
+   "name": "John J. Lawn",
+   "party": "D"
+  },
+  {
+   "chamber": "House",
+   "district": "11th Middlesex",
+   "name": "Amy Mah Sangiolo",
+   "party": "D"
+  },
+  {
+   "chamber": "House",
+   "district": "12th Middlesex",
+   "name": "Greg Schwartz",
+   "party": "D"
+  },
+  {
+   "chamber": "House",
+   "district": "13th Middlesex",
+   "name": "Ravi Simon",
+   "party": "D"
+  },
+  {
+   "chamber": "House",
+   "district": "14th Middlesex",
+   "name": "Simon Cataldo",
+   "party": "D"
+  },
+  {
+   "chamber": "House",
+   "district": "15th Middlesex",
+   "name": "Michelle Ciccolo",
+   "party": "D"
+  },
+  {
+   "chamber": "House",
+   "district": "16th Middlesex",
+   "name": "Lorena Betts",
+   "party": "D"
+  },
+  {
+   "chamber": "House",
+   "district": "17th Middlesex",
+   "name": "John Drinkwater",
+   "party": "D"
+  },
+  {
+   "chamber": "House",
+   "district": "18th Middlesex",
+   "name": "Tara Hong",
+   "party": "D"
+  },
+  {
+   "chamber": "House",
+   "district": "19th Middlesex",
+   "name": "Dave Robertson",
+   "party": "D"
+  },
+  {
+   "chamber": "House",
+   "district": "20th Middlesex",
+   "name": "Joseph Markey",
+   "party": "D"
+  },
+  {
+   "chamber": "House",
+   "district": "21st Middlesex",
+   "name": "Kenneth Gordon",
+   "party": "D"
+  },
+  {
+   "chamber": "House",
+   "district": "22nd Middlesex",
+   "name": "Daniel Darris-O'Connor",
+   "party": "D"
+  },
+  {
+   "chamber": "House",
+   "district": "23rd Middlesex",
+   "name": "Sean Garballey",
+   "party": "D"
+  },
+  {
+   "chamber": "House",
+   "district": "24th Middlesex",
+   "name": "David Rogers",
+   "party": "D"
+  },
+  {
+   "chamber": "House",
+   "district": "25th Middlesex",
+   "name": "Marjorie Decker",
+   "party": "D"
+  },
+  {
+   "chamber": "House",
+   "district": "26th Middlesex",
+   "name": "Mike Connolly",
+   "party": "D"
+  },
+  {
+   "chamber": "House",
+   "district": "27th Middlesex",
+   "name": "Ben Ewen-Campen",
+   "party": "D"
+  },
+  {
+   "chamber": "House",
+   "district": "28th Middlesex",
+   "name": "Joseph McGonagle",
+   "party": "D"
+  },
+  {
+   "chamber": "House",
+   "district": "29th Middlesex",
+   "name": "Steven Owens",
+   "party": "D"
+  },
+  {
+   "chamber": "House",
+   "district": "30th Middlesex",
+   "name": "Richard Haggerty",
+   "party": "D"
+  },
+  {
+   "chamber": "House",
+   "district": "31st Middlesex",
+   "name": "Michael Seamus Day",
+   "party": "D"
+  },
+  {
+   "chamber": "House",
+   "district": "32nd Middlesex",
+   "name": "Leila Migliorelli",
+   "party": "D"
+  },
+  {
+   "chamber": "House",
+   "district": "33rd Middlesex",
+   "name": "Steven Ultrino",
+   "party": "D"
+  },
+  {
+   "chamber": "House",
+   "district": "34th Middlesex",
+   "name": "Will Mbah",
+   "party": "D"
+  },
+  {
+   "chamber": "House",
+   "district": "35th Middlesex",
+   "name": "Paul Donato",
+   "party": "D"
+  },
+  {
+   "chamber": "House",
+   "district": "36th Middlesex",
+   "name": "Colleen Garry",
+   "party": "D"
+  },
+  {
+   "chamber": "House",
+   "district": "37th Middlesex",
+   "name": "Danillo Sena",
+   "party": "D"
+  },
+  {
+   "chamber": "House",
+   "district": "1st Norfolk",
+   "name": "Bruce Ayers",
+   "party": "D"
+  },
+  {
+   "chamber": "House",
+   "district": "2nd Norfolk",
+   "name": "Tackey Chan",
+   "party": "D"
+  },
+  {
+   "chamber": "House",
+   "district": "3rd Norfolk",
+   "name": "Ronald Mariano",
+   "party": "D"
+  },
+  {
+   "chamber": "House",
+   "district": "4th Norfolk",
+   "name": "James Murphy",
+   "party": "D"
+  },
+  {
+   "chamber": "House",
+   "district": "5th Norfolk",
+   "name": "Mark Cusack",
+   "party": "D"
+  },
+  {
+   "chamber": "House",
+   "district": "6th Norfolk",
+   "name": "Lisa Lopez",
+   "party": "D"
+  },
+  {
+   "chamber": "House",
+   "district": "7th Norfolk",
+   "name": "Richard Wells",
+   "party": "D"
+  },
+  {
+   "chamber": "House",
+   "district": "8th Norfolk",
+   "name": "Ted Philips",
+   "party": "D"
+  },
+  {
+   "chamber": "House",
+   "district": "9th Norfolk",
+   "name": "Marcus Vaughn",
+   "party": "R"
+  },
+  {
+   "chamber": "House",
+   "district": "10th Norfolk",
+   "name": "Jeffrey Roy",
+   "party": "D"
+  },
+  {
+   "chamber": "House",
+   "district": "11th Norfolk",
+   "name": "Paul McMurtry",
+   "party": "D"
+  },
+  {
+   "chamber": "House",
+   "district": "12th Norfolk",
+   "name": "John Rogers",
+   "party": "D"
+  },
+  {
+   "chamber": "House",
+   "district": "13th Norfolk",
+   "name": "Joshua Tarsky",
+   "party": "D"
+  },
+  {
+   "chamber": "House",
+   "district": "14th Norfolk",
+   "name": "Alice Peisch",
+   "party": "D"
+  },
+  {
+   "chamber": "House",
+   "district": "15th Norfolk",
+   "name": "Tommy Vitolo",
+   "party": "D"
+  },
+  {
+   "chamber": "House",
+   "district": "1st Plymouth",
+   "name": "Michelle Badger",
+   "party": "D"
+  },
+  {
+   "chamber": "House",
+   "district": "2nd Plymouth",
+   "name": "Sarah Hewins",
+   "party": "D"
+  },
+  {
+   "chamber": "House",
+   "district": "3rd Plymouth",
+   "name": "Joan Meschino",
+   "party": "D"
+  },
+  {
+   "chamber": "House",
+   "district": "4th Plymouth",
+   "name": "Patrick Kearney",
+   "party": "D"
+  },
+  {
+   "chamber": "House",
+   "district": "5th Plymouth",
+   "name": "David DeCoste",
+   "party": "R"
+  },
+  {
+   "chamber": "House",
+   "district": "6th Plymouth",
+   "name": "Kenneth Sweezey",
+   "party": "R"
+  },
+  {
+   "chamber": "House",
+   "district": "7th Plymouth",
+   "name": "Alyson Sullivan-Almeida",
+   "party": "R"
+  },
+  {
+   "chamber": "House",
+   "district": "8th Plymouth",
+   "name": "Dennis Gallagher",
+   "party": "D"
+  },
+  {
+   "chamber": "House",
+   "district": "9th Plymouth",
+   "name": "Bridget Plouffe",
+   "party": "D"
+  },
+  {
+   "chamber": "House",
+   "district": "10th Plymouth",
+   "name": "Michelle DuBois",
+   "party": "D"
+  },
+  {
+   "chamber": "House",
+   "district": "11th Plymouth",
+   "name": "Rita Mendes",
+   "party": "D"
+  },
+  {
+   "chamber": "House",
+   "district": "12th Plymouth",
+   "name": "Kathleen LaNatra",
+   "party": "D"
+  },
+  {
+   "chamber": "House",
+   "district": "1st Suffolk",
+   "name": "Adrian Madaro",
+   "party": "D"
+  },
+  {
+   "chamber": "House",
+   "district": "2nd Suffolk",
+   "name": "Daniel Ryan",
+   "party": "D"
+  },
+  {
+   "chamber": "House",
+   "district": "3rd Suffolk",
+   "name": "Aaron Michlewitz",
+   "party": "D"
+  },
+  {
+   "chamber": "House",
+   "district": "4th Suffolk",
+   "name": "David Biele",
+   "party": "D"
+  },
+  {
+   "chamber": "House",
+   "district": "5th Suffolk",
+   "name": "Christopher Worrell",
+   "party": "D"
+  },
+  {
+   "chamber": "House",
+   "district": "6th Suffolk",
+   "name": "Russell Holmes",
+   "party": "D"
+  },
+  {
+   "chamber": "House",
+   "district": "7th Suffolk",
+   "name": "Chynah Tyler",
+   "party": "D"
+  },
+  {
+   "chamber": "House",
+   "district": "8th Suffolk",
+   "name": "Jay Livingstone",
+   "party": "D"
+  },
+  {
+   "chamber": "House",
+   "district": "9th Suffolk",
+   "name": "John Moran",
+   "party": "D"
+  },
+  {
+   "chamber": "House",
+   "district": "10th Suffolk",
+   "name": "William MacGregor",
+   "party": "D"
+  },
+  {
+   "chamber": "House",
+   "district": "11th Suffolk",
+   "name": "Judith García",
+   "party": "D"
+  },
+  {
+   "chamber": "House",
+   "district": "12th Suffolk",
+   "name": "Brandy Fluker Oakley",
+   "party": "D"
+  },
+  {
+   "chamber": "House",
+   "district": "13th Suffolk",
+   "name": "Daniel Hunt",
+   "party": "D"
+  },
+  {
+   "chamber": "House",
+   "district": "14th Suffolk",
+   "name": "Rob Consalvo",
+   "party": "D"
+  },
+  {
+   "chamber": "House",
+   "district": "15th Suffolk",
+   "name": "Samantha Montano",
+   "party": "D"
+  },
+  {
+   "chamber": "House",
+   "district": "16th Suffolk",
+   "name": "Jessica Ann Giannino",
+   "party": "D"
+  },
+  {
+   "chamber": "House",
+   "district": "17th Suffolk",
+   "name": "Kevin Honan",
+   "party": "D"
+  },
+  {
+   "chamber": "House",
+   "district": "18th Suffolk",
+   "name": "Michael Moran",
+   "party": "D"
+  },
+  {
+   "chamber": "House",
+   "district": "19th Suffolk",
+   "name": "Jeffrey Turco",
+   "party": "D"
+  },
+  {
+   "chamber": "House",
+   "district": "1st Worcester",
+   "name": "Krista Ferrante",
+   "party": "D"
+  },
+  {
+   "chamber": "House",
+   "district": "2nd Worcester",
+   "name": "Michael Nicholson",
+   "party": "D"
+  },
+  {
+   "chamber": "House",
+   "district": "3rd Worcester",
+   "name": "Michael Kushmerek",
+   "party": "D"
+  },
+  {
+   "chamber": "House",
+   "district": "4th Worcester",
+   "name": "Natalie Higgins",
+   "party": "D"
+  },
+  {
+   "chamber": "House",
+   "district": "5th Worcester",
+   "name": "Donald Berthiaume",
+   "party": "R"
+  },
+  {
+   "chamber": "House",
+   "district": "6th Worcester",
+   "name": "John Marsi",
+   "party": "R"
+  },
+  {
+   "chamber": "House",
+   "district": "7th Worcester",
+   "name": "Paul Frost",
+   "party": "R"
+  },
+  {
+   "chamber": "House",
+   "district": "8th Worcester",
+   "name": "Michael Soter",
+   "party": "R"
+  },
+  {
+   "chamber": "House",
+   "district": "9th Worcester",
+   "name": "David Muradian",
+   "party": "R"
+  },
+  {
+   "chamber": "House",
+   "district": "10th Worcester",
+   "name": "Brian Murray",
+   "party": "D"
+  },
+  {
+   "chamber": "House",
+   "district": "11th Worcester",
+   "name": "Hannah Kane",
+   "party": "R"
+  },
+  {
+   "chamber": "House",
+   "district": "12th Worcester",
+   "name": "Meghan Kilcoyne",
+   "party": "D"
+  },
+  {
+   "chamber": "House",
+   "district": "13th Worcester",
+   "name": "John Mahoney",
+   "party": "D"
+  },
+  {
+   "chamber": "House",
+   "district": "14th Worcester",
+   "name": "James O'Day",
+   "party": "D"
+  },
+  {
+   "chamber": "House",
+   "district": "15th Worcester",
+   "name": "Mary Keefe",
+   "party": "D"
+  },
+  {
+   "chamber": "House",
+   "district": "16th Worcester",
+   "name": "Daniel Donahue",
+   "party": "D"
+  },
+  {
+   "chamber": "House",
+   "district": "17th Worcester",
+   "name": "David LeBoeuf",
+   "party": "D"
+  },
+  {
+   "chamber": "House",
+   "district": "18th Worcester",
+   "name": "Joseph McKenna",
+   "party": "R"
+  },
+  {
+   "chamber": "House",
+   "district": "19th Worcester",
+   "name": "Kate Donaghue",
+   "party": "D"
+  }
+ ],
+ "caveats": [
+  "Name forms are common forms; official ballot forms may differ (e.g. Chris/Christopher Lambton).",
+  "2nd Plymouth: Sarah Hewins (D) over Rep. John Gaskey (R) after recounts concluding Dec 3, 2026, margin reported 57 votes; one summary table crawled Dec 4 still left the seat blank.",
+  "Leadership of the 195th not compiled; presiding officers are chosen when it convenes."
+ ]
+}
