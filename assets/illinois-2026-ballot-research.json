@@ -1,0 +1,108 @@
+{
+ "state": "Illinois",
+ "election": "2026-11-03",
+ "certified": "2026-12-04",
+ "certifying_body": "Illinois State Board of Elections",
+ "signed_certification_page_visually_confirmed": false,
+ "turnout_pct_registered": 51.58,
+ "ballots_approx": 4300000,
+ "registered_approx": 8300000,
+ "turnout_flag": "mail share reported ~20% in Board release vs ~24% in later analysis; not reconciled",
+ "us_senate": {
+  "winner": "Juliana Stratton (D)",
+  "votes": 2627752,
+  "pct": 62.07,
+  "runner_up": "Don Tracy (R)",
+  "runner_votes": 1538203,
+  "runner_pct": 36.33,
+  "third": "Whitfield Harrington Jr. (American Center)",
+  "third_votes": 67622,
+  "third_pct": 1.6
+ },
+ "us_house": {
+  "seats": 17,
+  "D": 14,
+  "R": 3,
+  "change": "none reported",
+  "district_winners_compiled": false
+ },
+ "statewide": [
+  {
+   "office": "Governor/Lt Governor",
+   "winner": "JB Pritzker (incumbent) / Christian Mitchell (D)",
+   "votes": 2582134,
+   "pct": 60.79,
+   "runner_up": "Darren Bailey / Aaron Del Mar (R)",
+   "runner_votes": 1520909,
+   "runner_pct": 35.81,
+   "third": "Collin Corbett / Carolyn Schofield (Independent)",
+   "third_votes": 143014,
+   "third_pct": 3.37
+  },
+  {
+   "office": "Attorney General",
+   "winner": "Kwame Raoul (D, incumbent)",
+   "votes": 2630889,
+   "pct": 62.33,
+   "runner_up": "Bob Fioretti (R)",
+   "runner_votes": 1589803,
+   "runner_pct": 37.67
+  },
+  {
+   "office": "Secretary of State",
+   "winner": "Alexi Giannoulias (D, incumbent)",
+   "votes": 2762154,
+   "pct": 65.48,
+   "runner_up": "Diane M. Harris (R)",
+   "runner_votes": 1456341,
+   "runner_pct": 34.52
+  },
+  {
+   "office": "Comptroller",
+   "winner": "Margaret Croke (D)",
+   "votes": 2573812,
+   "pct": 61.72,
+   "runner_up": "Bryan Drew (R)",
+   "runner_votes": 1594539,
+   "runner_pct": 38.24
+  },
+  {
+   "office": "Treasurer",
+   "winner": "Mike Frerichs (D, incumbent)",
+   "votes": 2626211,
+   "pct": 62.74,
+   "runner_up": "Max Solomon (R)",
+   "runner_votes": 1550831,
+   "runner_pct": 37.05
+  }
+ ],
+ "legislature_elected": {
+  "senate": {
+   "D": 45,
+   "R": 14,
+   "seats": 59,
+   "on_ballot_2026": 39
+  },
+  "house": {
+   "D": 84,
+   "R": 34,
+   "seats": 118,
+   "on_ballot_2026": 118
+  }
+ },
+ "statewide_questions_2026": 0,
+ "judicial_retention": {
+  "threshold_pct_yes": 60,
+  "cook_county_circuit": {
+   "on_ballot": 61,
+   "retained": 61,
+   "closest": "Tiesha L. Smith 60.33% yes",
+   "under_70_pct": 19
+  },
+  "statewide_outside_cook_compiled": false
+ },
+ "flags": [
+  "re-pull each statewide row from SBE vote-totals download before publishing as final",
+  "local ballot questions not compiled; Chicago count disagreed (3 vs 5) in reports checked"
+ ]
+}

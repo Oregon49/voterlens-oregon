@@ -1,0 +1,52 @@
+{
+ "state": "Illinois",
+ "legislature": "105th General Assembly (2027-28)",
+ "convenes": "2027-01-13",
+ "senate": {
+  "seats": 59,
+  "before": {
+   "D": 40,
+   "R": 19
+  },
+  "elected": {
+   "D": 45,
+   "R": 14
+  },
+  "on_ballot_2026": 39,
+  "carryover": {
+   "D": 17,
+   "R": 3
+  },
+  "three_fifths": 36,
+  "flips_R_to_D": [
+   "24 McAdams over Lewis",
+   "26 Syed over Hills",
+   "32 Battaglia over Wilcox",
+   "33 Clark (open)",
+   "56 Geldert-Murphey over Harriss"
+  ]
+ },
+ "house": {
+  "seats": 118,
+  "before": {
+   "D": 78,
+   "R": 40
+  },
+  "elected": {
+   "D": 84,
+   "R": 34
+  },
+  "on_ballot_2026": 118,
+  "three_fifths": 71,
+  "flips_flag": "six net D gains; HD47 and HD52 named in reports; full list not yet checked district by district"
+ },
+ "leadership": {
+  "senate_president": "Don Harmon (D), re-nominated, formal vote 2027-01-13",
+  "senate_minority_leader": "John Curran (R), re-elected by caucus",
+  "house_speaker": null,
+  "house_speaker_flag": "Welch not seeking another term; successor selection expected early Jan 2027",
+  "house_minority_leader": "Tony McCombie (R), re-elected by caucus"
+ },
+ "full_roster_status": "WITHHELD until ilga.gov posts official 105th directory (still 104th as of 2026-12-14); winners established by SBE certified results 2026-12-04",
+ "vacancies_found": 0
+}

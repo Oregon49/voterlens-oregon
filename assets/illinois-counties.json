@@ -1,0 +1,525 @@
+{
+ "state": "Illinois",
+ "county_count": 102,
+ "population_source": "U.S. Census Bureau Vintage 2025 estimates, July 1, 2025, via secondary compilation; pull CO-EST2025 directly before publishing",
+ "largest": {
+  "county": "Cook",
+  "population": 5194625
+ },
+ "smallest": {
+  "county": "Hardin",
+  "population": 3588
+ },
+ "counties": [
+  {
+   "county": "Adams",
+   "seat": "Quincy",
+   "population_2025_est": 64267
+  },
+  {
+   "county": "Alexander",
+   "seat": "Cairo",
+   "population_2025_est": 4570
+  },
+  {
+   "county": "Bond",
+   "seat": "Greenville",
+   "population_2025_est": 16959
+  },
+  {
+   "county": "Boone",
+   "seat": "Belvidere",
+   "population_2025_est": 53568
+  },
+  {
+   "county": "Brown",
+   "seat": "Mount Sterling",
+   "population_2025_est": 6401
+  },
+  {
+   "county": "Bureau",
+   "seat": "Princeton",
+   "population_2025_est": 32510
+  },
+  {
+   "county": "Calhoun",
+   "seat": "Hardin",
+   "population_2025_est": 4300
+  },
+  {
+   "county": "Carroll",
+   "seat": "Mount Carroll",
+   "population_2025_est": 15419
+  },
+  {
+   "county": "Cass",
+   "seat": "Virginia",
+   "population_2025_est": 12463
+  },
+  {
+   "county": "Champaign",
+   "seat": "Urbana",
+   "population_2025_est": 209972
+  },
+  {
+   "county": "Christian",
+   "seat": "Taylorville",
+   "population_2025_est": 33443
+  },
+  {
+   "county": "Clark",
+   "seat": "Marshall",
+   "population_2025_est": 15114
+  },
+  {
+   "county": "Clay",
+   "seat": "Louisville",
+   "population_2025_est": 12793
+  },
+  {
+   "county": "Clinton",
+   "seat": "Carlyle",
+   "population_2025_est": 37128
+  },
+  {
+   "county": "Coles",
+   "seat": "Charleston",
+   "population_2025_est": 46607
+  },
+  {
+   "county": "Cook",
+   "seat": "Chicago",
+   "population_2025_est": 5194625
+  },
+  {
+   "county": "Crawford",
+   "seat": "Robinson",
+   "population_2025_est": 18648
+  },
+  {
+   "county": "Cumberland",
+   "seat": "Toledo",
+   "population_2025_est": 10208
+  },
+  {
+   "county": "De Witt",
+   "seat": "Clinton",
+   "population_2025_est": 15118
+  },
+  {
+   "county": "DeKalb",
+   "seat": "Sycamore",
+   "population_2025_est": 101835
+  },
+  {
+   "county": "Douglas",
+   "seat": "Tuscola",
+   "population_2025_est": 19880
+  },
+  {
+   "county": "DuPage",
+   "seat": "Wheaton",
+   "population_2025_est": 934298
+  },
+  {
+   "county": "Edgar",
+   "seat": "Paris",
+   "population_2025_est": 16323
+  },
+  {
+   "county": "Edwards",
+   "seat": "Albion",
+   "population_2025_est": 5898
+  },
+  {
+   "county": "Effingham",
+   "seat": "Effingham",
+   "population_2025_est": 34519
+  },
+  {
+   "county": "Fayette",
+   "seat": "Vandalia",
+   "population_2025_est": 20790
+  },
+  {
+   "county": "Ford",
+   "seat": "Paxton",
+   "population_2025_est": 13216
+  },
+  {
+   "county": "Franklin",
+   "seat": "Benton",
+   "population_2025_est": 36916
+  },
+  {
+   "county": "Fulton",
+   "seat": "Lewistown",
+   "population_2025_est": 32901
+  },
+  {
+   "county": "Gallatin",
+   "seat": "Shawneetown",
+   "population_2025_est": 4616
+  },
+  {
+   "county": "Greene",
+   "seat": "Carrollton",
+   "population_2025_est": 11313
+  },
+  {
+   "county": "Grundy",
+   "seat": "Morris",
+   "population_2025_est": 54052
+  },
+  {
+   "county": "Hamilton",
+   "seat": "McLeansboro",
+   "population_2025_est": 7859
+  },
+  {
+   "county": "Hancock",
+   "seat": "Carthage",
+   "population_2025_est": 16803
+  },
+  {
+   "county": "Hardin",
+   "seat": "Elizabethtown",
+   "population_2025_est": 3588
+  },
+  {
+   "county": "Henderson",
+   "seat": "Oquawka",
+   "population_2025_est": 5984
+  },
+  {
+   "county": "Henry",
+   "seat": "Cambridge",
+   "population_2025_est": 48095
+  },
+  {
+   "county": "Iroquois",
+   "seat": "Watseka",
+   "population_2025_est": 26150
+  },
+  {
+   "county": "Jackson",
+   "seat": "Murphysboro",
+   "population_2025_est": 52501
+  },
+  {
+   "county": "Jasper",
+   "seat": "Newton",
+   "population_2025_est": 9032
+  },
+  {
+   "county": "Jefferson",
+   "seat": "Mount Vernon",
+   "population_2025_est": 36147
+  },
+  {
+   "county": "Jersey",
+   "seat": "Jerseyville",
+   "population_2025_est": 21160
+  },
+  {
+   "county": "Jo Daviess",
+   "seat": "Galena",
+   "population_2025_est": 21594
+  },
+  {
+   "county": "Johnson",
+   "seat": "Vienna",
+   "population_2025_est": 13363
+  },
+  {
+   "county": "Kane",
+   "seat": "Geneva",
+   "population_2025_est": 525757
+  },
+  {
+   "county": "Kankakee",
+   "seat": "Kankakee",
+   "population_2025_est": 105525
+  },
+  {
+   "county": "Kendall",
+   "seat": "Yorkville",
+   "population_2025_est": 145470
+  },
+  {
+   "county": "Knox",
+   "seat": "Galesburg",
+   "population_2025_est": 47767
+  },
+  {
+   "county": "LaSalle",
+   "seat": "Ottawa",
+   "population_2025_est": 107773
+  },
+  {
+   "county": "Lake",
+   "seat": "Waukegan",
+   "population_2025_est": 719339
+  },
+  {
+   "county": "Lawrence",
+   "seat": "Lawrenceville",
+   "population_2025_est": 13790
+  },
+  {
+   "county": "Lee",
+   "seat": "Dixon",
+   "population_2025_est": 32914
+  },
+  {
+   "county": "Livingston",
+   "seat": "Pontiac",
+   "population_2025_est": 35057
+  },
+  {
+   "county": "Logan",
+   "seat": "Lincoln",
+   "population_2025_est": 27182
+  },
+  {
+   "county": "Macon",
+   "seat": "Decatur",
+   "population_2025_est": 99300
+  },
+  {
+   "county": "Macoupin",
+   "seat": "Carlinville",
+   "population_2025_est": 43748
+  },
+  {
+   "county": "Madison",
+   "seat": "Edwardsville",
+   "population_2025_est": 263110
+  },
+  {
+   "county": "Marion",
+   "seat": "Salem",
+   "population_2025_est": 36382
+  },
+  {
+   "county": "Marshall",
+   "seat": "Lacon",
+   "population_2025_est": 11473
+  },
+  {
+   "county": "Mason",
+   "seat": "Havana",
+   "population_2025_est": 12411
+  },
+  {
+   "county": "Massac",
+   "seat": "Metropolis",
+   "population_2025_est": 13502
+  },
+  {
+   "county": "McDonough",
+   "seat": "Macomb",
+   "population_2025_est": 25916
+  },
+  {
+   "county": "McHenry",
+   "seat": "Woodstock",
+   "population_2025_est": 317751
+  },
+  {
+   "county": "McLean",
+   "seat": "Bloomington",
+   "population_2025_est": 171419
+  },
+  {
+   "county": "Menard",
+   "seat": "Petersburg",
+   "population_2025_est": 11863
+  },
+  {
+   "county": "Mercer",
+   "seat": "Aledo",
+   "population_2025_est": 15229
+  },
+  {
+   "county": "Monroe",
+   "seat": "Waterloo",
+   "population_2025_est": 34840
+  },
+  {
+   "county": "Montgomery",
+   "seat": "Hillsboro",
+   "population_2025_est": 28076
+  },
+  {
+   "county": "Morgan",
+   "seat": "Jacksonville",
+   "population_2025_est": 32515
+  },
+  {
+   "county": "Moultrie",
+   "seat": "Sullivan",
+   "population_2025_est": 14371
+  },
+  {
+   "county": "Ogle",
+   "seat": "Oregon",
+   "population_2025_est": 51399
+  },
+  {
+   "county": "Peoria",
+   "seat": "Peoria",
+   "population_2025_est": 178553
+  },
+  {
+   "county": "Perry",
+   "seat": "Pinckneyville",
+   "population_2025_est": 20160
+  },
+  {
+   "county": "Piatt",
+   "seat": "Monticello",
+   "population_2025_est": 16791
+  },
+  {
+   "county": "Pike",
+   "seat": "Pittsfield",
+   "population_2025_est": 14231
+  },
+  {
+   "county": "Pope",
+   "seat": "Golconda",
+   "population_2025_est": 3672
+  },
+  {
+   "county": "Pulaski",
+   "seat": "Mound City",
+   "population_2025_est": 4820
+  },
+  {
+   "county": "Putnam",
+   "seat": "Hennepin",
+   "population_2025_est": 5619
+  },
+  {
+   "county": "Randolph",
+   "seat": "Chester",
+   "population_2025_est": 29921
+  },
+  {
+   "county": "Richland",
+   "seat": "Olney",
+   "population_2025_est": 15219
+  },
+  {
+   "county": "Rock Island",
+   "seat": "Rock Island",
+   "population_2025_est": 141869
+  },
+  {
+   "county": "Saline",
+   "seat": "Harrisburg",
+   "population_2025_est": 22772
+  },
+  {
+   "county": "Sangamon",
+   "seat": "Springfield",
+   "population_2025_est": 194170
+  },
+  {
+   "county": "Schuyler",
+   "seat": "Rushville",
+   "population_2025_est": 6657
+  },
+  {
+   "county": "Scott",
+   "seat": "Winchester",
+   "population_2025_est": 4866
+  },
+  {
+   "county": "Shelby",
+   "seat": "Shelbyville",
+   "population_2025_est": 20576
+  },
+  {
+   "county": "St. Clair",
+   "seat": "Belleville",
+   "population_2025_est": 250708
+  },
+  {
+   "county": "Stark",
+   "seat": "Toulon",
+   "population_2025_est": 5319
+  },
+  {
+   "county": "Stephenson",
+   "seat": "Freeport",
+   "population_2025_est": 43220
+  },
+  {
+   "county": "Tazewell",
+   "seat": "Pekin",
+   "population_2025_est": 130049
+  },
+  {
+   "county": "Union",
+   "seat": "Jonesboro",
+   "population_2025_est": 16656
+  },
+  {
+   "county": "Vermilion",
+   "seat": "Danville",
+   "population_2025_est": 71259
+  },
+  {
+   "county": "Wabash",
+   "seat": "Mount Carmel",
+   "population_2025_est": 10907
+  },
+  {
+   "county": "Warren",
+   "seat": "Monmouth",
+   "population_2025_est": 16222
+  },
+  {
+   "county": "Washington",
+   "seat": "Nashville",
+   "population_2025_est": 13564
+  },
+  {
+   "county": "Wayne",
+   "seat": "Fairfield",
+   "population_2025_est": 15882
+  },
+  {
+   "county": "White",
+   "seat": "Carmi",
+   "population_2025_est": 13250
+  },
+  {
+   "county": "Whiteside",
+   "seat": "Morrison",
+   "population_2025_est": 54121
+  },
+  {
+   "county": "Will",
+   "seat": "Joliet",
+   "population_2025_est": 712253
+  },
+  {
+   "county": "Williamson",
+   "seat": "Marion",
+   "population_2025_est": 67225
+  },
+  {
+   "county": "Winnebago",
+   "seat": "Rockford",
+   "population_2025_est": 283674
+  },
+  {
+   "county": "Woodford",
+   "seat": "Eureka",
+   "population_2025_est": 38111
+  }
+ ]
+}
