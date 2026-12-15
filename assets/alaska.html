@@ -36,19 +36,26 @@
   .row-note{display:block;color:#444;font-size:.92rem}
   #no-match{display:none;font-weight:700;padding:12px;background:#fdecea;border:2px solid #8d261d;border-radius:6px}
   footer{max-width:720px;margin:0 auto;padding:0 14px 40px;color:var(--muted);font-size:13px;text-align:center}
+
+  .table-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:0 0 12px}
+  .table-wrap table{margin:0;min-width:320px}
+  img,svg{max-width:100%;height:auto}
+  a{overflow-wrap:break-word}
+  @media (max-width:480px){table{font-size:13px}th,td{padding:6px}header h1{font-size:23px}}
 </style></head><body>
-<header><p class="kicker">VoterLens &middot; Alaska</p><h1>Alaska</h1><p>Your Alaska ballot in plain English &mdash; every race and measure, checked against official sources.</p></header><div class="accent" aria-hidden="true"></div><main>
-<div class="notice">PREVIEW &mdash; not yet published live. 35th Legislature convenes Jan 19, 2027. Nov 3, 2026 results certified Nov 23, 2026 by the Alaska Division of Elections; ranked-choice tabulations Nov 18; three House recounts (Districts 6, 29, 30, Nov 30&ndash;Dec 2) changed no winner. Signed certification page not visually confirmed in this pass &mdash; confirm before publishing.</div>
+<header><p class="kicker">VoterLens &middot; Alaska</p><h1>Alaska</h1><p>Your Alaska ballot in plain English &mdash; the statewide and legislative races and measures covered here, checked against official sources. Local races are not covered yet unless a page says so.</p></header><div class="accent" aria-hidden="true"></div><main>
+<div class="notice">PREVIEW &mdash; not yet published live. 35th Legislature convenes Jan 19, 2027. Nov 3, 2026 results certified Nov 23, 2026 by the Alaska Division of Elections; ranked-choice tabulations Nov 18; three House recounts (Districts 6, 29, 30, Nov 30&ndash;Dec 2) changed no winner. The signed certification page has not yet been visually confirmed.</div>
 <section class="card"><h2>What are you here for?</h2>
-<a class="door" href="alaska-ballot.html?v=20261214"><strong>Ballot guide &mdash; Nov 3, 2026</strong><span>Federal, governor, legislature, the three ballot measures, judicial retention, and how the top-four primary and ranked-choice general election actually work.</span></a>
-<a class="door" href="alaska-lawmaker-roster.html?v=20261214"><strong>Lawmaker roster &mdash; 35th Legislature</strong><span>All 60 seats: 20 senators (11R-8D-1 undeclared) and 40 representatives (16R-17D-7 nonpartisan), with the bipartisan coalitions that run both chambers. No grades yet.</span></a>
-<a class="door" href="alaska-boroughs.html?v=20261214"><strong>Boroughs &amp; courts</strong><span>Alaska has no counties: 19 organized boroughs plus 11 census areas in the Unorganized Borough, and a four-level court system in four judicial districts.</span></a>
-<a class="door" href="alaska-referendum.html?v=20261214"><strong>Initiatives &amp; referendum</strong><span>What Alaskans can put on the ballot themselves, the 10% signature rule with its district-distribution requirement, and what is off limits.</span></a>
+<a class="door" href="alaska-ballot.html?v=20261215"><strong>Ballot guide &mdash; Nov 3, 2026</strong><span>Federal, governor, legislature, the three ballot measures, judicial retention, and how the top-four primary and ranked-choice general election actually work.</span></a>
+<a class="door" href="alaska-lawmaker-roster.html?v=20261215"><strong>Lawmaker roster &mdash; 35th Legislature</strong><span>All 60 seats: 20 senators (11R-8D-1 undeclared) and 40 representatives (16R-17D-7 nonpartisan), with the bipartisan coalitions that run both chambers. No grades yet.</span></a>
+<a class="door" href="alaska-boroughs.html?v=20261215"><strong>Boroughs &amp; courts</strong><span>Alaska has no counties: 19 organized boroughs plus 11 census areas in the Unorganized Borough, and a four-level court system in four judicial districts.</span></a>
+<a class="door" href="alaska-referendum.html?v=20261215"><strong>Initiatives &amp; referendum</strong><span>What Alaskans can put on the ballot themselves, the 10% signature rule with its district-distribution requirement, and what is off limits.</span></a>
 </section>
 <section class="card"><h2>About this preview</h2>
 <p>Alaska is being added to VoterLens state by state; Oregon is the only near-complete state so far, and this Alaska section is a preview that has not been published live. It covers the certified Nov 3, 2026 results (certified Nov 23; recounts in three House districts changed no winner) and the 35th Legislature that convenes Jan 19, 2027.</p>
-<p class="sources">How this was gathered, in brief: official Alaska Division of Elections results first, then the Alaska Legislature and Alaska Court System, cross-checked against multiple news and reference reports. Where sources disagree, the disagreement is flagged on the page instead of averaged away. No grades are invented &mdash; grades wait for real voting records.</p>
-<p class="sources">Official sources first: Alaska Division of Elections (elections.alaska.gov), Alaska Legislature (akleg.gov), Alaska Court System and Judicial Council (courts.alaska.gov, ajc.alaska.gov). Thin spots are flagged on each page.</p></section>
-</main>
+<p class="sources">How this was gathered, in brief: official Alaska Division of Elections results first, then the Alaska Legislature and Alaska Court System, cross-checked against multiple news and reference reports. Where sources disagree, the disagreement is shown on the page instead of averaged away. No grades are invented &mdash; grades wait for real voting records.</p>
+<p class="sources">Official sources first: Alaska Division of Elections (elections.alaska.gov), Alaska Legislature (akleg.gov), Alaska Court System and Judicial Council (courts.alaska.gov, ajc.alaska.gov). Known gaps are noted on each page.</p></section>
+<section class="card"><h2>Official sources</h2><p class="sources">Official sources (clickable), checked Dec 14&ndash;15, 2026. The signed certification page has not yet been visually confirmed.</p><ul><li><a href="https://www.elections.alaska.gov/enr/26GENR/results/ElectionSummaryReportRPT.pdf">Alaska Division of Elections — official summary report, Nov 23, 2026 (PDF)</a></li><li><a href="https://akleg.gov/">Alaska Legislature</a></li><li><a href="https://courts.alaska.gov/">Alaska Court System</a></li></ul></section></main>
 <footer>VoterLens &middot; Alaska preview &mdash; built Dec 14, 2026. Factual and nonpartisan; no lawmaker grades exist yet for Alaska.</footer>
-<script>window.addEventListener('pageshow',function(e){if(e.persisted){window.location.reload();}});</script></body></html>
+<script>window.addEventListener('pageshow',function(e){if(e.persisted){window.location.reload();}});
+if('serviceWorker' in navigator){navigator.serviceWorker.register('../sw.js').catch(function(){});}</script></body></html>

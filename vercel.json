@@ -1,1 +1,76 @@
-{"headers":[{"headers":[{"key":"Cache-Control","value":"no-cache"}],"source":"/"},{"headers":[{"key":"Cache-Control","value":"no-cache"}],"source":"/index.html"},{"headers":[{"key":"Cache-Control","value":"no-cache"}],"source":"/sw.js"}]}
+{
+  "headers": [
+    {
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "no-cache"
+        }
+      ],
+      "source": "/"
+    },
+    {
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "no-cache"
+        }
+      ],
+      "source": "/index.html"
+    },
+    {
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "no-cache"
+        }
+      ],
+      "source": "/sw.js"
+    },
+    {
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "no-cache"
+        }
+      ],
+      "source": "/assets/alaska-ballot.html"
+    },
+    {
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "no-cache"
+        }
+      ],
+      "source": "/assets/alaska-boroughs.html"
+    },
+    {
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "no-cache"
+        }
+      ],
+      "source": "/assets/alaska-lawmaker-roster.html"
+    },
+    {
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "no-cache"
+        }
+      ],
+      "source": "/assets/alaska-referendum.html"
+    },
+    {
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "no-cache"
+        }
+      ],
+      "source": "/assets/alaska.html"
+    }
+  ]
+}

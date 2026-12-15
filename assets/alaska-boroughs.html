@@ -36,13 +36,19 @@
   .row-note{display:block;color:#444;font-size:.92rem}
   #no-match{display:none;font-weight:700;padding:12px;background:#fdecea;border:2px solid #8d261d;border-radius:6px}
   footer{max-width:720px;margin:0 auto;padding:0 14px 40px;color:var(--muted);font-size:13px;text-align:center}
+
+  .table-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:0 0 12px}
+  .table-wrap table{margin:0;min-width:320px}
+  img,svg{max-width:100%;height:auto}
+  a{overflow-wrap:break-word}
+  @media (max-width:480px){table{font-size:13px}th,td{padding:6px}header h1{font-size:23px}}
 </style></head><body>
 <header><p class="kicker">VoterLens &middot; Alaska</p><h1>Alaska Boroughs &amp; Courts</h1><p>No counties: 19 organized boroughs, 11 census areas, and four levels of courts.</p></header><div class="accent" aria-hidden="true"></div><main>
-<div class="notice">PREVIEW &mdash; not yet published live. 35th Legislature convenes Jan 19, 2027. Nov 3, 2026 results certified Nov 23, 2026 by the Alaska Division of Elections; ranked-choice tabulations Nov 18; three House recounts (Districts 6, 29, 30, Nov 30&ndash;Dec 2) changed no winner. Signed certification page not visually confirmed in this pass &mdash; confirm before publishing.</div>
+<div class="notice">PREVIEW &mdash; not yet published live. 35th Legislature convenes Jan 19, 2027. Nov 3, 2026 results certified Nov 23, 2026 by the Alaska Division of Elections; ranked-choice tabulations Nov 18; three House recounts (Districts 6, 29, 30, Nov 30&ndash;Dec 2) changed no winner. The signed certification page has not yet been visually confirmed.</div>
 <section class="card"><h2>Alaska Boroughs &amp; Courts</h2>
-<p>Alaska has no counties. It is divided into <strong>19 organized boroughs</strong> &mdash; regional governments, seven of them consolidated city-boroughs such as Anchorage and Juneau &mdash; and the <strong>Unorganized Borough</strong>, the part of the state with no borough government, where the state provides services directly. The Census Bureau divides the Unorganized Borough into <strong>11 census areas</strong> for statistics; census areas have no government and no borough seat. Together that is 30 county-equivalents. The Unorganized Borough covers more than half of Alaska's land but only about a tenth of its people. Largest by population: Anchorage, 287,155; smallest: Yakutat, 672. Largest by land: Yukon-Koyukuk Census Area, about 145,768 square miles.</p><p class="sources">How this was gathered, in brief: official Alaska Division of Elections results first, then the Alaska Legislature and Alaska Court System, cross-checked against multiple news and reference reports. Where sources disagree, the disagreement is flagged on the page instead of averaged away. No grades are invented &mdash; grades wait for real voting records.</p>
+<p>Alaska has no counties. It is divided into <strong>19 organized boroughs</strong> &mdash; regional governments, seven of them consolidated city-boroughs such as Anchorage and Juneau &mdash; and the <strong>Unorganized Borough</strong>, the part of the state with no borough government, where the state provides services directly. The Census Bureau divides the Unorganized Borough into <strong>11 census areas</strong> for statistics; census areas have no government and no borough seat. Together that is 30 county-equivalents. The Unorganized Borough covers more than half of Alaska's land but only about a tenth of its people. Largest by population: Anchorage, 287,155; smallest: Yakutat, 672. Largest by land: Yukon-Koyukuk Census Area, about 145,768 square miles.</p><p class="sources">How this was gathered, in brief: official Alaska Division of Elections results first, then the Alaska Legislature and Alaska Court System, cross-checked against multiple news and reference reports. Where sources disagree, the disagreement is shown on the page instead of averaged away. No grades are invented &mdash; grades wait for real voting records.</p>
 <div class="search-wrap"><label for="q">Search boroughs and census areas</label><input id="q" type="search" placeholder="e.g. Kenai, Bethel, census area"></div>
-<table><thead><tr><th>Borough / census area</th><th>Borough seat</th><th>Population (2025 est.)</th><th>Type</th></tr></thead><tbody><tr><td>Aleutians East Borough</td><td>Sand Point</td><td>3,479</td><td>organized borough</td></tr>
+<div class="table-wrap"><table><thead><tr><th>Borough / census area</th><th>Borough seat</th><th>Population (2025 est.)</th><th>Type</th></tr></thead><tbody><tr><td>Aleutians East Borough</td><td>Sand Point</td><td>3,479</td><td>organized borough</td></tr>
 <tr><td>Aleutians West Census Area</td><td>— (no borough government)</td><td>5,240</td><td>census area</td></tr>
 <tr><td>Anchorage Municipality</td><td>Anchorage</td><td>287,155</td><td>organized borough (unified city-borough)</td></tr>
 <tr><td>Bethel Census Area</td><td>— (no borough government)</td><td>18,391</td><td>census area</td></tr>
@@ -72,20 +78,21 @@
 <tr><td>Wrangell City and Borough</td><td>Wrangell</td><td>2,007</td><td>organized borough</td></tr>
 <tr><td>Yakutat City and Borough</td><td>Yakutat</td><td>672</td><td>organized borough</td></tr>
 <tr><td>Yukon-Koyukuk Census Area</td><td>— (no borough government)</td><td>5,028</td><td>census area</td></tr>
-</tbody></table>
-<p class="sources">Populations are Census Bureau Vintage 2025 estimates (July 1, 2025) via a secondary compilation &mdash; FLAG: pull the Census county-estimates file directly before publishing. Borough seats cross-checked against state and reference lists.</p></section>
+</tbody></table></div>
+<p class="sources">Populations are Census Bureau Vintage 2025 estimates (July 1, 2025) via a secondary compilation &mdash; Note: pull the Census county-estimates file directly before this preview goes live. Borough seats cross-checked against state and reference lists.</p></section>
 <section class="card"><h2>How Alaska courts are organized</h2>
 <p>Alaska has a unified, state-funded court system &mdash; no city or borough courts &mdash; with four levels:</p>
 <ul>
 <li><strong>Supreme Court</strong> (5 justices): the final appellate court for civil and criminal matters; also administers the court system. Justices are appointed by the governor from Judicial Council nominees and face yes/no retention votes.</li>
-<li><strong>Court of Appeals</strong> (4 judges, created 1980): hears appeals in criminal prosecutions, post-conviction relief, juvenile delinquency, extradition, habeas corpus, probation and parole, bail, and sentence excessiveness/leniency. FLAG: older references describe a 3-judge court; the Court System's current pages say four judges &mdash; confirm the filled/vacant status of the fourth seat before publishing.</li>
+<li><strong>Court of Appeals</strong> (4 judges, created 1980): hears appeals in criminal prosecutions, post-conviction relief, juvenile delinquency, extradition, habeas corpus, probation and parole, bail, and sentence excessiveness/leniency. Note: older references describe a 3-judge court; the Court System's current pages say four judges &mdash; confirm the filled/vacant status of the fourth seat before this preview goes live.</li>
 <li><strong>Superior Court</strong> (45 judges, per the Court System's 2027 law-clerk handbook): trial court of general jurisdiction for civil and criminal cases, including felonies; also hears some appeals from District Court.</li>
 <li><strong>District Court</strong>: trial court of limited jurisdiction, primarily misdemeanors and smaller civil cases. Magistrate judges serve many smaller communities.</li>
 </ul>
-<p>Trial courts sit in <strong>four judicial districts</strong> (First: Southeast, including Juneau; Second: Northwest, including Nome, Kotzebue and Utqiaġvik; Third: Southcentral, including Anchorage, Kenai, Kodiak and Palmer; Fourth: Interior and Southwest, including Fairbanks and Bethel). Judges are appointed, not elected against opponents, and then stand for periodic retention votes &mdash; see the 2026 retention results on the <a href="alaska-ballot.html?v=20261214">ballot guide</a>.</p>
+<p>Trial courts sit in <strong>four judicial districts</strong> (First: Southeast, including Juneau; Second: Northwest, including Nome, Kotzebue and Utqiaġvik; Third: Southcentral, including Anchorage, Kenai, Kodiak and Palmer; Fourth: Interior and Southwest, including Fairbanks and Bethel). Judges are appointed, not elected against opponents, and then stand for periodic retention votes &mdash; see the 2026 retention results on the <a href="alaska-ballot.html?v=20261215">ballot guide</a>.</p>
 <p class="sources">Alaska Court System, court-system information and Profile 2026 (courts.alaska.gov); Alaska Judicial Council.</p>
-<p><a href="alaska.html?v=20261214">Alaska front door</a> &middot; <a href="../index.html">VoterLens home</a></p></section>
+<p><a href="alaska.html?v=20261215">Alaska front door</a> &middot; <a href="../index.html?v=20261215">VoterLens home</a></p></section>
 <script>document.getElementById('q').addEventListener('input',function(e){var q=e.target.value.toLowerCase();document.querySelectorAll('tbody tr').forEach(function(r){r.style.display=r.textContent.toLowerCase().includes(q)?'':'none';});});</script>
-</main>
+<section class="card"><h2>Official sources</h2><p class="sources">Official sources (clickable), checked Dec 14&ndash;15, 2026. The signed certification page has not yet been visually confirmed.</p><ul><li><a href="https://www.elections.alaska.gov/enr/26GENR/results/ElectionSummaryReportRPT.pdf">Alaska Division of Elections — official summary report, Nov 23, 2026 (PDF)</a></li><li><a href="https://akleg.gov/">Alaska Legislature</a></li><li><a href="https://courts.alaska.gov/">Alaska Court System</a></li></ul></section></main>
 <footer>VoterLens &middot; Alaska preview &mdash; built Dec 14, 2026. Factual and nonpartisan; no lawmaker grades exist yet for Alaska.</footer>
-<script>window.addEventListener('pageshow',function(e){if(e.persisted){window.location.reload();}});</script></body></html>
+<script>window.addEventListener('pageshow',function(e){if(e.persisted){window.location.reload();}});
+if('serviceWorker' in navigator){navigator.serviceWorker.register('../sw.js').catch(function(){});}</script></body></html>
