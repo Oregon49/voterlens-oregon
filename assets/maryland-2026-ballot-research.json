@@ -1,0 +1,59 @@
+{
+ "state": "Maryland",
+ "preview": true,
+ "built": "2026-12-14",
+ "election": "2026-11-03",
+ "certification": "Board of State Canvassers certified federal/statewide results Dec 3, 2026 per State Board release; results pages refreshed Dec 9, 2026 and some titled Unofficial; one secondary report says Dec 5",
+ "governor": {
+  "winner": "Wes Moore and Aruna Miller (D)",
+  "votes": 1477881,
+  "share": 65.4,
+  "runner_up": "Dan Cox and Rob Krop (R) 684056 (30.3%)"
+ },
+ "us_senate": "No race in 2026; Van Hollen next 2028, Alsobrooks next 2030",
+ "us_house": {
+  "composition": "7D-1R unchanged",
+  "winners": [
+   "1 Andy Harris (R)",
+   "2 John Olszewski Jr. (D)",
+   "3 Sarah Elfreth (D)",
+   "4 Glenn F. Ivey (D)",
+   "5 Adrian Boafo (D)",
+   "6 April McClain Delaney (D)",
+   "7 Kweisi Mfume (D)",
+   "8 Jamie Raskin (D)"
+  ]
+ },
+ "statewide": {
+  "comptroller": "Brooke Elizabeth Lierman (D) 1554325 (69.7%)",
+  "attorney_general": "Anthony G. Brown (D) 1568006 (69.8%)",
+  "supreme_court_retention": "Dan Friedman retained 1582877 for (84.1%) vs 298781 against"
+ },
+ "questions": [
+  {
+   "n": 1,
+   "title": "Arbitration Reform for State Employees Act of 2026 (Ch. 155)",
+   "result": "Approved",
+   "for": 1608115,
+   "against": 500180,
+   "for_share": 76.28
+  },
+  {
+   "n": 2,
+   "title": "Temporary Appointments on the Commission on Judicial Disabilities (Ch. 878)",
+   "result": "Approved",
+   "for": 1449651,
+   "against": 666612,
+   "for_share": 68.5,
+   "caveat": "Dec 9 refresh; Nov 25 refresh 1447789-666113"
+  },
+  {
+   "n": 3,
+   "title": "Election Districts - General Assembly and Representatives in Congress (Ch. 881)",
+   "result": "Approved",
+   "for": 1352309,
+   "against": 824320,
+   "for_share": 62.13
+  }
+ ]
+}

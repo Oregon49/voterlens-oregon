@@ -1,0 +1,104 @@
+{
+ "state": "Maryland",
+ "preview": true,
+ "jurisdictions": [
+  {
+   "name": "Allegany",
+   "seat": "Cumberland"
+  },
+  {
+   "name": "Anne Arundel",
+   "seat": "Annapolis"
+  },
+  {
+   "name": "Baltimore City",
+   "seat": "\u2014 (independent city)"
+  },
+  {
+   "name": "Baltimore",
+   "seat": "Towson"
+  },
+  {
+   "name": "Calvert",
+   "seat": "Prince Frederick"
+  },
+  {
+   "name": "Caroline",
+   "seat": "Denton"
+  },
+  {
+   "name": "Carroll",
+   "seat": "Westminster"
+  },
+  {
+   "name": "Cecil",
+   "seat": "Elkton"
+  },
+  {
+   "name": "Charles",
+   "seat": "La Plata"
+  },
+  {
+   "name": "Dorchester",
+   "seat": "Cambridge"
+  },
+  {
+   "name": "Frederick",
+   "seat": "Frederick"
+  },
+  {
+   "name": "Garrett",
+   "seat": "Oakland"
+  },
+  {
+   "name": "Harford",
+   "seat": "Bel Air"
+  },
+  {
+   "name": "Howard",
+   "seat": "Ellicott City"
+  },
+  {
+   "name": "Kent",
+   "seat": "Chestertown"
+  },
+  {
+   "name": "Montgomery",
+   "seat": "Rockville"
+  },
+  {
+   "name": "Prince George's",
+   "seat": "Upper Marlboro"
+  },
+  {
+   "name": "Queen Anne's",
+   "seat": "Centreville"
+  },
+  {
+   "name": "St. Mary's",
+   "seat": "Leonardtown"
+  },
+  {
+   "name": "Somerset",
+   "seat": "Princess Anne"
+  },
+  {
+   "name": "Talbot",
+   "seat": "Easton"
+  },
+  {
+   "name": "Washington",
+   "seat": "Hagerstown"
+  },
+  {
+   "name": "Wicomico",
+   "seat": "Salisbury"
+  },
+  {
+   "name": "Worcester",
+   "seat": "Snow Hill"
+  }
+ ],
+ "count": 24,
+ "note": "23 counties plus Baltimore City (independent city, county-equivalent)"
+}
