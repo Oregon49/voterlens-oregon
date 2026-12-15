@@ -1,0 +1,424 @@
+{
+ "state": "Michigan",
+ "preview": true,
+ "built": "2026-12-14",
+ "county_count": 83,
+ "population_source": "2020 Census",
+ "counties": [
+  {
+   "county": "Alcona",
+   "seat": "Harrisville",
+   "population_2020": 10167
+  },
+  {
+   "county": "Alger",
+   "seat": "Munising",
+   "population_2020": 8842
+  },
+  {
+   "county": "Allegan",
+   "seat": "Allegan",
+   "population_2020": 120502
+  },
+  {
+   "county": "Alpena",
+   "seat": "Alpena",
+   "population_2020": 28907
+  },
+  {
+   "county": "Antrim",
+   "seat": "Bellaire",
+   "population_2020": 23431
+  },
+  {
+   "county": "Arenac",
+   "seat": "Standish",
+   "population_2020": 15002
+  },
+  {
+   "county": "Baraga",
+   "seat": "L'Anse",
+   "population_2020": 8158
+  },
+  {
+   "county": "Barry",
+   "seat": "Hastings",
+   "population_2020": 62423
+  },
+  {
+   "county": "Bay",
+   "seat": "Bay City",
+   "population_2020": 103856
+  },
+  {
+   "county": "Benzie",
+   "seat": "Beulah",
+   "population_2020": 17970
+  },
+  {
+   "county": "Berrien",
+   "seat": "St. Joseph",
+   "population_2020": 154316
+  },
+  {
+   "county": "Branch",
+   "seat": "Coldwater",
+   "population_2020": 44862
+  },
+  {
+   "county": "Calhoun",
+   "seat": "Marshall",
+   "population_2020": 134310
+  },
+  {
+   "county": "Cass",
+   "seat": "Cassopolis",
+   "population_2020": 51589
+  },
+  {
+   "county": "Charlevoix",
+   "seat": "Charlevoix",
+   "population_2020": 26054
+  },
+  {
+   "county": "Cheboygan",
+   "seat": "Cheboygan",
+   "population_2020": 25579
+  },
+  {
+   "county": "Chippewa",
+   "seat": "Sault Ste. Marie",
+   "population_2020": 36785
+  },
+  {
+   "county": "Clare",
+   "seat": "Harrison",
+   "population_2020": 30856
+  },
+  {
+   "county": "Clinton",
+   "seat": "St. Johns",
+   "population_2020": 79128
+  },
+  {
+   "county": "Crawford",
+   "seat": "Grayling",
+   "population_2020": 12988
+  },
+  {
+   "county": "Delta",
+   "seat": "Escanaba",
+   "population_2020": 36903
+  },
+  {
+   "county": "Dickinson",
+   "seat": "Iron Mountain",
+   "population_2020": 25947
+  },
+  {
+   "county": "Eaton",
+   "seat": "Charlotte",
+   "population_2020": 109175
+  },
+  {
+   "county": "Emmet",
+   "seat": "Petoskey",
+   "population_2020": 34112
+  },
+  {
+   "county": "Genesee",
+   "seat": "Flint",
+   "population_2020": 406211
+  },
+  {
+   "county": "Gladwin",
+   "seat": "Gladwin",
+   "population_2020": 25386
+  },
+  {
+   "county": "Gogebic",
+   "seat": "Bessemer",
+   "population_2020": 14380
+  },
+  {
+   "county": "Grand Traverse",
+   "seat": "Traverse City",
+   "population_2020": 95238
+  },
+  {
+   "county": "Gratiot",
+   "seat": "Ithaca",
+   "population_2020": 41761
+  },
+  {
+   "county": "Hillsdale",
+   "seat": "Hillsdale",
+   "population_2020": 45746
+  },
+  {
+   "county": "Houghton",
+   "seat": "Houghton",
+   "population_2020": 37361
+  },
+  {
+   "county": "Huron",
+   "seat": "Bad Axe",
+   "population_2020": 31407
+  },
+  {
+   "county": "Ingham",
+   "seat": "Mason",
+   "population_2020": 284900
+  },
+  {
+   "county": "Ionia",
+   "seat": "Ionia",
+   "population_2020": 66804
+  },
+  {
+   "county": "Iosco",
+   "seat": "Tawas City",
+   "population_2020": 25237
+  },
+  {
+   "county": "Iron",
+   "seat": "Crystal Falls",
+   "population_2020": 11631
+  },
+  {
+   "county": "Isabella",
+   "seat": "Mount Pleasant",
+   "population_2020": 64394
+  },
+  {
+   "county": "Jackson",
+   "seat": "Jackson",
+   "population_2020": 160366
+  },
+  {
+   "county": "Kalamazoo",
+   "seat": "Kalamazoo",
+   "population_2020": 261670
+  },
+  {
+   "county": "Kalkaska",
+   "seat": "Kalkaska",
+   "population_2020": 17939
+  },
+  {
+   "county": "Kent",
+   "seat": "Grand Rapids",
+   "population_2020": 657974
+  },
+  {
+   "county": "Keweenaw",
+   "seat": "Eagle River",
+   "population_2020": 2046
+  },
+  {
+   "county": "Lake",
+   "seat": "Baldwin",
+   "population_2020": 12096
+  },
+  {
+   "county": "Lapeer",
+   "seat": "Lapeer",
+   "population_2020": 88619
+  },
+  {
+   "county": "Leelanau",
+   "seat": "Suttons Bay Township",
+   "population_2020": 22301
+  },
+  {
+   "county": "Lenawee",
+   "seat": "Adrian",
+   "population_2020": 99423
+  },
+  {
+   "county": "Livingston",
+   "seat": "Howell",
+   "population_2020": 193866
+  },
+  {
+   "county": "Luce",
+   "seat": "Newberry",
+   "population_2020": 5339
+  },
+  {
+   "county": "Mackinac",
+   "seat": "St. Ignace",
+   "population_2020": 10834
+  },
+  {
+   "county": "Macomb",
+   "seat": "Mount Clemens",
+   "population_2020": 881217
+  },
+  {
+   "county": "Manistee",
+   "seat": "Manistee",
+   "population_2020": 25032
+  },
+  {
+   "county": "Marquette",
+   "seat": "Marquette",
+   "population_2020": 66017
+  },
+  {
+   "county": "Mason",
+   "seat": "Ludington",
+   "population_2020": 29052
+  },
+  {
+   "county": "Mecosta",
+   "seat": "Big Rapids",
+   "population_2020": 39714
+  },
+  {
+   "county": "Menominee",
+   "seat": "Menominee",
+   "population_2020": 23502
+  },
+  {
+   "county": "Midland",
+   "seat": "Midland",
+   "population_2020": 83494
+  },
+  {
+   "county": "Missaukee",
+   "seat": "Lake City",
+   "population_2020": 15052
+  },
+  {
+   "county": "Monroe",
+   "seat": "Monroe",
+   "population_2020": 154809
+  },
+  {
+   "county": "Montcalm",
+   "seat": "Stanton",
+   "population_2020": 66614
+  },
+  {
+   "county": "Montmorency",
+   "seat": "Atlanta",
+   "population_2020": 9153
+  },
+  {
+   "county": "Muskegon",
+   "seat": "Muskegon",
+   "population_2020": 175824
+  },
+  {
+   "county": "Newaygo",
+   "seat": "White Cloud",
+   "population_2020": 49978
+  },
+  {
+   "county": "Oakland",
+   "seat": "Pontiac",
+   "population_2020": 1274395
+  },
+  {
+   "county": "Oceana",
+   "seat": "Hart",
+   "population_2020": 26659
+  },
+  {
+   "county": "Ogemaw",
+   "seat": "West Branch",
+   "population_2020": 20770
+  },
+  {
+   "county": "Ontonagon",
+   "seat": "Ontonagon",
+   "population_2020": 5816
+  },
+  {
+   "county": "Osceola",
+   "seat": "Reed City",
+   "population_2020": 22891
+  },
+  {
+   "county": "Oscoda",
+   "seat": "Mio",
+   "population_2020": 8219
+  },
+  {
+   "county": "Otsego",
+   "seat": "Gaylord",
+   "population_2020": 25091
+  },
+  {
+   "county": "Ottawa",
+   "seat": "Grand Haven",
+   "population_2020": 296200
+  },
+  {
+   "county": "Presque Isle",
+   "seat": "Rogers City",
+   "population_2020": 12982
+  },
+  {
+   "county": "Roscommon",
+   "seat": "Roscommon",
+   "population_2020": 23459
+  },
+  {
+   "county": "Saginaw",
+   "seat": "Saginaw",
+   "population_2020": 190124
+  },
+  {
+   "county": "Sanilac",
+   "seat": "Sandusky",
+   "population_2020": 40611
+  },
+  {
+   "county": "Schoolcraft",
+   "seat": "Manistique",
+   "population_2020": 8047
+  },
+  {
+   "county": "Shiawassee",
+   "seat": "Corunna",
+   "population_2020": 68094
+  },
+  {
+   "county": "St. Clair",
+   "seat": "Port Huron",
+   "population_2020": 160383
+  },
+  {
+   "county": "St. Joseph",
+   "seat": "Centreville",
+   "population_2020": 60939
+  },
+  {
+   "county": "Tuscola",
+   "seat": "Caro",
+   "population_2020": 53323
+  },
+  {
+   "county": "Van Buren",
+   "seat": "Paw Paw",
+   "population_2020": 75587
+  },
+  {
+   "county": "Washtenaw",
+   "seat": "Ann Arbor",
+   "population_2020": 372258
+  },
+  {
+   "county": "Wayne",
+   "seat": "Detroit",
+   "population_2020": 1793561
+  },
+  {
+   "county": "Wexford",
+   "seat": "Cadillac",
+   "population_2020": 33673
+  }
+ ]
+}

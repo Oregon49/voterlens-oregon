@@ -1,0 +1,80 @@
+{
+ "state": "Michigan",
+ "preview": true,
+ "built": "2026-12-14",
+ "election": "2026-11-03",
+ "certified": "2026-11-23",
+ "certifying_body": "Board of State Canvassers",
+ "governor": {
+  "winner": "Jocelyn Benson / Winnie Brinks (D)",
+  "share": 54.6,
+  "votes": 2615251,
+  "runner_up": "John James / Jay DeBoyer (R)",
+  "runner_up_share": 43.7,
+  "runner_up_votes": 2094566,
+  "takes_office": "2027-01-01"
+ },
+ "us_senate": {
+  "winner": "Abdul El-Sayed (D)",
+  "share": 52.6,
+  "votes": 2521908,
+  "runner_up": "Mike Rogers (R)",
+  "runner_up_share": 45.4,
+  "runner_up_votes": 2180444,
+  "note": "Open seat, Gary Peters retired; other senator Elissa Slotkin (D)"
+ },
+ "secretary_of_state": {
+  "winner": "Garlin Gilchrist II (D)",
+  "share": 53.8,
+  "votes": 2551745,
+  "runner_up": "Anthony Forlini (R)",
+  "runner_up_share": 43.5
+ },
+ "attorney_general": {
+  "winner": "Eli Savit (D)",
+  "share": 52.5,
+  "votes": 2472186,
+  "runner_up": "Doug Lloyd (R)",
+  "runner_up_share": 44.7
+ },
+ "supreme_court": {
+  "seats": 2,
+  "winners": [
+   "Megan Cavanagh",
+   "Noah Hood"
+  ],
+  "composition_after": "6-1 Democratic-nominated",
+  "caveat": "Exact vote totals differ slightly between secondary reports; outcome consistent."
+ },
+ "us_house": {
+  "composition_after": "9D-4R",
+  "composition_before": "7R-6D",
+  "flips": [
+   "MI-04 Sean McCann (D)",
+   "MI-07 William Lawrence (D)",
+   "MI-10 Christina Hines (D)"
+  ]
+ },
+ "legislature": {
+  "senate_before": "20D-18R",
+  "senate_after": "23D-15R",
+  "house_before": "58R-52D",
+  "house_after": "63D-47R",
+  "terms_begin": "2027-01-01 noon",
+  "convenes": "2027-01-13 noon"
+ },
+ "proposals": [
+  {
+   "name": "Proposal 1 constitutional convention",
+   "result": "failed",
+   "yes_share_approx": 26.3
+  },
+  {
+   "name": "Proposal 2 Money Out of Politics initiative",
+   "result": "passed",
+   "yes_share_approx": 81.3,
+   "effective": "2026-12-03",
+   "caveat": "Federal-court challenges; temporary order limited part of disclosure enforcement through 2026-12-31."
+  }
+ ]
+}

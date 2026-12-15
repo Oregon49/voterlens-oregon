@@ -1,0 +1,758 @@
+{
+ "state": "Michigan",
+ "preview": true,
+ "built": "2026-12-14",
+ "legislature": "104th (2027-2028)",
+ "convenes": "2027-01-13",
+ "senate": [
+  {
+   "district": 1,
+   "name": "Justin Onwenu",
+   "party": "D"
+  },
+  {
+   "district": 2,
+   "name": "Abbas Alawieh",
+   "party": "D"
+  },
+  {
+   "district": 3,
+   "name": "John Conyers III",
+   "party": "D"
+  },
+  {
+   "district": 4,
+   "name": "Darrin Camilleri",
+   "party": "D"
+  },
+  {
+   "district": 5,
+   "name": "Matt Koleszar",
+   "party": "D"
+  },
+  {
+   "district": 6,
+   "name": "Mary Cavanagh",
+   "party": "D"
+  },
+  {
+   "district": 7,
+   "name": "Jason Hoskins",
+   "party": "D"
+  },
+  {
+   "district": 8,
+   "name": "Dayna Polehanki",
+   "party": "D"
+  },
+  {
+   "district": 9,
+   "name": "Theresa Brooks",
+   "party": "D"
+  },
+  {
+   "district": 10,
+   "name": "Natalie Price",
+   "party": "D"
+  },
+  {
+   "district": 11,
+   "name": "Veronica Klinefelt",
+   "party": "D"
+  },
+  {
+   "district": 12,
+   "name": "Kevin Hertel",
+   "party": "D"
+  },
+  {
+   "district": 13,
+   "name": "Sean Carlson",
+   "party": "D"
+  },
+  {
+   "district": 14,
+   "name": "Sue Shink",
+   "party": "D"
+  },
+  {
+   "district": 15,
+   "name": "Felicia Brabec",
+   "party": "D"
+  },
+  {
+   "district": 16,
+   "name": "Joe Bellino",
+   "party": "R"
+  },
+  {
+   "district": 17,
+   "name": "Jonathan Lindsey",
+   "party": "R"
+  },
+  {
+   "district": 18,
+   "name": "Thomas Albert",
+   "party": "R"
+  },
+  {
+   "district": 19,
+   "name": "Julie Rogers",
+   "party": "D"
+  },
+  {
+   "district": 20,
+   "name": "Chris Moraitis",
+   "party": "R"
+  },
+  {
+   "district": 21,
+   "name": "Sarah Anthony",
+   "party": "D"
+  },
+  {
+   "district": 22,
+   "name": "Mike Murphy",
+   "party": "R"
+  },
+  {
+   "district": 23,
+   "name": "Donni Steele",
+   "party": "R"
+  },
+  {
+   "district": 24,
+   "name": "Doug Wozniak",
+   "party": "R"
+  },
+  {
+   "district": 25,
+   "name": "Andrew Beeler",
+   "party": "R"
+  },
+  {
+   "district": 26,
+   "name": "Matt Bierlein",
+   "party": "R"
+  },
+  {
+   "district": 27,
+   "name": "John Cherry",
+   "party": "D"
+  },
+  {
+   "district": 28,
+   "name": "Rashida Harrison",
+   "party": "D"
+  },
+  {
+   "district": 29,
+   "name": "Abbie Groff-Blaszak",
+   "party": "D"
+  },
+  {
+   "district": 30,
+   "name": "Carol Glanville",
+   "party": "D"
+  },
+  {
+   "district": 31,
+   "name": "John Wetzel",
+   "party": "R"
+  },
+  {
+   "district": 32,
+   "name": "Rebecca Amidon",
+   "party": "D"
+  },
+  {
+   "district": 33,
+   "name": "Gina Johnsen",
+   "party": "R"
+  },
+  {
+   "district": 34,
+   "name": "Roger Hauck",
+   "party": "R"
+  },
+  {
+   "district": 35,
+   "name": "Chedrick Greene",
+   "party": "D"
+  },
+  {
+   "district": 36,
+   "name": "Michele Hoitenga",
+   "party": "R"
+  },
+  {
+   "district": 37,
+   "name": "John Damoose",
+   "party": "R"
+  },
+  {
+   "district": 38,
+   "name": "Dave Prestin",
+   "party": "R"
+  }
+ ],
+ "house": [
+  {
+   "district": 1,
+   "name": "Tyrone Carter",
+   "party": "D"
+  },
+  {
+   "district": 2,
+   "name": "Joanna Whaley",
+   "party": "D"
+  },
+  {
+   "district": 3,
+   "name": "Alabas Farhat",
+   "party": "D"
+  },
+  {
+   "district": 4,
+   "name": "Regina Ross",
+   "party": "D"
+  },
+  {
+   "district": 5,
+   "name": "Candace Calloway",
+   "party": "D"
+  },
+  {
+   "district": 6,
+   "name": "Melanie Macey",
+   "party": "D"
+  },
+  {
+   "district": 7,
+   "name": "Tonya Phillips",
+   "party": "D"
+  },
+  {
+   "district": 8,
+   "name": "Chris Gilmer-Hill",
+   "party": "D"
+  },
+  {
+   "district": 9,
+   "name": "Willie Burton",
+   "party": "D"
+  },
+  {
+   "district": 10,
+   "name": "Veronica Paiz",
+   "party": "D"
+  },
+  {
+   "district": 11,
+   "name": "Kimberly Fisher",
+   "party": "D"
+  },
+  {
+   "district": 12,
+   "name": "Kimberly Edwards",
+   "party": "D"
+  },
+  {
+   "district": 13,
+   "name": "Mai Xiong",
+   "party": "D"
+  },
+  {
+   "district": 14,
+   "name": "Mike McFall",
+   "party": "D"
+  },
+  {
+   "district": 15,
+   "name": "Jalal Abdallah",
+   "party": "D"
+  },
+  {
+   "district": 16,
+   "name": "Stephanie Young",
+   "party": "D"
+  },
+  {
+   "district": 17,
+   "name": "Laurie Pohutsky",
+   "party": "D"
+  },
+  {
+   "district": 18,
+   "name": "Kelly Garrett",
+   "party": "D"
+  },
+  {
+   "district": 19,
+   "name": "Samantha Steckloff",
+   "party": "D"
+  },
+  {
+   "district": 20,
+   "name": "Noah Arbit",
+   "party": "D"
+  },
+  {
+   "district": 21,
+   "name": "Kelly Breen",
+   "party": "D"
+  },
+  {
+   "district": 22,
+   "name": "Lisa McIntyre",
+   "party": "D"
+  },
+  {
+   "district": 23,
+   "name": "Jason Morgan",
+   "party": "D"
+  },
+  {
+   "district": 24,
+   "name": "Ranjeev Puri",
+   "party": "D"
+  },
+  {
+   "district": 25,
+   "name": "Peter Herzberg",
+   "party": "D"
+  },
+  {
+   "district": 26,
+   "name": "Dylan Wegela",
+   "party": "D"
+  },
+  {
+   "district": 27,
+   "name": "Jaime Churches",
+   "party": "D"
+  },
+  {
+   "district": 28,
+   "name": "Sherry A. Berecz",
+   "party": "D"
+  },
+  {
+   "district": 29,
+   "name": "Jim DeSana",
+   "party": "R"
+  },
+  {
+   "district": 30,
+   "name": "Will Bruck",
+   "party": "R"
+  },
+  {
+   "district": 31,
+   "name": "Shannon Dare Wayne",
+   "party": "D"
+  },
+  {
+   "district": 32,
+   "name": "Jimmie Wilson",
+   "party": "D"
+  },
+  {
+   "district": 33,
+   "name": "Morgan Foreman",
+   "party": "D"
+  },
+  {
+   "district": 34,
+   "name": "Nancy Jenkins-Arno",
+   "party": "R"
+  },
+  {
+   "district": 35,
+   "name": "Jennifer Wortz",
+   "party": "R"
+  },
+  {
+   "district": 36,
+   "name": "Steve Carra",
+   "party": "R"
+  },
+  {
+   "district": 37,
+   "name": "Brad Paquette",
+   "party": "R"
+  },
+  {
+   "district": 38,
+   "name": "Joey Andrews",
+   "party": "D"
+  },
+  {
+   "district": 39,
+   "name": "Pauline Wendzel",
+   "party": "R"
+  },
+  {
+   "district": 40,
+   "name": "Matt Longjohn",
+   "party": "D"
+  },
+  {
+   "district": 41,
+   "name": "Jen Strebs",
+   "party": "D"
+  },
+  {
+   "district": 42,
+   "name": "Matt Hall",
+   "party": "R"
+  },
+  {
+   "district": 43,
+   "name": "Rachelle Smit",
+   "party": "R"
+  },
+  {
+   "district": 44,
+   "name": "Jim Haadsma",
+   "party": "D"
+  },
+  {
+   "district": 45,
+   "name": "Sarah Lightner",
+   "party": "R"
+  },
+  {
+   "district": 46,
+   "name": "Jan Maino",
+   "party": "D"
+  },
+  {
+   "district": 47,
+   "name": "Carrie Rheingans",
+   "party": "D"
+  },
+  {
+   "district": 48,
+   "name": "Jennifer Conlin",
+   "party": "D"
+  },
+  {
+   "district": 49,
+   "name": "Ann Bollin",
+   "party": "R"
+  },
+  {
+   "district": 50,
+   "name": "Jason Woolford",
+   "party": "R"
+  },
+  {
+   "district": 51,
+   "name": "Matt Maddock",
+   "party": "R"
+  },
+  {
+   "district": 52,
+   "name": "Mike Harris",
+   "party": "R"
+  },
+  {
+   "district": 53,
+   "name": "Brenda Carter",
+   "party": "D"
+  },
+  {
+   "district": 54,
+   "name": "Sarah Pounds",
+   "party": "D"
+  },
+  {
+   "district": 55,
+   "name": "Alex Hawkins",
+   "party": "D"
+  },
+  {
+   "district": 56,
+   "name": "Sharon MacDonell",
+   "party": "D"
+  },
+  {
+   "district": 57,
+   "name": "Thomas Turner",
+   "party": "D"
+  },
+  {
+   "district": 58,
+   "name": "Katrina Manetta",
+   "party": "D"
+  },
+  {
+   "district": 59,
+   "name": "Sylvia Grot",
+   "party": "R"
+  },
+  {
+   "district": 60,
+   "name": "Joe Aragona",
+   "party": "R"
+  },
+  {
+   "district": 61,
+   "name": "Denise Mentzer",
+   "party": "D"
+  },
+  {
+   "district": 62,
+   "name": "Alicia St. Germaine",
+   "party": "R"
+  },
+  {
+   "district": 63,
+   "name": "Pamela Hornberger",
+   "party": "R"
+  },
+  {
+   "district": 64,
+   "name": "Joe Pavlov",
+   "party": "R"
+  },
+  {
+   "district": 65,
+   "name": "Jaime Greene",
+   "party": "R"
+  },
+  {
+   "district": 66,
+   "name": "Josh Schriver",
+   "party": "R"
+  },
+  {
+   "district": 67,
+   "name": "Phil Green",
+   "party": "R"
+  },
+  {
+   "district": 68,
+   "name": "Matt Schlinker",
+   "party": "D"
+  },
+  {
+   "district": 69,
+   "name": "Jasper Martus",
+   "party": "D"
+  },
+  {
+   "district": 70,
+   "name": "Cynthia Neeley",
+   "party": "D"
+  },
+  {
+   "district": 71,
+   "name": "Brian BeGole",
+   "party": "R"
+  },
+  {
+   "district": 72,
+   "name": "Mike Mueller",
+   "party": "R"
+  },
+  {
+   "district": 73,
+   "name": "Julie Brixie",
+   "party": "D"
+  },
+  {
+   "district": 74,
+   "name": "Harold A. Pope",
+   "party": "D"
+  },
+  {
+   "district": 75,
+   "name": "Penelope Tsernoglou",
+   "party": "D"
+  },
+  {
+   "district": 76,
+   "name": "Angela Witwer",
+   "party": "D"
+  },
+  {
+   "district": 77,
+   "name": "Emily Dievendorf",
+   "party": "D"
+  },
+  {
+   "district": 78,
+   "name": "Brandon L. Strong",
+   "party": "R"
+  },
+  {
+   "district": 79,
+   "name": "Angela Rigas",
+   "party": "R"
+  },
+  {
+   "district": 80,
+   "name": "Lily Cheng-Schulting",
+   "party": "D"
+  },
+  {
+   "district": 81,
+   "name": "Stephen Wooden",
+   "party": "D"
+  },
+  {
+   "district": 82,
+   "name": "Kristian Grant",
+   "party": "D"
+  },
+  {
+   "district": 83,
+   "name": "John Fitzgerald",
+   "party": "D"
+  },
+  {
+   "district": 84,
+   "name": "Khristian Silvis",
+   "party": "D"
+  },
+  {
+   "district": 85,
+   "name": "Brad Slagh",
+   "party": "R"
+  },
+  {
+   "district": 86,
+   "name": "Joseph McClusky",
+   "party": "D"
+  },
+  {
+   "district": 87,
+   "name": "Will Snyder",
+   "party": "D"
+  },
+  {
+   "district": 88,
+   "name": "Greg VanWoerkom",
+   "party": "R"
+  },
+  {
+   "district": 89,
+   "name": "Joe Moss",
+   "party": "R"
+  },
+  {
+   "district": 90,
+   "name": "Lynn Afendoulis",
+   "party": "R"
+  },
+  {
+   "district": 91,
+   "name": "Pat Outman",
+   "party": "R"
+  },
+  {
+   "district": 92,
+   "name": "Jerry Neyer",
+   "party": "R"
+  },
+  {
+   "district": 93,
+   "name": "Tim Kelly",
+   "party": "R"
+  },
+  {
+   "district": 94,
+   "name": "Amos O'Neal",
+   "party": "D"
+  },
+  {
+   "district": 95,
+   "name": "Bill G. Schuette",
+   "party": "R"
+  },
+  {
+   "district": 96,
+   "name": "Timmy Beson",
+   "party": "R"
+  },
+  {
+   "district": 97,
+   "name": "Briar Bearss",
+   "party": "R"
+  },
+  {
+   "district": 98,
+   "name": "Greg Alexander",
+   "party": "R"
+  },
+  {
+   "district": 99,
+   "name": "Mike Hoadley",
+   "party": "R"
+  },
+  {
+   "district": 100,
+   "name": "Tom Kunse",
+   "party": "R"
+  },
+  {
+   "district": 101,
+   "name": "Jaxon Deur",
+   "party": "R"
+  },
+  {
+   "district": 102,
+   "name": "Curt VanderWall",
+   "party": "R"
+  },
+  {
+   "district": 103,
+   "name": "Betsy Coffia",
+   "party": "D"
+  },
+  {
+   "district": 104,
+   "name": "John R. Roth",
+   "party": "R"
+  },
+  {
+   "district": 105,
+   "name": "Ken Borton",
+   "party": "R"
+  },
+  {
+   "district": 106,
+   "name": "Cam Cavitt",
+   "party": "R"
+  },
+  {
+   "district": 107,
+   "name": "Parker Fairbairn",
+   "party": "R"
+  },
+  {
+   "district": 108,
+   "name": "Larry Johnson",
+   "party": "R"
+  },
+  {
+   "district": 109,
+   "name": "Anna Aho Rink",
+   "party": "D"
+  },
+  {
+   "district": 110,
+   "name": "Greg Markkanen",
+   "party": "R"
+  }
+ ],
+ "tally": {
+  "senate_D": 23,
+  "senate_R": 15,
+  "house_D": 63,
+  "house_R": 47
+ },
+ "caveat": "Official legislature.mi.gov directory still showed 103rd Legislature when checked 2026-12-14; roster compiled from certified Nov 23, 2026 results via cross-checked independent compilations. Re-verify when 104th directory posts. No grades."
+}
