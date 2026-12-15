@@ -1,0 +1,808 @@
+{
+ "state": "Georgia",
+ "count": 159,
+ "population_basis": "2020 Census",
+ "courts": {
+  "supreme_justices": 9,
+  "appeals_judges": 15,
+  "circuit_count_flag": "49 in older descriptions vs 51 in Judicial Council 2025 workload assessment; not asserted",
+  "state_courts_counties": 71
+ },
+ "counties": [
+  {
+   "county": "Appling",
+   "seat": "Baxley",
+   "population_2020": 18444
+  },
+  {
+   "county": "Atkinson",
+   "seat": "Pearson",
+   "population_2020": 8286
+  },
+  {
+   "county": "Bacon",
+   "seat": "Alma",
+   "population_2020": 11140
+  },
+  {
+   "county": "Baker",
+   "seat": "Newton",
+   "population_2020": 2876
+  },
+  {
+   "county": "Baldwin",
+   "seat": "Milledgeville",
+   "population_2020": 43799
+  },
+  {
+   "county": "Banks",
+   "seat": "Homer",
+   "population_2020": 18035
+  },
+  {
+   "county": "Barrow",
+   "seat": "Winder",
+   "population_2020": 83505
+  },
+  {
+   "county": "Bartow",
+   "seat": "Cartersville",
+   "population_2020": 108901
+  },
+  {
+   "county": "Ben Hill",
+   "seat": "Fitzgerald",
+   "population_2020": 17194
+  },
+  {
+   "county": "Berrien",
+   "seat": "Nashville",
+   "population_2020": 18160
+  },
+  {
+   "county": "Bibb",
+   "seat": "Macon",
+   "population_2020": 157346
+  },
+  {
+   "county": "Bleckley",
+   "seat": "Cochran",
+   "population_2020": 12583
+  },
+  {
+   "county": "Brantley",
+   "seat": "Nahunta",
+   "population_2020": 18021
+  },
+  {
+   "county": "Brooks",
+   "seat": "Quitman",
+   "population_2020": 16301
+  },
+  {
+   "county": "Bryan",
+   "seat": "Pembroke",
+   "population_2020": 44738
+  },
+  {
+   "county": "Bulloch",
+   "seat": "Statesboro",
+   "population_2020": 81099
+  },
+  {
+   "county": "Burke",
+   "seat": "Waynesboro",
+   "population_2020": 24596
+  },
+  {
+   "county": "Butts",
+   "seat": "Jackson",
+   "population_2020": 25434
+  },
+  {
+   "county": "Calhoun",
+   "seat": "Morgan",
+   "population_2020": 5573
+  },
+  {
+   "county": "Camden",
+   "seat": "Woodbine",
+   "population_2020": 54768
+  },
+  {
+   "county": "Candler",
+   "seat": "Metter",
+   "population_2020": 10981
+  },
+  {
+   "county": "Carroll",
+   "seat": "Carrollton",
+   "population_2020": 119148
+  },
+  {
+   "county": "Catoosa",
+   "seat": "Ringgold",
+   "population_2020": 67872
+  },
+  {
+   "county": "Charlton",
+   "seat": "Folkston",
+   "population_2020": 12518
+  },
+  {
+   "county": "Chatham",
+   "seat": "Savannah",
+   "population_2020": 295291
+  },
+  {
+   "county": "Chattahoochee",
+   "seat": "Cusseta",
+   "population_2020": 9565
+  },
+  {
+   "county": "Chattooga",
+   "seat": "Summerville",
+   "population_2020": 24965
+  },
+  {
+   "county": "Cherokee",
+   "seat": "Canton",
+   "population_2020": 266620
+  },
+  {
+   "county": "Clarke",
+   "seat": "Athens",
+   "population_2020": 128671
+  },
+  {
+   "county": "Clay",
+   "seat": "Fort Gaines",
+   "population_2020": 2848
+  },
+  {
+   "county": "Clayton",
+   "seat": "Jonesboro",
+   "population_2020": 297595
+  },
+  {
+   "county": "Clinch",
+   "seat": "Homerville",
+   "population_2020": 6749
+  },
+  {
+   "county": "Cobb",
+   "seat": "Marietta",
+   "population_2020": 766149
+  },
+  {
+   "county": "Coffee",
+   "seat": "Douglas",
+   "population_2020": 43092
+  },
+  {
+   "county": "Colquitt",
+   "seat": "Moultrie",
+   "population_2020": 45898
+  },
+  {
+   "county": "Columbia",
+   "seat": "Appling",
+   "population_2020": 156010
+  },
+  {
+   "county": "Cook",
+   "seat": "Adel",
+   "population_2020": 17229
+  },
+  {
+   "county": "Coweta",
+   "seat": "Newnan",
+   "population_2020": 146158
+  },
+  {
+   "county": "Crawford",
+   "seat": "Knoxville",
+   "population_2020": 12130
+  },
+  {
+   "county": "Crisp",
+   "seat": "Cordele",
+   "population_2020": 20128
+  },
+  {
+   "county": "Dade",
+   "seat": "Trenton",
+   "population_2020": 16251
+  },
+  {
+   "county": "Dawson",
+   "seat": "Dawsonville",
+   "population_2020": 26798
+  },
+  {
+   "county": "Decatur",
+   "seat": "Bainbridge",
+   "population_2020": 29367
+  },
+  {
+   "county": "DeKalb",
+   "seat": "Decatur",
+   "population_2020": 764382
+  },
+  {
+   "county": "Dodge",
+   "seat": "Eastman",
+   "population_2020": 19925
+  },
+  {
+   "county": "Dooly",
+   "seat": "Vienna",
+   "population_2020": 11208
+  },
+  {
+   "county": "Dougherty",
+   "seat": "Albany",
+   "population_2020": 85790
+  },
+  {
+   "county": "Douglas",
+   "seat": "Douglasville",
+   "population_2020": 144237
+  },
+  {
+   "county": "Early",
+   "seat": "Blakely",
+   "population_2020": 10854
+  },
+  {
+   "county": "Echols",
+   "seat": "Statenville",
+   "population_2020": 3697
+  },
+  {
+   "county": "Effingham",
+   "seat": "Springfield",
+   "population_2020": 64769
+  },
+  {
+   "county": "Elbert",
+   "seat": "Elberton",
+   "population_2020": 19637
+  },
+  {
+   "county": "Emanuel",
+   "seat": "Swainsboro",
+   "population_2020": 22768
+  },
+  {
+   "county": "Evans",
+   "seat": "Claxton",
+   "population_2020": 10774
+  },
+  {
+   "county": "Fannin",
+   "seat": "Blue Ridge",
+   "population_2020": 25319
+  },
+  {
+   "county": "Fayette",
+   "seat": "Fayetteville",
+   "population_2020": 119194
+  },
+  {
+   "county": "Floyd",
+   "seat": "Rome",
+   "population_2020": 98584
+  },
+  {
+   "county": "Forsyth",
+   "seat": "Cumming",
+   "population_2020": 251283
+  },
+  {
+   "county": "Franklin",
+   "seat": "Carnesville",
+   "population_2020": 23424
+  },
+  {
+   "county": "Fulton",
+   "seat": "Atlanta",
+   "population_2020": 1066710
+  },
+  {
+   "county": "Gilmer",
+   "seat": "Ellijay",
+   "population_2020": 31353
+  },
+  {
+   "county": "Glascock",
+   "seat": "Gibson",
+   "population_2020": 2884
+  },
+  {
+   "county": "Glynn",
+   "seat": "Brunswick",
+   "population_2020": 84499
+  },
+  {
+   "county": "Gordon",
+   "seat": "Calhoun",
+   "population_2020": 57544
+  },
+  {
+   "county": "Grady",
+   "seat": "Cairo",
+   "population_2020": 26236
+  },
+  {
+   "county": "Greene",
+   "seat": "Greensboro",
+   "population_2020": 18915
+  },
+  {
+   "county": "Gwinnett",
+   "seat": "Lawrenceville",
+   "population_2020": 957062
+  },
+  {
+   "county": "Habersham",
+   "seat": "Clarkesville",
+   "population_2020": 46031
+  },
+  {
+   "county": "Hall",
+   "seat": "Gainesville",
+   "population_2020": 203136
+  },
+  {
+   "county": "Hancock",
+   "seat": "Sparta",
+   "population_2020": 8735
+  },
+  {
+   "county": "Haralson",
+   "seat": "Buchanan",
+   "population_2020": 29919
+  },
+  {
+   "county": "Harris",
+   "seat": "Hamilton",
+   "population_2020": 34668
+  },
+  {
+   "county": "Hart",
+   "seat": "Hartwell",
+   "population_2020": 25828
+  },
+  {
+   "county": "Heard",
+   "seat": "Franklin",
+   "population_2020": 11412
+  },
+  {
+   "county": "Henry",
+   "seat": "McDonough",
+   "population_2020": 240712
+  },
+  {
+   "county": "Houston",
+   "seat": "Perry",
+   "population_2020": 163633
+  },
+  {
+   "county": "Irwin",
+   "seat": "Ocilla",
+   "population_2020": 9666
+  },
+  {
+   "county": "Jackson",
+   "seat": "Jefferson",
+   "population_2020": 75907
+  },
+  {
+   "county": "Jasper",
+   "seat": "Monticello",
+   "population_2020": 14588
+  },
+  {
+   "county": "Jeff Davis",
+   "seat": "Hazlehurst",
+   "population_2020": 14779
+  },
+  {
+   "county": "Jefferson",
+   "seat": "Louisville",
+   "population_2020": 15709
+  },
+  {
+   "county": "Jenkins",
+   "seat": "Millen",
+   "population_2020": 8674
+  },
+  {
+   "county": "Johnson",
+   "seat": "Wrightsville",
+   "population_2020": 9189
+  },
+  {
+   "county": "Jones",
+   "seat": "Gray",
+   "population_2020": 28347
+  },
+  {
+   "county": "Lamar",
+   "seat": "Barnesville",
+   "population_2020": 18500
+  },
+  {
+   "county": "Lanier",
+   "seat": "Lakeland",
+   "population_2020": 9877
+  },
+  {
+   "county": "Laurens",
+   "seat": "Dublin",
+   "population_2020": 49570
+  },
+  {
+   "county": "Lee",
+   "seat": "Leesburg",
+   "population_2020": 33163
+  },
+  {
+   "county": "Liberty",
+   "seat": "Hinesville",
+   "population_2020": 65256
+  },
+  {
+   "county": "Lincoln",
+   "seat": "Lincolnton",
+   "population_2020": 7690
+  },
+  {
+   "county": "Long",
+   "seat": "Ludowici",
+   "population_2020": 16168
+  },
+  {
+   "county": "Lowndes",
+   "seat": "Valdosta",
+   "population_2020": 118251
+  },
+  {
+   "county": "Lumpkin",
+   "seat": "Dahlonega",
+   "population_2020": 33488
+  },
+  {
+   "county": "Macon",
+   "seat": "Oglethorpe",
+   "population_2020": 12082
+  },
+  {
+   "county": "Madison",
+   "seat": "Danielsville",
+   "population_2020": 30120
+  },
+  {
+   "county": "Marion",
+   "seat": "Buena Vista",
+   "population_2020": 7498
+  },
+  {
+   "county": "McDuffie",
+   "seat": "Thomson",
+   "population_2020": 21632
+  },
+  {
+   "county": "McIntosh",
+   "seat": "Darien",
+   "population_2020": 10975
+  },
+  {
+   "county": "Meriwether",
+   "seat": "Greenville",
+   "population_2020": 20613
+  },
+  {
+   "county": "Miller",
+   "seat": "Colquitt",
+   "population_2020": 6000
+  },
+  {
+   "county": "Mitchell",
+   "seat": "Camilla",
+   "population_2020": 21755
+  },
+  {
+   "county": "Monroe",
+   "seat": "Forsyth",
+   "population_2020": 27957
+  },
+  {
+   "county": "Montgomery",
+   "seat": "Mount Vernon",
+   "population_2020": 8610
+  },
+  {
+   "county": "Morgan",
+   "seat": "Madison",
+   "population_2020": 20097
+  },
+  {
+   "county": "Murray",
+   "seat": "Chatsworth",
+   "population_2020": 39973
+  },
+  {
+   "county": "Muscogee",
+   "seat": "Columbus",
+   "population_2020": 206922
+  },
+  {
+   "county": "Newton",
+   "seat": "Covington",
+   "population_2020": 112483
+  },
+  {
+   "county": "Oconee",
+   "seat": "Watkinsville",
+   "population_2020": 41799
+  },
+  {
+   "county": "Oglethorpe",
+   "seat": "Lexington",
+   "population_2020": 14825
+  },
+  {
+   "county": "Paulding",
+   "seat": "Dallas",
+   "population_2020": 168661
+  },
+  {
+   "county": "Peach",
+   "seat": "Fort Valley",
+   "population_2020": 27981
+  },
+  {
+   "county": "Pickens",
+   "seat": "Jasper",
+   "population_2020": 33216
+  },
+  {
+   "county": "Pierce",
+   "seat": "Blackshear",
+   "population_2020": 19716
+  },
+  {
+   "county": "Pike",
+   "seat": "Zebulon",
+   "population_2020": 18889
+  },
+  {
+   "county": "Polk",
+   "seat": "Cedartown",
+   "population_2020": 42853
+  },
+  {
+   "county": "Pulaski",
+   "seat": "Hawkinsville",
+   "population_2020": 9855
+  },
+  {
+   "county": "Putnam",
+   "seat": "Eatonton",
+   "population_2020": 22047
+  },
+  {
+   "county": "Quitman",
+   "seat": "Georgetown",
+   "population_2020": 2235
+  },
+  {
+   "county": "Rabun",
+   "seat": "Clayton",
+   "population_2020": 16883
+  },
+  {
+   "county": "Randolph",
+   "seat": "Cuthbert",
+   "population_2020": 6425
+  },
+  {
+   "county": "Richmond",
+   "seat": "Augusta",
+   "population_2020": 206607
+  },
+  {
+   "county": "Rockdale",
+   "seat": "Conyers",
+   "population_2020": 93570
+  },
+  {
+   "county": "Schley",
+   "seat": "Ellaville",
+   "population_2020": 4547
+  },
+  {
+   "county": "Screven",
+   "seat": "Sylvania",
+   "population_2020": 14067
+  },
+  {
+   "county": "Seminole",
+   "seat": "Donalsonville",
+   "population_2020": 9147
+  },
+  {
+   "county": "Spalding",
+   "seat": "Griffin",
+   "population_2020": 67306
+  },
+  {
+   "county": "Stephens",
+   "seat": "Toccoa",
+   "population_2020": 26784
+  },
+  {
+   "county": "Stewart",
+   "seat": "Lumpkin",
+   "population_2020": 5314
+  },
+  {
+   "county": "Sumter",
+   "seat": "Americus",
+   "population_2020": 29616
+  },
+  {
+   "county": "Talbot",
+   "seat": "Talbotton",
+   "population_2020": 5733
+  },
+  {
+   "county": "Taliaferro",
+   "seat": "Crawfordville",
+   "population_2020": 1559
+  },
+  {
+   "county": "Tattnall",
+   "seat": "Reidsville",
+   "population_2020": 22842
+  },
+  {
+   "county": "Taylor",
+   "seat": "Butler",
+   "population_2020": 7816
+  },
+  {
+   "county": "Telfair",
+   "seat": "McRae",
+   "population_2020": 12477
+  },
+  {
+   "county": "Terrell",
+   "seat": "Dawson",
+   "population_2020": 9185
+  },
+  {
+   "county": "Thomas",
+   "seat": "Thomasville",
+   "population_2020": 45798
+  },
+  {
+   "county": "Tift",
+   "seat": "Tifton",
+   "population_2020": 41344
+  },
+  {
+   "county": "Toombs",
+   "seat": "Lyons",
+   "population_2020": 27030
+  },
+  {
+   "county": "Towns",
+   "seat": "Hiawassee",
+   "population_2020": 12493
+  },
+  {
+   "county": "Treutlen",
+   "seat": "Soperton",
+   "population_2020": 6406
+  },
+  {
+   "county": "Troup",
+   "seat": "LaGrange",
+   "population_2020": 69426
+  },
+  {
+   "county": "Turner",
+   "seat": "Ashburn",
+   "population_2020": 9006
+  },
+  {
+   "county": "Twiggs",
+   "seat": "Jeffersonville",
+   "population_2020": 8022
+  },
+  {
+   "county": "Union",
+   "seat": "Blairsville",
+   "population_2020": 24632
+  },
+  {
+   "county": "Upson",
+   "seat": "Thomaston",
+   "population_2020": 27700
+  },
+  {
+   "county": "Walker",
+   "seat": "LaFayette",
+   "population_2020": 67654
+  },
+  {
+   "county": "Walton",
+   "seat": "Monroe",
+   "population_2020": 96673
+  },
+  {
+   "county": "Ware",
+   "seat": "Waycross",
+   "population_2020": 36251
+  },
+  {
+   "county": "Warren",
+   "seat": "Warrenton",
+   "population_2020": 5215
+  },
+  {
+   "county": "Washington",
+   "seat": "Sandersville",
+   "population_2020": 19988
+  },
+  {
+   "county": "Wayne",
+   "seat": "Jesup",
+   "population_2020": 30144
+  },
+  {
+   "county": "Webster",
+   "seat": "Preston",
+   "population_2020": 2348
+  },
+  {
+   "county": "Wheeler",
+   "seat": "Alamo",
+   "population_2020": 7471
+  },
+  {
+   "county": "White",
+   "seat": "Cleveland",
+   "population_2020": 28003
+  },
+  {
+   "county": "Whitfield",
+   "seat": "Dalton",
+   "population_2020": 102864
+  },
+  {
+   "county": "Wilcox",
+   "seat": "Abbeville",
+   "population_2020": 8766
+  },
+  {
+   "county": "Wilkes",
+   "seat": "Washington",
+   "population_2020": 9565
+  },
+  {
+   "county": "Wilkinson",
+   "seat": "Irwinton",
+   "population_2020": 8877
+  },
+  {
+   "county": "Worth",
+   "seat": "Sylvester",
+   "population_2020": 20784
+  }
+ ]
+}

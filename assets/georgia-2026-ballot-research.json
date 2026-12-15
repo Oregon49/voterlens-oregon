@@ -1,0 +1,58 @@
+{
+ "state": "Georgia",
+ "election": "2026-11-03",
+ "certified": "2026-11-20",
+ "runoff_date": "2026-12-01",
+ "governor": {
+  "winner": "Keisha Lance Bottoms (D)",
+  "votes": 2273918,
+  "pct": 54.3,
+  "runner_up": "Rick Jackson (R) 1910926 45.7%"
+ },
+ "us_senate": {
+  "winner": "Jon Ossoff (D)",
+  "votes": 2469059,
+  "pct": 59.0,
+  "runner_up": "Mike Collins (R) 1713673 41.0%"
+ },
+ "us_house": "9R-5D, no party flips",
+ "statewide_listed": [
+  "Lt Gov McLaurin D 56.0",
+  "AG Miller D 55.5",
+  "SOS Reynolds D 55.7",
+  "Supt Powell D 54.6",
+  "Insurance Waites D 54.3",
+  "Agriculture Juhan-Arnold D 53.9",
+  "Labor Porcher D 54.6"
+ ],
+ "amendments": [
+  {
+   "n": 1,
+   "subject": "conservation-use acreage cap 2000->4000",
+   "yes": 2163712,
+   "yes_pct": 53.85,
+   "no": 1854433,
+   "result": "passed"
+  },
+  {
+   "n": 2,
+   "subject": "nonpartisan probate judge elections",
+   "yes": 2752872,
+   "yes_pct": 68.36,
+   "no": 1274297,
+   "result": "passed"
+  },
+  {
+   "n": 3,
+   "subject": "Next Generation 9-1-1 Fund dedicated revenue",
+   "yes": 3135317,
+   "yes_pct": 77.73,
+   "no": 898237,
+   "result": "passed"
+  }
+ ],
+ "flags": [
+  "PSC district races withheld pending certified abstract",
+  "GA-11 and HD151 runoff percentages differ by 0.1pt between sources"
+ ]
+}
