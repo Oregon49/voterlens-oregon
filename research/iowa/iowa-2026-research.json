@@ -1,0 +1,1386 @@
+{
+ "state": "Iowa",
+ "preview": true,
+ "built": "2026-12-14",
+ "branch": "iowa-build-2026-12-14",
+ "election": "2026-11-03",
+ "certified": "2026-11-24",
+ "governor_certification": "2027-01-11 by Legislature (SOS release typo says Monday Jan 12; Jan 11 2027 is Monday)",
+ "turnout": {
+  "voters": 1382511,
+  "pct_registered": 62.35
+ },
+ "composition": {
+  "senate": {
+   "R": 32,
+   "D": 18,
+   "note": "SD14 expected vacant at convening -> 32R-17D-1 vacant pending special"
+  },
+  "house": {
+   "R": 56,
+   "D": 44
+  }
+ },
+ "tally_method": "code count of roster arrays below; asserted 56/44 and 32/18",
+ "senate": [
+  {
+   "district": 1,
+   "name": "Catelin Drey",
+   "party": "D",
+   "status": "elected Nov 3, 2026 (odd district)"
+  },
+  {
+   "district": 2,
+   "name": "Jeff Taylor",
+   "party": "R",
+   "status": "holdover, not on 2026 ballot (even district)"
+  },
+  {
+   "district": 3,
+   "name": "Lynn Evans",
+   "party": "R",
+   "status": "elected Nov 3, 2026 (odd district)"
+  },
+  {
+   "district": 4,
+   "name": "Tim Kraayenbrink",
+   "party": "R",
+   "status": "holdover, not on 2026 ballot (even district)"
+  },
+  {
+   "district": 5,
+   "name": "Dave Rowley",
+   "party": "R",
+   "status": "elected Nov 3, 2026 (odd district)"
+  },
+  {
+   "district": 6,
+   "name": "Jason Schultz",
+   "party": "R",
+   "status": "holdover, not on 2026 ballot (even district)"
+  },
+  {
+   "district": 7,
+   "name": "Kevin Alons",
+   "party": "R",
+   "status": "elected Nov 3, 2026 (odd district)"
+  },
+  {
+   "district": 8,
+   "name": "Mark Costello",
+   "party": "R",
+   "status": "holdover, not on 2026 ballot (even district)"
+  },
+  {
+   "district": 9,
+   "name": "Steve Baier",
+   "party": "R",
+   "status": "elected Nov 3, 2026 (odd district)"
+  },
+  {
+   "district": 10,
+   "name": "Dan Dawson",
+   "party": "R",
+   "status": "holdover, not on 2026 ballot (even district)"
+  },
+  {
+   "district": 11,
+   "name": "Hollie Arlene Zajicek",
+   "party": "R",
+   "status": "elected Nov 3, 2026 (odd district)"
+  },
+  {
+   "district": 12,
+   "name": "Amy Sinclair",
+   "party": "R",
+   "status": "holdover, not on 2026 ballot (even district)"
+  },
+  {
+   "district": 13,
+   "name": "Jeff Kulmatycki",
+   "party": "R",
+   "status": "elected Nov 3, 2026 (odd district)"
+  },
+  {
+   "district": 14,
+   "name": "Sarah Trone Garriott",
+   "party": "D",
+   "status": "holdover; expected to resign on/before Jan 3, 2027 to join U.S. House \u2014 special election TBD, seat expected vacant at convening"
+  },
+  {
+   "district": 15,
+   "name": "Tony Bisignano",
+   "party": "D",
+   "status": "elected Nov 3, 2026 (odd district)"
+  },
+  {
+   "district": 16,
+   "name": "Renee Hardman",
+   "party": "D",
+   "status": "holdover, not on 2026 ballot (even district)"
+  },
+  {
+   "district": 17,
+   "name": "Samy El-Baroudi",
+   "party": "D",
+   "status": "elected Nov 3, 2026 (odd district)"
+  },
+  {
+   "district": 18,
+   "name": "Janet Petersen",
+   "party": "D",
+   "status": "holdover, not on 2026 ballot (even district)"
+  },
+  {
+   "district": 19,
+   "name": "Barb Kniff McCulla",
+   "party": "R",
+   "status": "elected Nov 3, 2026 (odd district)"
+  },
+  {
+   "district": 20,
+   "name": "Mike Pike",
+   "party": "R",
+   "status": "holdover, not on 2026 ballot (even district)"
+  },
+  {
+   "district": 21,
+   "name": "Heather Matson",
+   "party": "D",
+   "status": "elected Nov 3, 2026 (odd district)"
+  },
+  {
+   "district": 22,
+   "name": "Matt Blake",
+   "party": "D",
+   "status": "holdover, not on 2026 ballot (even district)"
+  },
+  {
+   "district": 23,
+   "name": "Wes Enos",
+   "party": "R",
+   "status": "elected Nov 3, 2026 (odd district)"
+  },
+  {
+   "district": 24,
+   "name": "Jesse Green",
+   "party": "R",
+   "status": "holdover, not on 2026 ballot (even district)"
+  },
+  {
+   "district": 25,
+   "name": "Herman C. Quirmbach",
+   "party": "D",
+   "status": "elected Nov 3, 2026 (odd district)"
+  },
+  {
+   "district": 26,
+   "name": "Kara Warme",
+   "party": "R",
+   "status": "holdover, not on 2026 ballot (even district)"
+  },
+  {
+   "district": 27,
+   "name": "Annette Sweeney",
+   "party": "R",
+   "status": "elected Nov 3, 2026 (odd district)"
+  },
+  {
+   "district": 28,
+   "name": "Dennis Guth",
+   "party": "R",
+   "status": "holdover, not on 2026 ballot (even district)"
+  },
+  {
+   "district": 29,
+   "name": "Sandy Salmon",
+   "party": "R",
+   "status": "elected Nov 3, 2026 (odd district)"
+  },
+  {
+   "district": 30,
+   "name": "Doug Campbell",
+   "party": "R",
+   "status": "holdover, not on 2026 ballot (even district)"
+  },
+  {
+   "district": 31,
+   "name": "Timi Brown Powers",
+   "party": "D",
+   "status": "elected Nov 3, 2026 (odd district)"
+  },
+  {
+   "district": 32,
+   "name": "Mike Klimesh",
+   "party": "R",
+   "status": "holdover, not on 2026 ballot (even district)"
+  },
+  {
+   "district": 33,
+   "name": "Carrie Koelker",
+   "party": "R",
+   "status": "elected Nov 3, 2026 (odd district)"
+  },
+  {
+   "district": 34,
+   "name": "Dan Zumbach",
+   "party": "R",
+   "status": "holdover, not on 2026 ballot (even district)"
+  },
+  {
+   "district": 35,
+   "name": "Joe Stutting",
+   "party": "R",
+   "status": "elected Nov 3, 2026 (odd district)"
+  },
+  {
+   "district": 36,
+   "name": "Thomas Townsend",
+   "party": "D",
+   "status": "holdover, not on 2026 ballot (even district)"
+  },
+  {
+   "district": 37,
+   "name": "Molly Donahue",
+   "party": "D",
+   "status": "elected Nov 3, 2026 (odd district)"
+  },
+  {
+   "district": 38,
+   "name": "Dave Sires",
+   "party": "R",
+   "status": "holdover, not on 2026 ballot (even district)"
+  },
+  {
+   "district": 39,
+   "name": "Liz Bennett",
+   "party": "D",
+   "status": "elected Nov 3, 2026 (odd district)"
+  },
+  {
+   "district": 40,
+   "name": "Art Staed",
+   "party": "D",
+   "status": "holdover, not on 2026 ballot (even district)"
+  },
+  {
+   "district": 41,
+   "name": "Kerry Gruenhagen",
+   "party": "R",
+   "status": "elected Nov 3, 2026 (odd district)"
+  },
+  {
+   "district": 42,
+   "name": "Charlie McClintock",
+   "party": "R",
+   "status": "holdover, not on 2026 ballot (even district)"
+  },
+  {
+   "district": 43,
+   "name": "Meghann Foster",
+   "party": "D",
+   "status": "elected Nov 3, 2026 (odd district)"
+  },
+  {
+   "district": 44,
+   "name": "Adrian Dickey",
+   "party": "R",
+   "status": "holdover, not on 2026 ballot (even district)"
+  },
+  {
+   "district": 45,
+   "name": "Janice Weiner",
+   "party": "D",
+   "status": "elected Nov 3, 2026 (odd district)"
+  },
+  {
+   "district": 46,
+   "name": "Dawn Driscoll",
+   "party": "R",
+   "status": "holdover, not on 2026 ballot (even district)"
+  },
+  {
+   "district": 47,
+   "name": "Nikhil Wagle",
+   "party": "D",
+   "status": "elected Nov 3, 2026 (odd district)"
+  },
+  {
+   "district": 48,
+   "name": "Mark S. Lofgren",
+   "party": "R",
+   "status": "holdover, not on 2026 ballot (even district)"
+  },
+  {
+   "district": 49,
+   "name": "Cindy Winckler",
+   "party": "D",
+   "status": "elected Nov 3, 2026 (odd district)"
+  },
+  {
+   "district": 50,
+   "name": "Jeff Reichman",
+   "party": "R",
+   "status": "holdover, not on 2026 ballot (even district)"
+  }
+ ],
+ "house": [
+  {
+   "district": 1,
+   "name": "Shawn Olorundami",
+   "party": "D",
+   "status": "elected Nov 3, 2026"
+  },
+  {
+   "district": 2,
+   "name": "Bob Henderson",
+   "party": "R",
+   "status": "elected Nov 3, 2026"
+  },
+  {
+   "district": 3,
+   "name": "Robert Driesen",
+   "party": "R",
+   "status": "elected Nov 3, 2026"
+  },
+  {
+   "district": 4,
+   "name": "Skyler Wheeler",
+   "party": "R",
+   "status": "elected Nov 3, 2026"
+  },
+  {
+   "district": 5,
+   "name": "Keith Glienke",
+   "party": "R",
+   "status": "elected Nov 3, 2026"
+  },
+  {
+   "district": 6,
+   "name": "Megan Jones",
+   "party": "R",
+   "status": "elected Nov 3, 2026"
+  },
+  {
+   "district": 7,
+   "name": "Wendy Larson",
+   "party": "R",
+   "status": "elected Nov 3, 2026"
+  },
+  {
+   "district": 8,
+   "name": "Ann Meyer",
+   "party": "R",
+   "status": "elected Nov 3, 2026"
+  },
+  {
+   "district": 9,
+   "name": "Henry Stone",
+   "party": "R",
+   "status": "elected Nov 3, 2026"
+  },
+  {
+   "district": 10,
+   "name": "John Wills",
+   "party": "R",
+   "status": "elected Nov 3, 2026"
+  },
+  {
+   "district": 11,
+   "name": "Craig Williams",
+   "party": "R",
+   "status": "elected Nov 3, 2026"
+  },
+  {
+   "district": 12,
+   "name": "Steven Holt",
+   "party": "R",
+   "status": "elected Nov 3, 2026"
+  },
+  {
+   "district": 13,
+   "name": "Travis Sitzmann",
+   "party": "R",
+   "status": "elected Nov 3, 2026"
+  },
+  {
+   "district": 14,
+   "name": "Jacob Bossman",
+   "party": "R",
+   "status": "elected Nov 3, 2026"
+  },
+  {
+   "district": 15,
+   "name": "Jason Sherer",
+   "party": "R",
+   "status": "elected Nov 3, 2026"
+  },
+  {
+   "district": 16,
+   "name": "David Sieck",
+   "party": "R",
+   "status": "elected Nov 3, 2026"
+  },
+  {
+   "district": 17,
+   "name": "Devon Wood",
+   "party": "R",
+   "status": "elected Nov 3, 2026"
+  },
+  {
+   "district": 18,
+   "name": "Tom Moore",
+   "party": "R",
+   "status": "elected Nov 3, 2026"
+  },
+  {
+   "district": 19,
+   "name": "Brent Siegrist",
+   "party": "R",
+   "status": "elected Nov 3, 2026"
+  },
+  {
+   "district": 20,
+   "name": "Eric Armstrong",
+   "party": "D",
+   "status": "elected Nov 3, 2026"
+  },
+  {
+   "district": 21,
+   "name": "Brooke Boden",
+   "party": "R",
+   "status": "elected Nov 3, 2026"
+  },
+  {
+   "district": 22,
+   "name": "Samantha Fett",
+   "party": "R",
+   "status": "elected Nov 3, 2026"
+  },
+  {
+   "district": 23,
+   "name": "Ray Sorensen",
+   "party": "R",
+   "status": "elected Nov 3, 2026"
+  },
+  {
+   "district": 24,
+   "name": "Sam Wengryn",
+   "party": "R",
+   "status": "elected Nov 3, 2026"
+  },
+  {
+   "district": 25,
+   "name": "Hans Wilz",
+   "party": "R",
+   "status": "elected Nov 3, 2026"
+  },
+  {
+   "district": 26,
+   "name": "Austin Harris",
+   "party": "R",
+   "status": "elected Nov 3, 2026"
+  },
+  {
+   "district": 27,
+   "name": "Kenan Judge",
+   "party": "D",
+   "status": "elected Nov 3, 2026"
+  },
+  {
+   "district": 28,
+   "name": "Tom Walton",
+   "party": "D",
+   "status": "elected Nov 3, 2026"
+  },
+  {
+   "district": 29,
+   "name": "Brian Meyer",
+   "party": "D",
+   "status": "elected Nov 3, 2026"
+  },
+  {
+   "district": 30,
+   "name": "Megan Srinivas",
+   "party": "D",
+   "status": "elected Nov 3, 2026"
+  },
+  {
+   "district": 31,
+   "name": "Mary Madison",
+   "party": "D",
+   "status": "elected Nov 3, 2026"
+  },
+  {
+   "district": 32,
+   "name": "Mike Jones",
+   "party": "D",
+   "status": "elected Nov 3, 2026"
+  },
+  {
+   "district": 33,
+   "name": "Ivette Muhammad",
+   "party": "D",
+   "status": "elected Nov 3, 2026"
+  },
+  {
+   "district": 34,
+   "name": "Rob Johnson",
+   "party": "D",
+   "status": "elected Nov 3, 2026"
+  },
+  {
+   "district": 35,
+   "name": "Sean Bagniewski",
+   "party": "D",
+   "status": "elected Nov 3, 2026"
+  },
+  {
+   "district": 36,
+   "name": "Austin Baeth",
+   "party": "D",
+   "status": "elected Nov 3, 2026"
+  },
+  {
+   "district": 37,
+   "name": "Jason Sandholdt",
+   "party": "R",
+   "status": "elected Nov 3, 2026"
+  },
+  {
+   "district": 38,
+   "name": "Matt Oleson",
+   "party": "R",
+   "status": "elected Nov 3, 2026"
+  },
+  {
+   "district": 39,
+   "name": "Nate Boulton",
+   "party": "D",
+   "status": "elected Nov 3, 2026"
+  },
+  {
+   "district": 40,
+   "name": "Heather Sievers",
+   "party": "D",
+   "status": "elected Nov 3, 2026"
+  },
+  {
+   "district": 41,
+   "name": "Molly Buck",
+   "party": "D",
+   "status": "elected Nov 3, 2026"
+  },
+  {
+   "district": 42,
+   "name": "Amy Tagliareni",
+   "party": "D",
+   "status": "elected Nov 3, 2026"
+  },
+  {
+   "district": 43,
+   "name": "Jill Alesch",
+   "party": "D",
+   "status": "elected Nov 3, 2026"
+  },
+  {
+   "district": 44,
+   "name": "Larry McBurney",
+   "party": "D",
+   "status": "elected Nov 3, 2026"
+  },
+  {
+   "district": 45,
+   "name": "Austin Stubbs",
+   "party": "R",
+   "status": "elected Nov 3, 2026"
+  },
+  {
+   "district": 46,
+   "name": "Mandy Newton Rosenow",
+   "party": "D",
+   "status": "elected Nov 3, 2026"
+  },
+  {
+   "district": 47,
+   "name": "Carter Nordman",
+   "party": "R",
+   "status": "elected Nov 3, 2026"
+  },
+  {
+   "district": 48,
+   "name": "Chad Behn",
+   "party": "R",
+   "status": "elected Nov 3, 2026"
+  },
+  {
+   "district": 49,
+   "name": "Beth Wessel-Kroeschell",
+   "party": "D",
+   "status": "elected Nov 3, 2026"
+  },
+  {
+   "district": 50,
+   "name": "Ross Wilburn",
+   "party": "D",
+   "status": "elected Nov 3, 2026"
+  },
+  {
+   "district": 51,
+   "name": "Brett Barker",
+   "party": "R",
+   "status": "elected Nov 3, 2026"
+  },
+  {
+   "district": 52,
+   "name": "Mike Tupper",
+   "party": "D",
+   "status": "elected Nov 3, 2026"
+  },
+  {
+   "district": 53,
+   "name": "Dean Fisher",
+   "party": "R",
+   "status": "elected Nov 3, 2026"
+  },
+  {
+   "district": 54,
+   "name": "Josh Meggers",
+   "party": "R",
+   "status": "elected Nov 3, 2026"
+  },
+  {
+   "district": 55,
+   "name": "Beau Klaver",
+   "party": "R",
+   "status": "elected Nov 3, 2026"
+  },
+  {
+   "district": 56,
+   "name": "Mark Thompson",
+   "party": "R",
+   "status": "elected Nov 3, 2026"
+  },
+  {
+   "district": 57,
+   "name": "Pat Grassley",
+   "party": "R",
+   "status": "elected Nov 3, 2026"
+  },
+  {
+   "district": 58,
+   "name": "Charley Thomson",
+   "party": "R",
+   "status": "elected Nov 3, 2026"
+  },
+  {
+   "district": 59,
+   "name": "Jacob Welper",
+   "party": "D",
+   "status": "elected Nov 3, 2026"
+  },
+  {
+   "district": 60,
+   "name": "Dani Ollenburg",
+   "party": "R",
+   "status": "elected Nov 3, 2026"
+  },
+  {
+   "district": 61,
+   "name": "Vincent Collis",
+   "party": "D",
+   "status": "elected Nov 3, 2026"
+  },
+  {
+   "district": 62,
+   "name": "Jerome Amos",
+   "party": "D",
+   "status": "elected Nov 3, 2026"
+  },
+  {
+   "district": 63,
+   "name": "Michael Bergan",
+   "party": "R",
+   "status": "elected Nov 3, 2026"
+  },
+  {
+   "district": 64,
+   "name": "Jason Gearhart",
+   "party": "R",
+   "status": "elected Nov 3, 2026"
+  },
+  {
+   "district": 65,
+   "name": "Shannon Lundgren",
+   "party": "R",
+   "status": "elected Nov 3, 2026"
+  },
+  {
+   "district": 66,
+   "name": "Steve Bradley",
+   "party": "R",
+   "status": "elected Nov 3, 2026"
+  },
+  {
+   "district": 67,
+   "name": "Craig Johnson",
+   "party": "R",
+   "status": "elected Nov 3, 2026"
+  },
+  {
+   "district": 68,
+   "name": "Chad Ingels",
+   "party": "R",
+   "status": "elected Nov 3, 2026"
+  },
+  {
+   "district": 69,
+   "name": "Randy Meier",
+   "party": "D",
+   "status": "elected Nov 3, 2026"
+  },
+  {
+   "district": 70,
+   "name": "Norlin Mommsen",
+   "party": "R",
+   "status": "elected Nov 3, 2026"
+  },
+  {
+   "district": 71,
+   "name": "Sam Wooden",
+   "party": "D",
+   "status": "elected Nov 3, 2026"
+  },
+  {
+   "district": 72,
+   "name": "Matt Robinson",
+   "party": "D",
+   "status": "elected Nov 3, 2026"
+  },
+  {
+   "district": 73,
+   "name": "Elizabeth Wilson",
+   "party": "D",
+   "status": "elected Nov 3, 2026"
+  },
+  {
+   "district": 74,
+   "name": "Eric Gjerde",
+   "party": "D",
+   "status": "elected Nov 3, 2026"
+  },
+  {
+   "district": 75,
+   "name": "Drew Stensland",
+   "party": "D",
+   "status": "elected Nov 3, 2026"
+  },
+  {
+   "district": 76,
+   "name": "Matt Reisetter",
+   "party": "R",
+   "status": "elected Nov 3, 2026"
+  },
+  {
+   "district": 77,
+   "name": "Jeff Cooling",
+   "party": "D",
+   "status": "elected Nov 3, 2026"
+  },
+  {
+   "district": 78,
+   "name": "Angel Ramirez",
+   "party": "D",
+   "status": "elected Nov 3, 2026"
+  },
+  {
+   "district": 79,
+   "name": "Tracy Ehlert",
+   "party": "D",
+   "status": "elected Nov 3, 2026"
+  },
+  {
+   "district": 80,
+   "name": "Aime Wichtendahl",
+   "party": "D",
+   "status": "elected Nov 3, 2026"
+  },
+  {
+   "district": 81,
+   "name": "Daniel Gosa",
+   "party": "D",
+   "status": "elected Nov 3, 2026"
+  },
+  {
+   "district": 82,
+   "name": "Bobby Kaufmann",
+   "party": "R",
+   "status": "elected Nov 3, 2026"
+  },
+  {
+   "district": 83,
+   "name": "Cindy Golding",
+   "party": "R",
+   "status": "elected Nov 3, 2026"
+  },
+  {
+   "district": 84,
+   "name": "Tom Gerhold",
+   "party": "R",
+   "status": "elected Nov 3, 2026"
+  },
+  {
+   "district": 85,
+   "name": "Amy Nielsen",
+   "party": "D",
+   "status": "elected Nov 3, 2026"
+  },
+  {
+   "district": 86,
+   "name": "Dave Jacoby",
+   "party": "D",
+   "status": "elected Nov 3, 2026"
+  },
+  {
+   "district": 87,
+   "name": "Jeff Shipley",
+   "party": "R",
+   "status": "elected Nov 3, 2026"
+  },
+  {
+   "district": 88,
+   "name": "Helena Hayes",
+   "party": "R",
+   "status": "elected Nov 3, 2026"
+  },
+  {
+   "district": 89,
+   "name": "Elinor Levin",
+   "party": "D",
+   "status": "elected Nov 3, 2026"
+  },
+  {
+   "district": 90,
+   "name": "Adam Zabner",
+   "party": "D",
+   "status": "elected Nov 3, 2026"
+  },
+  {
+   "district": 91,
+   "name": "Judd Lawler",
+   "party": "R",
+   "status": "elected Nov 3, 2026"
+  },
+  {
+   "district": 92,
+   "name": "Heather Hora",
+   "party": "R",
+   "status": "elected Nov 3, 2026"
+  },
+  {
+   "district": 93,
+   "name": "Gary Mohr",
+   "party": "R",
+   "status": "elected Nov 3, 2026"
+  },
+  {
+   "district": 94,
+   "name": "Mike Vondran",
+   "party": "R",
+   "status": "elected Nov 3, 2026"
+  },
+  {
+   "district": 95,
+   "name": "Taylor Collins",
+   "party": "R",
+   "status": "elected Nov 3, 2026"
+  },
+  {
+   "district": 96,
+   "name": "Nick Salazar",
+   "party": "D",
+   "status": "elected Nov 3, 2026"
+  },
+  {
+   "district": 97,
+   "name": "Adam Peters",
+   "party": "D",
+   "status": "elected Nov 3, 2026"
+  },
+  {
+   "district": 98,
+   "name": "Andrew Fitzgerald",
+   "party": "D",
+   "status": "elected Nov 3, 2026"
+  },
+  {
+   "district": 99,
+   "name": "Jennifer Kirkman",
+   "party": "D",
+   "status": "elected Nov 3, 2026"
+  },
+  {
+   "district": 100,
+   "name": "Blaine Watkins",
+   "party": "R",
+   "status": "elected Nov 3, 2026"
+  }
+ ],
+ "counties": [
+  {
+   "county": "Adair",
+   "seat": "Greenfield"
+  },
+  {
+   "county": "Adams",
+   "seat": "Corning"
+  },
+  {
+   "county": "Allamakee",
+   "seat": "Waukon"
+  },
+  {
+   "county": "Appanoose",
+   "seat": "Centerville"
+  },
+  {
+   "county": "Audubon",
+   "seat": "Audubon"
+  },
+  {
+   "county": "Benton",
+   "seat": "Vinton"
+  },
+  {
+   "county": "Black Hawk",
+   "seat": "Waterloo"
+  },
+  {
+   "county": "Boone",
+   "seat": "Boone"
+  },
+  {
+   "county": "Bremer",
+   "seat": "Waverly"
+  },
+  {
+   "county": "Buchanan",
+   "seat": "Independence"
+  },
+  {
+   "county": "Buena Vista",
+   "seat": "Storm Lake"
+  },
+  {
+   "county": "Butler",
+   "seat": "Allison"
+  },
+  {
+   "county": "Calhoun",
+   "seat": "Rockwell City"
+  },
+  {
+   "county": "Carroll",
+   "seat": "Carroll"
+  },
+  {
+   "county": "Cass",
+   "seat": "Atlantic"
+  },
+  {
+   "county": "Cedar",
+   "seat": "Tipton"
+  },
+  {
+   "county": "Cerro Gordo",
+   "seat": "Mason City"
+  },
+  {
+   "county": "Cherokee",
+   "seat": "Cherokee"
+  },
+  {
+   "county": "Chickasaw",
+   "seat": "New Hampton"
+  },
+  {
+   "county": "Clarke",
+   "seat": "Osceola"
+  },
+  {
+   "county": "Clay",
+   "seat": "Spencer"
+  },
+  {
+   "county": "Clayton",
+   "seat": "Elkader"
+  },
+  {
+   "county": "Clinton",
+   "seat": "Clinton"
+  },
+  {
+   "county": "Crawford",
+   "seat": "Denison"
+  },
+  {
+   "county": "Dallas",
+   "seat": "Adel"
+  },
+  {
+   "county": "Davis",
+   "seat": "Bloomfield"
+  },
+  {
+   "county": "Decatur",
+   "seat": "Leon"
+  },
+  {
+   "county": "Delaware",
+   "seat": "Manchester"
+  },
+  {
+   "county": "Des Moines",
+   "seat": "Burlington"
+  },
+  {
+   "county": "Dickinson",
+   "seat": "Spirit Lake"
+  },
+  {
+   "county": "Dubuque",
+   "seat": "Dubuque"
+  },
+  {
+   "county": "Emmet",
+   "seat": "Estherville"
+  },
+  {
+   "county": "Fayette",
+   "seat": "West Union"
+  },
+  {
+   "county": "Floyd",
+   "seat": "Charles City"
+  },
+  {
+   "county": "Franklin",
+   "seat": "Hampton"
+  },
+  {
+   "county": "Fremont",
+   "seat": "Sidney"
+  },
+  {
+   "county": "Greene",
+   "seat": "Jefferson"
+  },
+  {
+   "county": "Grundy",
+   "seat": "Grundy Center"
+  },
+  {
+   "county": "Guthrie",
+   "seat": "Guthrie Center"
+  },
+  {
+   "county": "Hamilton",
+   "seat": "Webster City"
+  },
+  {
+   "county": "Hancock",
+   "seat": "Garner"
+  },
+  {
+   "county": "Hardin",
+   "seat": "Eldora"
+  },
+  {
+   "county": "Harrison",
+   "seat": "Logan"
+  },
+  {
+   "county": "Henry",
+   "seat": "Mount Pleasant"
+  },
+  {
+   "county": "Howard",
+   "seat": "Cresco"
+  },
+  {
+   "county": "Humboldt",
+   "seat": "Dakota City"
+  },
+  {
+   "county": "Ida",
+   "seat": "Ida Grove"
+  },
+  {
+   "county": "Iowa",
+   "seat": "Marengo"
+  },
+  {
+   "county": "Jackson",
+   "seat": "Maquoketa"
+  },
+  {
+   "county": "Jasper",
+   "seat": "Newton"
+  },
+  {
+   "county": "Jefferson",
+   "seat": "Fairfield"
+  },
+  {
+   "county": "Johnson",
+   "seat": "Iowa City"
+  },
+  {
+   "county": "Jones",
+   "seat": "Anamosa"
+  },
+  {
+   "county": "Keokuk",
+   "seat": "Sigourney"
+  },
+  {
+   "county": "Kossuth",
+   "seat": "Algona"
+  },
+  {
+   "county": "Lee",
+   "seat": "Fort Madison and Keokuk"
+  },
+  {
+   "county": "Linn",
+   "seat": "Cedar Rapids"
+  },
+  {
+   "county": "Louisa",
+   "seat": "Wapello"
+  },
+  {
+   "county": "Lucas",
+   "seat": "Chariton"
+  },
+  {
+   "county": "Lyon",
+   "seat": "Rock Rapids"
+  },
+  {
+   "county": "Madison",
+   "seat": "Winterset"
+  },
+  {
+   "county": "Mahaska",
+   "seat": "Oskaloosa"
+  },
+  {
+   "county": "Marion",
+   "seat": "Knoxville"
+  },
+  {
+   "county": "Marshall",
+   "seat": "Marshalltown"
+  },
+  {
+   "county": "Mills",
+   "seat": "Glenwood"
+  },
+  {
+   "county": "Mitchell",
+   "seat": "Osage"
+  },
+  {
+   "county": "Monona",
+   "seat": "Onawa"
+  },
+  {
+   "county": "Monroe",
+   "seat": "Albia"
+  },
+  {
+   "county": "Montgomery",
+   "seat": "Red Oak"
+  },
+  {
+   "county": "Muscatine",
+   "seat": "Muscatine"
+  },
+  {
+   "county": "O'Brien",
+   "seat": "Primghar"
+  },
+  {
+   "county": "Osceola",
+   "seat": "Sibley"
+  },
+  {
+   "county": "Page",
+   "seat": "Clarinda"
+  },
+  {
+   "county": "Palo Alto",
+   "seat": "Emmetsburg"
+  },
+  {
+   "county": "Plymouth",
+   "seat": "Le Mars"
+  },
+  {
+   "county": "Pocahontas",
+   "seat": "Pocahontas"
+  },
+  {
+   "county": "Polk",
+   "seat": "Des Moines"
+  },
+  {
+   "county": "Pottawattamie",
+   "seat": "Council Bluffs"
+  },
+  {
+   "county": "Poweshiek",
+   "seat": "Montezuma"
+  },
+  {
+   "county": "Ringgold",
+   "seat": "Mount Ayr"
+  },
+  {
+   "county": "Sac",
+   "seat": "Sac City"
+  },
+  {
+   "county": "Scott",
+   "seat": "Davenport"
+  },
+  {
+   "county": "Shelby",
+   "seat": "Harlan"
+  },
+  {
+   "county": "Sioux",
+   "seat": "Orange City"
+  },
+  {
+   "county": "Story",
+   "seat": "Nevada"
+  },
+  {
+   "county": "Tama",
+   "seat": "Toledo"
+  },
+  {
+   "county": "Taylor",
+   "seat": "Bedford"
+  },
+  {
+   "county": "Union",
+   "seat": "Creston"
+  },
+  {
+   "county": "Van Buren",
+   "seat": "Keosauqua"
+  },
+  {
+   "county": "Wapello",
+   "seat": "Ottumwa"
+  },
+  {
+   "county": "Warren",
+   "seat": "Indianola"
+  },
+  {
+   "county": "Washington",
+   "seat": "Washington"
+  },
+  {
+   "county": "Wayne",
+   "seat": "Corydon"
+  },
+  {
+   "county": "Webster",
+   "seat": "Fort Dodge"
+  },
+  {
+   "county": "Winnebago",
+   "seat": "Forest City"
+  },
+  {
+   "county": "Winneshiek",
+   "seat": "Decorah"
+  },
+  {
+   "county": "Woodbury",
+   "seat": "Sioux City"
+  },
+  {
+   "county": "Worth",
+   "seat": "Northwood"
+  },
+  {
+   "county": "Wright",
+   "seat": "Clarion"
+  }
+ ],
+ "ballot": {
+  "governor": {
+   "Sand_Muhlbauer_D": 759570,
+   "Lahn_Wulf_R": 608025
+  },
+  "us_senate": {
+   "Turek_D": 688613,
+   "Hinson_R": 631276,
+   "Laehn_L": 41829
+  },
+  "us_house": [
+   {
+    "district": 1,
+    "winner": "Christina Bohannan (D)",
+    "votes": 184011,
+    "runner_up": "Mariannette Miller-Meeks (R) 150720"
+   },
+   {
+    "district": 2,
+    "winner": "Lindsay James (D)",
+    "votes": 171577,
+    "runner_up": "Joe Mitchell (R) 157775"
+   },
+   {
+    "district": 3,
+    "winner": "Sarah Trone Garriott (D)",
+    "votes": 189435,
+    "runner_up": "Zach Nunn (R) 163687"
+   },
+   {
+    "district": 4,
+    "winner": "Chris McGowan (R)",
+    "votes": 178960,
+    "runner_up": "Dave Dawson (D) 124128"
+   }
+  ],
+  "amendment1": {
+   "yes": 688127,
+   "no": 535617,
+   "yes_pct": 56.23
+  },
+  "retention": {
+   "supreme_court_up": 0,
+   "court_of_appeals": [
+    "Sharon Soorholtz Greer",
+    "Julie A. Schumacher",
+    "John M. Sandy"
+   ],
+   "trial_judges_up": 84,
+   "note": "all reported retained in unofficial reporting; individual certified totals not asserted"
+  }
+ },
+ "caveats": [
+  "signed Nov 24 canvass signature page not visually confirmed",
+  "official 92nd GA roster not yet posted; winners from certified-result tallies cross-checked by code",
+  "SD14 resignation/special election proclamation pending",
+  "HD20 member-elect resignation report unverified officially",
+  "no grades"
+ ]
+}
