@@ -1,0 +1,38 @@
+{
+ "generated": "2026-12-14",
+ "count": 254,
+ "population_series": "Census Bureau Vintage 2025 estimates, July 1, 2025, via secondary compilation; pull CO-EST2025 directly before publishing. State 31,709,821; median county 18,916; largest Harris 5,045,026; smallest Loving 52.",
+ "overview_only": true,
+ "largest": [
+  {
+   "name": "Harris",
+   "seat": "Houston",
+   "population": 5045026
+  },
+  {
+   "name": "Dallas",
+   "seat": "Dallas",
+   "population": 2661397
+  },
+  {
+   "name": "Tarrant",
+   "seat": "Fort Worth",
+   "population": 2248466
+  },
+  {
+   "name": "Bexar",
+   "seat": "San Antonio",
+   "population": 2160088
+  }
+ ],
+ "smallest": {
+  "name": "Loving",
+  "seat": "Mentone",
+  "population": 52
+ },
+ "flags": [
+  "Full 254-county directory not built in this preview - overview only, by design.",
+  "Area figures differ total vs land series (Brewster 6184-6193 sq mi; Rockwall 127 land / 149 total) - reconcile to one Census series.",
+  "District-court count not re-verified (469 in 2018 official chart); older court charts show 14 courts of appeals, predate 15th (2024)."
+ ]
+}

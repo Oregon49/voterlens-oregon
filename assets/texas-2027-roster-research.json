@@ -1,0 +1,18 @@
+{
+ "generated": "2026-12-14",
+ "election_date": "2026-11-03",
+ "session": "90th Legislature convenes Jan 12, 2027 (noon). House 150 (2-yr terms, all up 2026); Senate 31 (16 up 2026, staggered 4-yr).",
+ "certification": "Dec 4, 2026 canvass; HD-61 excepted pending hand recount; gov/lt gov legislative canvass Jan 12, 2027.",
+ "summary": "House won 83D-67R, opens expected 82D-67R+1 vacant. Senate elected 19R-12D, opens expected 19R-10D+2 vacant.",
+ "vacancies": [
+  "HD-93: Ericka Lomick (D) declared ineligible Dec 4, 2026 after Dec 3 Texas Supreme Court ruling; special election date not set as of Dec 14 check.",
+  "SD-14: Sarah Eckhardt (D) resigned Dec 7, 2026 to become comptroller; special election not called as of Dec 11-14 reporting.",
+  "SD-16: Nathan Johnson (D) resigned Dec 7, 2026 to become attorney general; special election not called as of Dec 11-14 reporting.",
+  "HD-61: not vacant on certified count (Richardson R 44,936 - Black D 44,929) but certificate withheld; hand recount began Dec 1, ~59% through Dec 11, no revised totals."
+ ],
+ "leadership": "Speaker elected Jan 12, 2027: Senfronia Thompson (D) presumptive (90 pledges incl. 8 R, announced Nov 6); Shelby Slawson (R) GOP caucus endorsed Dec 5; outgoing Dustin Burrows (R). House Dem caucus chair Gene Wu; House GOP caucus chair Katrina Pierson. Senate presided by Lt Gov Patrick (R) to Jan 19, then Goodwin (D); Senate GOP caucus chair Tan Parker (re-elected Dec 8). Senate Dem caucus leadership / president pro tempore for 90th NOT confirmed - flagged.",
+ "senate": [],
+ "house": [],
+ "roster_status": "FULL 181-NAME ROSTER INTENTIONALLY NOT PUBLISHED: Texas Legislature Online checked Dec 14, 2026 still listed 89th Legislature. Build from official 90th listing + certificates when posted; do not fill from memory/secondary trackers.",
+ "sources_file": "assets/texas-2027-roster-research-SOURCES.md"
+}
