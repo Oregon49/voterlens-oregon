@@ -36,12 +36,13 @@
   .row-note{display:block;color:#444;font-size:.92rem}
   #no-match{display:none;font-weight:700;padding:12px;background:#fdecea;border:2px solid #8d261d;border-radius:6px}
   footer{max-width:720px;margin:0 auto;padding:0 14px 40px;color:var(--muted);font-size:13px;text-align:center}
+.table-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:0 0 12px}.table-wrap table{margin:0;min-width:520px}@media (max-width:560px){table{font-size:14px}th,td{padding:7px 8px}header h1{font-size:23px}}
 </style></head><body>
 <header><p class="kicker">VoterLens &middot; Utah</p><h1>Utah Counties &amp; Courts</h1>
 <p>All 29 counties, eight judicial districts, and how Utah judges get &mdash; and keep &mdash; their jobs.</p></header>
 <div class="accent" aria-hidden="true"></div>
 <main>
-<p><a href="utah.html?v=20261212">&larr; Back to Utah front door</a> &middot; <a href="../index.html">VoterLens home</a></p>
+<p><a href="utah.html?v=20261214">&larr; Back to Utah front door</a> &middot; <a href="../index.html?v=20261214">VoterLens home</a></p>
 <section class="card"><h2>Utah&rsquo;s 29 counties</h2>
 <p>Just under three-quarters of Utah&rsquo;s roughly 3.54 million people live in four Wasatch Front counties: Salt Lake, Utah, Davis, and Weber. Daggett County, the smallest, has under 1,000 people. For trial courts, the state is divided into <strong>eight judicial districts</strong> (Utah Code 78A-1-102); each county below lists its district. A 2026 bill (S.B. 308) that would have consolidated the eight districts into four did not pass.</p>
 <div class="search-wrap"><label for="county-search">Find your county</label>
@@ -56,8 +57,8 @@
 <h3>How judges get their jobs</h3>
 <p>Utah uses <strong>merit selection plus retention elections</strong>. A nominating commission screens applicants, the governor appoints from its list, and the Senate confirms. Voters then decide yes-or-no whether the judge stays &mdash; first at the general election after at least three years in office, then every 10 years for Supreme Court justices and every 6 years for other judges. Before each retention election, the Judicial Performance Evaluation Commission publishes an evaluation and a retain / do-not-retain recommendation for every judge on the ballot. In 2026 it recommended against retaining one judge, Roy/Weber Justice Court Judge Trent Nelson, and voters did not retain him.</p></section>
 <section class="card"><h2>Sources</h2>
-<p class="sources">Utah Code Title 78A (le.utah.gov) for judicial districts and judgeship counts; Utah Judicial Council annual report (utcourts.gov) &mdash; note its structure pages still describe the pre-expansion five-justice / seven-judge appellate courts; Governor&rsquo;s office appointment announcements (governor.utah.gov); Ballotpedia News on the 2026 expansion and confirmations; Census Bureau Vintage 2025 population estimates, July 1, 2025, via Census-derived tables (flagged: pull the Census release directly before publishing). Data record: <code>assets/utah-counties.json</code>.</p></section>
+<p class="sources">Sources: Utah Code Title 78A for judicial districts and judgeship counts (le.utah.gov); Governor&rsquo;s office appointment announcements; Census Bureau Vintage 2025 population estimates, July 1, 2025. Note: some court structure pages still describe the pre-expansion five-justice / seven-judge appellate courts.</p></section>
 <script>(function(){var input=document.getElementById('county-search'),count=document.getElementById('county-count'),noMatch=document.getElementById('no-match'),rows=Array.prototype.slice.call(document.querySelectorAll('.county-row'));function apply(){var q=input.value.trim().toLowerCase(),shown=0;rows.forEach(function(r){var hit=!q||r.getAttribute('data-name').indexOf(q)>=0||r.getAttribute('data-seat').indexOf(q)>=0;r.style.display=hit?'':'none';if(hit)shown++;});count.textContent='Showing '+shown+' of 29 counties.';noMatch.style.display=shown===0?'block':'none';}input.addEventListener('input',apply);})();</script>
 </main>
-<footer>VoterLens &middot; Utah preview &mdash; built Dec 12, 2026. Factual and nonpartisan; no lawmaker grades exist yet for Utah.</footer>
-<script>window.addEventListener('pageshow',function(e){if(e.persisted){window.location.reload();}});</script></body></html>
+<footer>VoterLens &middot; Utah preview &mdash; updated Dec 14, 2026. Factual and nonpartisan; no lawmaker grades exist yet for Utah.</footer>
+<script>window.addEventListener('pageshow',function(e){if(e.persisted){window.location.reload();}});</script><script>if('serviceWorker' in navigator){window.addEventListener('load',function(){navigator.serviceWorker.register('../sw.js').then(function(r){r.update();}).catch(function(){});});}</script></body></html>

@@ -1,1 +1,85 @@
-{"headers":[{"headers":[{"key":"Cache-Control","value":"no-cache"}],"source":"/"},{"headers":[{"key":"Cache-Control","value":"no-cache"}],"source":"/index.html"},{"headers":[{"key":"Cache-Control","value":"no-cache"}],"source":"/sw.js"},{"headers":[{"key":"Cache-Control","value":"no-cache"}],"source":"/assets/judicial-scoreboard-roster.html"}]}
+{
+  "headers": [
+    {
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "no-cache"
+        }
+      ],
+      "source": "/"
+    },
+    {
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "no-cache"
+        }
+      ],
+      "source": "/index.html"
+    },
+    {
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "no-cache"
+        }
+      ],
+      "source": "/sw.js"
+    },
+    {
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "no-cache"
+        }
+      ],
+      "source": "/assets/judicial-scoreboard-roster.html"
+    },
+    {
+      "source": "/assets/utah.html",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "no-cache"
+        }
+      ]
+    },
+    {
+      "source": "/assets/utah-ballot.html",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "no-cache"
+        }
+      ]
+    },
+    {
+      "source": "/assets/utah-lawmaker-roster.html",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "no-cache"
+        }
+      ]
+    },
+    {
+      "source": "/assets/utah-counties.html",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "no-cache"
+        }
+      ]
+    },
+    {
+      "source": "/assets/utah-referendum.html",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "no-cache"
+        }
+      ]
+    }
+  ]
+}
