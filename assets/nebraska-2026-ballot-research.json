@@ -1,0 +1,150 @@
+{
+  "state": "Nebraska",
+  "election": "2026-11-03",
+  "certified": "2026-11-30",
+  "certifying_body": "Board of State Canvassers (4-1)",
+  "ballots_cast": 779787,
+  "registered_voters": 1264446,
+  "us_senate": {
+    "winner": "Pete Ricketts (R, incumbent)",
+    "votes": 382401,
+    "runner_up": "Dan Osborn (by petition)",
+    "runner_up_votes": 338741,
+    "others": {
+      "Mike Marvin (Legal Marijuana NOW)": 20045,
+      "Chuck Conboy (America First)": 16737,
+      "Robin Richards (Nebraska Working People)": 9278
+    }
+  },
+  "us_house": [
+    {
+      "district": 1,
+      "winner": "Mike Flood (R)",
+      "votes": 128955,
+      "runner_up": "Chris Backemeyer (D)",
+      "runner_up_votes": 121416
+    },
+    {
+      "district": 2,
+      "winner": "Denise Powell (D)",
+      "votes": 147699,
+      "runner_up": "Brinker Harding (R)",
+      "runner_up_votes": 105417,
+      "flip": "R to D"
+    },
+    {
+      "district": 3,
+      "winner": "Adrian Smith (R)",
+      "votes": 174552,
+      "runner_up": "Becky Kelly Stille (D)",
+      "runner_up_votes": 49109
+    }
+  ],
+  "governor": {
+    "winner": "Jim Pillen / Joe Kelly (R, incumbents)",
+    "votes": 385502,
+    "runner_up": "Lynne Walz / Ben Steffen (D)",
+    "runner_up_votes": 328306,
+    "others": {
+      "Brett Lindstrom / Michael Picard (America First)": 33765,
+      "Rick Beard / Keenya Barnes (Legal Marijuana NOW)": 20694
+    }
+  },
+  "statewide": {
+    "secretary_of_state": {
+      "winner": "Scott Petersen (R)",
+      "votes": 403134,
+      "runner_up": "Sarah J. Slattery (D)",
+      "runner_up_votes": 308544
+    },
+    "attorney_general": {
+      "winner": "Mike Hilgers (R)",
+      "votes": 416670,
+      "runner_up": "Jocelyn Brasher (D)",
+      "runner_up_votes": 330924
+    },
+    "treasurer": {
+      "winner": "Joey Spellerberg (R)",
+      "votes": 433312,
+      "runner_up": "Daniel Ebers (D)",
+      "runner_up_votes": 312366
+    },
+    "auditor": {
+      "winner": "Mike Foley (R)",
+      "votes": 505803,
+      "runner_up": "John Knight (America First)",
+      "runner_up_votes": 174995
+    },
+    "public_service_commissioner_district_2": {
+      "winner": "Wendy DeBoer (D)",
+      "votes": 90792,
+      "runner_up": "Dennis McCann (R)",
+      "runner_up_votes": 41798
+    }
+  },
+  "legislature": {
+    "seats": 49,
+    "contests_2026": 25,
+    "note": "24 even districts (4-year) + District 41 two-year unexpired term; nonpartisan ballot",
+    "composition_2027_by_reported_affiliation": {
+      "R": 30,
+      "D": 18,
+      "Nonpartisan": 1
+    },
+    "composition_2026": {
+      "R": 33,
+      "D": 15,
+      "other": 1
+    },
+    "affiliation_changes": [
+      4,
+      8,
+      12,
+      18
+    ],
+    "convenes": "2027-01-06"
+  },
+  "measures": [
+    {
+      "name": "Proposed Amendment No. 1 (legislative term limits)",
+      "type": "legislatively referred constitutional amendment",
+      "for": 136941,
+      "against": 598518,
+      "result": "failed"
+    },
+    {
+      "name": "Initiative Measure 440 (online sports wagering)",
+      "type": "initiated constitutional amendment",
+      "for": 340149,
+      "against": 413348,
+      "result": "failed"
+    },
+    {
+      "name": "Initiative Measure 441 (online sports wagering statute)",
+      "type": "initiated statute",
+      "for": 343315,
+      "against": 410119,
+      "result": "failed"
+    },
+    {
+      "name": "Initiative Measure 442 (school athletic teams by biological sex)",
+      "type": "initiated constitutional amendment",
+      "for": 504644,
+      "against": 241165,
+      "result": "passed"
+    }
+  ],
+  "judicial_retention": {
+    "judges_up": 48,
+    "retained": 48,
+    "supreme_court_up": 0,
+    "court_of_appeals": "Michael W. Pirtle retained 56721-34131"
+  },
+  "not_compiled": [
+    "State Board of Education",
+    "University of Nebraska Regents",
+    "community college / NRD / public power",
+    "local races",
+    "individual district/county/juvenile retention questions"
+  ]
+}

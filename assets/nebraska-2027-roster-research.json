@@ -1,0 +1,308 @@
+{
+  "state": "Nebraska",
+  "chamber": "Unicameral Legislature",
+  "seats": 49,
+  "ballot": "nonpartisan (no party labels)",
+  "affiliation_note": "Reported affiliation/registration, not a ballot label",
+  "composition_by_reported_affiliation": {
+    "R": 30,
+    "D": 18,
+    "Nonpartisan": 1
+  },
+  "members": [
+    {
+      "district": 1,
+      "name": "Bob Hallstrom",
+      "reported_affiliation": "R",
+      "status": "Holdover \u2014 elected 2024, next election 2028"
+    },
+    {
+      "district": 2,
+      "name": "Dean Helmick",
+      "reported_affiliation": "R",
+      "status": "New member \u2014 elected 2026"
+    },
+    {
+      "district": 3,
+      "name": "Victor Rountree",
+      "reported_affiliation": "D",
+      "status": "Holdover \u2014 elected 2024, next election 2028"
+    },
+    {
+      "district": 4,
+      "name": "Cindy Maxwell-Ostdiek",
+      "reported_affiliation": "Nonpartisan",
+      "status": "New member \u2014 defeated incumbent R. Brad von Gillern; affiliation changed R to Nonpartisan"
+    },
+    {
+      "district": 5,
+      "name": "Margo Juarez",
+      "reported_affiliation": "D",
+      "status": "Holdover \u2014 elected 2024, next election 2028"
+    },
+    {
+      "district": 6,
+      "name": "Patrick Leahy",
+      "reported_affiliation": "D",
+      "status": "New member \u2014 elected 2026"
+    },
+    {
+      "district": 7,
+      "name": "Dunixi Guereca",
+      "reported_affiliation": "D",
+      "status": "Holdover \u2014 elected 2024, next election 2028"
+    },
+    {
+      "district": 8,
+      "name": "Erin Feichtinger",
+      "reported_affiliation": "D",
+      "status": "New member \u2014 elected 2026; seat previously held by a nonpartisan"
+    },
+    {
+      "district": 9,
+      "name": "John Cavanaugh",
+      "reported_affiliation": "D",
+      "status": "Holdover \u2014 elected 2024, next election 2028"
+    },
+    {
+      "district": 10,
+      "name": "Cindy Johnson",
+      "reported_affiliation": "D",
+      "status": "New member \u2014 elected 2026"
+    },
+    {
+      "district": 11,
+      "name": "Terrell McKinney",
+      "reported_affiliation": "D",
+      "status": "Holdover \u2014 elected 2024, next election 2028"
+    },
+    {
+      "district": 12,
+      "name": "Christy Knorr",
+      "reported_affiliation": "D",
+      "status": "New member \u2014 defeated incumbent Merv Riepe; affiliation changed R to D"
+    },
+    {
+      "district": 13,
+      "name": "Ashlei Spivey",
+      "reported_affiliation": "D",
+      "status": "Holdover \u2014 elected 2024, next election 2028"
+    },
+    {
+      "district": 14,
+      "name": "Bill Bowes",
+      "reported_affiliation": "R",
+      "status": "New member \u2014 elected 2026"
+    },
+    {
+      "district": 15,
+      "name": "Dave Wordekemper",
+      "reported_affiliation": "R",
+      "status": "Holdover \u2014 elected 2024, next election 2028"
+    },
+    {
+      "district": 16,
+      "name": "Ted Japp",
+      "reported_affiliation": "R",
+      "status": "New member \u2014 elected 2026"
+    },
+    {
+      "district": 17,
+      "name": "Glen Meyer",
+      "reported_affiliation": "R",
+      "status": "Holdover \u2014 elected 2024, next election 2028"
+    },
+    {
+      "district": 18,
+      "name": "Jess Goldoni",
+      "reported_affiliation": "D",
+      "status": "New member \u2014 elected 2026; affiliation changed R to D"
+    },
+    {
+      "district": 19,
+      "name": "Robert Dover",
+      "reported_affiliation": "R",
+      "status": "Holdover \u2014 elected 2024, next election 2028"
+    },
+    {
+      "district": 20,
+      "name": "John Fredrickson",
+      "reported_affiliation": "D",
+      "status": "Re-elected 2026"
+    },
+    {
+      "district": 21,
+      "name": "Beau Ballard",
+      "reported_affiliation": "R",
+      "status": "Holdover \u2014 elected 2024, next election 2028"
+    },
+    {
+      "district": 22,
+      "name": "Dawson Brunswick",
+      "reported_affiliation": "R",
+      "status": "New member \u2014 elected 2026 unopposed"
+    },
+    {
+      "district": 23,
+      "name": "Jared Storm",
+      "reported_affiliation": "R",
+      "status": "Holdover \u2014 elected 2024, next election 2028"
+    },
+    {
+      "district": 24,
+      "name": "Jana Hughes",
+      "reported_affiliation": "R",
+      "status": "Re-elected 2026"
+    },
+    {
+      "district": 25,
+      "name": "Carolyn Bosn",
+      "reported_affiliation": "R",
+      "status": "Holdover \u2014 elected 2024, next election 2028"
+    },
+    {
+      "district": 26,
+      "name": "George Dungan",
+      "reported_affiliation": "D",
+      "status": "Re-elected 2026"
+    },
+    {
+      "district": 27,
+      "name": "Jason Prokop",
+      "reported_affiliation": "D",
+      "status": "Holdover \u2014 elected 2024, next election 2028"
+    },
+    {
+      "district": 28,
+      "name": "Patty Pansing Brooks",
+      "reported_affiliation": "D",
+      "status": "New member in the 110th \u2014 elected 2026 (returning former senator)"
+    },
+    {
+      "district": 29,
+      "name": "Eliot Bostar",
+      "reported_affiliation": "D",
+      "status": "Holdover \u2014 elected 2024, next election 2028"
+    },
+    {
+      "district": 30,
+      "name": "Cally Ideus",
+      "reported_affiliation": "R",
+      "status": "New member \u2014 elected 2026"
+    },
+    {
+      "district": 31,
+      "name": "Kathleen Kauth",
+      "reported_affiliation": "R",
+      "status": "Holdover \u2014 elected 2024, next election 2028"
+    },
+    {
+      "district": 32,
+      "name": "Mark Schoenrock",
+      "reported_affiliation": "R",
+      "status": "New member \u2014 elected 2026"
+    },
+    {
+      "district": 33,
+      "name": "Dan Lonowski",
+      "reported_affiliation": "R",
+      "status": "Holdover \u2014 elected 2024, next election 2028"
+    },
+    {
+      "district": 34,
+      "name": "Loren Lippincott",
+      "reported_affiliation": "R",
+      "status": "Re-elected 2026"
+    },
+    {
+      "district": 35,
+      "name": "Dan Quick",
+      "reported_affiliation": "D",
+      "status": "Holdover \u2014 elected 2024, next election 2028"
+    },
+    {
+      "district": 36,
+      "name": "Rick Holdcroft",
+      "reported_affiliation": "R",
+      "status": "Re-elected 2026"
+    },
+    {
+      "district": 37,
+      "name": "Stan Clouse",
+      "reported_affiliation": "R",
+      "status": "Holdover \u2014 elected 2024, next election 2028"
+    },
+    {
+      "district": 38,
+      "name": "Tim Anderson",
+      "reported_affiliation": "R",
+      "status": "New member \u2014 elected 2026"
+    },
+    {
+      "district": 39,
+      "name": "Tony Sorrentino",
+      "reported_affiliation": "R",
+      "status": "Holdover \u2014 elected 2024, next election 2028"
+    },
+    {
+      "district": 40,
+      "name": "Barry DeKay",
+      "reported_affiliation": "R",
+      "status": "Re-elected 2026 unopposed"
+    },
+    {
+      "district": 41,
+      "name": "Joe Johnson",
+      "reported_affiliation": "R",
+      "status": "New member \u2014 elected 2026 to a two-year unexpired term; seat up again in 2028"
+    },
+    {
+      "district": 42,
+      "name": "Mike Jacobson",
+      "reported_affiliation": "R",
+      "status": "Re-elected 2026"
+    },
+    {
+      "district": 43,
+      "name": "Tanya Storer",
+      "reported_affiliation": "R",
+      "status": "Holdover \u2014 elected 2024, next election 2028"
+    },
+    {
+      "district": 44,
+      "name": "Teresa Ibach",
+      "reported_affiliation": "R",
+      "status": "Re-elected 2026 unopposed"
+    },
+    {
+      "district": 45,
+      "name": "Rita Sanders",
+      "reported_affiliation": "R",
+      "status": "Holdover \u2014 elected 2024, next election 2028"
+    },
+    {
+      "district": 46,
+      "name": "Danielle Conrad",
+      "reported_affiliation": "D",
+      "status": "Re-elected 2026 unopposed"
+    },
+    {
+      "district": 47,
+      "name": "Paul Strommen",
+      "reported_affiliation": "R",
+      "status": "Holdover \u2014 elected 2024, next election 2028"
+    },
+    {
+      "district": 48,
+      "name": "Brian Hardin",
+      "reported_affiliation": "R",
+      "status": "Re-elected 2026"
+    },
+    {
+      "district": 49,
+      "name": "Bob Andersen",
+      "reported_affiliation": "R",
+      "status": "Holdover \u2014 elected 2024, next election 2028"
+    }
+  ]
+}

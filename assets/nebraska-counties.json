@@ -1,0 +1,474 @@
+{
+  "state": "Nebraska",
+  "county_count": 93,
+  "population_estimate_date": "2025-07-01",
+  "state_population_estimate": 2018006,
+  "county_population_sum_checked": 2018006,
+  "counties": [
+    {
+      "county": "Adams",
+      "county_seat": "Hastings",
+      "population_estimate": 31071
+    },
+    {
+      "county": "Antelope",
+      "county_seat": "Neligh",
+      "population_estimate": 6352
+    },
+    {
+      "county": "Arthur",
+      "county_seat": "Arthur",
+      "population_estimate": 396
+    },
+    {
+      "county": "Banner",
+      "county_seat": "Harrisburg",
+      "population_estimate": 686
+    },
+    {
+      "county": "Blaine",
+      "county_seat": "Brewster",
+      "population_estimate": 458
+    },
+    {
+      "county": "Boone",
+      "county_seat": "Albion",
+      "population_estimate": 5355
+    },
+    {
+      "county": "Box Butte",
+      "county_seat": "Alliance",
+      "population_estimate": 10494
+    },
+    {
+      "county": "Boyd",
+      "county_seat": "Butte",
+      "population_estimate": 1674
+    },
+    {
+      "county": "Brown",
+      "county_seat": "Ainsworth",
+      "population_estimate": 2826
+    },
+    {
+      "county": "Buffalo",
+      "county_seat": "Kearney",
+      "population_estimate": 51172
+    },
+    {
+      "county": "Burt",
+      "county_seat": "Tekamah",
+      "population_estimate": 6678
+    },
+    {
+      "county": "Butler",
+      "county_seat": "David City",
+      "population_estimate": 8507
+    },
+    {
+      "county": "Cass",
+      "county_seat": "Plattsmouth",
+      "population_estimate": 27657
+    },
+    {
+      "county": "Cedar",
+      "county_seat": "Hartington",
+      "population_estimate": 8373
+    },
+    {
+      "county": "Chase",
+      "county_seat": "Imperial",
+      "population_estimate": 3718
+    },
+    {
+      "county": "Cherry",
+      "county_seat": "Valentine",
+      "population_estimate": 5561
+    },
+    {
+      "county": "Cheyenne",
+      "county_seat": "Sidney",
+      "population_estimate": 9528
+    },
+    {
+      "county": "Clay",
+      "county_seat": "Clay Center",
+      "population_estimate": 6170
+    },
+    {
+      "county": "Colfax",
+      "county_seat": "Schuyler",
+      "population_estimate": 10934
+    },
+    {
+      "county": "Cuming",
+      "county_seat": "West Point",
+      "population_estimate": 8823
+    },
+    {
+      "county": "Custer",
+      "county_seat": "Broken Bow",
+      "population_estimate": 10500
+    },
+    {
+      "county": "Dakota",
+      "county_seat": "Dakota City",
+      "population_estimate": 21687
+    },
+    {
+      "county": "Dawes",
+      "county_seat": "Chadron",
+      "population_estimate": 7858
+    },
+    {
+      "county": "Dawson",
+      "county_seat": "Lexington",
+      "population_estimate": 24452
+    },
+    {
+      "county": "Deuel",
+      "county_seat": "Chappell",
+      "population_estimate": 1862
+    },
+    {
+      "county": "Dixon",
+      "county_seat": "Ponca",
+      "population_estimate": 5602
+    },
+    {
+      "county": "Dodge",
+      "county_seat": "Fremont",
+      "population_estimate": 38057
+    },
+    {
+      "county": "Douglas",
+      "county_seat": "Omaha",
+      "population_estimate": 606460
+    },
+    {
+      "county": "Dundy",
+      "county_seat": "Benkelman",
+      "population_estimate": 1568
+    },
+    {
+      "county": "Fillmore",
+      "county_seat": "Geneva",
+      "population_estimate": 5458
+    },
+    {
+      "county": "Franklin",
+      "county_seat": "Franklin",
+      "population_estimate": 2795
+    },
+    {
+      "county": "Frontier",
+      "county_seat": "Stockville",
+      "population_estimate": 2655
+    },
+    {
+      "county": "Furnas",
+      "county_seat": "Beaver City",
+      "population_estimate": 4524
+    },
+    {
+      "county": "Gage",
+      "county_seat": "Beatrice",
+      "population_estimate": 21711
+    },
+    {
+      "county": "Garden",
+      "county_seat": "Oshkosh",
+      "population_estimate": 1804
+    },
+    {
+      "county": "Garfield",
+      "county_seat": "Burwell",
+      "population_estimate": 1710
+    },
+    {
+      "county": "Gosper",
+      "county_seat": "Elwood",
+      "population_estimate": 1803
+    },
+    {
+      "county": "Grant",
+      "county_seat": "Hyannis",
+      "population_estimate": 561
+    },
+    {
+      "county": "Greeley",
+      "county_seat": "Greeley",
+      "population_estimate": 2154
+    },
+    {
+      "county": "Hall",
+      "county_seat": "Grand Island",
+      "population_estimate": 63633
+    },
+    {
+      "county": "Hamilton",
+      "county_seat": "Aurora",
+      "population_estimate": 9678
+    },
+    {
+      "county": "Harlan",
+      "county_seat": "Alma",
+      "population_estimate": 3000
+    },
+    {
+      "county": "Hayes",
+      "county_seat": "Hayes Center",
+      "population_estimate": 821
+    },
+    {
+      "county": "Hitchcock",
+      "county_seat": "Trenton",
+      "population_estimate": 2467
+    },
+    {
+      "county": "Holt",
+      "county_seat": "O'Neill",
+      "population_estimate": 10067
+    },
+    {
+      "county": "Hooker",
+      "county_seat": "Mullen",
+      "population_estimate": 686
+    },
+    {
+      "county": "Howard",
+      "county_seat": "Saint Paul",
+      "population_estimate": 6538
+    },
+    {
+      "county": "Jefferson",
+      "county_seat": "Fairbury",
+      "population_estimate": 7070
+    },
+    {
+      "county": "Johnson",
+      "county_seat": "Tecumseh",
+      "population_estimate": 5218
+    },
+    {
+      "county": "Kearney",
+      "county_seat": "Minden",
+      "population_estimate": 6790
+    },
+    {
+      "county": "Keith",
+      "county_seat": "Ogallala",
+      "population_estimate": 8100
+    },
+    {
+      "county": "Keya Paha",
+      "county_seat": "Springview",
+      "population_estimate": 792
+    },
+    {
+      "county": "Kimball",
+      "county_seat": "Kimball",
+      "population_estimate": 3391
+    },
+    {
+      "county": "Knox",
+      "county_seat": "Center",
+      "population_estimate": 8335
+    },
+    {
+      "county": "Lancaster",
+      "county_seat": "Lincoln",
+      "population_estimate": 334049
+    },
+    {
+      "county": "Lincoln",
+      "county_seat": "North Platte",
+      "population_estimate": 33303
+    },
+    {
+      "county": "Logan",
+      "county_seat": "Stapleton",
+      "population_estimate": 669
+    },
+    {
+      "county": "Loup",
+      "county_seat": "Taylor",
+      "population_estimate": 570
+    },
+    {
+      "county": "Madison",
+      "county_seat": "Madison",
+      "population_estimate": 36106
+    },
+    {
+      "county": "McPherson",
+      "county_seat": "Tryon",
+      "population_estimate": 369
+    },
+    {
+      "county": "Merrick",
+      "county_seat": "Central City",
+      "population_estimate": 7905
+    },
+    {
+      "county": "Morrill",
+      "county_seat": "Bridgeport",
+      "population_estimate": 4404
+    },
+    {
+      "county": "Nance",
+      "county_seat": "Fullerton",
+      "population_estimate": 3290
+    },
+    {
+      "county": "Nemaha",
+      "county_seat": "Auburn",
+      "population_estimate": 7102
+    },
+    {
+      "county": "Nuckolls",
+      "county_seat": "Nelson",
+      "population_estimate": 4100
+    },
+    {
+      "county": "Otoe",
+      "county_seat": "Nebraska City",
+      "population_estimate": 16531
+    },
+    {
+      "county": "Pawnee",
+      "county_seat": "Pawnee City",
+      "population_estimate": 2510
+    },
+    {
+      "county": "Perkins",
+      "county_seat": "Grant",
+      "population_estimate": 2849
+    },
+    {
+      "county": "Phelps",
+      "county_seat": "Holdrege",
+      "population_estimate": 8994
+    },
+    {
+      "county": "Pierce",
+      "county_seat": "Pierce",
+      "population_estimate": 7378
+    },
+    {
+      "county": "Platte",
+      "county_seat": "Columbus",
+      "population_estimate": 35649
+    },
+    {
+      "county": "Polk",
+      "county_seat": "Osceola",
+      "population_estimate": 5270
+    },
+    {
+      "county": "Red Willow",
+      "county_seat": "McCook",
+      "population_estimate": 10307
+    },
+    {
+      "county": "Richardson",
+      "county_seat": "Falls City",
+      "population_estimate": 7530
+    },
+    {
+      "county": "Rock",
+      "county_seat": "Bassett",
+      "population_estimate": 1259
+    },
+    {
+      "county": "Saline",
+      "county_seat": "Wilber",
+      "population_estimate": 14996
+    },
+    {
+      "county": "Sarpy",
+      "county_seat": "Papillion",
+      "population_estimate": 208303
+    },
+    {
+      "county": "Saunders",
+      "county_seat": "Wahoo",
+      "population_estimate": 23702
+    },
+    {
+      "county": "Scotts Bluff",
+      "county_seat": "Gering",
+      "population_estimate": 35586
+    },
+    {
+      "county": "Seward",
+      "county_seat": "Seward",
+      "population_estimate": 18032
+    },
+    {
+      "county": "Sheridan",
+      "county_seat": "Rushville",
+      "population_estimate": 4809
+    },
+    {
+      "county": "Sherman",
+      "county_seat": "Loup City",
+      "population_estimate": 2924
+    },
+    {
+      "county": "Sioux",
+      "county_seat": "Harrison",
+      "population_estimate": 1188
+    },
+    {
+      "county": "Stanton",
+      "county_seat": "Stanton",
+      "population_estimate": 5744
+    },
+    {
+      "county": "Thayer",
+      "county_seat": "Hebron",
+      "population_estimate": 4842
+    },
+    {
+      "county": "Thomas",
+      "county_seat": "Thedford",
+      "population_estimate": 639
+    },
+    {
+      "county": "Thurston",
+      "county_seat": "Pender",
+      "population_estimate": 6752
+    },
+    {
+      "county": "Valley",
+      "county_seat": "Ord",
+      "population_estimate": 4094
+    },
+    {
+      "county": "Washington",
+      "county_seat": "Blair",
+      "population_estimate": 21302
+    },
+    {
+      "county": "Wayne",
+      "county_seat": "Wayne",
+      "population_estimate": 10020
+    },
+    {
+      "county": "Webster",
+      "county_seat": "Red Cloud",
+      "population_estimate": 3336
+    },
+    {
+      "county": "Wheeler",
+      "county_seat": "Bartlett",
+      "population_estimate": 789
+    },
+    {
+      "county": "York",
+      "county_seat": "York",
+      "population_estimate": 14564
+    }
+  ]
+}
