@@ -1,0 +1,205 @@
+{
+ "state": "South Carolina",
+ "built": "2026-12-14",
+ "status": "preview, not live",
+ "county_count": 46,
+ "counties": [
+  {
+   "county": "Abbeville",
+   "seat": "Abbeville"
+  },
+  {
+   "county": "Aiken",
+   "seat": "Aiken"
+  },
+  {
+   "county": "Allendale",
+   "seat": "Allendale"
+  },
+  {
+   "county": "Anderson",
+   "seat": "Anderson"
+  },
+  {
+   "county": "Bamberg",
+   "seat": "Bamberg"
+  },
+  {
+   "county": "Barnwell",
+   "seat": "Barnwell"
+  },
+  {
+   "county": "Beaufort",
+   "seat": "Beaufort"
+  },
+  {
+   "county": "Berkeley",
+   "seat": "Moncks Corner"
+  },
+  {
+   "county": "Calhoun",
+   "seat": "St. Matthews"
+  },
+  {
+   "county": "Charleston",
+   "seat": "Charleston"
+  },
+  {
+   "county": "Cherokee",
+   "seat": "Gaffney"
+  },
+  {
+   "county": "Chester",
+   "seat": "Chester"
+  },
+  {
+   "county": "Chesterfield",
+   "seat": "Chesterfield"
+  },
+  {
+   "county": "Clarendon",
+   "seat": "Manning"
+  },
+  {
+   "county": "Colleton",
+   "seat": "Walterboro"
+  },
+  {
+   "county": "Darlington",
+   "seat": "Darlington"
+  },
+  {
+   "county": "Dillon",
+   "seat": "Dillon"
+  },
+  {
+   "county": "Dorchester",
+   "seat": "St. George"
+  },
+  {
+   "county": "Edgefield",
+   "seat": "Edgefield"
+  },
+  {
+   "county": "Fairfield",
+   "seat": "Winnsboro"
+  },
+  {
+   "county": "Florence",
+   "seat": "Florence"
+  },
+  {
+   "county": "Georgetown",
+   "seat": "Georgetown"
+  },
+  {
+   "county": "Greenville",
+   "seat": "Greenville"
+  },
+  {
+   "county": "Greenwood",
+   "seat": "Greenwood"
+  },
+  {
+   "county": "Hampton",
+   "seat": "Hampton"
+  },
+  {
+   "county": "Horry",
+   "seat": "Conway"
+  },
+  {
+   "county": "Jasper",
+   "seat": "Ridgeland"
+  },
+  {
+   "county": "Kershaw",
+   "seat": "Camden"
+  },
+  {
+   "county": "Lancaster",
+   "seat": "Lancaster"
+  },
+  {
+   "county": "Laurens",
+   "seat": "Laurens"
+  },
+  {
+   "county": "Lee",
+   "seat": "Bishopville"
+  },
+  {
+   "county": "Lexington",
+   "seat": "Lexington"
+  },
+  {
+   "county": "Marion",
+   "seat": "Marion"
+  },
+  {
+   "county": "Marlboro",
+   "seat": "Bennettsville"
+  },
+  {
+   "county": "McCormick",
+   "seat": "McCormick"
+  },
+  {
+   "county": "Newberry",
+   "seat": "Newberry"
+  },
+  {
+   "county": "Oconee",
+   "seat": "Walhalla"
+  },
+  {
+   "county": "Orangeburg",
+   "seat": "Orangeburg"
+  },
+  {
+   "county": "Pickens",
+   "seat": "Pickens"
+  },
+  {
+   "county": "Richland",
+   "seat": "Columbia"
+  },
+  {
+   "county": "Saluda",
+   "seat": "Saluda"
+  },
+  {
+   "county": "Spartanburg",
+   "seat": "Spartanburg"
+  },
+  {
+   "county": "Sumter",
+   "seat": "Sumter"
+  },
+  {
+   "county": "Union",
+   "seat": "Union"
+  },
+  {
+   "county": "Williamsburg",
+   "seat": "Kingstree"
+  },
+  {
+   "county": "York",
+   "seat": "York"
+  }
+ ],
+ "county_government": "Each of the 46 counties (the maximum allowed by state law) elects a county council under one of four forms: council, council-supervisor, council-administrator, or council-manager. Council members serve two- or four-year terms, at large or by single-member district; county elections are partisan. Counties also elect a sheriff, clerk of court, probate judge, coroner, treasurer and auditor (duties vary); each judicial circuit elects a solicitor. House floor seating is still arranged by county delegation, a legacy of county-based apportionment.",
+ "courts": {
+  "supreme": "5 justices (chief justice and 4 associates), 10-year terms, elected by joint public vote of the General Assembly after Judicial Merit Selection Commission screening (Art. V, Sec. 3 and 27). Voters do not elect them.",
+  "court_of_appeals": "9 judges (chief judge and 8 associates), 6-year terms, elected the same way (Art. V, Sec. 8); sits in 3-judge panels.",
+  "circuit": "General-jurisdiction trial court (Common Pleas civil, General Sessions criminal) in 16 judicial circuits; 46 resident seats and 7 at-large seats per the General Assembly's Oct 2025 judicial-elections guide; judges elected by the General Assembly, 6-year terms. Each circuit elects its solicitor by popular vote.",
+  "family": "66 family court seats in the 16 circuits (Oct 2025 guide), elected by the General Assembly after screening; marriage, divorce, custody, support, adoption and juvenile matters.",
+  "probate": "One probate court per county; probate judge elected by county voters, 4-year term; estates, wills, guardianships, marriage licenses.",
+  "magistrates_municipal": "Magistrates (summary court: minor criminal, traffic, small civil claims) are appointed by the governor on the Senate delegation's recommendation; municipal judges are appointed by city/town councils."
+ },
+ "caveats": [
+  "Circuit/family seat counts are from the General Assembly's 'How Judges Are Elected in South Carolina' guide updated Oct 2025; re-verify before publishing.",
+  "County-by-county council form and officeholders not compiled in this preview."
+ ]
+}

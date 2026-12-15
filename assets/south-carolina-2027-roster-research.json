@@ -1,0 +1,892 @@
+{
+ "state": "South Carolina",
+ "assembly": "South Carolina General Assembly, 127th Session (2027-2028)",
+ "convenes": "2027-01-12",
+ "built": "2026-12-14",
+ "status": "preview, not live",
+ "composition_tallied_by_code": {
+  "senate_at_convening": {
+   "Republican": 34,
+   "Democratic": 12
+  },
+  "senate_after_2027-01-13": {
+   "Republican": 33,
+   "Democratic": 12,
+   "Vacant": 1
+  },
+  "house": {
+   "Republican": 79,
+   "Democratic": 45
+  }
+ },
+ "leadership": {
+  "senate_president": "Thomas C. Alexander (R, District 1) - continuing; no change reported at Dec 8-9 organizational session",
+  "senate_majority_leader": "A. Shane Massey (R, District 25)",
+  "senate_minority_leader": "Brad Hutto (D, District 40)",
+  "house_speaker": "G. Murrell Smith Jr. (R, District 67) - re-elected by acclamation Dec 8, 2026",
+  "house_speaker_pro_tempore": "Tommy Pope (R, District 47) - re-elected Dec 8, 2026",
+  "house_majority_leader": "Brandon Newton (R, District 45) - elected Dec 8, 2026",
+  "house_minority_leader": "Kambrell Garvin (D, District 77) - elected Dec 8, 2026"
+ },
+ "senate": [
+  {
+   "district": 1,
+   "name": "Thomas C. Alexander",
+   "party": "Republican"
+  },
+  {
+   "district": 2,
+   "name": "Rex Rice",
+   "party": "Republican"
+  },
+  {
+   "district": 3,
+   "name": "Richard Cash",
+   "party": "Republican"
+  },
+  {
+   "district": 4,
+   "name": "Michael Gambrell",
+   "party": "Republican"
+  },
+  {
+   "district": 5,
+   "name": "Tom Corbin",
+   "party": "Republican"
+  },
+  {
+   "district": 6,
+   "name": "Jason Elliott",
+   "party": "Republican"
+  },
+  {
+   "district": 7,
+   "name": "Karl B. Allen",
+   "party": "Democratic"
+  },
+  {
+   "district": 8,
+   "name": "Ross Turner",
+   "party": "Republican"
+  },
+  {
+   "district": 9,
+   "name": "Danny Verdin",
+   "party": "Republican"
+  },
+  {
+   "district": 10,
+   "name": "Billy Garrett",
+   "party": "Republican"
+  },
+  {
+   "district": 11,
+   "name": "Josh Kimbrell",
+   "party": "Republican"
+  },
+  {
+   "district": 12,
+   "name": "Lee Bright",
+   "party": "Republican"
+  },
+  {
+   "district": 13,
+   "name": "Shane Martin",
+   "party": "Republican"
+  },
+  {
+   "district": 14,
+   "name": "Harvey S. Peeler Jr.",
+   "party": "Republican"
+  },
+  {
+   "district": 15,
+   "name": "James Burns",
+   "party": "Republican"
+  },
+  {
+   "district": 16,
+   "name": "Michael Johnson",
+   "party": "Republican"
+  },
+  {
+   "district": 17,
+   "name": "Everett Stubbs",
+   "party": "Republican"
+  },
+  {
+   "district": 18,
+   "name": "Ronnie Cromer",
+   "party": "Republican"
+  },
+  {
+   "district": 19,
+   "name": "Tameika Isaac Devine",
+   "party": "Democratic"
+  },
+  {
+   "district": 20,
+   "name": "Ed Sutton",
+   "party": "Democratic"
+  },
+  {
+   "district": 21,
+   "name": "Darrell Jackson",
+   "party": "Democratic"
+  },
+  {
+   "district": 22,
+   "name": "Overture Walker",
+   "party": "Democratic"
+  },
+  {
+   "district": 23,
+   "name": "Carlisle Kennedy",
+   "party": "Republican"
+  },
+  {
+   "district": 24,
+   "name": "Tom Young Jr.",
+   "party": "Republican"
+  },
+  {
+   "district": 25,
+   "name": "A. Shane Massey",
+   "party": "Republican"
+  },
+  {
+   "district": 26,
+   "name": "Russell Ott",
+   "party": "Democratic"
+  },
+  {
+   "district": 27,
+   "name": "Allen Blackmon",
+   "party": "Republican"
+  },
+  {
+   "district": 28,
+   "name": "Greg Hembree",
+   "party": "Republican"
+  },
+  {
+   "district": 29,
+   "name": "JD Chaplin",
+   "party": "Republican"
+  },
+  {
+   "district": 30,
+   "name": "Kent M. Williams",
+   "party": "Democratic"
+  },
+  {
+   "district": 31,
+   "name": "Mike Reichenbach",
+   "party": "Republican"
+  },
+  {
+   "district": 32,
+   "name": "Ronnie A. Sabb",
+   "party": "Democratic"
+  },
+  {
+   "district": 33,
+   "name": "Luke A. Rankin",
+   "party": "Republican"
+  },
+  {
+   "district": 34,
+   "name": "Stephen Goldfinch",
+   "party": "Republican"
+  },
+  {
+   "district": 35,
+   "name": "Jeffrey R. Graham",
+   "party": "Democratic"
+  },
+  {
+   "district": 36,
+   "name": "Jeff Zell",
+   "party": "Republican"
+  },
+  {
+   "district": 37,
+   "name": "Larry Grooms",
+   "party": "Republican"
+  },
+  {
+   "district": 38,
+   "name": "Sean Bennett",
+   "party": "Republican"
+  },
+  {
+   "district": 39,
+   "name": "Tom Fernandez",
+   "party": "Republican"
+  },
+  {
+   "district": 40,
+   "name": "Brad Hutto",
+   "party": "Democratic"
+  },
+  {
+   "district": 41,
+   "name": "Matt Leber",
+   "party": "Republican"
+  },
+  {
+   "district": 42,
+   "name": "Deon Tedder",
+   "party": "Democratic"
+  },
+  {
+   "district": 43,
+   "name": "Chip Campsen",
+   "party": "Republican"
+  },
+  {
+   "district": 44,
+   "name": "Brian Adams",
+   "party": "Republican"
+  },
+  {
+   "district": 45,
+   "name": "Margie Bright Matthews",
+   "party": "Democratic"
+  },
+  {
+   "district": 46,
+   "name": "Tom Davis",
+   "party": "Republican"
+  }
+ ],
+ "house": [
+  {
+   "district": 1,
+   "name": "Bill Whitmire",
+   "party": "Republican"
+  },
+  {
+   "district": 2,
+   "name": "Adam Lewis Duncan",
+   "party": "Republican"
+  },
+  {
+   "district": 3,
+   "name": "Phillip Bowers",
+   "party": "Republican"
+  },
+  {
+   "district": 4,
+   "name": "Clay Counts",
+   "party": "Republican"
+  },
+  {
+   "district": 5,
+   "name": "Neal Collins",
+   "party": "Republican"
+  },
+  {
+   "district": 6,
+   "name": "April Cromer",
+   "party": "Republican"
+  },
+  {
+   "district": 7,
+   "name": "Lee Gilreath",
+   "party": "Republican"
+  },
+  {
+   "district": 8,
+   "name": "Don Chapman",
+   "party": "Republican"
+  },
+  {
+   "district": 9,
+   "name": "Blake Sanders",
+   "party": "Republican"
+  },
+  {
+   "district": 10,
+   "name": "Thomas Beach",
+   "party": "Republican"
+  },
+  {
+   "district": 11,
+   "name": "Craig A. Gagnon",
+   "party": "Republican"
+  },
+  {
+   "district": 12,
+   "name": "Jumelle Brooks",
+   "party": "Democratic"
+  },
+  {
+   "district": 13,
+   "name": "John R. McCravy III",
+   "party": "Republican"
+  },
+  {
+   "district": 14,
+   "name": "Rick Shealy",
+   "party": "Republican"
+  },
+  {
+   "district": 15,
+   "name": "JA Moore",
+   "party": "Democratic"
+  },
+  {
+   "district": 16,
+   "name": "Mark N. Willis",
+   "party": "Republican"
+  },
+  {
+   "district": 17,
+   "name": "Mike Burns",
+   "party": "Republican"
+  },
+  {
+   "district": 18,
+   "name": "Alan Morgan",
+   "party": "Republican"
+  },
+  {
+   "district": 19,
+   "name": "Patrick Haddon",
+   "party": "Republican"
+  },
+  {
+   "district": 20,
+   "name": "Stephen Frank",
+   "party": "Republican"
+  },
+  {
+   "district": 21,
+   "name": "Dianne Mitchell",
+   "party": "Republican"
+  },
+  {
+   "district": 22,
+   "name": "Paul Wickensimer",
+   "party": "Republican"
+  },
+  {
+   "district": 23,
+   "name": "Chandra Dillard",
+   "party": "Democratic"
+  },
+  {
+   "district": 24,
+   "name": "Bruce W. Bannister",
+   "party": "Republican"
+  },
+  {
+   "district": 25,
+   "name": "Wendell K. Jones",
+   "party": "Democratic"
+  },
+  {
+   "district": 26,
+   "name": "David Martin",
+   "party": "Republican"
+  },
+  {
+   "district": 27,
+   "name": "David Vaughan",
+   "party": "Republican"
+  },
+  {
+   "district": 28,
+   "name": "Chris Huff",
+   "party": "Republican"
+  },
+  {
+   "district": 29,
+   "name": "Dennis Moss",
+   "party": "Republican"
+  },
+  {
+   "district": 30,
+   "name": "Brian Lawson",
+   "party": "Republican"
+  },
+  {
+   "district": 31,
+   "name": "Rosalyn Henderson-Myers",
+   "party": "Democratic"
+  },
+  {
+   "district": 32,
+   "name": "Scott Montgomery",
+   "party": "Republican"
+  },
+  {
+   "district": 33,
+   "name": "Travis Moore",
+   "party": "Republican"
+  },
+  {
+   "district": 34,
+   "name": "Sarita Edgerton",
+   "party": "Republican"
+  },
+  {
+   "district": 35,
+   "name": "Bill Chumley",
+   "party": "Republican"
+  },
+  {
+   "district": 36,
+   "name": "Rob Harris",
+   "party": "Republican"
+  },
+  {
+   "district": 37,
+   "name": "Steven Wayne Long",
+   "party": "Republican"
+  },
+  {
+   "district": 38,
+   "name": "Josiah Magnuson",
+   "party": "Republican"
+  },
+  {
+   "district": 39,
+   "name": "Cal Forrest",
+   "party": "Republican"
+  },
+  {
+   "district": 40,
+   "name": "Joe White",
+   "party": "Republican"
+  },
+  {
+   "district": 41,
+   "name": "Annie McDaniel",
+   "party": "Democratic"
+  },
+  {
+   "district": 42,
+   "name": "Doug Gilliam",
+   "party": "Republican"
+  },
+  {
+   "district": 43,
+   "name": "Randy Ligon",
+   "party": "Republican"
+  },
+  {
+   "district": 44,
+   "name": "Mike Neese",
+   "party": "Republican"
+  },
+  {
+   "district": 45,
+   "name": "Brandon Newton",
+   "party": "Republican"
+  },
+  {
+   "district": 46,
+   "name": "Heath Sessions",
+   "party": "Republican"
+  },
+  {
+   "district": 47,
+   "name": "Tommy Pope",
+   "party": "Republican"
+  },
+  {
+   "district": 48,
+   "name": "Brandon Guffey",
+   "party": "Republican"
+  },
+  {
+   "district": 49,
+   "name": "John Richard C. King",
+   "party": "Democratic"
+  },
+  {
+   "district": 50,
+   "name": "Keishan Scott",
+   "party": "Democratic"
+  },
+  {
+   "district": 51,
+   "name": "J. David Weeks",
+   "party": "Democratic"
+  },
+  {
+   "district": 52,
+   "name": "Malcolm Taylor",
+   "party": "Democratic"
+  },
+  {
+   "district": 53,
+   "name": "Richie Yow",
+   "party": "Republican"
+  },
+  {
+   "district": 54,
+   "name": "Jason S. Luck",
+   "party": "Democratic"
+  },
+  {
+   "district": 55,
+   "name": "Jackie E. Hayes",
+   "party": "Democratic"
+  },
+  {
+   "district": 56,
+   "name": "Tim McGinnis",
+   "party": "Republican"
+  },
+  {
+   "district": 57,
+   "name": "Cynthia Ford",
+   "party": "Democratic"
+  },
+  {
+   "district": 58,
+   "name": "Jeff Johnson",
+   "party": "Republican"
+  },
+  {
+   "district": 59,
+   "name": "Terry Alexander",
+   "party": "Democratic"
+  },
+  {
+   "district": 60,
+   "name": "Phillip Lowe",
+   "party": "Republican"
+  },
+  {
+   "district": 61,
+   "name": "Carla Schuessler",
+   "party": "Republican"
+  },
+  {
+   "district": 62,
+   "name": "Robert Q. Williams",
+   "party": "Democratic"
+  },
+  {
+   "district": 63,
+   "name": "Jay Jordan",
+   "party": "Republican"
+  },
+  {
+   "district": 64,
+   "name": "Michele Demery",
+   "party": "Democratic"
+  },
+  {
+   "district": 65,
+   "name": "Cody Mitchell",
+   "party": "Republican"
+  },
+  {
+   "district": 66,
+   "name": "Heather Hart",
+   "party": "Democratic"
+  },
+  {
+   "district": 67,
+   "name": "G. Murrell Smith Jr.",
+   "party": "Republican"
+  },
+  {
+   "district": 68,
+   "name": "Heather Ammons Crawford",
+   "party": "Republican"
+  },
+  {
+   "district": 69,
+   "name": "Chris Wooten",
+   "party": "Republican"
+  },
+  {
+   "district": 70,
+   "name": "Robert Reese",
+   "party": "Democratic"
+  },
+  {
+   "district": 71,
+   "name": "Nathan Ballentine",
+   "party": "Republican"
+  },
+  {
+   "district": 72,
+   "name": "Seth Rose",
+   "party": "Democratic"
+  },
+  {
+   "district": 73,
+   "name": "Christopher R. Hart",
+   "party": "Democratic"
+  },
+  {
+   "district": 74,
+   "name": "Todd Rutherford",
+   "party": "Democratic"
+  },
+  {
+   "district": 75,
+   "name": "Heather Bauer",
+   "party": "Democratic"
+  },
+  {
+   "district": 76,
+   "name": "Leon Howard",
+   "party": "Democratic"
+  },
+  {
+   "district": 77,
+   "name": "Kambrell Garvin",
+   "party": "Democratic"
+  },
+  {
+   "district": 78,
+   "name": "Beth Bernstein",
+   "party": "Democratic"
+  },
+  {
+   "district": 79,
+   "name": "Hamilton Grant",
+   "party": "Democratic"
+  },
+  {
+   "district": 80,
+   "name": "Katherine D. Landing",
+   "party": "Republican"
+  },
+  {
+   "district": 81,
+   "name": "Charles Hartz",
+   "party": "Republican"
+  },
+  {
+   "district": 82,
+   "name": "Bill Clyburn",
+   "party": "Democratic"
+  },
+  {
+   "district": 83,
+   "name": "Bill Hixon",
+   "party": "Republican"
+  },
+  {
+   "district": 84,
+   "name": "Melissa Lackey Oremus",
+   "party": "Republican"
+  },
+  {
+   "district": 85,
+   "name": "Jay Kilmartin",
+   "party": "Republican"
+  },
+  {
+   "district": 86,
+   "name": "Tommy Paradise",
+   "party": "Republican"
+  },
+  {
+   "district": 87,
+   "name": "Paula Rawl Calhoon",
+   "party": "Republican"
+  },
+  {
+   "district": 88,
+   "name": "John Thomas Lastinger",
+   "party": "Republican"
+  },
+  {
+   "district": 89,
+   "name": "Joe Madge",
+   "party": "Democratic"
+  },
+  {
+   "district": 90,
+   "name": "Justin Bamberg",
+   "party": "Democratic"
+  },
+  {
+   "district": 91,
+   "name": "Lonnie Hosey",
+   "party": "Democratic"
+  },
+  {
+   "district": 92,
+   "name": "Byron Walters",
+   "party": "Democratic"
+  },
+  {
+   "district": 93,
+   "name": "Jerry Govan",
+   "party": "Democratic"
+  },
+  {
+   "district": 94,
+   "name": "Gil Gatch",
+   "party": "Republican"
+  },
+  {
+   "district": 95,
+   "name": "Gilda Cobb-Hunter",
+   "party": "Democratic"
+  },
+  {
+   "district": 96,
+   "name": "Hunter Hackett",
+   "party": "Republican"
+  },
+  {
+   "district": 97,
+   "name": "Robby Robbins",
+   "party": "Republican"
+  },
+  {
+   "district": 98,
+   "name": "Sonja Ogletree-Satani",
+   "party": "Democratic"
+  },
+  {
+   "district": 99,
+   "name": "Jarrod Brooks",
+   "party": "Republican"
+  },
+  {
+   "district": 100,
+   "name": "Sylleste Davis",
+   "party": "Republican"
+  },
+  {
+   "district": 101,
+   "name": "Roger K. Kirby",
+   "party": "Democratic"
+  },
+  {
+   "district": 102,
+   "name": "Montez Aiken",
+   "party": "Democratic"
+  },
+  {
+   "district": 103,
+   "name": "Carl Anderson",
+   "party": "Democratic"
+  },
+  {
+   "district": 104,
+   "name": "William Bailey",
+   "party": "Republican"
+  },
+  {
+   "district": 105,
+   "name": "Kevin Hardee",
+   "party": "Republican"
+  },
+  {
+   "district": 106,
+   "name": "Val Guest Jr.",
+   "party": "Republican"
+  },
+  {
+   "district": 107,
+   "name": "Case Brittain",
+   "party": "Republican"
+  },
+  {
+   "district": 108,
+   "name": "Lee Hewitt",
+   "party": "Republican"
+  },
+  {
+   "district": 109,
+   "name": "Tiffany Spann-Wilder",
+   "party": "Democratic"
+  },
+  {
+   "district": 110,
+   "name": "Tom Hartnett Jr.",
+   "party": "Republican"
+  },
+  {
+   "district": 111,
+   "name": "Wendell Gilliard",
+   "party": "Democratic"
+  },
+  {
+   "district": 112,
+   "name": "Joe Bustos",
+   "party": "Republican"
+  },
+  {
+   "district": 113,
+   "name": "Courtney Waters",
+   "party": "Democratic"
+  },
+  {
+   "district": 114,
+   "name": "Gary Brewer",
+   "party": "Republican"
+  },
+  {
+   "district": 115,
+   "name": "Nick Uricchio",
+   "party": "Democratic"
+  },
+  {
+   "district": 116,
+   "name": "Clay Middleton",
+   "party": "Democratic"
+  },
+  {
+   "district": 117,
+   "name": "Jordan S. Pace",
+   "party": "Republican"
+  },
+  {
+   "district": 118,
+   "name": "Bill Herbkersman",
+   "party": "Republican"
+  },
+  {
+   "district": 119,
+   "name": "Leon Stavrinakis",
+   "party": "Democratic"
+  },
+  {
+   "district": 120,
+   "name": "Weston J. Newton",
+   "party": "Republican"
+  },
+  {
+   "district": 121,
+   "name": "Shannon DeLoach",
+   "party": "Democratic"
+  },
+  {
+   "district": 122,
+   "name": "Korey Williams",
+   "party": "Democratic"
+  },
+  {
+   "district": 123,
+   "name": "Jeff Bradley",
+   "party": "Republican"
+  },
+  {
+   "district": 124,
+   "name": "Shannon Erickson",
+   "party": "Republican"
+  }
+ ],
+ "caveats": [
+  "Senate District 31: Mike Reichenbach (R) resigns effective Jan 13, 2027 to become lieutenant governor; special election Apr 6, 2027 (primary Jan 26). Official Senate page already counts the seat as the 1 vacancy (33R/12D/1V).",
+  "Senate District 10: Billy Garrett (R) irrevocable resignation effective Apr 6, 2027 for health reasons; special election Apr 6, 2027 (primary Feb 2). He remains the listed senator until then.",
+  "Senate District 15: James Burns (R) won the Nov 3, 2026 special election for Wes Climer's unexpired term and took office in November.",
+  "House roster is the membership elected Nov 3, 2026, sworn at the Dec 8-9, 2026 organizational session; the scstatehouse.gov House landing page still showed the outgoing 89R/35D membership when checked Dec 14 - flagged, not used.",
+  "Names/party per district cross-checked between the post-election chamber rosters and organizational-session reporting; a name-by-name check against the official 127th-session member directory remains a pre-publish gate."
+ ]
+}

@@ -1,0 +1,143 @@
+{
+ "state": "South Carolina",
+ "election": "2026-11-03",
+ "built": "2026-12-14",
+ "status": "preview, not live",
+ "certification": {
+  "state_board_of_canvassers": "2026-11-11",
+  "note": "State Election Commission certified Nov 11, 2026 (announced Nov 12); recounts in U.S. House District 2 and State House Districts 27 and 89 certified the same day, winners unchanged; amended Calhoun County totals recertified. Turnout 2,054,835 ballots, 59.8% of active registered voters (SEC). Signed canvass document not visually confirmed - publish gate. Some mirrors still label the Nov 10 count unofficial."
+ },
+ "governor": {
+  "winner": "Alan Wilson (R) / Mike Reichenbach, Lt. Governor",
+  "votes": 1051334,
+  "share_pct": 51.58,
+  "runner_up": "Jermaine Johnson (D) / Sam Skardon",
+  "runner_up_votes": 960534,
+  "runner_up_share_pct": 47.13,
+  "other": "Michael Addison/Candace Brewer (United Citizens) 16,125 (0.79%); Walid Hakim/Arnold E. Karr (Green) 9,078 (0.45%)",
+  "note": "Open seat: Henry McMaster (R) term-limited. Inauguration Jan 13, 2027."
+ },
+ "us_senate": {
+  "seat_up": true,
+  "winner": "Annie Andrews (D)",
+  "votes": 1044001,
+  "share_pct": 51.14,
+  "runner_up": "Darline Graham (R, incumbent by appointment)",
+  "runner_up_votes": 952191,
+  "runner_up_share_pct": 46.64,
+  "other": "Kasie Whitener (Libertarian) 23,585 (1.16%); Mark Hackett (Constitution) 16,811 (0.82%)",
+  "note": "Lindsey Graham (R) died July 11, 2026; Gov. McMaster appointed his sister Darline Graham July 13 to serve to Jan 3, 2027; she then won the August special Republican primary. Democratic gain. Other senator: Tim Scott (R), not up in 2026."
+ },
+ "us_house": [
+  {
+   "district": 1,
+   "winner": "Nancy Lacore (D)",
+   "share_pct": 49.7,
+   "runner_up": "Jenny Costa Honeycutt (R) 48.6%",
+   "note": "Democratic gain; open seat, Nancy Mace (R) ran for governor."
+  },
+  {
+   "district": 2,
+   "winner": "Joe Wilson (R, incumbent)",
+   "votes": 147785,
+   "share_pct": 49.8,
+   "runner_up": "Zyon Khalifa (D) 144,945 (48.85%)",
+   "note": "Mandatory recount certified Nov 11; margin 2,840. Pre-recount count differed (147,791-144,865)."
+  },
+  {
+   "district": 3,
+   "winner": "Sheri Biggs (R, incumbent)",
+   "share_pct": 63.7,
+   "runner_up": "Eunice Lehmacher (D) 34.4%"
+  },
+  {
+   "district": 4,
+   "winner": "William Timmons (R, incumbent)",
+   "share_pct": 51.7,
+   "runner_up": "Courtney McClain (D) 45.7%"
+  },
+  {
+   "district": 5,
+   "winner": "Wes Climer (R)",
+   "share_pct": 52.8,
+   "runner_up": "Mallory Dittmer (D) 47.1%",
+   "note": "Republican hold; open seat, Ralph Norman (R) ran for governor."
+  },
+  {
+   "district": 6,
+   "winner": "Jim Clyburn (D, incumbent)",
+   "share_pct": 69.3,
+   "runner_up": "John Peterson (R) 30.6%"
+  },
+  {
+   "district": 7,
+   "winner": "Russell Fry (R, incumbent)",
+   "share_pct": 56.7,
+   "runner_up": "John Vincent (D) 43.2%"
+  }
+ ],
+ "statewide_offices": [
+  {
+   "office": "Attorney General",
+   "winner": "David Stumbo (R)",
+   "votes": 1059689,
+   "share_pct": 52.3,
+   "runner_up": "Richard Hricik (D) 965,180 (47.64%)"
+  },
+  {
+   "office": "Secretary of State",
+   "winner": "Mark Hammond (R, incumbent)",
+   "votes": 1073982,
+   "share_pct": 52.97,
+   "runner_up": "Jason Belton (D) 952,447 (46.98%)"
+  },
+  {
+   "office": "State Treasurer",
+   "winner": "Curtis Loftis (R, incumbent)",
+   "votes": 1062986,
+   "share_pct": 52.52,
+   "runner_up": "Vincent Coe (D) 959,809 (47.42%)"
+  },
+  {
+   "office": "Comptroller General",
+   "winner": "Mike Burkhold (R)",
+   "votes": 1048871,
+   "share_pct": 52.05,
+   "runner_up": "Tiffany Boozer (D) 965,343 (47.91%)",
+   "note": "Appointed incumbent Brian Gaines (D) did not run."
+  },
+  {
+   "office": "Superintendent of Education",
+   "winner": "Ellen Weaver (R, incumbent)",
+   "votes": 1032834,
+   "share_pct": 50.97,
+   "runner_up": "Sylvia Wright (D) 976,673 (48.20%)"
+  },
+  {
+   "office": "Commissioner of Agriculture",
+   "winner": "Cody Simpson (R)",
+   "votes": 1042930,
+   "share_pct": 51.58,
+   "runner_up": "DeShawn Blanding (D) 923,209 (45.66%)"
+  }
+ ],
+ "measures": [],
+ "measures_note": "No statewide constitutional amendment or question was on the Nov 3, 2026 ballot (SEC results list none; county/municipal questions only).",
+ "legislature": {
+  "house": "79 Republican, 45 Democratic (was 89-35); all 124 seats elected; 10 net Republican-to-Democratic flips; aggregate House popular vote Democratic 990,358 (50.22%, 124 candidates) to Republican 973,701 (49.37%, 106 candidates)",
+  "senate": "Not on the ballot except District 15 special election: James Burns (R) 26,529 (53.7%) over Chad Williams (D), filling Wes Climer's seat (resignation effective Nov 3). Senate otherwise 34R/12D until Jan 13, 2027.",
+  "convenes": "2027-01-12",
+  "recounts": "State House District 27 David Vaughan (R) 9,143 to John MacCarthy (D) 9,111; District 89 Joe Madge (D) 7,263 to Micah Caskey (R) 7,157; both certified Nov 11, winners unchanged."
+ },
+ "judicial": "No appellate, circuit, or family court judges are elected by voters in South Carolina; the General Assembly elects them after Judicial Merit Selection Commission screening. Probate judges are elected by county voters (4-year terms). District-by-district local winners not compiled in this preview.",
+ "discrepancies_flagged": [
+  "One election summary line says House 78R/46D; its own results table, the Dec 8-9 organizational-session reporting, and a code tally of the 124-member roster all give 79R/45D, which this preview uses.",
+  "Official Senate page (checked Dec 14) reads 33 Republicans, 12 Democrats, 1 vacancy, counting Lt. Governor-elect Reichenbach's irrevocable resignation ahead of its Jan 13, 2027 effective date; the roster below lists him in District 31 with that flag, tallying 34R/12D at convening Jan 12.",
+  "Election-night/unofficial mirrors differ from certified totals by small amounts (e.g. governor, U.S. Senate); certified-listing totals used here."
+ ],
+ "not_compiled": [
+  "County, municipal, school-board, solicitor, sheriff, clerk, probate and other local winners",
+  "U.S. House vote totals except District 2 recount",
+  "Signed State Board of Canvassers certification document (not visually confirmed)"
+ ]
+}
