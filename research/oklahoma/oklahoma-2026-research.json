@@ -1,0 +1,1379 @@
+{
+ "state": "Oklahoma",
+ "built": "2026-12-14",
+ "preview_only": true,
+ "grades": null,
+ "election": {
+  "date": "2026-11-03",
+  "certified": "2026-11-10",
+  "certifier": "Oklahoma State Election Board",
+  "caveat": "Signed canvass signature page not visually confirmed at build time."
+ },
+ "legislature": {
+  "name": "61st Oklahoma Legislature",
+  "organizational_day": "2027-01-05",
+  "session_convenes": "2027-02-01",
+  "senate": {
+   "seats": 48,
+   "composition": {
+    "R": 40,
+    "D": 8
+   },
+   "members": [
+    {
+     "district": 1,
+     "name": "Micheal Bergstrom",
+     "party": "R",
+     "hometown": "Adair",
+     "status": "holdover, not on 2026 ballot (odd district)"
+    },
+    {
+     "district": 2,
+     "name": "Ally Seifried",
+     "party": "R",
+     "hometown": "Claremore",
+     "status": "elected Nov 3, 2026 (even district)"
+    },
+    {
+     "district": 3,
+     "name": "Julie McIntosh",
+     "party": "R",
+     "hometown": "Porter",
+     "status": "holdover, not on 2026 ballot (odd district)"
+    },
+    {
+     "district": 4,
+     "name": "Tom Woods",
+     "party": "R",
+     "hometown": "Westville",
+     "status": "elected Nov 3, 2026 (even district)"
+    },
+    {
+     "district": 5,
+     "name": "George Burns",
+     "party": "R",
+     "hometown": "Pollard",
+     "status": "holdover, not on 2026 ballot (odd district)"
+    },
+    {
+     "district": 6,
+     "name": "David Bullard",
+     "party": "R",
+     "hometown": "Durant",
+     "status": "elected Nov 3, 2026 (even district)"
+    },
+    {
+     "district": 7,
+     "name": "Warren Hamilton",
+     "party": "R",
+     "hometown": "McCurtain",
+     "status": "holdover, not on 2026 ballot (odd district)"
+    },
+    {
+     "district": 8,
+     "name": "Bryan Logan",
+     "party": "R",
+     "hometown": "Paden",
+     "status": "elected Nov 3, 2026 (even district)"
+    },
+    {
+     "district": 9,
+     "name": "Avery Frix",
+     "party": "R",
+     "hometown": "Muskogee",
+     "status": "holdover, not on 2026 ballot (odd district)"
+    },
+    {
+     "district": 10,
+     "name": "Bill Coleman",
+     "party": "R",
+     "hometown": "Ponca City",
+     "status": "elected Nov 3, 2026 (even district)"
+    },
+    {
+     "district": 11,
+     "name": "Regina Goodwin",
+     "party": "D",
+     "hometown": "Tulsa",
+     "status": "holdover, not on 2026 ballot (odd district)"
+    },
+    {
+     "district": 12,
+     "name": "Todd Gollihare",
+     "party": "R",
+     "hometown": "Kellyville",
+     "status": "elected Nov 3, 2026 (even district)"
+    },
+    {
+     "district": 13,
+     "name": "Jonathan Wingard",
+     "party": "R",
+     "hometown": "Ada",
+     "status": "holdover, not on 2026 ballot (odd district)"
+    },
+    {
+     "district": 14,
+     "name": "Jerry Alvord",
+     "party": "R",
+     "hometown": "Jenks",
+     "status": "elected Nov 3, 2026 (even district)"
+    },
+    {
+     "district": 15,
+     "name": "Lisa Standridge",
+     "party": "R",
+     "hometown": "Norman",
+     "status": "holdover, not on 2026 ballot (odd district)"
+    },
+    {
+     "district": 16,
+     "name": "Mary B. Boren",
+     "party": "D",
+     "hometown": "Norman",
+     "status": "elected Nov 3, 2026 (even district)"
+    },
+    {
+     "district": 17,
+     "name": "Justin Wood",
+     "party": "R",
+     "hometown": "Shawnee",
+     "status": "elected Nov 3, 2026, unexpired-term special election"
+    },
+    {
+     "district": 18,
+     "name": "Tyler Herring",
+     "party": "R",
+     "hometown": "Yukon",
+     "status": "elected Nov 3, 2026 (even district)"
+    },
+    {
+     "district": 19,
+     "name": "Roland Pederson",
+     "party": "R",
+     "hometown": "Burlington",
+     "status": "holdover, not on 2026 ballot (odd district)"
+    },
+    {
+     "district": 20,
+     "name": "Chuck Hall",
+     "party": "R",
+     "hometown": "Perry",
+     "status": "elected Nov 3, 2026 (even district)"
+    },
+    {
+     "district": 21,
+     "name": "Randy Grellner",
+     "party": "R",
+     "hometown": "Cushing",
+     "status": "holdover, not on 2026 ballot (odd district)"
+    },
+    {
+     "district": 22,
+     "name": "Kristen Thompson",
+     "party": "R",
+     "hometown": "Edmond",
+     "status": "elected Nov 3, 2026 (even district)"
+    },
+    {
+     "district": 23,
+     "name": "Lonnie Paxton",
+     "party": "R",
+     "hometown": "Tuttle",
+     "status": "holdover, not on 2026 ballot (odd district)"
+    },
+    {
+     "district": 24,
+     "name": "Jon Painter",
+     "party": "R",
+     "hometown": "Oklahoma City",
+     "status": "elected Nov 3, 2026 (even district)"
+    },
+    {
+     "district": 25,
+     "name": "Brian Guthrie",
+     "party": "R",
+     "hometown": "Bixby",
+     "status": "holdover, not on 2026 ballot (odd district)"
+    },
+    {
+     "district": 26,
+     "name": "Jessica Winegeart",
+     "party": "R",
+     "hometown": "Calumet",
+     "status": "elected Nov 3, 2026 (even district)"
+    },
+    {
+     "district": 27,
+     "name": "Casey Murdock",
+     "party": "R",
+     "hometown": "Felt",
+     "status": "holdover, not on 2026 ballot (odd district)"
+    },
+    {
+     "district": 28,
+     "name": "Grant Green",
+     "party": "R",
+     "hometown": "Wellston",
+     "status": "elected Nov 3, 2026 (even district)"
+    },
+    {
+     "district": 29,
+     "name": "Julie Daniels",
+     "party": "R",
+     "hometown": "Bartlesville",
+     "status": "holdover, not on 2026 ballot (odd district)"
+    },
+    {
+     "district": 30,
+     "name": "Julia Kirt",
+     "party": "D",
+     "hometown": "Oklahoma City",
+     "status": "elected Nov 3, 2026 (even district)"
+    },
+    {
+     "district": 31,
+     "name": "Spencer Kern",
+     "party": "R",
+     "hometown": "Duncan",
+     "status": "holdover, not on 2026 ballot (odd district)"
+    },
+    {
+     "district": 32,
+     "name": "Curtis Erwin",
+     "party": "R",
+     "hometown": "Elgin",
+     "status": "elected Nov 3, 2026 (even district)"
+    },
+    {
+     "district": 33,
+     "name": "Christi Gillespie",
+     "party": "R",
+     "hometown": "Broken Arrow",
+     "status": "holdover, not on 2026 ballot (odd district)"
+    },
+    {
+     "district": 34,
+     "name": "Aaron Forst",
+     "party": "R",
+     "hometown": "Owasso",
+     "status": "elected Nov 3, 2026 (even district)"
+    },
+    {
+     "district": 35,
+     "name": "Jo Anna Dossett",
+     "party": "D",
+     "hometown": "Tulsa",
+     "status": "holdover, not on 2026 ballot (odd district)"
+    },
+    {
+     "district": 36,
+     "name": "John Haste",
+     "party": "R",
+     "hometown": "Broken Arrow",
+     "status": "elected Nov 3, 2026 (even district)"
+    },
+    {
+     "district": 37,
+     "name": "Aaron Reinhardt",
+     "party": "R",
+     "hometown": "Jenks",
+     "status": "holdover, not on 2026 ballot (odd district)"
+    },
+    {
+     "district": 38,
+     "name": "Rick Vernon",
+     "party": "R",
+     "hometown": "Altus",
+     "status": "elected Nov 3, 2026 (even district)"
+    },
+    {
+     "district": 39,
+     "name": "David Rader",
+     "party": "R",
+     "hometown": "Tulsa",
+     "status": "holdover, not on 2026 ballot (odd district)"
+    },
+    {
+     "district": 40,
+     "name": "Carri Hicks",
+     "party": "D",
+     "hometown": "Oklahoma City",
+     "status": "elected Nov 3, 2026 (even district)"
+    },
+    {
+     "district": 41,
+     "name": "Adam Pugh",
+     "party": "R",
+     "hometown": "Edmond",
+     "status": "holdover, not on 2026 ballot (odd district)"
+    },
+    {
+     "district": 42,
+     "name": "Brenda Stanley",
+     "party": "R",
+     "hometown": "Midwest City",
+     "status": "elected Nov 3, 2026 (even district)"
+    },
+    {
+     "district": 43,
+     "name": "Kendal Sacchieri",
+     "party": "R",
+     "hometown": "Blanchard",
+     "status": "holdover, not on 2026 ballot (odd district)"
+    },
+    {
+     "district": 44,
+     "name": "Michael Brooks-Jimenez",
+     "party": "D",
+     "hometown": "Oklahoma City",
+     "status": "elected Nov 3, 2026 (even district)"
+    },
+    {
+     "district": 45,
+     "name": "Paul Rosino",
+     "party": "R",
+     "hometown": "Oklahoma City",
+     "status": "holdover, not on 2026 ballot (odd district)"
+    },
+    {
+     "district": 46,
+     "name": "Mark Mann",
+     "party": "D",
+     "hometown": "Oklahoma City",
+     "status": "elected Nov 3, 2026 (even district)"
+    },
+    {
+     "district": 47,
+     "name": "Kelly E. Hines",
+     "party": "R",
+     "hometown": "Edmond",
+     "status": "holdover, not on 2026 ballot (odd district)"
+    },
+    {
+     "district": 48,
+     "name": "Nikki Nice",
+     "party": "D",
+     "hometown": "Oklahoma City",
+     "status": "elected Nov 3, 2026 (even district)"
+    }
+   ]
+  },
+  "house": {
+   "seats": 101,
+   "composition": {
+    "R": 75,
+    "D": 26
+   },
+   "members": [
+    {
+     "district": 1,
+     "name": "Chris White",
+     "party": "R",
+     "hometown": "Broken Bow",
+     "status": "member for the 61st Legislature (all 101 House seats were up in 2026)"
+    },
+    {
+     "district": 2,
+     "name": "Jim Olsen",
+     "party": "R",
+     "hometown": "Sallisaw",
+     "status": "member for the 61st Legislature (all 101 House seats were up in 2026)"
+    },
+    {
+     "district": 3,
+     "name": "Rick West",
+     "party": "R",
+     "hometown": "Heavener",
+     "status": "member for the 61st Legislature (all 101 House seats were up in 2026)"
+    },
+    {
+     "district": 4,
+     "name": "Bob Ed Culver Jr.",
+     "party": "R",
+     "hometown": "Tahlequah",
+     "status": "member for the 61st Legislature (all 101 House seats were up in 2026)"
+    },
+    {
+     "district": 5,
+     "name": "Josh West",
+     "party": "R",
+     "hometown": "Grove",
+     "status": "member for the 61st Legislature (all 101 House seats were up in 2026)"
+    },
+    {
+     "district": 6,
+     "name": "Rusty Cornwell",
+     "party": "R",
+     "hometown": "Vinita",
+     "status": "member for the 61st Legislature (all 101 House seats were up in 2026)"
+    },
+    {
+     "district": 7,
+     "name": "Steve Bashore",
+     "party": "R",
+     "hometown": "Miami",
+     "status": "member for the 61st Legislature (all 101 House seats were up in 2026)"
+    },
+    {
+     "district": 8,
+     "name": "Tom Gann",
+     "party": "R",
+     "hometown": "Inola",
+     "status": "member for the 61st Legislature (all 101 House seats were up in 2026)"
+    },
+    {
+     "district": 9,
+     "name": "Scotty Stokes",
+     "party": "R",
+     "hometown": "Collinsville",
+     "status": "member for the 61st Legislature (all 101 House seats were up in 2026)"
+    },
+    {
+     "district": 10,
+     "name": "Judd Strom",
+     "party": "R",
+     "hometown": "Copan",
+     "status": "member for the 61st Legislature (all 101 House seats were up in 2026)"
+    },
+    {
+     "district": 11,
+     "name": "John Kane",
+     "party": "R",
+     "hometown": "Bartlesville",
+     "status": "member for the 61st Legislature (all 101 House seats were up in 2026)"
+    },
+    {
+     "district": 12,
+     "name": "Mark Chapman",
+     "party": "R",
+     "hometown": "Broken Arrow",
+     "status": "member for the 61st Legislature (all 101 House seats were up in 2026)"
+    },
+    {
+     "district": 13,
+     "name": "Neil Hays",
+     "party": "R",
+     "hometown": "Checotah",
+     "status": "member for the 61st Legislature (all 101 House seats were up in 2026)"
+    },
+    {
+     "district": 14,
+     "name": "Chris Sneed",
+     "party": "R",
+     "hometown": "Fort Gibson",
+     "status": "member for the 61st Legislature (all 101 House seats were up in 2026)"
+    },
+    {
+     "district": 15,
+     "name": "Tim Turner",
+     "party": "R",
+     "hometown": "Kinta",
+     "status": "member for the 61st Legislature (all 101 House seats were up in 2026)"
+    },
+    {
+     "district": 16,
+     "name": "David Nelson",
+     "party": "R",
+     "hometown": "Morris",
+     "status": "member for the 61st Legislature (all 101 House seats were up in 2026)"
+    },
+    {
+     "district": 17,
+     "name": "Jim Grego",
+     "party": "R",
+     "hometown": "McAlester",
+     "status": "member for the 61st Legislature (all 101 House seats were up in 2026)"
+    },
+    {
+     "district": 18,
+     "name": "David Smith",
+     "party": "R",
+     "hometown": "McAlester",
+     "status": "member for the 61st Legislature (all 101 House seats were up in 2026)"
+    },
+    {
+     "district": 19,
+     "name": "Michael Brittingham",
+     "party": "R",
+     "hometown": "Moyers",
+     "status": "member for the 61st Legislature (all 101 House seats were up in 2026)"
+    },
+    {
+     "district": 20,
+     "name": "Jonathan Wilk",
+     "party": "R",
+     "hometown": "Goldsby",
+     "status": "member for the 61st Legislature (all 101 House seats were up in 2026)"
+    },
+    {
+     "district": 21,
+     "name": "Cody Maynard",
+     "party": "R",
+     "hometown": "Durant",
+     "status": "member for the 61st Legislature (all 101 House seats were up in 2026)"
+    },
+    {
+     "district": 22,
+     "name": "Ryan Eaves",
+     "party": "R",
+     "hometown": "Atoka",
+     "status": "member for the 61st Legislature (all 101 House seats were up in 2026)"
+    },
+    {
+     "district": 23,
+     "name": "Derrick Hildebrant",
+     "party": "R",
+     "hometown": "Catoosa",
+     "status": "member for the 61st Legislature (all 101 House seats were up in 2026)"
+    },
+    {
+     "district": 24,
+     "name": "Chris Banning",
+     "party": "R",
+     "hometown": "Bixby",
+     "status": "member for the 61st Legislature (all 101 House seats were up in 2026)"
+    },
+    {
+     "district": 25,
+     "name": "Ronny Johns",
+     "party": "R",
+     "hometown": "Ada",
+     "status": "member for the 61st Legislature (all 101 House seats were up in 2026)"
+    },
+    {
+     "district": 26,
+     "name": "Leah Longest",
+     "party": "R",
+     "hometown": "Shawnee",
+     "status": "member for the 61st Legislature (all 101 House seats were up in 2026)"
+    },
+    {
+     "district": 27,
+     "name": "Danny Sterling",
+     "party": "R",
+     "hometown": "Wanette",
+     "status": "member for the 61st Legislature (all 101 House seats were up in 2026)"
+    },
+    {
+     "district": 28,
+     "name": "Danny Williams",
+     "party": "R",
+     "hometown": "Seminole",
+     "status": "member for the 61st Legislature (all 101 House seats were up in 2026)"
+    },
+    {
+     "district": 29,
+     "name": "Kyle Hilbert",
+     "party": "R",
+     "hometown": "Depew",
+     "status": "member for the 61st Legislature (all 101 House seats were up in 2026)"
+    },
+    {
+     "district": 30,
+     "name": "Mark Lawson",
+     "party": "R",
+     "hometown": "Sapulpa",
+     "status": "member for the 61st Legislature (all 101 House seats were up in 2026)"
+    },
+    {
+     "district": 31,
+     "name": "Collin Duel",
+     "party": "R",
+     "hometown": "Guthrie",
+     "status": "member for the 61st Legislature (all 101 House seats were up in 2026)"
+    },
+    {
+     "district": 32,
+     "name": "Jim Shaw",
+     "party": "R",
+     "hometown": "Chandler",
+     "status": "member for the 61st Legislature (all 101 House seats were up in 2026)"
+    },
+    {
+     "district": 33,
+     "name": "Molly Jenkins",
+     "party": "R",
+     "hometown": "Coyle",
+     "status": "member for the 61st Legislature (all 101 House seats were up in 2026)"
+    },
+    {
+     "district": 34,
+     "name": "Trish Ranson",
+     "party": "D",
+     "hometown": "Stillwater",
+     "status": "member for the 61st Legislature (all 101 House seats were up in 2026)"
+    },
+    {
+     "district": 35,
+     "name": "Dillon Travis",
+     "party": "R",
+     "hometown": "Morrison",
+     "status": "member for the 61st Legislature (all 101 House seats were up in 2026)"
+    },
+    {
+     "district": 36,
+     "name": "John George",
+     "party": "R",
+     "hometown": "Newalla",
+     "status": "member for the 61st Legislature (all 101 House seats were up in 2026)"
+    },
+    {
+     "district": 37,
+     "name": "Spencer Grace",
+     "party": "R",
+     "hometown": "Ponca City",
+     "status": "member for the 61st Legislature (all 101 House seats were up in 2026)"
+    },
+    {
+     "district": 38,
+     "name": "Madison Bolay",
+     "party": "R",
+     "hometown": "Perry",
+     "status": "member for the 61st Legislature (all 101 House seats were up in 2026)"
+    },
+    {
+     "district": 39,
+     "name": "Erick Harris",
+     "party": "R",
+     "hometown": "Edmond",
+     "status": "member for the 61st Legislature (all 101 House seats were up in 2026)"
+    },
+    {
+     "district": 40,
+     "name": "Kinsley Jordan",
+     "party": "R",
+     "hometown": "Enid",
+     "status": "member for the 61st Legislature (all 101 House seats were up in 2026)"
+    },
+    {
+     "district": 41,
+     "name": "Denise Crosswhite Hader",
+     "party": "R",
+     "hometown": "Piedmont",
+     "status": "member for the 61st Legislature (all 101 House seats were up in 2026)"
+    },
+    {
+     "district": 42,
+     "name": "Cynthia Roe",
+     "party": "R",
+     "hometown": "Lindsay",
+     "status": "member for the 61st Legislature (all 101 House seats were up in 2026)"
+    },
+    {
+     "district": 43,
+     "name": "Jay Steagall",
+     "party": "R",
+     "hometown": "Yukon",
+     "status": "member for the 61st Legislature (all 101 House seats were up in 2026)"
+    },
+    {
+     "district": 44,
+     "name": "Jared Deck",
+     "party": "D",
+     "hometown": "Norman",
+     "status": "member for the 61st Legislature (all 101 House seats were up in 2026)"
+    },
+    {
+     "district": 45,
+     "name": "Annie Menz",
+     "party": "D",
+     "hometown": "Norman",
+     "status": "member for the 61st Legislature (all 101 House seats were up in 2026)"
+    },
+    {
+     "district": 46,
+     "name": "Jacob Rosecrants",
+     "party": "D",
+     "hometown": "Norman",
+     "status": "member for the 61st Legislature (all 101 House seats were up in 2026)"
+    },
+    {
+     "district": 47,
+     "name": "Toby Thompson",
+     "party": "R",
+     "hometown": "Mustang",
+     "status": "member for the 61st Legislature (all 101 House seats were up in 2026)"
+    },
+    {
+     "district": 48,
+     "name": "Tammy Townley",
+     "party": "R",
+     "hometown": "Ardmore",
+     "status": "member for the 61st Legislature (all 101 House seats were up in 2026)"
+    },
+    {
+     "district": 49,
+     "name": "Josh Cantrell",
+     "party": "R",
+     "hometown": "Kingston",
+     "status": "member for the 61st Legislature (all 101 House seats were up in 2026)"
+    },
+    {
+     "district": 50,
+     "name": "Stacy Jo Adams",
+     "party": "R",
+     "hometown": "Duncan",
+     "status": "member for the 61st Legislature (all 101 House seats were up in 2026)"
+    },
+    {
+     "district": 51,
+     "name": "Cole Stevens",
+     "party": "R",
+     "hometown": "Blanchard",
+     "status": "member for the 61st Legislature (all 101 House seats were up in 2026)"
+    },
+    {
+     "district": 52,
+     "name": "Gerrid Kendrix",
+     "party": "R",
+     "hometown": "Altus",
+     "status": "member for the 61st Legislature (all 101 House seats were up in 2026)"
+    },
+    {
+     "district": 53,
+     "name": "Jason Blair",
+     "party": "R",
+     "hometown": "Moore",
+     "status": "member for the 61st Legislature (all 101 House seats were up in 2026)"
+    },
+    {
+     "district": 54,
+     "name": "Heath Kufahl",
+     "party": "R",
+     "hometown": "Moore",
+     "status": "member for the 61st Legislature (all 101 House seats were up in 2026)"
+    },
+    {
+     "district": 55,
+     "name": "Nick Archer",
+     "party": "R",
+     "hometown": "Elk City",
+     "status": "member for the 61st Legislature (all 101 House seats were up in 2026)"
+    },
+    {
+     "district": 56,
+     "name": "Dick Lowe",
+     "party": "R",
+     "hometown": "Amber",
+     "status": "member for the 61st Legislature (all 101 House seats were up in 2026)"
+    },
+    {
+     "district": 57,
+     "name": "Anthony Moore",
+     "party": "R",
+     "hometown": "Clinton",
+     "status": "member for the 61st Legislature (all 101 House seats were up in 2026)"
+    },
+    {
+     "district": 58,
+     "name": "Carl Newton",
+     "party": "R",
+     "hometown": "Cherokee",
+     "status": "member for the 61st Legislature (all 101 House seats were up in 2026)"
+    },
+    {
+     "district": 59,
+     "name": "Mike Dobrinski",
+     "party": "R",
+     "hometown": "Okeene",
+     "status": "member for the 61st Legislature (all 101 House seats were up in 2026)"
+    },
+    {
+     "district": 60,
+     "name": "Mike Kelley",
+     "party": "R",
+     "hometown": "Yukon",
+     "status": "member for the 61st Legislature (all 101 House seats were up in 2026)"
+    },
+    {
+     "district": 61,
+     "name": "Kenton Patzkowsky",
+     "party": "R",
+     "hometown": "Balko",
+     "status": "member for the 61st Legislature (all 101 House seats were up in 2026)"
+    },
+    {
+     "district": 62,
+     "name": "Daniel Pae",
+     "party": "R",
+     "hometown": "Lawton",
+     "status": "member for the 61st Legislature (all 101 House seats were up in 2026)"
+    },
+    {
+     "district": 63,
+     "name": "Trey Caldwell",
+     "party": "R",
+     "hometown": "Faxon",
+     "status": "member for the 61st Legislature (all 101 House seats were up in 2026)"
+    },
+    {
+     "district": 64,
+     "name": "Kathy Suttles",
+     "party": "D",
+     "hometown": "Lawton",
+     "status": "member for the 61st Legislature (all 101 House seats were up in 2026)"
+    },
+    {
+     "district": 65,
+     "name": "Sam Mitchell",
+     "party": "R",
+     "hometown": "Fletcher",
+     "status": "member for the 61st Legislature (all 101 House seats were up in 2026)"
+    },
+    {
+     "district": 66,
+     "name": "Clay Staires",
+     "party": "R",
+     "hometown": "Skiatook",
+     "status": "member for the 61st Legislature (all 101 House seats were up in 2026)"
+    },
+    {
+     "district": 67,
+     "name": "Robert Hall",
+     "party": "R",
+     "hometown": "Tulsa",
+     "status": "member for the 61st Legislature (all 101 House seats were up in 2026)"
+    },
+    {
+     "district": 68,
+     "name": "Mike Lay",
+     "party": "R",
+     "hometown": "Jenks",
+     "status": "member for the 61st Legislature (all 101 House seats were up in 2026)"
+    },
+    {
+     "district": 69,
+     "name": "Sheila Dills",
+     "party": "R",
+     "hometown": "Tulsa",
+     "status": "member for the 61st Legislature (all 101 House seats were up in 2026)"
+    },
+    {
+     "district": 70,
+     "name": "Suzanne Schreiber",
+     "party": "D",
+     "hometown": "Tulsa",
+     "status": "member for the 61st Legislature (all 101 House seats were up in 2026)"
+    },
+    {
+     "district": 71,
+     "name": "Amanda Clinton",
+     "party": "D",
+     "hometown": "Tulsa",
+     "status": "member for the 61st Legislature (all 101 House seats were up in 2026)"
+    },
+    {
+     "district": 72,
+     "name": "Michelle McCane",
+     "party": "D",
+     "hometown": "Tulsa",
+     "status": "member for the 61st Legislature (all 101 House seats were up in 2026)"
+    },
+    {
+     "district": 73,
+     "name": "Ronald Stewart",
+     "party": "D",
+     "hometown": "Tulsa",
+     "status": "member for the 61st Legislature (all 101 House seats were up in 2026)"
+    },
+    {
+     "district": 74,
+     "name": "Kevin Norwood",
+     "party": "R",
+     "hometown": "Owasso",
+     "status": "member for the 61st Legislature (all 101 House seats were up in 2026)"
+    },
+    {
+     "district": 75,
+     "name": "Joe Watkins",
+     "party": "D",
+     "hometown": "Tulsa",
+     "status": "member for the 61st Legislature (all 101 House seats were up in 2026)"
+    },
+    {
+     "district": 76,
+     "name": "Ross Ford",
+     "party": "R",
+     "hometown": "Tulsa",
+     "status": "member for the 61st Legislature (all 101 House seats were up in 2026)"
+    },
+    {
+     "district": 77,
+     "name": "Kristina Gabriel",
+     "party": "D",
+     "hometown": "Tulsa",
+     "status": "member for the 61st Legislature (all 101 House seats were up in 2026)"
+    },
+    {
+     "district": 78,
+     "name": "Meloyde Blancett",
+     "party": "D",
+     "hometown": "Tulsa",
+     "status": "member for the 61st Legislature (all 101 House seats were up in 2026)"
+    },
+    {
+     "district": 79,
+     "name": "Melissa Provenzano",
+     "party": "D",
+     "hometown": "Tulsa",
+     "status": "member for the 61st Legislature (all 101 House seats were up in 2026)"
+    },
+    {
+     "district": 80,
+     "name": "Stan May",
+     "party": "R",
+     "hometown": "Broken Arrow",
+     "status": "member for the 61st Legislature (all 101 House seats were up in 2026)"
+    },
+    {
+     "district": 81,
+     "name": "Troy Talley",
+     "party": "R",
+     "hometown": "Edmond",
+     "status": "member for the 61st Legislature (all 101 House seats were up in 2026)"
+    },
+    {
+     "district": 82,
+     "name": "Nicole Miller",
+     "party": "R",
+     "hometown": "Edmond",
+     "status": "member for the 61st Legislature (all 101 House seats were up in 2026)"
+    },
+    {
+     "district": 83,
+     "name": "Dalton Gau",
+     "party": "D",
+     "hometown": "Oklahoma City",
+     "status": "member for the 61st Legislature (all 101 House seats were up in 2026)"
+    },
+    {
+     "district": 84,
+     "name": "Jeffrey Perez",
+     "party": "D",
+     "hometown": "Bethany",
+     "status": "member for the 61st Legislature (all 101 House seats were up in 2026)"
+    },
+    {
+     "district": 85,
+     "name": "Chelsey Branham",
+     "party": "D",
+     "hometown": "The Village",
+     "status": "member for the 61st Legislature (all 101 House seats were up in 2026)"
+    },
+    {
+     "district": 86,
+     "name": "David Hardin",
+     "party": "R",
+     "hometown": "Stilwell",
+     "status": "member for the 61st Legislature (all 101 House seats were up in 2026)"
+    },
+    {
+     "district": 87,
+     "name": "Ellyn Hefner",
+     "party": "D",
+     "hometown": "Oklahoma City",
+     "status": "member for the 61st Legislature (all 101 House seats were up in 2026)"
+    },
+    {
+     "district": 88,
+     "name": "Ellen Pogemiller",
+     "party": "D",
+     "hometown": "Oklahoma City",
+     "status": "member for the 61st Legislature (all 101 House seats were up in 2026)"
+    },
+    {
+     "district": 89,
+     "name": "Arturo Alonso-Sandoval",
+     "party": "D",
+     "hometown": "Oklahoma City",
+     "status": "member for the 61st Legislature (all 101 House seats were up in 2026)"
+    },
+    {
+     "district": 90,
+     "name": "Emily Gise",
+     "party": "R",
+     "hometown": "Oklahoma City",
+     "status": "member for the 61st Legislature (all 101 House seats were up in 2026)"
+    },
+    {
+     "district": 91,
+     "name": "Roberto Seda",
+     "party": "R",
+     "hometown": "Oklahoma City",
+     "status": "member for the 61st Legislature (all 101 House seats were up in 2026)"
+    },
+    {
+     "district": 92,
+     "name": "Sam Wargin Grimaldo",
+     "party": "D",
+     "hometown": "Oklahoma City",
+     "status": "member for the 61st Legislature (all 101 House seats were up in 2026)"
+    },
+    {
+     "district": 93,
+     "name": "Mickey Dollens",
+     "party": "D",
+     "hometown": "Oklahoma City",
+     "status": "member for the 61st Legislature (all 101 House seats were up in 2026)"
+    },
+    {
+     "district": 94,
+     "name": "Andy Fugate",
+     "party": "D",
+     "hometown": "Del City",
+     "status": "member for the 61st Legislature (all 101 House seats were up in 2026)"
+    },
+    {
+     "district": 95,
+     "name": "Tegan Malone",
+     "party": "D",
+     "hometown": "Midwest City",
+     "status": "member for the 61st Legislature (all 101 House seats were up in 2026)"
+    },
+    {
+     "district": 96,
+     "name": "Preston Stinson",
+     "party": "R",
+     "hometown": "Edmond",
+     "status": "member for the 61st Legislature (all 101 House seats were up in 2026)"
+    },
+    {
+     "district": 97,
+     "name": "Aletia Timmons",
+     "party": "D",
+     "hometown": "Oklahoma City",
+     "status": "member for the 61st Legislature (all 101 House seats were up in 2026)"
+    },
+    {
+     "district": 98,
+     "name": "Gabe Woolley",
+     "party": "R",
+     "hometown": "Broken Arrow",
+     "status": "member for the 61st Legislature (all 101 House seats were up in 2026)"
+    },
+    {
+     "district": 99,
+     "name": "Herschel Brown",
+     "party": "D",
+     "hometown": "Oklahoma City",
+     "status": "member for the 61st Legislature (all 101 House seats were up in 2026)"
+    },
+    {
+     "district": 100,
+     "name": "Chaunté Gilmore",
+     "party": "D",
+     "hometown": "Oklahoma City",
+     "status": "member for the 61st Legislature (all 101 House seats were up in 2026)"
+    },
+    {
+     "district": 101,
+     "name": "Robert Manger",
+     "party": "R",
+     "hometown": "Oklahoma City",
+     "status": "member for the 61st Legislature (all 101 House seats were up in 2026)"
+    }
+   ]
+  },
+  "tally_method": "Counted by code from roster lists; matched official okhouse.gov 75R-26D and oksenate.gov 40-member Republican caucus compositions.",
+  "caveats": [
+   "Secondary roster listing Shane Jett in SD17 superseded by official oksenate.gov Justin Wood oath release.",
+   "Three House members to take oaths after Nov 17, 2026.",
+   "Hometowns for some new members from secondary reporting."
+  ]
+ },
+ "federal": {
+  "us_senate": {
+   "winner": "Kevin Hern (R)",
+   "votes": 639860,
+   "pct": 57.2,
+   "runner_up": "N'Kiyla Jasmine Thomas (D) 439522 (39.29%)",
+   "note": "Sworn in Nov 30, 2026 for remainder of term ending Jan 3, 2027 (Mullin resigned Mar 23, 2026; Armstrong appointed Mar 24), then full six-year term."
+  },
+  "us_house": [
+   {
+    "district": 1,
+    "winner": "Mark Tedford (R)",
+    "votes": 121397,
+    "runner_up": "John Croisant (D) 110707",
+    "note": "Also deemed elected to unexpired term; sworn in Nov 30, 2026."
+   },
+   {
+    "district": 2,
+    "winner": "Josh Brecheen (R)",
+    "votes": 144054,
+    "runner_up": "Brandon Wade (D) 61409"
+   },
+   {
+    "district": 3,
+    "winner": "Frank D. Lucas (R)",
+    "votes": 122181,
+    "runner_up": "Suzie Byrd (D) 68832"
+   },
+   {
+    "district": 4,
+    "winner": "Tom Cole (R)",
+    "votes": 125631,
+    "runner_up": "Mitchell Jacob (D) 86108"
+   },
+   {
+    "district": 5,
+    "winner": "Stephanie Bice (R)",
+    "votes": 131023,
+    "runner_up": "Jena Nelson (D) 127687"
+   }
+  ]
+ },
+ "statewide": {
+  "term_begins": "2027-01-11",
+  "governor": {
+   "winner": "Mike Mazzei (R)",
+   "votes": 582039,
+   "pct": 51.92,
+   "runner_up": "Cyndi Munson (D) 514776 (45.92%)",
+   "succeeds": "Kevin Stitt (term-limited)"
+  },
+  "lieutenant_governor": {
+   "winner": "T. W. Shannon (R)",
+   "votes": 646619,
+   "pct": 57.79,
+   "runner_up": "Kelly Forbes (D) 472357"
+  },
+  "attorney_general": {
+   "winner": "Jon Echols (R)",
+   "votes": 617671,
+   "pct": 55.33,
+   "runner_up": "Nick Coffey (D) 498671"
+  },
+  "state_treasurer": {
+   "winner": "Cindy Byrd (R)",
+   "votes": 780978,
+   "pct": 75.4,
+   "runner_up": "Kiefer Perry (Libertarian)"
+  },
+  "state_auditor": {
+   "winner": "Melissa Capps (R)",
+   "note": "Only candidate to file; elected without appearing on ballot."
+  },
+  "superintendent": {
+   "winner": "Robert Franklin (R)",
+   "votes": 732586,
+   "pct": 66.0,
+   "runner_up": "Jennettie Marshall (D)"
+  },
+  "labor_commissioner": {
+   "winner": "Kevin West (R)",
+   "votes": 620848,
+   "pct": 55.9,
+   "runner_up": "Kevin Dawson (D)"
+  },
+  "insurance_commissioner": {
+   "winner": "Bob Sullivan (R)",
+   "votes": 656019,
+   "pct": 59.1,
+   "runner_up": "Craig MacIntyre (D)"
+  },
+  "corporation_commissioner": {
+   "winner": "Brad Boles (R)",
+   "votes": 647395,
+   "pct": 58.4,
+   "runner_up": "Rhonda Eastman (D)"
+  },
+  "caveat": "Some winner vote totals from single post-certification tally cross-checked vs certified percentages; re-pull official canvass before publication."
+ },
+ "retention_2026": {
+  "all_retained": true,
+  "supreme_court": [
+   "M. John Kane IV (D1)",
+   "Travis V. Jett (D4)",
+   "Dana Kuehn (D6)",
+   "Richard B. Darby (D9)"
+  ],
+  "criminal_appeals": [
+   "Robert L. Hudson (D2)"
+  ],
+  "civil_appeals": [
+   "Stacie L. Hixon",
+   "Jane P. Wiseman",
+   "Deborah B. Barnes",
+   "James R. Huber"
+  ],
+  "caveat": "Exact certified per-judge totals not re-pulled; yes-shares ~53-60% in election-night reporting. CCA District 3: Lumpkin retired, Marion Fry appointed per secondary reporting."
+ },
+ "state_questions": [
+  {
+   "number": 845,
+   "date": "2026-11-03",
+   "subject": "Judicial Nominating Commission (LR 379 / HJR 1024)",
+   "result": "rejected",
+   "yes": 294462,
+   "no": 777246
+  },
+  {
+   "number": 847,
+   "date": "2026-11-03",
+   "subject": "Real property valuation caps (LR 381 / SJR 39)",
+   "result": "rejected",
+   "yes": 493467,
+   "no": 585734
+  },
+  {
+   "number": 832,
+   "date": "2026-06-16",
+   "subject": "$15 minimum wage initiative",
+   "result": "rejected",
+   "caveat": "~44.6% yes, secondary tally; exact totals not re-pulled."
+  },
+  {
+   "number": 844,
+   "date": "2026-08-25",
+   "subject": "Ad valorem exemption reimbursement",
+   "result": "rejected",
+   "yes": 138814,
+   "no": 389886
+  },
+  {
+   "number": 846,
+   "date": "2026-08-25",
+   "subject": "Proof of identity in voting",
+   "result": "approved",
+   "yes": 292599,
+   "no": 243159
+  },
+  {
+   "number": 848,
+   "date": "2027-04-06",
+   "subject": "Call a constitutional convention",
+   "result": "scheduled by executive proclamation",
+   "caveat": "AG office disputes governor's authority to call by proclamation; unresolved."
+  }
+ ],
+ "initiative_referendum": {
+  "authority": "Oklahoma Constitution Article V, Section 2",
+  "thresholds_pct_of_governor_votes": {
+   "statutory_initiative": 8,
+   "constitutional_initiative": 15,
+   "referendum": 5,
+   "rejected_measure_within_3_years": 25
+  },
+  "base_2022": {
+   "governor_votes": 1153284,
+   "numbers": {
+    "referendum": 57664,
+    "statutory": 92263,
+    "constitutional": 172993,
+    "rejected": 288321
+   },
+   "valid_through": "2026-11-10"
+  },
+  "county_caps_sb1027": {
+   "statutory_referendum_pct": 11.5,
+   "constitutional_pct": 20.8,
+   "effective": "2025-05-23"
+  },
+  "caveat": "Post-2026 recertified signature numbers not yet posted at build time; not asserted."
+ },
+ "counties": {
+  "count": 77,
+  "names": [
+   "Adair",
+   "Alfalfa",
+   "Atoka",
+   "Beaver",
+   "Beckham",
+   "Blaine",
+   "Bryan",
+   "Caddo",
+   "Canadian",
+   "Carter",
+   "Cherokee",
+   "Choctaw",
+   "Cimarron",
+   "Cleveland",
+   "Coal",
+   "Comanche",
+   "Cotton",
+   "Craig",
+   "Creek",
+   "Custer",
+   "Delaware",
+   "Dewey",
+   "Ellis",
+   "Garfield",
+   "Garvin",
+   "Grady",
+   "Grant",
+   "Greer",
+   "Harmon",
+   "Harper",
+   "Haskell",
+   "Hughes",
+   "Jackson",
+   "Jefferson",
+   "Johnston",
+   "Kay",
+   "Kingfisher",
+   "Kiowa",
+   "Latimer",
+   "LeFlore",
+   "Lincoln",
+   "Logan",
+   "Love",
+   "McClain",
+   "McCurtain",
+   "McIntosh",
+   "Major",
+   "Marshall",
+   "Mayes",
+   "Murray",
+   "Muskogee",
+   "Noble",
+   "Nowata",
+   "Okfuskee",
+   "Oklahoma",
+   "Okmulgee",
+   "Osage",
+   "Ottawa",
+   "Pawnee",
+   "Payne",
+   "Pittsburg",
+   "Pontotoc",
+   "Pottawatomie",
+   "Pushmataha",
+   "Roger Mills",
+   "Rogers",
+   "Seminole",
+   "Sequoyah",
+   "Stephens",
+   "Texas",
+   "Tillman",
+   "Tulsa",
+   "Wagoner",
+   "Washington",
+   "Washita",
+   "Woods",
+   "Woodward"
+  ]
+ },
+ "courts": {
+  "supreme_court_justices": 9,
+  "court_of_criminal_appeals_judges": 5,
+  "court_of_civil_appeals_judges": 12,
+  "district_courts": "77 counties / 26 judicial districts"
+ },
+ "sources": [
+  "https://oklahoma.gov/elections/elections-results/state-question-info.html",
+  "https://oklahoma.gov/sos/executive-legislative-records/legislative-branch/statewide-petitions-state-questions/proposed-questions.html",
+  "https://oklahoma.gov/sos/executive-legislative-records/legislative-branch/statewide-petitions-state-questions/statewide-petitions-signature-requirements.html",
+  "https://oklahoma.gov/sos/executive-legislative-records/legislative-branch/statewide-petitions-state-questions/statewide-petitions-process-info.html",
+  "https://www.oklegislature.gov/OK_Statutes/CompleteTitles/oc5.pdf",
+  "https://www.okhouse.gov/posts/news-20261116_2",
+  "https://www.okhouse.gov/posts/news-20261123_1",
+  "http://www.oksenate.gov/press-releases/hamilton-elected-senate-majority-whip",
+  "http://www.oksenate.gov/press-releases/justin-wood-takes-oath-office-oklahoma-state-senator",
+  "https://www.hern.senate.gov/press-releases/u-s-senator-kevin-hern-sworn-into-office/",
+  "https://oklahoma.gov/content/dam/ok/en/elections/terms-of-office/2024-terms-of-office.pdf",
+  "https://oklahoma.gov/governor/newsroom/newsroom/2026/governor-stitt-sends-constitutional-convention-to-vote-of-the-pe1.html",
+  "https://en.wikipedia.org/wiki/61st_Oklahoma_Legislature",
+  "https://en.wikipedia.org/wiki/2026_Oklahoma_elections"
+ ]
+}
