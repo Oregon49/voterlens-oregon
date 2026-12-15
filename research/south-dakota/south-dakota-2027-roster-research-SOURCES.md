@@ -34,3 +34,9 @@
   recount certificate was located — verify before publishing.
 - Leadership not compiled (selection pending in post-election reporting).
 - No lawmaker grades — grades wait for real voting records.
+
+## Fix pass Dec 14, 2026
+- Leadership added (stale "selection pending" note superseded): Senate majority announced Nov 6, 2026 (LRC press release mylrc.sdlegislature.gov/api/Documents/PressRelease/309131.pdf?Year=2026): Crabtree/Hulse/Reed nominee + whips. House majority Nov 9, 2026 (309181.pdf): Stevens/Arlint nominees, Rehfeldt/Peterson. Minority: Larson/Muckey Senate, Emery/Wittman House (SDPB Nov 9, 2026; Searchlight via Rapid City Post Nov 10). Speaker/President Pro Tem formal election Jan 12, 2027.
+- Todd/Oglala Lakota: no county seat/courthouse; Oglala Lakota contracts Fall River (Hot Springs admin center, oglalalakotacountysd.gov official), Todd contracts Tripp (Winner). Mission/Pine Ridge are largest communities, not seats. Table cells corrected.
+- Appropriations-exception claim REMOVED as unverified: S.D. Const. art. III §1 text (SOS 2025 constitution PDF) contains no appropriations exception to initiative; the §1 exception is referendum-side (peace/health/safety/support of government). "Except appropriations" language found only in a proposed-constitution draft (Richardson collection), not current law.
+- Signed canvass: Board of Canvassers certificate signed/filed Nov 10, 2026 per secondary comparison (drugpolicywatch Dec 6; resistnow cites certificate p.22); signed signature page itself NOT visually confirmed Dec 14. Publish gate remains, plus District 11 recount certificate, Census CO-EST2025 direct pull, circuit-judge count reconciliation.
