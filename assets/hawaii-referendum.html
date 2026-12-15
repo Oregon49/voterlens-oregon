@@ -36,6 +36,12 @@
   .row-note{display:block;color:#444;font-size:.92rem}
   #no-match{display:none;font-weight:700;padding:12px;background:#fdecea;border:2px solid #8d261d;border-radius:6px}
   footer{max-width:720px;margin:0 auto;padding:0 14px 40px;color:var(--muted);font-size:13px;text-align:center}
+
+  .table-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:0 0 12px}
+  .table-wrap table{margin:0;min-width:320px}
+  img,svg{max-width:100%;height:auto}
+  a{overflow-wrap:break-word}
+  @media (max-width:480px){table{font-size:13px}th,td{padding:6px}header h1{font-size:23px}}
 </style></head><body>
 <header><p class="kicker">VoterLens &middot; Hawaii</p><h1>Hawaii Referendum &amp; Initiatives</h1><p>No citizen initiative or recall statewide &mdash; and why a blank vote counts against an amendment.</p></header><div class="accent" aria-hidden="true"></div><main>
 
@@ -47,11 +53,12 @@
 <p>The proposed amendment is then published and submitted to voters at the next general election. The governor cannot veto it.</p></section>
 <section class="card"><h2>The ratification rule &mdash; a blank counts against</h2>
 <p>An amendment takes effect only if approved &ldquo;by a majority of all the votes tallied upon the question, this majority constituting at least fifty per cent of the total vote cast at the election&rdquo; (Article XVII, Section 2, applied to legislative amendments by Section 3). In plain words, yes must do two things: beat no, <em>and</em> equal at least half of every ballot cast that day &mdash; including ballots left blank on that question. Leaving an amendment blank is not neutral; it makes the second test harder to pass.</p>
-<p>Both 2026 amendments cleared both tests comfortably: Question 1 (judicial confirmation timing) yes was 57.88% of all ballots, and Question 2 (RISE bonds) yes was 61.73% &mdash; see the <a href="hawaii-ballot.html?v=20261214">ballot guide</a> for exact counts. With the 34th Legislature at 22 of 25 Senate seats and 44 of 51 House seats, the majority party alone holds more than the two-thirds of each chamber (17 Senate, 34 House) needed to propose an amendment in a single session.</p></section>
+<p>Both 2026 amendments cleared both tests comfortably: Question 1 (judicial confirmation timing) yes was 57.88% of all ballots, and Question 2 (RISE bonds) yes was 61.73% &mdash; see the <a href="hawaii-ballot.html?v=20261215">ballot guide</a> for exact counts. With the 34th Legislature at 22 of 25 Senate seats and 44 of 51 House seats, the majority party alone holds more than the two-thirds of each chamber (17 Senate, 34 House) needed to propose an amendment in a single session.</p></section>
 <section class="card"><h2>The convention question</h2>
 <p>Article XVII, Section 2 also provides for a constitutional convention. The exact question the constitution prescribes is: <strong>&ldquo;Shall there be a convention to propose a revision of or amendments to the Constitution?&rdquo;</strong> The Legislature may submit it at any general or special election; if any <strong>nine-year period</strong> elapses without the question being submitted, the lieutenant governor must certify it for the first general election after that period expires. Secondary summaries often shorthand this as &ldquo;every ten years&rdquo; &mdash; the constitutional text itself says nine years, and this page follows the text. If a majority of ballots cast on the question is affirmative, convention delegates are chosen at the next regular election unless the Legislature provides for a special election, and any revision or amendments the convention proposes still need voter ratification under the same two-test rule.</p></section>
-<section class="card"><h2>Official sources</h2><p>Hawaii Constitution, Article XVII, Sections 1&ndash;3 (primary text); Hawaii Office of Elections 2026 proposed-amendments material and FINAL results for the two-test rule in practice; Ballotpedia, &ldquo;States without initiative or referendum,&rdquo; cross-checked against the constitutional text (no initiative/recall mechanism exists in it). Research record: <code>assets/hawaii-2026-ballot-research-SOURCES.md</code>.</p><p><a href="hawaii.html?v=20261214">Hawaii front door</a> &middot; <a href="../index.html">VoterLens home</a></p></section>
+<section class="card"><h2>Official sources</h2><p>Hawaii Constitution, Article XVII, Sections 1&ndash;3 (primary text); Hawaii Office of Elections 2026 proposed-amendments material and FINAL results for the two-test rule in practice; Ballotpedia, &ldquo;States without initiative or referendum,&rdquo; cross-checked against the constitutional text (no initiative/recall mechanism exists in it).</p><p><a href="hawaii.html?v=20261215">Hawaii front door</a> &middot; <a href="../index.html?v=20261215">VoterLens home</a></p></section>
 
-</main>
+<section class="card"><h2>Official sources</h2><p class="sources">Official sources (clickable), checked Dec 14&ndash;15, 2026. The signed certification signature page has not yet been visually confirmed.</p><ul><li><a href="https://elections.hawaii.gov/election-results/">Hawaii Office of Elections — election results</a></li><li><a href="https://data.capitol.hawaii.gov/legislature/legislators.aspx">Hawaii State Legislature — member directory</a></li><li><a href="https://www.courts.state.hi.us/">Hawaii State Judiciary</a></li></ul></section></main>
 <footer>VoterLens &middot; Hawaii preview &mdash; built Dec 14, 2026. Factual and nonpartisan; no lawmaker grades exist yet for Hawaii.</footer>
-<script>window.addEventListener('pageshow',function(e){if(e.persisted){window.location.reload();}});</script></body></html>
+<script>window.addEventListener('pageshow',function(e){if(e.persisted){window.location.reload();}});
+if('serviceWorker' in navigator){navigator.serviceWorker.register('../sw.js').catch(function(){});}</script></body></html>
