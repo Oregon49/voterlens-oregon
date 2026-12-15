@@ -1,0 +1,103 @@
+{
+  "state": "Connecticut",
+  "election": "2026-11-03 general election",
+  "built": "2026-12-14",
+  "status": "preview, not live",
+  "certification": {
+    "official_canvass": "Nov 25, 2026: Secretary of the State Stephanie Thomas, Treasurer Erick Russell and Comptroller Sean Scanlon declared candidates with greatest votes duly elected; formal canvass of congressional and legislative results under CGS 9-315 and 9-319; reports to General Assembly for final acceptance in January.",
+    "statement_of_vote": "Due early 2027 with official vote totals and turnout; until then exact totals are caveated.",
+    "turnout_note": "About 57% (CBIA; governor tables 57.42%). Exact ballots-cast/registered pair not in official canvass release; not invented."
+  },
+  "races": {
+    "governor": {
+      "winner": "Ned Lamont (D, incumbent) with Susan Bysiewicz (D)",
+      "runner_up": "Ryan Fazio (R) with Matthew Corey (R)",
+      "winner_votes_combined_lines": 772250,
+      "winner_share": 59.56,
+      "runner_up_votes_combined_lines": 524233,
+      "runner_up_share": 40.43,
+      "note": "Fusion voting: Lamont 742,430 Democratic + 29,820 Working Families; Fazio 496,466 Republican + 27,767 Independent Party."
+    },
+    "us_senate": {
+      "on_ballot_2026": false,
+      "note": "Neither Connecticut U.S. Senate seat was up in 2026. Richard Blumenthal (D) next 2028; Christopher Murphy (D) next 2030."
+    },
+    "us_house": [
+      {
+        "district": 1,
+        "winner": "Luke Bronin (D)",
+        "runner_up": "Amy Chai (R)",
+        "note": "Open after John Larson lost renomination; only delegation change of person, party hold."
+      },
+      {
+        "district": 2,
+        "winner": "Joe Courtney (D, incumbent)",
+        "runner_up": "George Patrick Austin (R)"
+      },
+      {
+        "district": 3,
+        "winner": "Rosa DeLauro (D, incumbent)",
+        "runner_up": "Christopher Lancia (R)"
+      },
+      {
+        "district": 4,
+        "winner": "Jim Himes (D, incumbent)",
+        "runner_up": "Michael Ted Goldstein (R)"
+      },
+      {
+        "district": 5,
+        "winner": "Jahana Hayes (D, incumbent)",
+        "runner_up": "Chris Shea (R)"
+      }
+    ],
+    "statewide": [
+      {
+        "office": "Attorney General",
+        "winner": "William Tong (D, incumbent)",
+        "share": 63.2,
+        "runner_up": "John Bolton (R)"
+      },
+      {
+        "office": "Secretary of the State",
+        "winner": "Stephanie Thomas (D, incumbent)",
+        "share": 63.4,
+        "runner_up": "Peter Lumaj (R)"
+      },
+      {
+        "office": "Treasurer",
+        "winner": "Erick Russell (D, incumbent)",
+        "share": 60.3,
+        "runner_up": "Fred Wilms (R)"
+      },
+      {
+        "office": "Comptroller",
+        "winner": "Sean Scanlon (D, incumbent)",
+        "share": 63.0,
+        "runner_up": "Jennifer S. Tooker (R)"
+      }
+    ]
+  },
+  "measures": {
+    "statewide_questions_2026": [],
+    "note": "No statewide referendum or constitutional amendment was on the Nov 3, 2026 ballot. Local questions varied by town and are not compiled here."
+  },
+  "legislature": {
+    "senate": "33 Democratic, 3 Republican (was 25-11)",
+    "house": "116 Democratic, 35 Republican (was 102-49)",
+    "convenes": "2027-01-06"
+  },
+  "judicial": {
+    "probate": "54 probate districts elected judges Nov 3, 2026 (four-year terms); district-by-district winners not compiled in this preview.",
+    "appointed_courts": "Supreme, Appellate and Superior Court judges are appointed, not elected (see counties/courts page)."
+  },
+  "discrepancies_flagged": [
+    "Statewide vote totals differ by 1 between mirrors (e.g. Tong 806,756 vs 806,757; Russell 767,078 vs 767,079; Scanlon 800,478 vs 800,479) pending Statement of Vote.",
+    "Election-night/semi-official counts (Nov 4) differ from final portal counts; preview uses final percentages and Nov 25 canvass status.",
+    "Senate District 34 was recount-pending Nov 4 (Mandato over Cicarella); final composition 33-3 in CBIA/CTData/MultiState after canvass."
+  ],
+  "not_compiled": [
+    "Town-by-town local questions",
+    "54 probate district winners",
+    "Candidate grades (none exist yet)"
+  ]
+}

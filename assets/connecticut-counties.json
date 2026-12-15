@@ -1,0 +1,64 @@
+{
+  "state": "Connecticut",
+  "built": "2026-12-14",
+  "status": "preview, not live",
+  "towns": 169,
+  "legacy_county_count": 8,
+  "county_government": "Abolished Oct 1, 1960; eight counties remain geographic/statistical names in state law (CGS 6-1), with no county government.",
+  "legacy_counties": [
+    "Fairfield",
+    "Hartford",
+    "Litchfield",
+    "Middlesex",
+    "New Haven",
+    "New London",
+    "Tolland",
+    "Windham"
+  ],
+  "planning_regions_county_equivalents": [
+    {
+      "region": "Capitol",
+      "cog": "Capitol Region Council of Governments (CRCOG)"
+    },
+    {
+      "region": "Greater Bridgeport",
+      "cog": "Connecticut Metropolitan Council of Governments (MetroCOG)"
+    },
+    {
+      "region": "Lower Connecticut River Valley",
+      "cog": "Lower Connecticut River Valley Council of Governments (RiverCOG)"
+    },
+    {
+      "region": "Naugatuck Valley",
+      "cog": "Naugatuck Valley Council of Governments (NVCOG)"
+    },
+    {
+      "region": "Northeastern Connecticut",
+      "cog": "Northeastern Connecticut Council of Governments (NECCOG)"
+    },
+    {
+      "region": "Northwest Hills",
+      "cog": "Northwest Hills Council of Governments (NHCOG)"
+    },
+    {
+      "region": "South Central Connecticut",
+      "cog": "South Central Regional Council of Governments (SCRCOG)"
+    },
+    {
+      "region": "Southeastern Connecticut",
+      "cog": "Southeastern Connecticut Council of Governments (SCCOG)"
+    },
+    {
+      "region": "Western Connecticut",
+      "cog": "Western Connecticut Council of Governments (WestCOG)"
+    }
+  ],
+  "planning_region_note": "Nine planning regions recognized as county-equivalents by Census Bureau June 2022, implemented by 2024; COGs have no independent taxing authority.",
+  "courts": {
+    "supreme": "Chief Justice + 6 associate justices; highest court.",
+    "appellate": "Chief Judge + 8 judges (9 authorized); intermediate appeals.",
+    "superior": "Sole general trial court; 184 authorized judgeships; 13 judicial districts, 20 geographical areas, 12 juvenile districts (Judicial Branch fast facts).",
+    "probate": "54 districts + 6 Regional Children's Probate Courts; judges elected to four-year terms, must be attorneys.",
+    "appointment": "Supreme/Appellate/Superior judges: governor nominates from Judicial Selection Commission list, General Assembly appoints, eight-year terms."
+  }
+}
