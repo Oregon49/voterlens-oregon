@@ -40,3 +40,8 @@
   8% of preceding governor vote, file 6+ months before general election.
   GA amendments Art. XIV §2: 3/5 each house, then 3/5 on question or
   majority voting in election. Advisory cap: 3 statewide (10 ILCS 5/28-1).
+
+## QA fix Dec 14, 2026
+- No IL QA report found in ~/workspace/qa-*/ (only qa-ca-wy); applied task summary + BUILD-PATTERN systemic items.
+- Official clickable: elections.il.gov vote totals (Stratton 2,627,752 matches) + board agendas Dec 4 proclamation. Signed certification page NOT visually confirmed - searched elections.il.gov/SBE releases; publish gate.
+- Gaps kept honest: US House district winners, retention outside Cook, full roster withheld, Census secondary compilation.
