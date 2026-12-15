@@ -1,0 +1,67 @@
+{
+ "state": "Florida",
+ "election": "2026-11-03",
+ "certified": "2026-11-17",
+ "certifying_body": "Elections Canvassing Commission",
+ "signed_certificate_visually_confirmed": false,
+ "governor": {
+  "winner": "Byron Donalds / Bryan Avila (R)",
+  "votes": 4135955,
+  "pct": 50.0,
+  "runner_up": "David Jolly / Gwen Graham (D)",
+  "runner_up_votes": 4030579,
+  "runner_up_pct": 48.73,
+  "margin": 105376
+ },
+ "us_senate_special": {
+  "winner": "Ashley Moody (R)",
+  "votes": 4211733,
+  "pct": 50.86,
+  "runner_up": "Angie Nixon (D)",
+  "runner_up_votes": 3975375,
+  "runner_up_pct": 48.0,
+  "other": "Neil J. Gillespie (NPA) 94,681 (1.14%)"
+ },
+ "cabinet": {
+  "attorney_general": "James Uthmeier (R) 4,181,567 (50.92%) over Jose Javier Rodriguez (D) 4,030,552 (49.08%)",
+  "cfo": "Blaise Ingoglia (R) 4,155,220 (50.93%) over Annette Taddeo (D) 4,003,874 (49.07%)",
+  "agriculture": "Wilton Simpson (R) 4,164,233 (51.06%) over Joey Mendoza Atkins (D) 3,990,551 (48.93%)"
+ },
+ "us_house": {
+  "seats": 28,
+  "republican": 20,
+  "democrat": 8,
+  "note": "2026 redrawn map; district winners not all re-verified against certified district returns"
+ },
+ "amendments": [
+  {
+   "n": 1,
+   "title": "Budget Stabilization Fund",
+   "yes_pct": 40.9,
+   "result": "failed",
+   "threshold_pct": 60
+  },
+  {
+   "n": 2,
+   "title": "Exemption of Tangible Personal Property on Agricultural Land From Taxation",
+   "yes_pct": 58.21,
+   "result": "failed",
+   "threshold_pct": 60
+  },
+  {
+   "n": 3,
+   "title": "Increased Homestead Exemption; Lower Cap on Increases in Non-Homestead Property Assessments",
+   "yes_votes": 4922977,
+   "yes_pct": 61.98,
+   "no_votes": 3020085,
+   "result": "passed",
+   "threshold_pct": 60
+  }
+ ],
+ "initiative_amendments_on_ballot": 0,
+ "flags": [
+  "Signed certification page not visually confirmed",
+  "Amendment 1/2 exact vote counts not re-pulled; percentages cross-checked in 3 sources",
+  "Statewide inauguration date Jan 5 2027 from secondary sources only"
+ ]
+}

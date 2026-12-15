@@ -1,0 +1,350 @@
+{
+ "state": "Florida",
+ "county_count": 67,
+ "population_source": "U.S. Census Bureau Vintage 2025 estimates, July 1 2025, via secondary compilation; pull CO-EST2025 directly before publishing",
+ "state_population": 23462518,
+ "counties": [
+  {
+   "county": "Alachua",
+   "county_seat": "Gainesville",
+   "population_july1_2025_est": 290028
+  },
+  {
+   "county": "Baker",
+   "county_seat": "Macclenny",
+   "population_july1_2025_est": 29737
+  },
+  {
+   "county": "Bay",
+   "county_seat": "Panama City",
+   "population_july1_2025_est": 204479
+  },
+  {
+   "county": "Bradford",
+   "county_seat": "Starke",
+   "population_july1_2025_est": 28307
+  },
+  {
+   "county": "Brevard",
+   "county_seat": "Titusville",
+   "population_july1_2025_est": 663982
+  },
+  {
+   "county": "Broward",
+   "county_seat": "Fort Lauderdale",
+   "population_july1_2025_est": 2013317
+  },
+  {
+   "county": "Calhoun",
+   "county_seat": "Blountstown",
+   "population_july1_2025_est": 13289
+  },
+  {
+   "county": "Charlotte",
+   "county_seat": "Punta Gorda",
+   "population_july1_2025_est": 217212
+  },
+  {
+   "county": "Citrus",
+   "county_seat": "Inverness",
+   "population_july1_2025_est": 171666
+  },
+  {
+   "county": "Clay",
+   "county_seat": "Green Cove Springs",
+   "population_july1_2025_est": 239593
+  },
+  {
+   "county": "Collier",
+   "county_seat": "East Naples",
+   "population_july1_2025_est": 417131
+  },
+  {
+   "county": "Columbia",
+   "county_seat": "Lake City",
+   "population_july1_2025_est": 74094
+  },
+  {
+   "county": "DeSoto",
+   "county_seat": "Arcadia",
+   "population_july1_2025_est": 37078
+  },
+  {
+   "county": "Dixie",
+   "county_seat": "Cross City",
+   "population_july1_2025_est": 18038
+  },
+  {
+   "county": "Duval",
+   "county_seat": "Jacksonville",
+   "population_july1_2025_est": 1062963
+  },
+  {
+   "county": "Escambia",
+   "county_seat": "Pensacola",
+   "population_july1_2025_est": 333834
+  },
+  {
+   "county": "Flagler",
+   "county_seat": "Bunnell",
+   "population_july1_2025_est": 140360
+  },
+  {
+   "county": "Franklin",
+   "county_seat": "Apalachicola",
+   "population_july1_2025_est": 13029
+  },
+  {
+   "county": "Gadsden",
+   "county_seat": "Quincy",
+   "population_july1_2025_est": 44298
+  },
+  {
+   "county": "Gilchrist",
+   "county_seat": "Trenton",
+   "population_july1_2025_est": 20488
+  },
+  {
+   "county": "Glades",
+   "county_seat": "Moore Haven",
+   "population_july1_2025_est": 13270
+  },
+  {
+   "county": "Gulf",
+   "county_seat": "Port St. Joe",
+   "population_july1_2025_est": 15943
+  },
+  {
+   "county": "Hamilton",
+   "county_seat": "Jasper",
+   "population_july1_2025_est": 14180
+  },
+  {
+   "county": "Hardee",
+   "county_seat": "Wauchula",
+   "population_july1_2025_est": 25932
+  },
+  {
+   "county": "Hendry",
+   "county_seat": "LaBelle",
+   "population_july1_2025_est": 48276
+  },
+  {
+   "county": "Hernando",
+   "county_seat": "Brooksville",
+   "population_july1_2025_est": 221701
+  },
+  {
+   "county": "Highlands",
+   "county_seat": "Sebring",
+   "population_july1_2025_est": 111122
+  },
+  {
+   "county": "Hillsborough",
+   "county_seat": "Tampa",
+   "population_july1_2025_est": 1574115
+  },
+  {
+   "county": "Holmes",
+   "county_seat": "Bonifay",
+   "population_july1_2025_est": 20119
+  },
+  {
+   "county": "Indian River",
+   "county_seat": "Vero Beach",
+   "population_july1_2025_est": 172799
+  },
+  {
+   "county": "Jackson",
+   "county_seat": "Marianna",
+   "population_july1_2025_est": 49629
+  },
+  {
+   "county": "Jefferson",
+   "county_seat": "Monticello",
+   "population_july1_2025_est": 16007
+  },
+  {
+   "county": "Lafayette",
+   "county_seat": "Mayo",
+   "population_july1_2025_est": 8792
+  },
+  {
+   "county": "Lake",
+   "county_seat": "Tavares",
+   "population_july1_2025_est": 456068
+  },
+  {
+   "county": "Lee",
+   "county_seat": "Fort Myers",
+   "population_july1_2025_est": 875607
+  },
+  {
+   "county": "Leon",
+   "county_seat": "Tallahassee",
+   "population_july1_2025_est": 299048
+  },
+  {
+   "county": "Levy",
+   "county_seat": "Bronson",
+   "population_july1_2025_est": 48520
+  },
+  {
+   "county": "Liberty",
+   "county_seat": "Bristol",
+   "population_july1_2025_est": 8035
+  },
+  {
+   "county": "Madison",
+   "county_seat": "Madison",
+   "population_july1_2025_est": 18759
+  },
+  {
+   "county": "Manatee",
+   "county_seat": "Bradenton",
+   "population_july1_2025_est": 468200
+  },
+  {
+   "county": "Marion",
+   "county_seat": "Ocala",
+   "population_july1_2025_est": 442660
+  },
+  {
+   "county": "Martin",
+   "county_seat": "Stuart",
+   "population_july1_2025_est": 166272
+  },
+  {
+   "county": "Miami-Dade",
+   "county_seat": "Miami",
+   "population_july1_2025_est": 2802029
+  },
+  {
+   "county": "Monroe",
+   "county_seat": "Key West",
+   "population_july1_2025_est": 80406
+  },
+  {
+   "county": "Nassau",
+   "county_seat": "Fernandina Beach",
+   "population_july1_2025_est": 106879
+  },
+  {
+   "county": "Okaloosa",
+   "county_seat": "Crestview",
+   "population_july1_2025_est": 221810
+  },
+  {
+   "county": "Okeechobee",
+   "county_seat": "Okeechobee",
+   "population_july1_2025_est": 42608
+  },
+  {
+   "county": "Orange",
+   "county_seat": "Orlando",
+   "population_july1_2025_est": 1528002
+  },
+  {
+   "county": "Osceola",
+   "county_seat": "Kissimmee",
+   "population_july1_2025_est": 481718
+  },
+  {
+   "county": "Palm Beach",
+   "county_seat": "West Palm Beach",
+   "population_july1_2025_est": 1575726
+  },
+  {
+   "county": "Pasco",
+   "county_seat": "Dade City",
+   "population_july1_2025_est": 674516
+  },
+  {
+   "county": "Pinellas",
+   "county_seat": "Clearwater",
+   "population_july1_2025_est": 948563
+  },
+  {
+   "county": "Polk",
+   "county_seat": "Bartow",
+   "population_july1_2025_est": 874790
+  },
+  {
+   "county": "Putnam",
+   "county_seat": "Palatka",
+   "population_july1_2025_est": 77734
+  },
+  {
+   "county": "St. Johns",
+   "county_seat": "St. Augustine",
+   "population_july1_2025_est": 346328
+  },
+  {
+   "county": "St. Lucie",
+   "county_seat": "Fort Pierce",
+   "population_july1_2025_est": 402449
+  },
+  {
+   "county": "Santa Rosa",
+   "county_seat": "Milton",
+   "population_july1_2025_est": 211115
+  },
+  {
+   "county": "Sarasota",
+   "county_seat": "Sarasota",
+   "population_july1_2025_est": 479958
+  },
+  {
+   "county": "Seminole",
+   "county_seat": "Sanford",
+   "population_july1_2025_est": 491884
+  },
+  {
+   "county": "Sumter",
+   "county_seat": "Bushnell",
+   "population_july1_2025_est": 157772
+  },
+  {
+   "county": "Suwannee",
+   "county_seat": "Live Oak",
+   "population_july1_2025_est": 48149
+  },
+  {
+   "county": "Taylor",
+   "county_seat": "Perry",
+   "population_july1_2025_est": 21210
+  },
+  {
+   "county": "Union",
+   "county_seat": "Lake Butler",
+   "population_july1_2025_est": 16250
+  },
+  {
+   "county": "Volusia",
+   "county_seat": "DeLand",
+   "population_july1_2025_est": 606573
+  },
+  {
+   "county": "Wakulla",
+   "county_seat": "Crawfordville",
+   "population_july1_2025_est": 38089
+  },
+  {
+   "county": "Walton",
+   "county_seat": "DeFuniak Springs",
+   "population_july1_2025_est": 93288
+  },
+  {
+   "county": "Washington",
+   "county_seat": "Chipley",
+   "population_july1_2025_est": 26695
+  }
+ ],
+ "courts": {
+  "supreme_court_justices": 7,
+  "district_courts_of_appeal": 6,
+  "circuit_courts": 20,
+  "county_courts": 67,
+  "flag": "Judge counts as of 2024-06-30 in official summary found; not published on page pending current verification"
+ }
+}
