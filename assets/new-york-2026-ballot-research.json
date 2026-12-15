@@ -1,0 +1,79 @@
+{
+ "state": "New York",
+ "election": "2026-11-03",
+ "certified": "2026-12-09",
+ "certifying_body": "New York State Board of Canvassers",
+ "signed_certification_page_visually_confirmed": false,
+ "ballots_counted_approx": 6380000,
+ "statewide": [
+  {
+   "office": "Governor/Lt Governor",
+   "winner": "Kathy C. Hochul / Adrienne E. Adams (D/WF)",
+   "votes": 3795641,
+   "pct": 60.2,
+   "runner_up": "Bruce A. Blakeman / Todd Hood (R/C)",
+   "runner_votes": 2499721,
+   "runner_pct": 39.6
+  },
+  {
+   "office": "Attorney General",
+   "winner": "Letitia A. James (D)",
+   "votes": 3774469,
+   "pct": 60.6,
+   "runner_up": "Saritha Komatireddy (R)",
+   "runner_votes": 2451589,
+   "runner_pct": 39.3,
+   "flag": "from compilation of BOE certified workbook; re-pull row before publishing"
+  },
+  {
+   "office": "Comptroller",
+   "winner": "Thomas P. DiNapoli (D)",
+   "votes": 4021252,
+   "pct": 64.9,
+   "runner_up": "Joseph Hernandez (R)",
+   "runner_votes": 2167081,
+   "runner_pct": 35.0,
+   "flag": "from compilation of BOE certified workbook; re-pull row before publishing"
+  }
+ ],
+ "us_house": {
+  "seats": 26,
+  "D": 20,
+  "R": 6,
+  "was": "19D-7R",
+  "flip": "NY-17 Conley (D) over Lawler (R) 168457-148867 certified",
+  "closest": "NY-21 Constantino (R) 142858 (49.03%) over Gendebien (D) 139002 (47.97%)"
+ },
+ "us_senate": {
+  "on_ballot_2026": false,
+  "senators": [
+   "Charles E. Schumer (D, next 2028)",
+   "Kirsten E. Gillibrand (D, next 2030)"
+  ]
+ },
+ "legislature_elected": {
+  "senate": {
+   "D": 48,
+   "R": 15,
+   "seats": 63
+  },
+  "assembly": {
+   "D": 111,
+   "R": 39,
+   "seats": 150
+  }
+ },
+ "statewide_propositions_2026": 0,
+ "nyc_charter_questions": {
+  "count": 5,
+  "all_passed": true,
+  "approx_yes_pct": [
+   63,
+   62,
+   66,
+   68,
+   73
+  ],
+  "flag": "rounded; exact counts from NYC canvass before publishing precise figures"
+ }
+}

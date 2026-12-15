@@ -1,0 +1,40 @@
+{
+ "state": "New York",
+ "legislature": "207th (2027-28)",
+ "term_begins": "2027-01-01",
+ "convenes": "2027-01-06",
+ "senate": {
+  "seats": 63,
+  "elected": {
+   "D": 48,
+   "R": 15
+  },
+  "opens": {
+   "D": 47,
+   "R": 15,
+   "vacant": 1
+  },
+  "vacancy": "SD35, Andrea Stewart-Cousins died 2026-11-27 after re-election; special election date not announced as of 2026-12-14",
+  "two_thirds": 42
+ },
+ "assembly": {
+  "seats": 150,
+  "elected": {
+   "D": 111,
+   "R": 39
+  },
+  "opens": {
+   "D": 111,
+   "R": 39
+  },
+  "two_thirds": 100
+ },
+ "leadership": {
+  "senate_majority_leader": "Shelley B. Mayer (D, SD37), chosen by conference 2026-12-04, formal vote expected 2027-01-06",
+  "senate_minority_leader": "Robert G. Ortt (R), per 206th listing, re-confirm",
+  "assembly_speaker": "Carl E. Heastie (D)",
+  "assembly_majority_leader": "Catalina Cruz (D, AD39), appointed 2026-12-07",
+  "assembly_minority_leader": null
+ },
+ "full_roster_status": "WITHHELD until nysenate.gov/nyassembly.gov post official 207th directories (still 206th as of 2026-12-14); winners established by BOE certified results 2026-12-09"
+}

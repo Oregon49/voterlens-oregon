@@ -1,0 +1,319 @@
+{
+ "state": "New York",
+ "count": 62,
+ "population_source": "U.S. Census Bureau Vintage 2025 estimates, July 1, 2025",
+ "state_population_est": 20002427,
+ "county_sum": 20002427,
+ "counties": [
+  {
+   "county": "Albany",
+   "seat": "Albany",
+   "population_2025_est": 321225
+  },
+  {
+   "county": "Allegany",
+   "seat": "Belmont",
+   "population_2025_est": 46800
+  },
+  {
+   "county": "Bronx",
+   "seat": "none \u2014 NYC borough (The Bronx)",
+   "population_2025_est": 1406332
+  },
+  {
+   "county": "Broome",
+   "seat": "Binghamton",
+   "population_2025_est": 195736
+  },
+  {
+   "county": "Cattaraugus",
+   "seat": "Little Valley",
+   "population_2025_est": 75390
+  },
+  {
+   "county": "Cayuga",
+   "seat": "Auburn",
+   "population_2025_est": 74365
+  },
+  {
+   "county": "Chautauqua",
+   "seat": "Mayville",
+   "population_2025_est": 124126
+  },
+  {
+   "county": "Chemung",
+   "seat": "Elmira",
+   "population_2025_est": 80415
+  },
+  {
+   "county": "Chenango",
+   "seat": "Norwich",
+   "population_2025_est": 45715
+  },
+  {
+   "county": "Clinton",
+   "seat": "Plattsburgh",
+   "population_2025_est": 78138
+  },
+  {
+   "county": "Columbia",
+   "seat": "Hudson",
+   "population_2025_est": 60168
+  },
+  {
+   "county": "Cortland",
+   "seat": "Cortland",
+   "population_2025_est": 45850
+  },
+  {
+   "county": "Delaware",
+   "seat": "Delhi",
+   "population_2025_est": 44305
+  },
+  {
+   "county": "Dutchess",
+   "seat": "Poughkeepsie",
+   "population_2025_est": 300708
+  },
+  {
+   "county": "Erie",
+   "seat": "Buffalo",
+   "population_2025_est": 946741
+  },
+  {
+   "county": "Essex",
+   "seat": "Elizabethtown",
+   "population_2025_est": 36438
+  },
+  {
+   "county": "Franklin",
+   "seat": "Malone",
+   "population_2025_est": 46500
+  },
+  {
+   "county": "Fulton",
+   "seat": "Johnstown",
+   "population_2025_est": 52216
+  },
+  {
+   "county": "Genesee",
+   "seat": "Batavia",
+   "population_2025_est": 58416
+  },
+  {
+   "county": "Greene",
+   "seat": "Catskill",
+   "population_2025_est": 47238
+  },
+  {
+   "county": "Hamilton",
+   "seat": "Lake Pleasant",
+   "population_2025_est": 5006
+  },
+  {
+   "county": "Herkimer",
+   "seat": "Herkimer",
+   "population_2025_est": 59219
+  },
+  {
+   "county": "Jefferson",
+   "seat": "Watertown",
+   "population_2025_est": 111540
+  },
+  {
+   "county": "Kings",
+   "seat": "none \u2014 NYC borough (Brooklyn)",
+   "population_2025_est": 2653963
+  },
+  {
+   "county": "Lewis",
+   "seat": "Lowville",
+   "population_2025_est": 26479
+  },
+  {
+   "county": "Livingston",
+   "seat": "Geneseo",
+   "population_2025_est": 61438
+  },
+  {
+   "county": "Madison",
+   "seat": "Wampsville",
+   "population_2025_est": 67120
+  },
+  {
+   "county": "Monroe",
+   "seat": "Rochester",
+   "population_2025_est": 750506
+  },
+  {
+   "county": "Montgomery",
+   "seat": "Fonda",
+   "population_2025_est": 50046
+  },
+  {
+   "county": "Nassau",
+   "seat": "Mineola",
+   "population_2025_est": 1398939
+  },
+  {
+   "county": "New York",
+   "seat": "none \u2014 NYC borough (Manhattan)",
+   "population_2025_est": 1664862
+  },
+  {
+   "county": "Niagara",
+   "seat": "Lockport",
+   "population_2025_est": 208912
+  },
+  {
+   "county": "Oneida",
+   "seat": "Utica",
+   "population_2025_est": 226392
+  },
+  {
+   "county": "Onondaga",
+   "seat": "Syracuse",
+   "population_2025_est": 466584
+  },
+  {
+   "county": "Ontario",
+   "seat": "Canandaigua",
+   "population_2025_est": 113130
+  },
+  {
+   "county": "Orange",
+   "seat": "Goshen",
+   "population_2025_est": 417669
+  },
+  {
+   "county": "Orleans",
+   "seat": "Albion",
+   "population_2025_est": 39825
+  },
+  {
+   "county": "Oswego",
+   "seat": "Oswego",
+   "population_2025_est": 118569
+  },
+  {
+   "county": "Otsego",
+   "seat": "Cooperstown",
+   "population_2025_est": 60589
+  },
+  {
+   "county": "Putnam",
+   "seat": "Carmel Hamlet",
+   "population_2025_est": 99028
+  },
+  {
+   "county": "Queens",
+   "seat": "none \u2014 NYC borough (Queens)",
+   "population_2025_est": 2358182
+  },
+  {
+   "county": "Rensselaer",
+   "seat": "Troy",
+   "population_2025_est": 160510
+  },
+  {
+   "county": "Richmond",
+   "seat": "none \u2014 NYC borough (Staten Island)",
+   "population_2025_est": 501290
+  },
+  {
+   "county": "Rockland",
+   "seat": "New City",
+   "population_2025_est": 357397
+  },
+  {
+   "county": "St. Lawrence",
+   "seat": "Canton",
+   "population_2025_est": 105488
+  },
+  {
+   "county": "Saratoga",
+   "seat": "Ballston Spa",
+   "population_2025_est": 241343
+  },
+  {
+   "county": "Schenectady",
+   "seat": "Schenectady",
+   "population_2025_est": 162581
+  },
+  {
+   "county": "Schoharie",
+   "seat": "Schoharie",
+   "population_2025_est": 30176
+  },
+  {
+   "county": "Schuyler",
+   "seat": "Watkins Glen",
+   "population_2025_est": 16924
+  },
+  {
+   "county": "Seneca",
+   "seat": "Waterloo",
+   "population_2025_est": 32883
+  },
+  {
+   "county": "Steuben",
+   "seat": "Bath",
+   "population_2025_est": 91855
+  },
+  {
+   "county": "Suffolk",
+   "seat": "Riverhead",
+   "population_2025_est": 1546090
+  },
+  {
+   "county": "Sullivan",
+   "seat": "Monticello",
+   "population_2025_est": 80586
+  },
+  {
+   "county": "Tioga",
+   "seat": "Owego",
+   "population_2025_est": 47453
+  },
+  {
+   "county": "Tompkins",
+   "seat": "Ithaca",
+   "population_2025_est": 104047
+  },
+  {
+   "county": "Ulster",
+   "seat": "Kingston",
+   "population_2025_est": 183330
+  },
+  {
+   "county": "Warren",
+   "seat": "Queensbury",
+   "population_2025_est": 65020
+  },
+  {
+   "county": "Washington",
+   "seat": "Fort Edward",
+   "population_2025_est": 59353
+  },
+  {
+   "county": "Wayne",
+   "seat": "Lyons",
+   "population_2025_est": 91250
+  },
+  {
+   "county": "Westchester",
+   "seat": "White Plains",
+   "population_2025_est": 1015743
+  },
+  {
+   "county": "Wyoming",
+   "seat": "Warsaw",
+   "population_2025_est": 39741
+  },
+  {
+   "county": "Yates",
+   "seat": "Penn Yan",
+   "population_2025_est": 24547
+  }
+ ]
+}
