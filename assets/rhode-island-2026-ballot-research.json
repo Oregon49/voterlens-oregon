@@ -1,0 +1,121 @@
+{
+  "state": "Rhode Island",
+  "election": "2026-11-03",
+  "certified": "2026-11-24",
+  "official_results_updated": "2026-11-25",
+  "signed_certification_page_visually_confirmed": false,
+  "turnout": {
+    "ballots_cast": 365493,
+    "registered_voters": 794266,
+    "percent": 46
+  },
+  "federal": {
+    "us_senate": {
+      "winner": "John F. Reed",
+      "party": "D",
+      "votes": 240707,
+      "percent": 66.78,
+      "runner_up": "Raymond T. McKay (R) 105,459 (29.26%)",
+      "other_senator_not_on_ballot": "Sheldon Whitehouse (D), next up 2030"
+    },
+    "us_house_1": {
+      "winner": "Gabriel Amo",
+      "party": "D",
+      "votes": 112112,
+      "percent": 68.59
+    },
+    "us_house_2": {
+      "winner": "Seth Magaziner",
+      "party": "D",
+      "votes": 121027,
+      "percent": 61.92
+    }
+  },
+  "statewide": {
+    "governor": {
+      "winner": "Helena Buonanno Foulkes",
+      "party": "D",
+      "votes": 207600,
+      "percent": 57.71,
+      "takes_office": "2027-01-05"
+    },
+    "lieutenant_governor": {
+      "winner": "Sabina Matos",
+      "party": "D",
+      "votes": 211626,
+      "percent": 59.35
+    },
+    "secretary_of_state": {
+      "winner": "Gregg M. Amore",
+      "party": "D",
+      "votes": 275571,
+      "percent": 95.7,
+      "note": "unopposed except write-ins"
+    },
+    "attorney_general": {
+      "winner": "Kimberly Ahern",
+      "party": "D",
+      "votes": 234202,
+      "percent": 66.35
+    },
+    "general_treasurer": {
+      "winner": "James A. Diossa",
+      "party": "D",
+      "votes": 229097,
+      "percent": 65.24
+    }
+  },
+  "general_assembly": {
+    "senate": {
+      "D": 36,
+      "R": 2
+    },
+    "house": {
+      "D": 66,
+      "R": 8,
+      "I": 1
+    },
+    "new_members": {
+      "senate": 2,
+      "house": 12
+    }
+  },
+  "bond_questions": [
+    {
+      "n": 1,
+      "title": "Higher education facilities",
+      "amount": 275000000,
+      "result": "passed",
+      "approve_percent_approx": 60.0
+    },
+    {
+      "n": 2,
+      "title": "Housing and homeownership",
+      "amount": 120000000,
+      "result": "passed",
+      "approve_percent_approx": 61.3
+    },
+    {
+      "n": 3,
+      "title": "Economic development",
+      "amount": 100000000,
+      "result": "failed",
+      "approve_percent_approx": 47.7
+    },
+    {
+      "n": 4,
+      "title": "Cultural economy / State History Center",
+      "amount": 50000000,
+      "result": "failed",
+      "approve_percent_approx": 49.4
+    },
+    {
+      "n": 5,
+      "title": "Green economy / environment and watershed",
+      "amount": 55000000,
+      "result": "passed",
+      "approve_percent_approx": 67.1
+    }
+  ],
+  "bond_counts_note": "Exact approve/reject counts differ slightly between pre/post-certification snapshots; percentages agree to 0.1pt. Counts withheld pending certified canvass read."
+}

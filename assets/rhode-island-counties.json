@@ -1,0 +1,48 @@
+{
+  "state": "Rhode Island",
+  "county_count": 5,
+  "county_government": false,
+  "county_government_note": "No governmental functions since 1846 other than court-administrative and sheriff/corrections boundaries; 8 cities + 31 towns provide local government.",
+  "population_basis": "2020 Census, April 1, 2020 (U.S. Census Bureau QuickFacts)",
+  "counties": [
+    {
+      "name": "Bristol",
+      "county_town_historic": "Bristol",
+      "population_2020": 50793,
+      "court_jurisdiction": "Providence/Bristol (Licht/Garrahy, Providence)"
+    },
+    {
+      "name": "Kent",
+      "county_town_historic": "East Greenwich",
+      "population_2020": 170363,
+      "court_jurisdiction": "Kent (Noel, Warwick)"
+    },
+    {
+      "name": "Newport",
+      "county_town_historic": "Newport",
+      "population_2020": 85643,
+      "court_jurisdiction": "Newport (Murray, Newport)"
+    },
+    {
+      "name": "Providence",
+      "county_town_historic": "Providence",
+      "population_2020": 660741,
+      "court_jurisdiction": "Providence/Bristol (Licht/Garrahy, Providence)"
+    },
+    {
+      "name": "Washington",
+      "county_town_historic": "South Kingstown (Wakefield)",
+      "population_2020": 129839,
+      "court_jurisdiction": "Washington (McGrath, Wakefield)"
+    }
+  ],
+  "courts": [
+    "Supreme Court (5 justices, life tenure during good behavior)",
+    "Superior Court (4 jurisdictions: Providence/Bristol, Kent, Newport, Washington)",
+    "Family Court",
+    "District Court",
+    "Workers' Compensation Court",
+    "Rhode Island Traffic Tribunal",
+    "plus local probate/municipal courts"
+  ]
+}
