@@ -1,0 +1,47 @@
+{
+ "state": "Indiana",
+ "election": "2026-11-03",
+ "researched": "2026-12-14",
+ "status_caveat": "Election Division portal: final, subject to pending local recounts/special elections; some secondary sources still say unofficial/not yet certified",
+ "governor": "No 2026 race; Braun/Beckwith (R) elected 2024, next 2028",
+ "us_senate": "No 2026 race; Young next 2028, Banks next 2030",
+ "us_house": {
+  "tally": {
+   "R": 6,
+   "D": 3
+  },
+  "winners": [
+   "Frank J. Mrvan (D)",
+   "Rudy Yakym (R)",
+   "Marlin A. Stutzman (R)",
+   "Jim Baird (R)",
+   "J.D. Ford (D) - flip",
+   "Jefferson Shreve (R)",
+   "Andre Carson (D)",
+   "Mark Messmer (R)",
+   "Erin Houchin (R)"
+  ]
+ },
+ "statewide": {
+  "secretary_of_state": "Beau Bayh (D) 1,007,815 over Max Engling (R) 829,083",
+  "comptroller": "Jessica Bailey (D) 959,833 over Elise Nieshalla (R) 909,968",
+  "treasurer": "Daniel Elliott (R) 980,239 over Coumba Kebe (D) 941,117"
+ },
+ "amendments": [
+  {
+   "question": 1,
+   "topic": "Bail (Art. 1 Sec. 17)",
+   "yes": 1063872,
+   "no": 759197,
+   "result": "approved"
+  },
+  {
+   "question": 2,
+   "topic": "City/town court judge residency (Art. 6 Sec. 6)",
+   "yes": 1140452,
+   "no": 682912,
+   "result": "approved"
+  }
+ ],
+ "retention": "Kenworthy, DeBoer, Felix (Court of Appeals) and McAdam (Tax Court) all retained"
+}

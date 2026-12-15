@@ -1,0 +1,374 @@
+{
+ "state": "Indiana",
+ "counties": [
+  {
+   "county": "Adams",
+   "seat": "Decatur"
+  },
+  {
+   "county": "Allen",
+   "seat": "Fort Wayne"
+  },
+  {
+   "county": "Bartholomew",
+   "seat": "Columbus"
+  },
+  {
+   "county": "Benton",
+   "seat": "Fowler"
+  },
+  {
+   "county": "Blackford",
+   "seat": "Hartford City"
+  },
+  {
+   "county": "Boone",
+   "seat": "Lebanon"
+  },
+  {
+   "county": "Brown",
+   "seat": "Nashville"
+  },
+  {
+   "county": "Carroll",
+   "seat": "Delphi"
+  },
+  {
+   "county": "Cass",
+   "seat": "Logansport"
+  },
+  {
+   "county": "Clark",
+   "seat": "Jeffersonville"
+  },
+  {
+   "county": "Clay",
+   "seat": "Brazil"
+  },
+  {
+   "county": "Clinton",
+   "seat": "Frankfort"
+  },
+  {
+   "county": "Crawford",
+   "seat": "English"
+  },
+  {
+   "county": "Daviess",
+   "seat": "Washington"
+  },
+  {
+   "county": "Dearborn",
+   "seat": "Lawrenceburg"
+  },
+  {
+   "county": "Decatur",
+   "seat": "Greensburg"
+  },
+  {
+   "county": "DeKalb",
+   "seat": "Auburn"
+  },
+  {
+   "county": "Delaware",
+   "seat": "Muncie"
+  },
+  {
+   "county": "Dubois",
+   "seat": "Jasper"
+  },
+  {
+   "county": "Elkhart",
+   "seat": "Goshen"
+  },
+  {
+   "county": "Fayette",
+   "seat": "Connersville"
+  },
+  {
+   "county": "Floyd",
+   "seat": "New Albany"
+  },
+  {
+   "county": "Fountain",
+   "seat": "Covington"
+  },
+  {
+   "county": "Franklin",
+   "seat": "Brookville"
+  },
+  {
+   "county": "Fulton",
+   "seat": "Rochester"
+  },
+  {
+   "county": "Gibson",
+   "seat": "Princeton"
+  },
+  {
+   "county": "Grant",
+   "seat": "Marion"
+  },
+  {
+   "county": "Greene",
+   "seat": "Bloomfield"
+  },
+  {
+   "county": "Hamilton",
+   "seat": "Noblesville"
+  },
+  {
+   "county": "Hancock",
+   "seat": "Greenfield"
+  },
+  {
+   "county": "Harrison",
+   "seat": "Corydon"
+  },
+  {
+   "county": "Hendricks",
+   "seat": "Danville"
+  },
+  {
+   "county": "Henry",
+   "seat": "New Castle"
+  },
+  {
+   "county": "Howard",
+   "seat": "Kokomo"
+  },
+  {
+   "county": "Huntington",
+   "seat": "Huntington"
+  },
+  {
+   "county": "Jackson",
+   "seat": "Brownstown"
+  },
+  {
+   "county": "Jasper",
+   "seat": "Rensselaer"
+  },
+  {
+   "county": "Jay",
+   "seat": "Portland"
+  },
+  {
+   "county": "Jefferson",
+   "seat": "Madison"
+  },
+  {
+   "county": "Jennings",
+   "seat": "Vernon"
+  },
+  {
+   "county": "Johnson",
+   "seat": "Franklin"
+  },
+  {
+   "county": "Knox",
+   "seat": "Vincennes"
+  },
+  {
+   "county": "Kosciusko",
+   "seat": "Warsaw"
+  },
+  {
+   "county": "LaGrange",
+   "seat": "LaGrange"
+  },
+  {
+   "county": "Lake",
+   "seat": "Crown Point"
+  },
+  {
+   "county": "LaPorte",
+   "seat": "La Porte"
+  },
+  {
+   "county": "Lawrence",
+   "seat": "Bedford"
+  },
+  {
+   "county": "Madison",
+   "seat": "Anderson"
+  },
+  {
+   "county": "Marion",
+   "seat": "Indianapolis"
+  },
+  {
+   "county": "Marshall",
+   "seat": "Plymouth"
+  },
+  {
+   "county": "Martin",
+   "seat": "Shoals"
+  },
+  {
+   "county": "Miami",
+   "seat": "Peru"
+  },
+  {
+   "county": "Monroe",
+   "seat": "Bloomington"
+  },
+  {
+   "county": "Montgomery",
+   "seat": "Crawfordsville"
+  },
+  {
+   "county": "Morgan",
+   "seat": "Martinsville"
+  },
+  {
+   "county": "Newton",
+   "seat": "Kentland"
+  },
+  {
+   "county": "Noble",
+   "seat": "Albion"
+  },
+  {
+   "county": "Ohio",
+   "seat": "Rising Sun"
+  },
+  {
+   "county": "Orange",
+   "seat": "Paoli"
+  },
+  {
+   "county": "Owen",
+   "seat": "Spencer"
+  },
+  {
+   "county": "Parke",
+   "seat": "Rockville"
+  },
+  {
+   "county": "Perry",
+   "seat": "Tell City"
+  },
+  {
+   "county": "Pike",
+   "seat": "Petersburg"
+  },
+  {
+   "county": "Porter",
+   "seat": "Valparaiso"
+  },
+  {
+   "county": "Posey",
+   "seat": "Mount Vernon"
+  },
+  {
+   "county": "Pulaski",
+   "seat": "Winamac"
+  },
+  {
+   "county": "Putnam",
+   "seat": "Greencastle"
+  },
+  {
+   "county": "Randolph",
+   "seat": "Winchester"
+  },
+  {
+   "county": "Ripley",
+   "seat": "Versailles"
+  },
+  {
+   "county": "Rush",
+   "seat": "Rushville"
+  },
+  {
+   "county": "St. Joseph",
+   "seat": "South Bend"
+  },
+  {
+   "county": "Scott",
+   "seat": "Scottsburg"
+  },
+  {
+   "county": "Shelby",
+   "seat": "Shelbyville"
+  },
+  {
+   "county": "Spencer",
+   "seat": "Rockport"
+  },
+  {
+   "county": "Starke",
+   "seat": "Knox"
+  },
+  {
+   "county": "Steuben",
+   "seat": "Angola"
+  },
+  {
+   "county": "Sullivan",
+   "seat": "Sullivan"
+  },
+  {
+   "county": "Switzerland",
+   "seat": "Vevay"
+  },
+  {
+   "county": "Tippecanoe",
+   "seat": "Lafayette"
+  },
+  {
+   "county": "Tipton",
+   "seat": "Tipton"
+  },
+  {
+   "county": "Union",
+   "seat": "Liberty"
+  },
+  {
+   "county": "Vanderburgh",
+   "seat": "Evansville"
+  },
+  {
+   "county": "Vermillion",
+   "seat": "Newport"
+  },
+  {
+   "county": "Vigo",
+   "seat": "Terre Haute"
+  },
+  {
+   "county": "Wabash",
+   "seat": "Wabash"
+  },
+  {
+   "county": "Warren",
+   "seat": "Williamsport"
+  },
+  {
+   "county": "Warrick",
+   "seat": "Boonville"
+  },
+  {
+   "county": "Washington",
+   "seat": "Salem"
+  },
+  {
+   "county": "Wayne",
+   "seat": "Richmond"
+  },
+  {
+   "county": "Wells",
+   "seat": "Bluffton"
+  },
+  {
+   "county": "White",
+   "seat": "Monticello"
+  },
+  {
+   "county": "Whitley",
+   "seat": "Columbia City"
+  }
+ ],
+ "researched": "2026-12-14"
+}
