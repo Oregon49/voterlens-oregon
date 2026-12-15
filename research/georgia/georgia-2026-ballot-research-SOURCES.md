@@ -7,3 +7,8 @@
 - No citizen initiative; amendment process Ga. Const. Art. X (2/3 each chamber = 120 House/38 Senate, voter majority, no gubernatorial veto): constitution text + Georgia Policy explainer.
 - Counties: 159 (O.C.G.A. 36-1-1); seats/2020 pop via Census PL 94-171 compilation (EarthMapped, updated Nov 23, 2026); Columbia seat de jure Appling/de facto Evans flagged.
 - Courts: Supreme 9, Appeals 15 (court-system descriptions, legis.ga.gov budget docs); circuits 49 (older) vs 51 (Judicial Council 2025 workload assessment) — conflict flagged, no single count asserted.
+
+## QA fix Dec 14, 2026
+- PSC added from SOS official results Nov 20: D3 Hubbard 2,340,871/56.40 over Johnson 1,809,600; D5 Edwards 2,299,962/55.33 over Tolbert 1,856,574; Dems 3-2 first since mid-1990s (Ballotpedia/Wikipedia/Brownstein cross-check; election-night totals differ, official used).
+- Judicial added: statewide nonpartisan May 19, 2026, none Nov 3; Supreme Warren 59.3/Bethel 51.1/Land unopposed; Appeals Brown 63.8/Gobeil 56.5/Doyle,Markle,Padgett unopposed (Ballotpedia certified + Wikipedia). Local judicial not compiled.
+- Signed page: SOS Nov 20 certification + signed-stacks photo in SOS social post located; signed page itself not visually confirmed - publish gate. HD151 runoff certification deadline ~Dec 18 not located.
