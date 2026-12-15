@@ -167,3 +167,12 @@ constitutional amendment was on the 2026 ballot.**
 - **2027 local/special-district elections** — none scheduled statewide in
   2027 except possible May town elections and special districts; not
   researched in detail.
+
+## Fix pass Dec 14, 2026 (QA ca-wy report, Wyoming section)
+- Signature distribution corrected to Wyo. Const. art. 3, §52(c) text (sos.wyo.gov/Forms/Publications/WYConstitution.pdf; sos.wyo.gov/Elections/Docs/Initiative_Process.pdf): 15% statewide AND 15% in each of at least 16 of 23 counties; same rule for referendum.
+- Chancery term: 6 years, W.S. 5-13-106 (wyoleg.gov SF0104 enrolled act; Justia 2025 statutes).
+- Circuit bench re-verified Dec 14, 2026: Judicial Council page (wyocourts.gov/committees-and-boards/wyoming-judicial-council/), 2026 State of the Judiciary address (wyocourts.gov/app/uploads/2026/02/2026-WY-State-of-the-Judiciary-Address.pdf), Governor appointment releases (govdelivery WYGOV / wyocourts.gov news): Lee ret. 12/20/2024→Forwood; Cundiff ret.→Bunting 1/2/2024; Christensen ret. 3/5/2025→Sweet; Bartlett ret. 2025→Steward; Corpening ret. 1/26/2026→Deering; Greer ret. 8/21/2026→Peterson; Bunting resigned eff. 9/16/2026→Kisling (Sept 2026); Jones resigned 3/7/2026→Stout 3/31/2026; Phillips retires 1/3/2027→Finkey 1/4/2027 (explains sample-ballot vs SOS summary discrepancy: retiring, not retained). Darrah current Park Co. circuit judge per Nov 23, 2026 JNC district-court finalist reporting.
+- District bench: Lavery retired Apr 18, 2026→Clark Stith; Froelicher resigns Jan 3, 2027→Mark Klaassen Jan 4, 2027 (governor.wyo.gov 10/30/2026).
+- Hill retained for regular 8-year term per official ballot wording; term ends 2035.
+- Signed canvass: official minutes/certification PDF exists at sos.wyo.gov/Elections/Docs/2026/Results/General/2026_General_State_Canvassing_Board_Minutes.pdf (certified Nov 10, 2026, corroborated by SOS homepage); text extraction returned no readable text Dec 14 — signed page still NOT visually confirmed. Publish gate remains.
+- Allan decision pending: whether the verified-but-incomplete circuit list + separated retired-names box may publish, or hold circuit names until complete bench roster verified.
