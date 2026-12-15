@@ -1,0 +1,187 @@
+{
+  "generated": "2026-12-14",
+  "population_series": "Census Bureau Vintage 2025 estimates, July 1, 2025, via secondary compilation (whichcounty.com, updated Nov 12, 2026); pull Census estimates directly before publishing. Largest Anchorage 287,155; smallest Yakutat 672.",
+  "note": "Alaska has no counties: 19 organized boroughs + 11 census areas in the Unorganized Borough = 30 county-equivalents. Census areas have no borough government or seat.",
+  "boroughs_and_census_areas": [
+    {
+      "name": "Aleutians East Borough",
+      "seat": "Sand Point",
+      "population": 3479,
+      "type": "organized borough"
+    },
+    {
+      "name": "Aleutians West Census Area",
+      "seat": "— (no borough government)",
+      "population": 5240,
+      "type": "census area"
+    },
+    {
+      "name": "Anchorage Municipality",
+      "seat": "Anchorage",
+      "population": 287155,
+      "type": "organized borough (unified city-borough)"
+    },
+    {
+      "name": "Bethel Census Area",
+      "seat": "— (no borough government)",
+      "population": 18391,
+      "type": "census area"
+    },
+    {
+      "name": "Bristol Bay Borough",
+      "seat": "Naknek",
+      "population": 847,
+      "type": "organized borough"
+    },
+    {
+      "name": "Chugach Census Area",
+      "seat": "— (no borough government)",
+      "population": 6553,
+      "type": "census area"
+    },
+    {
+      "name": "Copper River Census Area",
+      "seat": "— (no borough government)",
+      "population": 2666,
+      "type": "census area"
+    },
+    {
+      "name": "Denali Borough",
+      "seat": "Healy",
+      "population": 1616,
+      "type": "organized borough"
+    },
+    {
+      "name": "Dillingham Census Area",
+      "seat": "— (no borough government)",
+      "population": 4483,
+      "type": "census area"
+    },
+    {
+      "name": "Fairbanks North Star Borough",
+      "seat": "Fairbanks",
+      "population": 93972,
+      "type": "organized borough"
+    },
+    {
+      "name": "Haines Borough",
+      "seat": "Haines",
+      "population": 2068,
+      "type": "organized borough"
+    },
+    {
+      "name": "Hoonah-Angoon Census Area",
+      "seat": "— (no borough government)",
+      "population": 2271,
+      "type": "census area"
+    },
+    {
+      "name": "Juneau City and Borough",
+      "seat": "Juneau",
+      "population": 31609,
+      "type": "organized borough (unified city-borough)"
+    },
+    {
+      "name": "Kenai Peninsula Borough",
+      "seat": "Soldotna",
+      "population": 61951,
+      "type": "organized borough"
+    },
+    {
+      "name": "Ketchikan Gateway Borough",
+      "seat": "Ketchikan",
+      "population": 13549,
+      "type": "organized borough"
+    },
+    {
+      "name": "Kodiak Island Borough",
+      "seat": "Kodiak",
+      "population": 12387,
+      "type": "organized borough"
+    },
+    {
+      "name": "Kusilvak Census Area",
+      "seat": "— (no borough government)",
+      "population": 7932,
+      "type": "census area"
+    },
+    {
+      "name": "Lake and Peninsula Borough",
+      "seat": "King Salmon",
+      "population": 1357,
+      "type": "organized borough"
+    },
+    {
+      "name": "Matanuska-Susitna Borough",
+      "seat": "Palmer",
+      "population": 118666,
+      "type": "organized borough"
+    },
+    {
+      "name": "Nome Census Area",
+      "seat": "— (no borough government)",
+      "population": 9830,
+      "type": "census area"
+    },
+    {
+      "name": "North Slope Borough",
+      "seat": "Utqiaġvik",
+      "population": 10582,
+      "type": "organized borough"
+    },
+    {
+      "name": "Northwest Arctic Borough",
+      "seat": "Kotzebue",
+      "population": 7095,
+      "type": "organized borough"
+    },
+    {
+      "name": "Petersburg Borough",
+      "seat": "Petersburg",
+      "population": 3394,
+      "type": "organized borough"
+    },
+    {
+      "name": "Prince of Wales-Hyder Census Area",
+      "seat": "— (no borough government)",
+      "population": 5777,
+      "type": "census area"
+    },
+    {
+      "name": "Sitka City and Borough",
+      "seat": "Sitka",
+      "population": 8319,
+      "type": "organized borough"
+    },
+    {
+      "name": "Skagway Municipality",
+      "seat": "Skagway",
+      "population": 1104,
+      "type": "organized borough"
+    },
+    {
+      "name": "Southeast Fairbanks Census Area",
+      "seat": "— (no borough government)",
+      "population": 7270,
+      "type": "census area"
+    },
+    {
+      "name": "Wrangell City and Borough",
+      "seat": "Wrangell",
+      "population": 2007,
+      "type": "organized borough"
+    },
+    {
+      "name": "Yakutat City and Borough",
+      "seat": "Yakutat",
+      "population": 672,
+      "type": "organized borough"
+    },
+    {
+      "name": "Yukon-Koyukuk Census Area",
+      "seat": "— (no borough government)",
+      "population": 5028,
+      "type": "census area"
+    }
+  ]
+}

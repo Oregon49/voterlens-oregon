@@ -1,0 +1,19 @@
+{
+  "generated": "2026-12-14",
+  "election_date": "2026-11-03",
+  "certification": "Certified Nov 23, 2026. 290,483 ballots of 605,433 registered (47.98%), 401/401 precincts. RCV tabulations Nov 18. Recounts HD6, HD29, HD30 Nov 30-Dec 2: no winner changed.",
+  "federal": "U.S. Senate: Peltola (D) 144,583 (50.14%) over Dan S. Sullivan (R) 132,022 (45.78%), majority of first choices, no RCV rounds. U.S. House: Begich (R) 136,402 first choices (47.52%) over Hill (NON) 119,899 (41.77%); won RCV final ~51.4%. FLAG: final-round vote totals differ between reports.",
+  "statewide": "Governor Kreiss-Tomkins (D)/Johnson (NON) 145,546 (51.09%) over Wilson/Shower (R) 79,363 (27.86%), Bronson/Church (R) 38,785, Taylor/English (R) 20,383. Sworn in Dec 7, 2026.",
+  "legislature": "Senate 11R-8D-1UND; House 16R-17D-7NON. Coalitions run both chambers (Senate 11-9, House 25-15). Closest: HD30 Massie over McCabe by 3 after recount (3,196-3,193); HD29 Nelson over Menard by 3 (3,135-3,132); HD6 Johnson over Vance certified by 59, recount margin reported 52 or 53 - FLAG.",
+  "ballot_measures": {
+    "passed": [
+      "BM1 (Aug 18 primary) campaign contribution limits 72.20% (117,962-45,418)",
+      "BM3 only U.S. citizens may vote 68.23% (188,132-87,599)"
+    ],
+    "failed": [
+      "BM2 repeal top-four/RCV system: Yes 46.18% (127,090) No 53.82% (148,104) official; some press said 52.83% No - FLAG"
+    ]
+  },
+  "judicial": "21 retention votes, 19 retained incl. Supreme Court Justice Pate 60.22% yes. Not retained: Lawson (JD3 Superior, 41.12% yes), Fallon (JD3 District, 40.08% yes); seats vacant Feb 1, 2027.",
+  "sources_file": "assets/alaska-2026-ballot-research-SOURCES.md"
+}

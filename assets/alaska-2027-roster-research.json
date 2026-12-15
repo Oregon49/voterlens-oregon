@@ -1,0 +1,337 @@
+{
+  "generated": "2026-12-14",
+  "election_date": "2026-11-03",
+  "session": "35th Legislature convenes Jan 19, 2027. Senate 20 (4-year terms, half elected 2026: districts A,C,E,G,I,K,M,O,Q,S); House 40 (2-year terms, all elected 2026).",
+  "certification": "Division of Elections certified Nov 23, 2026; ranked-choice tabulations Nov 18; recounts HD6/HD29/HD30 Nov 30-Dec 2 changed no winner. FLAG: signed certification page not visually confirmed.",
+  "summary": {
+    "senate": "11R-8D-1UND",
+    "house": "16R-17D-7NON",
+    "total_seats": 60,
+    "coalitions": "Senate majority coalition 11 (Giessel R president, Stutes R majority leader, 8D, Edgmon UND) vs 9R minority (Bjorkman). House coalition 25 (Schrage NON speaker, Kopp R majority leader; reported 17D+7NON+1R) vs 15R."
+  },
+  "vacancies": "None found as of Dec 14, 2026.",
+  "senate": [
+    {
+      "district": "A",
+      "name": "Bert Stedman",
+      "party": "R",
+      "status": "elected 2026"
+    },
+    {
+      "district": "B",
+      "name": "Jesse Kiehl",
+      "party": "D",
+      "status": "holdover, next election 2028"
+    },
+    {
+      "district": "C",
+      "name": "Louise Stutes",
+      "party": "R",
+      "status": "elected 2026"
+    },
+    {
+      "district": "D",
+      "name": "Jesse Bjorkman",
+      "party": "R",
+      "status": "holdover, next election 2028"
+    },
+    {
+      "district": "E",
+      "name": "Cathy Giessel",
+      "party": "R",
+      "status": "elected 2026"
+    },
+    {
+      "district": "F",
+      "name": "James Kaufman",
+      "party": "R",
+      "status": "holdover, next election 2028"
+    },
+    {
+      "district": "G",
+      "name": "Elvi Gray-Jackson",
+      "party": "D",
+      "status": "elected 2026"
+    },
+    {
+      "district": "H",
+      "name": "Matt Claman",
+      "party": "D",
+      "status": "holdover, next election 2028"
+    },
+    {
+      "district": "I",
+      "name": "Löki Gale Tobin",
+      "party": "D",
+      "status": "elected 2026"
+    },
+    {
+      "district": "J",
+      "name": "Forrest Dunbar",
+      "party": "D",
+      "status": "holdover, next election 2028"
+    },
+    {
+      "district": "K",
+      "name": "Bill Wielechowski",
+      "party": "D",
+      "status": "elected 2026"
+    },
+    {
+      "district": "L",
+      "name": "Kelly Merrick",
+      "party": "R",
+      "status": "holdover, next election 2028"
+    },
+    {
+      "district": "M",
+      "name": "Ryan Berry",
+      "party": "R",
+      "status": "elected 2026 (ranked-choice rounds)"
+    },
+    {
+      "district": "N",
+      "name": "Robert Yundt",
+      "party": "R",
+      "status": "holdover, next election 2028"
+    },
+    {
+      "district": "O",
+      "name": "George Rauscher",
+      "party": "R",
+      "status": "elected 2026 (ranked-choice rounds)"
+    },
+    {
+      "district": "P",
+      "name": "Scott Kawasaki",
+      "party": "D",
+      "status": "holdover, next election 2028"
+    },
+    {
+      "district": "Q",
+      "name": "Frank Tomaszewski",
+      "party": "R",
+      "status": "elected 2026"
+    },
+    {
+      "district": "R",
+      "name": "Mike Cronk",
+      "party": "R",
+      "status": "holdover, next election 2028"
+    },
+    {
+      "district": "S",
+      "name": "Bryce Edgmon",
+      "party": "UND",
+      "status": "elected 2026 (ranked-choice rounds)"
+    },
+    {
+      "district": "T",
+      "name": "Donald Olson",
+      "party": "D",
+      "status": "holdover, next election 2028"
+    }
+  ],
+  "house": [
+    {
+      "district": 1,
+      "name": "Jeremy Bynum",
+      "party": "R"
+    },
+    {
+      "district": 2,
+      "name": "Rebecca Himschoot",
+      "party": "NON"
+    },
+    {
+      "district": 3,
+      "name": "Andi Story",
+      "party": "D"
+    },
+    {
+      "district": 4,
+      "name": "Sara Hannan",
+      "party": "D"
+    },
+    {
+      "district": 5,
+      "name": "Kathy Simpler",
+      "party": "NON"
+    },
+    {
+      "district": 6,
+      "name": "Brent Johnson",
+      "party": "NON"
+    },
+    {
+      "district": 7,
+      "name": "Justin Ruffridge",
+      "party": "R"
+    },
+    {
+      "district": 8,
+      "name": "Bill Elam",
+      "party": "R"
+    },
+    {
+      "district": 9,
+      "name": "Ky Holland",
+      "party": "NON"
+    },
+    {
+      "district": 10,
+      "name": "Chuck Kopp",
+      "party": "R"
+    },
+    {
+      "district": 11,
+      "name": "Julie Coulombe",
+      "party": "R"
+    },
+    {
+      "district": 12,
+      "name": "Calvin Schrage",
+      "party": "NON"
+    },
+    {
+      "district": 13,
+      "name": "Lisa Keller",
+      "party": "D"
+    },
+    {
+      "district": 14,
+      "name": "Alyse Galvin",
+      "party": "NON"
+    },
+    {
+      "district": 15,
+      "name": "Denny Wells",
+      "party": "D"
+    },
+    {
+      "district": 16,
+      "name": "Carolyn Hall",
+      "party": "D"
+    },
+    {
+      "district": 17,
+      "name": "Zack Fields",
+      "party": "D"
+    },
+    {
+      "district": 18,
+      "name": "Cliff Groh",
+      "party": "D"
+    },
+    {
+      "district": 19,
+      "name": "Genevieve Mina",
+      "party": "D"
+    },
+    {
+      "district": 20,
+      "name": "Andrew Gray",
+      "party": "D"
+    },
+    {
+      "district": 21,
+      "name": "Donna Mears",
+      "party": "D"
+    },
+    {
+      "district": 22,
+      "name": "Ted Eischeid",
+      "party": "D"
+    },
+    {
+      "district": 23,
+      "name": "Jamie Allard",
+      "party": "R"
+    },
+    {
+      "district": 24,
+      "name": "Ken McCarty",
+      "party": "R"
+    },
+    {
+      "district": 25,
+      "name": "DeLena Johnson",
+      "party": "R"
+    },
+    {
+      "district": 26,
+      "name": "Steve St. Clair",
+      "party": "R"
+    },
+    {
+      "district": 27,
+      "name": "Jubilee Underwood",
+      "party": "R"
+    },
+    {
+      "district": 28,
+      "name": "Stephen Wright",
+      "party": "R"
+    },
+    {
+      "district": 29,
+      "name": "Garret Nelson",
+      "party": "R"
+    },
+    {
+      "district": 30,
+      "name": "Doug Massie",
+      "party": "R"
+    },
+    {
+      "district": 31,
+      "name": "Maxine Dibert",
+      "party": "D"
+    },
+    {
+      "district": 32,
+      "name": "Will Stapp",
+      "party": "R"
+    },
+    {
+      "district": 33,
+      "name": "Mike Prax",
+      "party": "R"
+    },
+    {
+      "district": 34,
+      "name": "Joy Cottle",
+      "party": "NON"
+    },
+    {
+      "district": 35,
+      "name": "Ashley Carrick",
+      "party": "D"
+    },
+    {
+      "district": 36,
+      "name": "Rebecca Schwanke",
+      "party": "R"
+    },
+    {
+      "district": 37,
+      "name": "Evelynn Trefon",
+      "party": "D"
+    },
+    {
+      "district": 38,
+      "name": "Nellie Jimmie",
+      "party": "D"
+    },
+    {
+      "district": 39,
+      "name": "Neal Foster",
+      "party": "D"
+    },
+    {
+      "district": 40,
+      "name": "Robyn Niayuq Frier",
+      "party": "D"
+    }
+  ]
+}
