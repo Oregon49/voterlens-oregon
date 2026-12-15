@@ -21,7 +21,7 @@
     [590,599,"MT","Montana"],[680,693,"NE","Nebraska"],[889,898,"NV","Nevada"],
     [30,38,"NH","New Hampshire"],[70,89,"NJ","New Jersey"],[870,884,"NM","New Mexico"],
     [100,149,"NY","New York"],[270,289,"NC","North Carolina"],[580,588,"ND","North Dakota"],
-    [430,458,"OH","Ohio"],[730,749,"OK","Oklahoma"],[970,979,"OR","Oregon"],
+    [430,458,"OH","Ohio"],[730,732,"OK","Oklahoma"],[733,733,"TX","Texas"],[734,749,"OK","Oklahoma"],[970,979,"OR","Oregon"],
     [150,196,"PA","Pennsylvania"],[28,29,"RI","Rhode Island"],[290,299,"SC","South Carolina"],
     [570,577,"SD","South Dakota"],[370,385,"TN","Tennessee"],[750,799,"TX","Texas"],
     [840,847,"UT","Utah"],[50,54,"VT","Vermont"],[55,55,"MA","Massachusetts"],[56,59,"VT","Vermont"],[220,246,"VA","Virginia"],
@@ -150,7 +150,11 @@
       }
       remember(st.code, zip);
       setStateParam(st.code);
-      if (PREVIEW[st.code]) {
+      if (!LIVE[st.code]) {
+        msg.innerHTML = "Your ZIP is in <strong>" + st.name + "</strong>. VoterLens covers the fifty states; " +
+          st.name + " voters use their state of residence ballot. Enter that ZIP, or " +
+          '<a href="#" id="vl-see-oregon">see how the Oregon ballot works</a>.';
+      } else if (PREVIEW[st.code]) {
         msg.innerHTML = "Your ZIP is in <strong>" + st.name + "</strong>. The " + st.name +
           " ballot is built and in preview, but it is not live yet &mdash; we won't show you a " +
           "half-finished ballot. Check back soon. " +
