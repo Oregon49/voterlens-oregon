@@ -1,0 +1,884 @@
+{
+  "generated": "2026-12-14",
+  "assembly": "2027-2028 North Carolina General Assembly",
+  "convenes": "2027-01-13 noon to organize; reconvenes 2027-01-27 (G.S. 120-11.1)",
+  "certification": "State Board of Elections certified Nov 24, 2026 (5-0), except HD-62 and DA District 21 under recount; HD-62 protest later withdrawn, Guilford County certified Headen, state supplemental canvass to follow; no explicit state-certification notice for HD-62 found Dec 14, 2026",
+  "composition": {
+    "senate": {
+      "R": 26,
+      "D": 24
+    },
+    "house": {
+      "D": 71,
+      "R": 48,
+      "U": 1
+    }
+  },
+  "pre_election": {
+    "senate": {
+      "R": 30,
+      "D": 20
+    },
+    "house": {
+      "R": 71,
+      "D": 47,
+      "U": 2
+    }
+  },
+  "tally": "computed in code from tables below; asserts 50 Senate (26R-24D), 120 House (71D-48R-1U)",
+  "senate": [
+    {
+      "district": 1,
+      "name": "Jerry Tillett",
+      "party": "R"
+    },
+    {
+      "district": 2,
+      "name": "Norman Sanderson",
+      "party": "R"
+    },
+    {
+      "district": 3,
+      "name": "Bob Brinson",
+      "party": "R"
+    },
+    {
+      "district": 4,
+      "name": "Jessica (Jess) Rivera",
+      "party": "D"
+    },
+    {
+      "district": 5,
+      "name": "Kandie D. Smith",
+      "party": "D"
+    },
+    {
+      "district": 6,
+      "name": "Michael Anthony Lazzara",
+      "party": "R"
+    },
+    {
+      "district": 7,
+      "name": "Jessica Bichler",
+      "party": "D"
+    },
+    {
+      "district": 8,
+      "name": "Bill Rabon",
+      "party": "R"
+    },
+    {
+      "district": 9,
+      "name": "Brent Jackson",
+      "party": "R"
+    },
+    {
+      "district": 10,
+      "name": "Benton Sawrey",
+      "party": "R"
+    },
+    {
+      "district": 11,
+      "name": "James D. Gailliard",
+      "party": "D"
+    },
+    {
+      "district": 12,
+      "name": "Jim Burgin",
+      "party": "R"
+    },
+    {
+      "district": 13,
+      "name": "Lisa Grafstein",
+      "party": "D"
+    },
+    {
+      "district": 14,
+      "name": "Dan Blue",
+      "party": "D"
+    },
+    {
+      "district": 15,
+      "name": "Jay J. Chaudhuri",
+      "party": "D"
+    },
+    {
+      "district": 16,
+      "name": "Gale Adcock",
+      "party": "D"
+    },
+    {
+      "district": 17,
+      "name": "Sydney Batch",
+      "party": "D"
+    },
+    {
+      "district": 18,
+      "name": "Haseeb Fatmi",
+      "party": "D"
+    },
+    {
+      "district": 19,
+      "name": "Val Applewhite",
+      "party": "D"
+    },
+    {
+      "district": 20,
+      "name": "Natalie S. Murdock",
+      "party": "D"
+    },
+    {
+      "district": 21,
+      "name": "Tom McInnis",
+      "party": "R"
+    },
+    {
+      "district": 22,
+      "name": "Sophia Chitlik",
+      "party": "D"
+    },
+    {
+      "district": 23,
+      "name": "Jonah Garson",
+      "party": "D"
+    },
+    {
+      "district": 24,
+      "name": "Danny Earl Britt, Jr.",
+      "party": "R"
+    },
+    {
+      "district": 25,
+      "name": "Amy Scott Galey",
+      "party": "R"
+    },
+    {
+      "district": 26,
+      "name": "Sam Page",
+      "party": "R"
+    },
+    {
+      "district": 27,
+      "name": "Michael K. Garrett",
+      "party": "D"
+    },
+    {
+      "district": 28,
+      "name": "Gladys A. Robinson",
+      "party": "D"
+    },
+    {
+      "district": 29,
+      "name": "Dave Craven",
+      "party": "R"
+    },
+    {
+      "district": 30,
+      "name": "Steve Jarvis",
+      "party": "R"
+    },
+    {
+      "district": 31,
+      "name": "Dana Caudill Jones",
+      "party": "R"
+    },
+    {
+      "district": 32,
+      "name": "Paul Lowe, Jr.",
+      "party": "D"
+    },
+    {
+      "district": 33,
+      "name": "Carl Ford",
+      "party": "R"
+    },
+    {
+      "district": 34,
+      "name": "April Cook",
+      "party": "D"
+    },
+    {
+      "district": 35,
+      "name": "Todd Johnson",
+      "party": "R"
+    },
+    {
+      "district": 36,
+      "name": "Eddie Settle",
+      "party": "R"
+    },
+    {
+      "district": 37,
+      "name": "Vickie Sawyer",
+      "party": "R"
+    },
+    {
+      "district": 38,
+      "name": "Mujtaba A. Mohammed",
+      "party": "D"
+    },
+    {
+      "district": 39,
+      "name": "DeAndrea Salvador",
+      "party": "D"
+    },
+    {
+      "district": 40,
+      "name": "Joyce Waddell",
+      "party": "D"
+    },
+    {
+      "district": 41,
+      "name": "Caleb Theodros",
+      "party": "D"
+    },
+    {
+      "district": 42,
+      "name": "Woodson Bradley",
+      "party": "D"
+    },
+    {
+      "district": 43,
+      "name": "Brad Overcash",
+      "party": "R"
+    },
+    {
+      "district": 44,
+      "name": "Ted Alexander",
+      "party": "R"
+    },
+    {
+      "district": 45,
+      "name": "Mark Hollo",
+      "party": "R"
+    },
+    {
+      "district": 46,
+      "name": "Warren Daniel",
+      "party": "R"
+    },
+    {
+      "district": 47,
+      "name": "Ralph Hise",
+      "party": "R"
+    },
+    {
+      "district": 48,
+      "name": "Tim Moffitt",
+      "party": "R"
+    },
+    {
+      "district": 49,
+      "name": "Julie Mayfield",
+      "party": "D"
+    },
+    {
+      "district": 50,
+      "name": "Kevin Corbin",
+      "party": "R"
+    }
+  ],
+  "house": [
+    {
+      "district": 1,
+      "name": "Edward C. Goodwin",
+      "party": "R"
+    },
+    {
+      "district": 2,
+      "name": "Ray Jeffers",
+      "party": "D"
+    },
+    {
+      "district": 3,
+      "name": "Steve Tyson",
+      "party": "R"
+    },
+    {
+      "district": 4,
+      "name": "Jimmy Dixon",
+      "party": "R"
+    },
+    {
+      "district": 5,
+      "name": "Sam Davis III",
+      "party": "D"
+    },
+    {
+      "district": 6,
+      "name": "Joe Pike",
+      "party": "R"
+    },
+    {
+      "district": 7,
+      "name": "Mark Speed",
+      "party": "D"
+    },
+    {
+      "district": 8,
+      "name": "Gloristine Brown",
+      "party": "D"
+    },
+    {
+      "district": 9,
+      "name": "Claire Kempner",
+      "party": "D"
+    },
+    {
+      "district": 10,
+      "name": "John Bell",
+      "party": "R"
+    },
+    {
+      "district": 11,
+      "name": "Allison A. Dahle",
+      "party": "D"
+    },
+    {
+      "district": 12,
+      "name": "Chris Humphrey",
+      "party": "R"
+    },
+    {
+      "district": 13,
+      "name": "Celeste Cairns",
+      "party": "R"
+    },
+    {
+      "district": 14,
+      "name": "Wyatt Gable",
+      "party": "R"
+    },
+    {
+      "district": 15,
+      "name": "Phillip Shepard",
+      "party": "R"
+    },
+    {
+      "district": 16,
+      "name": "Carson Smith",
+      "party": "R"
+    },
+    {
+      "district": 17,
+      "name": "Frank Iler",
+      "party": "R"
+    },
+    {
+      "district": 18,
+      "name": "Deb Butler",
+      "party": "D"
+    },
+    {
+      "district": 19,
+      "name": "Charlie Miller",
+      "party": "R"
+    },
+    {
+      "district": 20,
+      "name": "Tim Merrick",
+      "party": "D"
+    },
+    {
+      "district": 21,
+      "name": "Ya Liu",
+      "party": "D"
+    },
+    {
+      "district": 22,
+      "name": "Wellie Jackson",
+      "party": "R"
+    },
+    {
+      "district": 23,
+      "name": "Patricia Smith",
+      "party": "D"
+    },
+    {
+      "district": 24,
+      "name": "Dante Pittman",
+      "party": "D"
+    },
+    {
+      "district": 25,
+      "name": "Lorenza M. Wilkins",
+      "party": "D"
+    },
+    {
+      "district": 26,
+      "name": "L'Bertrice Solomon",
+      "party": "D"
+    },
+    {
+      "district": 27,
+      "name": "Rodney D. Pierce",
+      "party": "D"
+    },
+    {
+      "district": 28,
+      "name": "Larry C. Strickland",
+      "party": "R"
+    },
+    {
+      "district": 29,
+      "name": "Vernetta Alston",
+      "party": "D"
+    },
+    {
+      "district": 30,
+      "name": "Marcia Morey",
+      "party": "D"
+    },
+    {
+      "district": 31,
+      "name": "Zack Hawkins",
+      "party": "D"
+    },
+    {
+      "district": 32,
+      "name": "Bryan K. Cohn",
+      "party": "D"
+    },
+    {
+      "district": 33,
+      "name": "Monika Johnson-Hostler",
+      "party": "D"
+    },
+    {
+      "district": 34,
+      "name": "Tim Longest",
+      "party": "D"
+    },
+    {
+      "district": 35,
+      "name": "Evonne S. Hopkins",
+      "party": "D"
+    },
+    {
+      "district": 36,
+      "name": "Julie von Haefen",
+      "party": "D"
+    },
+    {
+      "district": 37,
+      "name": "Winn Decker",
+      "party": "D"
+    },
+    {
+      "district": 38,
+      "name": "Abe Jones",
+      "party": "D"
+    },
+    {
+      "district": 39,
+      "name": "James A. Roberson",
+      "party": "D"
+    },
+    {
+      "district": 40,
+      "name": "Phil Rubin",
+      "party": "D"
+    },
+    {
+      "district": 41,
+      "name": "Maria Cervania",
+      "party": "D"
+    },
+    {
+      "district": 42,
+      "name": "Mike Colvin",
+      "party": "D"
+    },
+    {
+      "district": 43,
+      "name": "Janene Ackles",
+      "party": "D"
+    },
+    {
+      "district": 44,
+      "name": "Charles Smith",
+      "party": "D"
+    },
+    {
+      "district": 45,
+      "name": "Frances Jackson",
+      "party": "D"
+    },
+    {
+      "district": 46,
+      "name": "Brenden H. Jones",
+      "party": "R"
+    },
+    {
+      "district": 47,
+      "name": "John L. Lowery",
+      "party": "R"
+    },
+    {
+      "district": 48,
+      "name": "Garland E. Pierce",
+      "party": "D"
+    },
+    {
+      "district": 49,
+      "name": "Cynthia Ball",
+      "party": "D"
+    },
+    {
+      "district": 50,
+      "name": "Renee A. Price",
+      "party": "D"
+    },
+    {
+      "district": 51,
+      "name": "April Montgomery",
+      "party": "U"
+    },
+    {
+      "district": 52,
+      "name": "Ben Moss",
+      "party": "R"
+    },
+    {
+      "district": 53,
+      "name": "Howard L. Penny, Jr.",
+      "party": "R"
+    },
+    {
+      "district": 54,
+      "name": "Robert T. Reives II",
+      "party": "D"
+    },
+    {
+      "district": 55,
+      "name": "Clancy Baucom",
+      "party": "R"
+    },
+    {
+      "district": 56,
+      "name": "Allen Buansi",
+      "party": "D"
+    },
+    {
+      "district": 57,
+      "name": "Tracy Clark",
+      "party": "D"
+    },
+    {
+      "district": 58,
+      "name": "Amos Quick",
+      "party": "D"
+    },
+    {
+      "district": 59,
+      "name": "Elma Hairston",
+      "party": "D"
+    },
+    {
+      "district": 60,
+      "name": "Amanda Cook",
+      "party": "D"
+    },
+    {
+      "district": 61,
+      "name": "Mary Price (Pricey) Harrison",
+      "party": "D"
+    },
+    {
+      "district": 62,
+      "name": "Shelly Headen",
+      "party": "D"
+    },
+    {
+      "district": 63,
+      "name": "Ian Baltutis",
+      "party": "D"
+    },
+    {
+      "district": 64,
+      "name": "LeVon Barnes",
+      "party": "D"
+    },
+    {
+      "district": 65,
+      "name": "Seth Woodall",
+      "party": "R"
+    },
+    {
+      "district": 66,
+      "name": "Sarah Crawford",
+      "party": "D"
+    },
+    {
+      "district": 67,
+      "name": "Cody Huneycutt",
+      "party": "R"
+    },
+    {
+      "district": 68,
+      "name": "David Willis",
+      "party": "R"
+    },
+    {
+      "district": 69,
+      "name": "Dean Arp",
+      "party": "R"
+    },
+    {
+      "district": 70,
+      "name": "Brian Biggs",
+      "party": "R"
+    },
+    {
+      "district": 71,
+      "name": "Kanika Brown",
+      "party": "D"
+    },
+    {
+      "district": 72,
+      "name": "Amber M. Baker",
+      "party": "D"
+    },
+    {
+      "district": 73,
+      "name": "Thomas J. Monks",
+      "party": "D"
+    },
+    {
+      "district": 74,
+      "name": "Amy Taylor North",
+      "party": "D"
+    },
+    {
+      "district": 75,
+      "name": "Jen Wiles",
+      "party": "D"
+    },
+    {
+      "district": 76,
+      "name": "Greg Edds",
+      "party": "R"
+    },
+    {
+      "district": 77,
+      "name": "Julia Howard",
+      "party": "R"
+    },
+    {
+      "district": 78,
+      "name": "Neal Jackson",
+      "party": "R"
+    },
+    {
+      "district": 79,
+      "name": "Darren Armstrong",
+      "party": "R"
+    },
+    {
+      "district": 80,
+      "name": "Sam Watford",
+      "party": "R"
+    },
+    {
+      "district": 81,
+      "name": "Larry W. Potts",
+      "party": "R"
+    },
+    {
+      "district": 82,
+      "name": "Chris Bishopp",
+      "party": "D"
+    },
+    {
+      "district": 83,
+      "name": "Grant Campbell",
+      "party": "R"
+    },
+    {
+      "district": 84,
+      "name": "Jeffrey C. McNeely",
+      "party": "R"
+    },
+    {
+      "district": 85,
+      "name": "Dudley Greene",
+      "party": "R"
+    },
+    {
+      "district": 86,
+      "name": "Hugh Blackwell",
+      "party": "R"
+    },
+    {
+      "district": 87,
+      "name": "Destin Hall",
+      "party": "R"
+    },
+    {
+      "district": 88,
+      "name": "Mary Belk",
+      "party": "D"
+    },
+    {
+      "district": 89,
+      "name": "Mitchell Smith Setzer",
+      "party": "R"
+    },
+    {
+      "district": 90,
+      "name": "Dan Kiger",
+      "party": "R"
+    },
+    {
+      "district": 91,
+      "name": "Kyle Hall",
+      "party": "R"
+    },
+    {
+      "district": 92,
+      "name": "Terry Brown",
+      "party": "D"
+    },
+    {
+      "district": 93,
+      "name": "Charlie Wallin",
+      "party": "D"
+    },
+    {
+      "district": 94,
+      "name": "Blair Eddins",
+      "party": "R"
+    },
+    {
+      "district": 95,
+      "name": "Richard (Todd) Carver",
+      "party": "R"
+    },
+    {
+      "district": 96,
+      "name": "Jay Adams",
+      "party": "R"
+    },
+    {
+      "district": 97,
+      "name": "Heather Rhyne",
+      "party": "R"
+    },
+    {
+      "district": 98,
+      "name": "Beth Helfrich",
+      "party": "D"
+    },
+    {
+      "district": 99,
+      "name": "Veleria M. Levy",
+      "party": "D"
+    },
+    {
+      "district": 100,
+      "name": "Julia Greenfield",
+      "party": "D"
+    },
+    {
+      "district": 101,
+      "name": "Carolyn G. Logan",
+      "party": "D"
+    },
+    {
+      "district": 102,
+      "name": "Becky Carney",
+      "party": "D"
+    },
+    {
+      "district": 103,
+      "name": "Laura Budd",
+      "party": "D"
+    },
+    {
+      "district": 104,
+      "name": "Brandon Lofton",
+      "party": "D"
+    },
+    {
+      "district": 105,
+      "name": "Ken McCool",
+      "party": "D"
+    },
+    {
+      "district": 106,
+      "name": "Rodney Sadler",
+      "party": "D"
+    },
+    {
+      "district": 107,
+      "name": "Aisha O. Dew",
+      "party": "D"
+    },
+    {
+      "district": 108,
+      "name": "John A. Torbett",
+      "party": "R"
+    },
+    {
+      "district": 109,
+      "name": "Mark D. Carver",
+      "party": "D"
+    },
+    {
+      "district": 110,
+      "name": "Caroline Eason",
+      "party": "R"
+    },
+    {
+      "district": 111,
+      "name": "Paul Scott",
+      "party": "R"
+    },
+    {
+      "district": 112,
+      "name": "Jordan Lopez",
+      "party": "D"
+    },
+    {
+      "district": 113,
+      "name": "Jake Johnson",
+      "party": "R"
+    },
+    {
+      "district": 114,
+      "name": "Eric Ager",
+      "party": "D"
+    },
+    {
+      "district": 115,
+      "name": "Lindsey Prather",
+      "party": "D"
+    },
+    {
+      "district": 116,
+      "name": "Brian Turner",
+      "party": "D"
+    },
+    {
+      "district": 117,
+      "name": "Lynne Russo",
+      "party": "D"
+    },
+    {
+      "district": 118,
+      "name": "James M. (Jimmy) Rogers",
+      "party": "R"
+    },
+    {
+      "district": 119,
+      "name": "Mark Burrows",
+      "party": "D"
+    },
+    {
+      "district": 120,
+      "name": "Karl Gillespie",
+      "party": "R"
+    }
+  ],
+  "sources_file": "assets/north-carolina-2027-roster-research-SOURCES.md"
+}

@@ -1,0 +1,406 @@
+{
+  "generated": "2026-12-14",
+  "count": 100,
+  "counties": [
+    {
+      "county": "Alamance",
+      "county_seat": "Graham"
+    },
+    {
+      "county": "Alexander",
+      "county_seat": "Taylorsville"
+    },
+    {
+      "county": "Alleghany",
+      "county_seat": "Sparta"
+    },
+    {
+      "county": "Anson",
+      "county_seat": "Wadesboro"
+    },
+    {
+      "county": "Ashe",
+      "county_seat": "Jefferson"
+    },
+    {
+      "county": "Avery",
+      "county_seat": "Newland"
+    },
+    {
+      "county": "Beaufort",
+      "county_seat": "Washington"
+    },
+    {
+      "county": "Bertie",
+      "county_seat": "Windsor"
+    },
+    {
+      "county": "Bladen",
+      "county_seat": "Elizabethtown"
+    },
+    {
+      "county": "Brunswick",
+      "county_seat": "Bolivia"
+    },
+    {
+      "county": "Buncombe",
+      "county_seat": "Asheville"
+    },
+    {
+      "county": "Burke",
+      "county_seat": "Morganton"
+    },
+    {
+      "county": "Cabarrus",
+      "county_seat": "Concord"
+    },
+    {
+      "county": "Caldwell",
+      "county_seat": "Lenoir"
+    },
+    {
+      "county": "Camden",
+      "county_seat": "Camden"
+    },
+    {
+      "county": "Carteret",
+      "county_seat": "Beaufort"
+    },
+    {
+      "county": "Caswell",
+      "county_seat": "Yanceyville"
+    },
+    {
+      "county": "Catawba",
+      "county_seat": "Newton"
+    },
+    {
+      "county": "Chatham",
+      "county_seat": "Pittsboro"
+    },
+    {
+      "county": "Cherokee",
+      "county_seat": "Murphy"
+    },
+    {
+      "county": "Chowan",
+      "county_seat": "Edenton"
+    },
+    {
+      "county": "Clay",
+      "county_seat": "Hayesville"
+    },
+    {
+      "county": "Cleveland",
+      "county_seat": "Shelby"
+    },
+    {
+      "county": "Columbus",
+      "county_seat": "Whiteville"
+    },
+    {
+      "county": "Craven",
+      "county_seat": "New Bern"
+    },
+    {
+      "county": "Cumberland",
+      "county_seat": "Fayetteville"
+    },
+    {
+      "county": "Currituck",
+      "county_seat": "Currituck"
+    },
+    {
+      "county": "Dare",
+      "county_seat": "Manteo"
+    },
+    {
+      "county": "Davidson",
+      "county_seat": "Lexington"
+    },
+    {
+      "county": "Davie",
+      "county_seat": "Mocksville"
+    },
+    {
+      "county": "Duplin",
+      "county_seat": "Kenansville"
+    },
+    {
+      "county": "Durham",
+      "county_seat": "Durham"
+    },
+    {
+      "county": "Edgecombe",
+      "county_seat": "Tarboro"
+    },
+    {
+      "county": "Forsyth",
+      "county_seat": "Winston-Salem"
+    },
+    {
+      "county": "Franklin",
+      "county_seat": "Louisburg"
+    },
+    {
+      "county": "Gaston",
+      "county_seat": "Gastonia"
+    },
+    {
+      "county": "Gates",
+      "county_seat": "Gatesville"
+    },
+    {
+      "county": "Graham",
+      "county_seat": "Robbinsville"
+    },
+    {
+      "county": "Granville",
+      "county_seat": "Oxford"
+    },
+    {
+      "county": "Greene",
+      "county_seat": "Snow Hill"
+    },
+    {
+      "county": "Guilford",
+      "county_seat": "Greensboro"
+    },
+    {
+      "county": "Halifax",
+      "county_seat": "Halifax"
+    },
+    {
+      "county": "Harnett",
+      "county_seat": "Lillington"
+    },
+    {
+      "county": "Haywood",
+      "county_seat": "Waynesville"
+    },
+    {
+      "county": "Henderson",
+      "county_seat": "Hendersonville"
+    },
+    {
+      "county": "Hertford",
+      "county_seat": "Winton"
+    },
+    {
+      "county": "Hoke",
+      "county_seat": "Raeford"
+    },
+    {
+      "county": "Hyde",
+      "county_seat": "Swan Quarter"
+    },
+    {
+      "county": "Iredell",
+      "county_seat": "Statesville"
+    },
+    {
+      "county": "Jackson",
+      "county_seat": "Sylva"
+    },
+    {
+      "county": "Johnston",
+      "county_seat": "Smithfield"
+    },
+    {
+      "county": "Jones",
+      "county_seat": "Trenton"
+    },
+    {
+      "county": "Lee",
+      "county_seat": "Sanford"
+    },
+    {
+      "county": "Lenoir",
+      "county_seat": "Kinston"
+    },
+    {
+      "county": "Lincoln",
+      "county_seat": "Lincolnton"
+    },
+    {
+      "county": "Macon",
+      "county_seat": "Franklin"
+    },
+    {
+      "county": "Madison",
+      "county_seat": "Marshall"
+    },
+    {
+      "county": "Martin",
+      "county_seat": "Williamston"
+    },
+    {
+      "county": "McDowell",
+      "county_seat": "Marion"
+    },
+    {
+      "county": "Mecklenburg",
+      "county_seat": "Charlotte"
+    },
+    {
+      "county": "Mitchell",
+      "county_seat": "Bakersville"
+    },
+    {
+      "county": "Montgomery",
+      "county_seat": "Troy"
+    },
+    {
+      "county": "Moore",
+      "county_seat": "Carthage"
+    },
+    {
+      "county": "Nash",
+      "county_seat": "Nashville"
+    },
+    {
+      "county": "New Hanover",
+      "county_seat": "Wilmington"
+    },
+    {
+      "county": "Northampton",
+      "county_seat": "Jackson"
+    },
+    {
+      "county": "Onslow",
+      "county_seat": "Jacksonville"
+    },
+    {
+      "county": "Orange",
+      "county_seat": "Hillsborough"
+    },
+    {
+      "county": "Pamlico",
+      "county_seat": "Bayboro"
+    },
+    {
+      "county": "Pasquotank",
+      "county_seat": "Elizabeth City"
+    },
+    {
+      "county": "Pender",
+      "county_seat": "Burgaw"
+    },
+    {
+      "county": "Perquimans",
+      "county_seat": "Hertford"
+    },
+    {
+      "county": "Person",
+      "county_seat": "Roxboro"
+    },
+    {
+      "county": "Pitt",
+      "county_seat": "Greenville"
+    },
+    {
+      "county": "Polk",
+      "county_seat": "Columbus"
+    },
+    {
+      "county": "Randolph",
+      "county_seat": "Asheboro"
+    },
+    {
+      "county": "Richmond",
+      "county_seat": "Rockingham"
+    },
+    {
+      "county": "Robeson",
+      "county_seat": "Lumberton"
+    },
+    {
+      "county": "Rockingham",
+      "county_seat": "Wentworth"
+    },
+    {
+      "county": "Rowan",
+      "county_seat": "Salisbury"
+    },
+    {
+      "county": "Rutherford",
+      "county_seat": "Rutherfordton"
+    },
+    {
+      "county": "Sampson",
+      "county_seat": "Clinton"
+    },
+    {
+      "county": "Scotland",
+      "county_seat": "Laurinburg"
+    },
+    {
+      "county": "Stanly",
+      "county_seat": "Albemarle"
+    },
+    {
+      "county": "Stokes",
+      "county_seat": "Danbury"
+    },
+    {
+      "county": "Surry",
+      "county_seat": "Dobson"
+    },
+    {
+      "county": "Swain",
+      "county_seat": "Bryson City"
+    },
+    {
+      "county": "Transylvania",
+      "county_seat": "Brevard"
+    },
+    {
+      "county": "Tyrrell",
+      "county_seat": "Columbia"
+    },
+    {
+      "county": "Union",
+      "county_seat": "Monroe"
+    },
+    {
+      "county": "Vance",
+      "county_seat": "Henderson"
+    },
+    {
+      "county": "Wake",
+      "county_seat": "Raleigh"
+    },
+    {
+      "county": "Warren",
+      "county_seat": "Warrenton"
+    },
+    {
+      "county": "Washington",
+      "county_seat": "Plymouth"
+    },
+    {
+      "county": "Watauga",
+      "county_seat": "Boone"
+    },
+    {
+      "county": "Wayne",
+      "county_seat": "Goldsboro"
+    },
+    {
+      "county": "Wilkes",
+      "county_seat": "Wilkesboro"
+    },
+    {
+      "county": "Wilson",
+      "county_seat": "Wilson"
+    },
+    {
+      "county": "Yadkin",
+      "county_seat": "Yadkinville"
+    },
+    {
+      "county": "Yancey",
+      "county_seat": "Burnsville"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+# North Carolina 2027-2028 roster research — sources (checked Dec 14, 2026)
+
+- Composition: Senate 26R-24D, House 71D-48R-1 unaffiliated; pre-election Senate 30R-20D, House 71R-47D-2 unaffiliated. Tally computed in code from the district tables in north-carolina-2027-roster-research.json (asserts: 50 Senate, 120 House, exact party counts).
+- District winners: MultiState North Carolina 2026 results page (results as of Dec 9, 2026; all 50 Senate + 120 House district winner tables), read Dec 14, 2026.
+- Cross-check 1: NCFREE NC Election Results 2026 race list (State Board of Elections candidate list, all 170 districts — candidate names/parties/incumbency match the winner tables; name forms taken from here where fuller) and NCFREE certified-results review (Dec 2, 2026) for composition and flips.
+- Cross-check 2: ncleg.gov "Unofficial Senate General Election Results — Senate (2027 Session)" (updated Nov 4, 2026) candidate/district list; Wikipedia 2026 North Carolina Senate election (26-24, before 30-20) and post-election law-firm recaps (KTS, Ward and Smith, Williams Mullen) for Senate flips SD-4/7/11/34 and House flips.
+- Official certification: State Board of Elections, Nov 24, 2026, 5-0, except HD-62 and DA District 21. HD-62 (Shelly Headen, D, over Rep. John Blust, R): +269 official count, +270 after sample hand recount, protest withdrawn, Guilford County certified Headen (reported Dec 4), state supplemental canvass to follow; no explicit state-certification notice found Dec 14 — caveated on the roster page. All composition reports count the seat Democratic.
+- Convening: G.S. 120-11.1 — noon Wed Jan 13, 2027 to organize, reconvenes Wed Jan 27, 2027 (weekdays verified with date(1)). Leadership nominees (Reives, Todd Johnson) are caucus choices, not yet chamber-elected.
+- Re-verify name forms against official ncleg.gov member directories after the January 2027 rollover; the 2025-2026 directories were still the live ones when checked.

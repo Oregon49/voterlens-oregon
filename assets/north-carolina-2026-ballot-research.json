@@ -1,0 +1,17 @@
+{
+  "generated": "2026-12-14",
+  "election_date": "2026-11-03",
+  "certification": "State Board of Elections certified Nov 24, 2026, 5-0; 4.2M+ ballots, 53.8% turnout; except HD-62 and DA District 21 under recount. FLAG: election-night totals differ from certified totals; page uses rounded shares.",
+  "federal": "U.S. Senate: Roy Cooper (D) 2,480,649 ~58.8% over Michael Whatley (R) 1,648,867 ~39.1% (open Tillis seat, flip). U.S. House 11D-3R (was 10R-4D); flips NC-03 Smith, NC-05 Hubbard, NC-06 Jefferson, NC-09 Ojeda, NC-11 Ager (open), NC-13 Barringer, NC-14 Womack; R holds NC-07 Rouzer, NC-08 Harris, NC-10 Harrigan.",
+  "statewide": "Governor/Council of State not on ballot (elected 2024, next 2028): Stein D, Hunt D, Marshall D, Jackson D, Green D, Boliek R, Briner R, Troxler R, Farley R, Causey R (5D-5R).",
+  "legislature": "Senate 26R-24D (was 30R-20D); House 71D-48R-1U (was 71R-47D-2U). Neither party holds three-fifths of either chamber.",
+  "judicial": "Supreme Court Seat 1 Earls (D) retained ~58.9%, balance stays 5R-2D. Court of Appeals Arrowood/Hampson/Walczyk (all D) ~56.8/56.8/57.1%, balance stays 12R-3D.",
+  "ballot_measures": {
+    "passed": [
+      "Photo ID for all voters (SL 2024-58) ~59.6% yes",
+      "Income tax cap 3.5% (SL 2026-4) ~61.9% yes, taxable years from Jan 1, 2027",
+      "Property tax levy limits (SL 2026-5) ~60.4% yes, limit itself left to future legislation"
+    ]
+  },
+  "sources_file": "assets/north-carolina-2026-ballot-research-SOURCES.md"
+}
