@@ -1,0 +1,809 @@
+{
+ "state": "Virginia",
+ "preview": true,
+ "built": "2026-12-14",
+ "county_count": 95,
+ "independent_city_count": 38,
+ "population_source": "2020 Census (PL 94-171)",
+ "state_population_2020": 8631393,
+ "subdivisions": [
+  {
+   "name": "Accomack",
+   "type": "county",
+   "seat": "Accomac",
+   "population_2020": 33413
+  },
+  {
+   "name": "Albemarle",
+   "type": "county",
+   "seat": "Charlottesville",
+   "population_2020": 112395
+  },
+  {
+   "name": "Alexandria",
+   "type": "independent city",
+   "seat": null,
+   "population_2020": 159467
+  },
+  {
+   "name": "Alleghany",
+   "type": "county",
+   "seat": "Covington",
+   "population_2020": 15223
+  },
+  {
+   "name": "Amelia",
+   "type": "county",
+   "seat": "Amelia Court House",
+   "population_2020": 13265
+  },
+  {
+   "name": "Amherst",
+   "type": "county",
+   "seat": "Amherst",
+   "population_2020": 31307
+  },
+  {
+   "name": "Appomattox",
+   "type": "county",
+   "seat": "Appomattox",
+   "population_2020": 16119
+  },
+  {
+   "name": "Arlington",
+   "type": "county",
+   "seat": "Arlington",
+   "population_2020": 238643
+  },
+  {
+   "name": "Augusta",
+   "type": "county",
+   "seat": "Staunton",
+   "population_2020": 77487
+  },
+  {
+   "name": "Bath",
+   "type": "county",
+   "seat": "Warm Springs",
+   "population_2020": 4209
+  },
+  {
+   "name": "Bedford",
+   "type": "county",
+   "seat": "Bedford",
+   "population_2020": 79462
+  },
+  {
+   "name": "Bland",
+   "type": "county",
+   "seat": "Bland",
+   "population_2020": 6270
+  },
+  {
+   "name": "Botetourt",
+   "type": "county",
+   "seat": "Fincastle",
+   "population_2020": 33596
+  },
+  {
+   "name": "Bristol",
+   "type": "independent city",
+   "seat": null,
+   "population_2020": 17219
+  },
+  {
+   "name": "Brunswick",
+   "type": "county",
+   "seat": "Lawrenceville",
+   "population_2020": 15849
+  },
+  {
+   "name": "Buchanan",
+   "type": "county",
+   "seat": "Grundy",
+   "population_2020": 20355
+  },
+  {
+   "name": "Buckingham",
+   "type": "county",
+   "seat": "Buckingham",
+   "population_2020": 16824
+  },
+  {
+   "name": "Buena Vista",
+   "type": "independent city",
+   "seat": null,
+   "population_2020": 6641
+  },
+  {
+   "name": "Campbell",
+   "type": "county",
+   "seat": "Rustburg",
+   "population_2020": 55696
+  },
+  {
+   "name": "Caroline",
+   "type": "county",
+   "seat": "Bowling Green",
+   "population_2020": 30887
+  },
+  {
+   "name": "Carroll",
+   "type": "county",
+   "seat": "Hillsville",
+   "population_2020": 29155
+  },
+  {
+   "name": "Charles City",
+   "type": "county",
+   "seat": "Charles City",
+   "population_2020": 6773
+  },
+  {
+   "name": "Charlotte",
+   "type": "county",
+   "seat": "Charlotte Court House",
+   "population_2020": 11529
+  },
+  {
+   "name": "Charlottesville",
+   "type": "independent city",
+   "seat": null,
+   "population_2020": 46553
+  },
+  {
+   "name": "Chesapeake",
+   "type": "independent city",
+   "seat": null,
+   "population_2020": 249422
+  },
+  {
+   "name": "Chesterfield",
+   "type": "county",
+   "seat": "Chesterfield Court House",
+   "population_2020": 364548
+  },
+  {
+   "name": "Clarke",
+   "type": "county",
+   "seat": "Berryville",
+   "population_2020": 14783
+  },
+  {
+   "name": "Colonial Heights",
+   "type": "independent city",
+   "seat": null,
+   "population_2020": 18170
+  },
+  {
+   "name": "Covington",
+   "type": "independent city",
+   "seat": null,
+   "population_2020": 5737
+  },
+  {
+   "name": "Craig",
+   "type": "county",
+   "seat": "New Castle",
+   "population_2020": 4892
+  },
+  {
+   "name": "Culpeper",
+   "type": "county",
+   "seat": "Culpeper",
+   "population_2020": 52552
+  },
+  {
+   "name": "Cumberland",
+   "type": "county",
+   "seat": "Cumberland",
+   "population_2020": 9675
+  },
+  {
+   "name": "Danville",
+   "type": "independent city",
+   "seat": null,
+   "population_2020": 42590
+  },
+  {
+   "name": "Dickenson",
+   "type": "county",
+   "seat": "Clintwood",
+   "population_2020": 14124
+  },
+  {
+   "name": "Dinwiddie",
+   "type": "county",
+   "seat": "Dinwiddie",
+   "population_2020": 27947
+  },
+  {
+   "name": "Emporia",
+   "type": "independent city",
+   "seat": null,
+   "population_2020": 5766
+  },
+  {
+   "name": "Essex",
+   "type": "county",
+   "seat": "Tappahannock",
+   "population_2020": 10599
+  },
+  {
+   "name": "Fairfax",
+   "type": "county",
+   "seat": "Fairfax",
+   "population_2020": 1150309
+  },
+  {
+   "name": "Fairfax",
+   "type": "independent city",
+   "seat": null,
+   "population_2020": 24146
+  },
+  {
+   "name": "Falls Church",
+   "type": "independent city",
+   "seat": null,
+   "population_2020": 14658
+  },
+  {
+   "name": "Fauquier",
+   "type": "county",
+   "seat": "Warrenton",
+   "population_2020": 72972
+  },
+  {
+   "name": "Floyd",
+   "type": "county",
+   "seat": "Floyd",
+   "population_2020": 15476
+  },
+  {
+   "name": "Fluvanna",
+   "type": "county",
+   "seat": "Palmyra",
+   "population_2020": 27249
+  },
+  {
+   "name": "Franklin",
+   "type": "county",
+   "seat": "Rocky Mount",
+   "population_2020": 54477
+  },
+  {
+   "name": "Franklin",
+   "type": "independent city",
+   "seat": null,
+   "population_2020": 8180
+  },
+  {
+   "name": "Frederick",
+   "type": "county",
+   "seat": "Winchester",
+   "population_2020": 91419
+  },
+  {
+   "name": "Fredericksburg",
+   "type": "independent city",
+   "seat": null,
+   "population_2020": 27982
+  },
+  {
+   "name": "Galax",
+   "type": "independent city",
+   "seat": null,
+   "population_2020": 6720
+  },
+  {
+   "name": "Giles",
+   "type": "county",
+   "seat": "Pearisburg",
+   "population_2020": 16787
+  },
+  {
+   "name": "Gloucester",
+   "type": "county",
+   "seat": "Gloucester Courthouse",
+   "population_2020": 38711
+  },
+  {
+   "name": "Goochland",
+   "type": "county",
+   "seat": "Goochland",
+   "population_2020": 24727
+  },
+  {
+   "name": "Grayson",
+   "type": "county",
+   "seat": "Independence",
+   "population_2020": 15333
+  },
+  {
+   "name": "Greene",
+   "type": "county",
+   "seat": "Stanardsville",
+   "population_2020": 20552
+  },
+  {
+   "name": "Greensville",
+   "type": "county",
+   "seat": "Emporia",
+   "population_2020": 11391
+  },
+  {
+   "name": "Halifax",
+   "type": "county",
+   "seat": "Halifax",
+   "population_2020": 34022
+  },
+  {
+   "name": "Hampton",
+   "type": "independent city",
+   "seat": null,
+   "population_2020": 137148
+  },
+  {
+   "name": "Hanover",
+   "type": "county",
+   "seat": "Hanover Courthouse",
+   "population_2020": 109979
+  },
+  {
+   "name": "Harrisonburg",
+   "type": "independent city",
+   "seat": null,
+   "population_2020": 51814
+  },
+  {
+   "name": "Henrico",
+   "type": "county",
+   "seat": "Laurel",
+   "population_2020": 334389
+  },
+  {
+   "name": "Henry",
+   "type": "county",
+   "seat": "Martinsville",
+   "population_2020": 50948
+  },
+  {
+   "name": "Highland",
+   "type": "county",
+   "seat": "Monterey",
+   "population_2020": 2232
+  },
+  {
+   "name": "Hopewell",
+   "type": "independent city",
+   "seat": null,
+   "population_2020": 23033
+  },
+  {
+   "name": "Isle of Wight",
+   "type": "county",
+   "seat": "Isle of Wight",
+   "population_2020": 38606
+  },
+  {
+   "name": "James City",
+   "type": "county",
+   "seat": "Williamsburg",
+   "population_2020": 78254
+  },
+  {
+   "name": "King and Queen",
+   "type": "county",
+   "seat": "King and Queen Court House",
+   "population_2020": 6608
+  },
+  {
+   "name": "King George",
+   "type": "county",
+   "seat": "King George",
+   "population_2020": 26723
+  },
+  {
+   "name": "King William",
+   "type": "county",
+   "seat": "King William",
+   "population_2020": 17810
+  },
+  {
+   "name": "Lancaster",
+   "type": "county",
+   "seat": "Lancaster",
+   "population_2020": 10919
+  },
+  {
+   "name": "Lee",
+   "type": "county",
+   "seat": "Jonesville",
+   "population_2020": 22173
+  },
+  {
+   "name": "Lexington",
+   "type": "independent city",
+   "seat": null,
+   "population_2020": 7320
+  },
+  {
+   "name": "Loudoun",
+   "type": "county",
+   "seat": "Leesburg",
+   "population_2020": 420959
+  },
+  {
+   "name": "Louisa",
+   "type": "county",
+   "seat": "Louisa",
+   "population_2020": 37596
+  },
+  {
+   "name": "Lunenburg",
+   "type": "county",
+   "seat": "Lunenburg",
+   "population_2020": 11936
+  },
+  {
+   "name": "Lynchburg",
+   "type": "independent city",
+   "seat": null,
+   "population_2020": 79009
+  },
+  {
+   "name": "Madison",
+   "type": "county",
+   "seat": "Madison",
+   "population_2020": 13837
+  },
+  {
+   "name": "Manassas",
+   "type": "independent city",
+   "seat": null,
+   "population_2020": 42772
+  },
+  {
+   "name": "Manassas Park",
+   "type": "independent city",
+   "seat": null,
+   "population_2020": 17219
+  },
+  {
+   "name": "Martinsville",
+   "type": "independent city",
+   "seat": null,
+   "population_2020": 13485
+  },
+  {
+   "name": "Mathews",
+   "type": "county",
+   "seat": "Mathews",
+   "population_2020": 8533
+  },
+  {
+   "name": "Mecklenburg",
+   "type": "county",
+   "seat": "Boydton",
+   "population_2020": 30319
+  },
+  {
+   "name": "Middlesex",
+   "type": "county",
+   "seat": "Saluda",
+   "population_2020": 10625
+  },
+  {
+   "name": "Montgomery",
+   "type": "county",
+   "seat": "Christiansburg",
+   "population_2020": 99721
+  },
+  {
+   "name": "Nelson",
+   "type": "county",
+   "seat": "Lovingston",
+   "population_2020": 14775
+  },
+  {
+   "name": "New Kent",
+   "type": "county",
+   "seat": "New Kent",
+   "population_2020": 22945
+  },
+  {
+   "name": "Newport News",
+   "type": "independent city",
+   "seat": null,
+   "population_2020": 186247
+  },
+  {
+   "name": "Norfolk",
+   "type": "independent city",
+   "seat": null,
+   "population_2020": 238005
+  },
+  {
+   "name": "Northampton",
+   "type": "county",
+   "seat": "Eastville",
+   "population_2020": 12282
+  },
+  {
+   "name": "Northumberland",
+   "type": "county",
+   "seat": "Heathsville",
+   "population_2020": 11839
+  },
+  {
+   "name": "Norton",
+   "type": "independent city",
+   "seat": null,
+   "population_2020": 3687
+  },
+  {
+   "name": "Nottoway",
+   "type": "county",
+   "seat": "Nottoway",
+   "population_2020": 15642
+  },
+  {
+   "name": "Orange",
+   "type": "county",
+   "seat": "Orange",
+   "population_2020": 36254
+  },
+  {
+   "name": "Page",
+   "type": "county",
+   "seat": "Luray",
+   "population_2020": 23709
+  },
+  {
+   "name": "Patrick",
+   "type": "county",
+   "seat": "Stuart",
+   "population_2020": 17608
+  },
+  {
+   "name": "Petersburg",
+   "type": "independent city",
+   "seat": null,
+   "population_2020": 33458
+  },
+  {
+   "name": "Pittsylvania",
+   "type": "county",
+   "seat": "Chatham",
+   "population_2020": 60501
+  },
+  {
+   "name": "Poquoson",
+   "type": "independent city",
+   "seat": null,
+   "population_2020": 12460
+  },
+  {
+   "name": "Portsmouth",
+   "type": "independent city",
+   "seat": null,
+   "population_2020": 97915
+  },
+  {
+   "name": "Powhatan",
+   "type": "county",
+   "seat": "Powhatan",
+   "population_2020": 30333
+  },
+  {
+   "name": "Prince Edward",
+   "type": "county",
+   "seat": "Farmville",
+   "population_2020": 21849
+  },
+  {
+   "name": "Prince George",
+   "type": "county",
+   "seat": "Prince George",
+   "population_2020": 43010
+  },
+  {
+   "name": "Prince William",
+   "type": "county",
+   "seat": "Manassas",
+   "population_2020": 482204
+  },
+  {
+   "name": "Pulaski",
+   "type": "county",
+   "seat": "Pulaski",
+   "population_2020": 33800
+  },
+  {
+   "name": "Radford",
+   "type": "independent city",
+   "seat": null,
+   "population_2020": 16070
+  },
+  {
+   "name": "Rappahannock",
+   "type": "county",
+   "seat": "Washington",
+   "population_2020": 7348
+  },
+  {
+   "name": "Richmond",
+   "type": "county",
+   "seat": "Warsaw",
+   "population_2020": 8923
+  },
+  {
+   "name": "Richmond",
+   "type": "independent city",
+   "seat": null,
+   "population_2020": 226610
+  },
+  {
+   "name": "Roanoke",
+   "type": "county",
+   "seat": "Salem",
+   "population_2020": 96929
+  },
+  {
+   "name": "Roanoke",
+   "type": "independent city",
+   "seat": null,
+   "population_2020": 100011
+  },
+  {
+   "name": "Rockbridge",
+   "type": "county",
+   "seat": "Lexington",
+   "population_2020": 22650
+  },
+  {
+   "name": "Rockingham",
+   "type": "county",
+   "seat": "Harrisonburg",
+   "population_2020": 83757
+  },
+  {
+   "name": "Russell",
+   "type": "county",
+   "seat": "Lebanon",
+   "population_2020": 25781
+  },
+  {
+   "name": "Salem",
+   "type": "independent city",
+   "seat": null,
+   "population_2020": 25346
+  },
+  {
+   "name": "Scott",
+   "type": "county",
+   "seat": "Gate City",
+   "population_2020": 21576
+  },
+  {
+   "name": "Shenandoah",
+   "type": "county",
+   "seat": "Woodstock",
+   "population_2020": 44186
+  },
+  {
+   "name": "Smyth",
+   "type": "county",
+   "seat": "Marion",
+   "population_2020": 29800
+  },
+  {
+   "name": "Southampton",
+   "type": "county",
+   "seat": "Courtland",
+   "population_2020": 17996
+  },
+  {
+   "name": "Spotsylvania",
+   "type": "county",
+   "seat": "Spotsylvania Courthouse",
+   "population_2020": 140032
+  },
+  {
+   "name": "Stafford",
+   "type": "county",
+   "seat": "Stafford",
+   "population_2020": 156927
+  },
+  {
+   "name": "Staunton",
+   "type": "independent city",
+   "seat": null,
+   "population_2020": 25750
+  },
+  {
+   "name": "Suffolk",
+   "type": "independent city",
+   "seat": null,
+   "population_2020": 94324
+  },
+  {
+   "name": "Surry",
+   "type": "county",
+   "seat": "Surry",
+   "population_2020": 6561
+  },
+  {
+   "name": "Sussex",
+   "type": "county",
+   "seat": "Sussex",
+   "population_2020": 10829
+  },
+  {
+   "name": "Tazewell",
+   "type": "county",
+   "seat": "Tazewell",
+   "population_2020": 40429
+  },
+  {
+   "name": "Virginia Beach",
+   "type": "independent city",
+   "seat": null,
+   "population_2020": 459470
+  },
+  {
+   "name": "Warren",
+   "type": "county",
+   "seat": "Front Royal",
+   "population_2020": 40727
+  },
+  {
+   "name": "Washington",
+   "type": "county",
+   "seat": "Abingdon",
+   "population_2020": 53935
+  },
+  {
+   "name": "Waynesboro",
+   "type": "independent city",
+   "seat": null,
+   "population_2020": 22196
+  },
+  {
+   "name": "Westmoreland",
+   "type": "county",
+   "seat": "Montross",
+   "population_2020": 18477
+  },
+  {
+   "name": "Williamsburg",
+   "type": "independent city",
+   "seat": null,
+   "population_2020": 15425
+  },
+  {
+   "name": "Winchester",
+   "type": "independent city",
+   "seat": null,
+   "population_2020": 28120
+  },
+  {
+   "name": "Wise",
+   "type": "county",
+   "seat": "Wise",
+   "population_2020": 36130
+  },
+  {
+   "name": "Wythe",
+   "type": "county",
+   "seat": "Wytheville",
+   "population_2020": 28290
+  },
+  {
+   "name": "York",
+   "type": "county",
+   "seat": "Yorktown",
+   "population_2020": 70045
+  }
+ ]
+}

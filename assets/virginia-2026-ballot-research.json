@@ -1,0 +1,156 @@
+{
+ "state": "Virginia",
+ "preview": true,
+ "built": "2026-12-14",
+ "election": "2026-11-03",
+ "certified": "2026-12-07",
+ "certifying_body": "Virginia State Board of Elections",
+ "odd_year_cycle": "Governor/lt. governor/attorney general and House of Delegates elected in odd years (2025, next legislature 2027, next governor 2029); Senate every 4 years in odd years (2023, next 2027). No regular state races on the 2026 ballot.",
+ "governor": {
+  "name": "Abigail Spanberger (D)",
+  "elected": "2025-11-04",
+  "inaugurated": "2026-01-17",
+  "term_ends": "January 2030",
+  "note": "Va. Const. art. V: ineligible for the immediately following term. Lt. Gov. Ghazala Hashmi (D), AG Jay Jones (D), also inaugurated 2026-01-17."
+ },
+ "us_senate": {
+  "winner": "Mark R. Warner (D)",
+  "share": 61.6,
+  "votes": 2251718,
+  "runner_up": "Bert Mizusawa (R)",
+  "runner_up_share": 38.13,
+  "runner_up_votes": 1393864,
+  "note": "Fourth term; other senator Tim Kaine (D)"
+ },
+ "us_house": {
+  "composition_after": "8D-3R",
+  "composition_before": "6D-5R",
+  "flips": [
+   "District 1 Taylor (D) over Wittman (R)",
+   "District 2 Luria (D) over Kiggans (R)"
+  ],
+  "members_elect": [
+   {
+    "district": 1,
+    "name": "Shannon L. Taylor",
+    "party": "D",
+    "share": 51.34
+   },
+   {
+    "district": 2,
+    "name": "Elaine G. Luria",
+    "party": "D",
+    "share": 53.25
+   },
+   {
+    "district": 3,
+    "name": "Robert C. Scott",
+    "party": "D",
+    "share": 72.91
+   },
+   {
+    "district": 4,
+    "name": "Jennifer L. McClellan",
+    "party": "D",
+    "share": 72.64
+   },
+   {
+    "district": 5,
+    "name": "John J. McGuire III",
+    "party": "R",
+    "share": 49.86
+   },
+   {
+    "district": 6,
+    "name": "Ben L. Cline",
+    "party": "R",
+    "share": 55.0
+   },
+   {
+    "district": 7,
+    "name": "Eugene S. Vindman",
+    "party": "D",
+    "share": 60.0
+   },
+   {
+    "district": 8,
+    "name": "Donald S. Beyer, Jr.",
+    "party": "D",
+    "share": 79.49
+   },
+   {
+    "district": 9,
+    "name": "H. Morgan Griffith",
+    "party": "R",
+    "share": 65.33
+   },
+   {
+    "district": 10,
+    "name": "Suhas Subramanyam",
+    "party": "D",
+    "share": 61.65
+   },
+   {
+    "district": 11,
+    "name": "James R. Walkinshaw",
+    "party": "D",
+    "share": 74.34
+   }
+  ],
+  "note": "Run on 2021 lines; April 2026 redistricting amendment voided May 8, 2026 (Supreme Court of Virginia, 4-3)."
+ },
+ "amendments": [
+  {
+   "question": 1,
+   "topic": "reproductive freedom",
+   "result": "passed",
+   "yes_share": 62.87,
+   "yes_votes": 2260197,
+   "no_votes": 1335082,
+   "effective": "2027-01-01",
+   "caveat": "Litigation pending Dec 14, 2026: Dec 4 Tazewell circuit judge declined to block certification, allowed challenge to proceed."
+  },
+  {
+   "question": 2,
+   "topic": "marriage",
+   "result": "passed",
+   "yes_share": 57.88,
+   "yes_votes": 2100170,
+   "no_votes": 1528111,
+   "effective": "2027-01-01"
+  },
+  {
+   "question": 3,
+   "topic": "voting-rights restoration on release from incarceration",
+   "result": "passed",
+   "yes_share": 56.94,
+   "yes_votes": 2061817,
+   "no_votes": 1559115,
+   "effective": "2027-01-01"
+  }
+ ],
+ "house_district_20_special": {
+  "winner": "Sonia Ruth Vásquez Luna (D)",
+  "share": 70.02,
+  "votes": 16825,
+  "runner_up": "Nathaniel Fritzen (R)",
+  "runner_up_share": 29.76,
+  "note": "Seat vacated by Michelle Maldonado (resigned May 2026); member since 2026-11-05; restores House 64D-36R."
+ },
+ "general_assembly": {
+  "senate": {
+   "seats": 40,
+   "composition": "21D-19R",
+   "last_election": "2023-11-07",
+   "next_election": "2027-11-02"
+  },
+  "house": {
+   "seats": 100,
+   "composition": "64D-36R",
+   "composition_before_2025": "51D-49R",
+   "last_election": "2025-11-04",
+   "next_election": "2027-11-02"
+  },
+  "next_session_convenes": "2027-01-13"
+ }
+}
