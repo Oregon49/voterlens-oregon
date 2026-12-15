@@ -14,7 +14,7 @@
   table{border-collapse:collapse;width:100%;margin:0 0 12px;font-size:15px} th,td{border:1px solid var(--border);padding:8px 10px;text-align:left;vertical-align:top} th{background:#f6f8fb;color:var(--navy)}
   .sources{font-size:13px;color:var(--muted)} footer{max-width:720px;margin:0 auto;padding:0 14px 40px;color:var(--muted);font-size:13px;text-align:center}
   .search-wrap{margin:0 0 14px}.search-wrap input{width:100%;padding:10px 12px;font-size:1rem;border:2px solid var(--navy);border-radius:6px}
-</style></head><body>
+@media (max-width:560px){table{display:block;overflow-x:auto;-webkit-overflow-scrolling:touch}th,td{padding:6px 8px;font-size:14px}header h1{font-size:22px}main{padding:12px 10px 40px}}</style></head><body>
 <header><p class="kicker">VoterLens &middot; New Jersey</p><h1>New Jersey Counties &amp; Courts</h1><p>21 counties, 15 vicinages, one appointed judiciary &mdash; from Municipal Court to the Supreme Court.</p></header><div class="accent" aria-hidden="true"></div><main>
 
 <div class="notice">New Jersey has 21 counties. The Superior Court sits in every county, grouped into 15 vicinages (court districts). Judges are appointed by the governor with Senate confirmation &mdash; New Jersey does not elect its state judges, so no judicial races were on the Nov 3, 2026 ballot. County offices that do appear on ballots (such as county clerk, sheriff, surrogate, and county commissioners) vary by county and year.</div>
@@ -24,7 +24,7 @@
 <li><strong>Superior Court</strong> &mdash; the trial court of general jurisdiction (Law Division for civil and criminal cases; Chancery Division for equity, family, and probate), present in each of the 21 counties and administered through 15 vicinages, each headed by an assignment judge.</li>
 <li><strong>Tax Court</strong> &mdash; limited jurisdiction over local property tax appeals and state tax matters.</li>
 <li><strong>Municipal Courts</strong> &mdash; local courts for traffic, ordinance, and minor offenses, overseen through the vicinage system.</li></ul>
-<p class="sources">NJ Courts (njcourts.gov) court-structure guide and overview: 7 justices, Appellate Division generally 32 judges, Superior Court in each of 21 counties, 15 vicinages. Judge counts are authorized/typical figures and shift with vacancies &mdash; flagged, not asserted as a Dec 14, 2026 headcount.</p></section>
+<p class="sources">NJ Courts (njcourts.gov) court-structure guide and overview: 7 justices, Appellate Division generally 32 judges, Superior Court in each of 21 counties, 15 vicinages. Judge counts are authorized/typical figures and shift with vacancies; they are not a Dec 14, 2026 headcount.</p></section>
 <div class="search-wrap"><label for="q"><strong>Search counties</strong></label><input id="q" type="search" placeholder="e.g. Essex, Trenton"></div>
 <section class="card"><h2>All 21 counties and county seats</h2>
 <table><thead><tr><th>County</th><th>County seat</th></tr></thead><tbody>
@@ -51,9 +51,9 @@
 <tr><td>Warren</td><td>Belvidere</td></tr>
 </tbody></table>
 <p class="sources">County list matches the 21 counties in the Division of Elections&rsquo; official 2026 turnout report (21 of 21). County seats cross-checked against the standard New Jersey county-seat table (21 of 21); Cape May Court House and Mays Landing are communities within Middle Township and Hamilton Township respectively, and Freehold Borough is the Monmouth seat. Population figures are not shown in this preview rather than mixing Census vintages.</p>
-<p><a href="new-jersey.html?v=20261214">New Jersey front door</a></p></section>
+<p><a href="new-jersey.html?v=20261214b">New Jersey front door</a></p></section>
 <script>document.getElementById('q').addEventListener('input',function(e){var q=e.target.value.toLowerCase();document.querySelectorAll('tbody tr').forEach(function(r){r.style.display=r.textContent.toLowerCase().includes(q)?'':'none';});});</script>
 
 </main>
-<footer>VoterLens &middot; New Jersey preview &mdash; built Dec 14, 2026. Factual and nonpartisan; no lawmaker grades exist yet for New Jersey. How this was gathered: official New Jersey sources first (NJ Division of Elections, NJ Legislature at njleg.gov, governor&rsquo;s office, NJ Courts), cross-checked against independent reporting; thin spots flagged on each page.</footer>
-<script>window.addEventListener('pageshow',function(e){if(e.persisted){window.location.reload();}});</script></body></html>
+<footer>VoterLens &middot; New Jersey preview &mdash; built Dec 14, 2026. Factual and nonpartisan; no lawmaker grades exist yet for New Jersey. How this was gathered: official New Jersey sources first (NJ Division of Elections, NJ Legislature at njleg.gov, governor&rsquo;s office, NJ Courts), cross-checked against independent reporting.</footer>
+<script>window.addEventListener('pageshow',function(e){if(e.persisted){window.location.reload();}});</script><script>if('serviceWorker' in navigator){navigator.serviceWorker.register('../sw.js').catch(function(){});}</script></body></html>
