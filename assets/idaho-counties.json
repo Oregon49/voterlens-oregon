@@ -1,0 +1,270 @@
+{
+  "generated": "2026-12-12",
+  "population_series": "Census Bureau Vintage 2025 estimates, July 1, 2025, via Census-derived tables (secondary; pull CO-EST2025 directly from Census before publishing)",
+  "counties": [
+    {
+      "name": "Ada",
+      "seat": "Boise",
+      "population": 546141,
+      "judicial_district": 4
+    },
+    {
+      "name": "Adams",
+      "seat": "Council",
+      "population": 5013,
+      "judicial_district": 3
+    },
+    {
+      "name": "Bannock",
+      "seat": "Pocatello",
+      "population": 91591,
+      "judicial_district": 6
+    },
+    {
+      "name": "Bear Lake",
+      "seat": "Paris",
+      "population": 6727,
+      "judicial_district": 6
+    },
+    {
+      "name": "Benewah",
+      "seat": "St. Maries",
+      "population": 10508,
+      "judicial_district": 1
+    },
+    {
+      "name": "Bingham",
+      "seat": "Blackfoot",
+      "population": 51153,
+      "judicial_district": 7
+    },
+    {
+      "name": "Blaine",
+      "seat": "Hailey",
+      "population": 25517,
+      "judicial_district": 5
+    },
+    {
+      "name": "Boise",
+      "seat": "Idaho City",
+      "population": 8545,
+      "judicial_district": 4
+    },
+    {
+      "name": "Bonner",
+      "seat": "Sandpoint",
+      "population": 54420,
+      "judicial_district": 1
+    },
+    {
+      "name": "Bonneville",
+      "seat": "Idaho Falls",
+      "population": 135771,
+      "judicial_district": 7
+    },
+    {
+      "name": "Boundary",
+      "seat": "Bonners Ferry",
+      "population": 13997,
+      "judicial_district": 1
+    },
+    {
+      "name": "Butte",
+      "seat": "Arco",
+      "population": 2783,
+      "judicial_district": 7
+    },
+    {
+      "name": "Camas",
+      "seat": "Fairfield",
+      "population": 1316,
+      "judicial_district": 5
+    },
+    {
+      "name": "Canyon",
+      "seat": "Caldwell",
+      "population": 275123,
+      "judicial_district": 3
+    },
+    {
+      "name": "Caribou",
+      "seat": "Soda Springs",
+      "population": 7252,
+      "judicial_district": 6
+    },
+    {
+      "name": "Cassia",
+      "seat": "Burley",
+      "population": 26397,
+      "judicial_district": 5
+    },
+    {
+      "name": "Clark",
+      "seat": "Dubois",
+      "population": 783,
+      "judicial_district": 7
+    },
+    {
+      "name": "Clearwater",
+      "seat": "Orofino",
+      "population": 9118,
+      "judicial_district": 2
+    },
+    {
+      "name": "Custer",
+      "seat": "Challis",
+      "population": 4636,
+      "judicial_district": 7
+    },
+    {
+      "name": "Elmore",
+      "seat": "Mountain Home",
+      "population": 29465,
+      "judicial_district": 4
+    },
+    {
+      "name": "Franklin",
+      "seat": "Preston",
+      "population": 15889,
+      "judicial_district": 6
+    },
+    {
+      "name": "Fremont",
+      "seat": "St. Anthony",
+      "population": 14208,
+      "judicial_district": 7
+    },
+    {
+      "name": "Gem",
+      "seat": "Emmett",
+      "population": 21773,
+      "judicial_district": 3
+    },
+    {
+      "name": "Gooding",
+      "seat": "Gooding",
+      "population": 16446,
+      "judicial_district": 5
+    },
+    {
+      "name": "Idaho",
+      "seat": "Grangeville",
+      "population": 17874,
+      "judicial_district": 2
+    },
+    {
+      "name": "Jefferson",
+      "seat": "Rigby",
+      "population": 35297,
+      "judicial_district": 7
+    },
+    {
+      "name": "Jerome",
+      "seat": "Jerome",
+      "population": 26362,
+      "judicial_district": 5
+    },
+    {
+      "name": "Kootenai",
+      "seat": "Coeur d'Alene",
+      "population": 191864,
+      "judicial_district": 1
+    },
+    {
+      "name": "Latah",
+      "seat": "Moscow",
+      "population": 41842,
+      "judicial_district": 2
+    },
+    {
+      "name": "Lemhi",
+      "seat": "Salmon",
+      "population": 8474,
+      "judicial_district": 7
+    },
+    {
+      "name": "Lewis",
+      "seat": "Nezperce",
+      "population": 3704,
+      "judicial_district": 2
+    },
+    {
+      "name": "Lincoln",
+      "seat": "Shoshone",
+      "population": 5603,
+      "judicial_district": 5
+    },
+    {
+      "name": "Madison",
+      "seat": "Rexburg",
+      "population": 55172,
+      "judicial_district": 7
+    },
+    {
+      "name": "Minidoka",
+      "seat": "Rupert",
+      "population": 22911,
+      "judicial_district": 5
+    },
+    {
+      "name": "Nez Perce",
+      "seat": "Lewiston",
+      "population": 42905,
+      "judicial_district": 2
+    },
+    {
+      "name": "Oneida",
+      "seat": "Malad City",
+      "population": 5085,
+      "judicial_district": 6
+    },
+    {
+      "name": "Owyhee",
+      "seat": "Murphy",
+      "population": 12661,
+      "judicial_district": 3
+    },
+    {
+      "name": "Payette",
+      "seat": "Payette",
+      "population": 27824,
+      "judicial_district": 3
+    },
+    {
+      "name": "Power",
+      "seat": "American Falls",
+      "population": 8246,
+      "judicial_district": 6
+    },
+    {
+      "name": "Shoshone",
+      "seat": "Wallace",
+      "population": 14130,
+      "judicial_district": 1
+    },
+    {
+      "name": "Teton",
+      "seat": "Driggs",
+      "population": 13254,
+      "judicial_district": 7
+    },
+    {
+      "name": "Twin Falls",
+      "seat": "Twin Falls",
+      "population": 97539,
+      "judicial_district": 5
+    },
+    {
+      "name": "Valley",
+      "seat": "Cascade",
+      "population": 12831,
+      "judicial_district": 4
+    },
+    {
+      "name": "Washington",
+      "seat": "Weiser",
+      "population": 11583,
+      "judicial_district": 3
+    }
+  ]
+}

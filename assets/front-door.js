@@ -4,16 +4,15 @@
    Referral tags (?org=, ?ref=, ?via=) are preserved through routing. */
 (function () {
   "use strict";
-  var LIVE = { OR: "Oregon" };
-  var PREVIEW = { CA: "California", WY: "Wyoming", NV: "Nevada", AZ: "Arizona",
-    UT: "Utah", ID: "Idaho", MT: "Montana", WA: "Washington",
-    ND: "North Dakota", SD: "South Dakota" };
+  var LIVE = { AL:"Alabama", AK:"Alaska", AZ:"Arizona", AR:"Arkansas", CA:"California", CO:"Colorado", CT:"Connecticut", DE:"Delaware", FL:"Florida", GA:"Georgia", HI:"Hawaii", ID:"Idaho", IL:"Illinois", IN:"Indiana", IA:"Iowa", KS:"Kansas", KY:"Kentucky", LA:"Louisiana", ME:"Maine", MD:"Maryland", MA:"Massachusetts", MI:"Michigan", MN:"Minnesota", MS:"Mississippi", MO:"Missouri", MT:"Montana", NE:"Nebraska", NV:"Nevada", NH:"New Hampshire", NJ:"New Jersey", NM:"New Mexico", NY:"New York", NC:"North Carolina", ND:"North Dakota", OH:"Ohio", OK:"Oklahoma", OR:"Oregon", PA:"Pennsylvania", RI:"Rhode Island", SC:"South Carolina", SD:"South Dakota", TN:"Tennessee", TX:"Texas", UT:"Utah", VT:"Vermont", VA:"Virginia", WA:"Washington", WV:"West Virginia", WI:"Wisconsin", WY:"Wyoming" };
+  var SLUG = { AL:"alabama", AK:"alaska", AZ:"arizona", AR:"arkansas", CA:"california", CO:"colorado", CT:"connecticut", DE:"delaware", FL:"florida", GA:"georgia", HI:"hawaii", ID:"idaho", IL:"illinois", IN:"indiana", IA:"iowa", KS:"kansas", KY:"kentucky", LA:"louisiana", ME:"maine", MD:"maryland", MA:"massachusetts", MI:"michigan", MN:"minnesota", MS:"mississippi", MO:"missouri", MT:"montana", NE:"nebraska", NV:"nevada", NH:"new-hampshire", NJ:"new-jersey", NM:"new-mexico", NY:"new-york", NC:"north-carolina", ND:"north-dakota", OH:"ohio", OK:"oklahoma", OR:"oregon", PA:"pennsylvania", RI:"rhode-island", SC:"south-carolina", SD:"south-dakota", TN:"tennessee", TX:"texas", UT:"utah", VT:"vermont", VA:"virginia", WA:"washington", WV:"west-virginia", WI:"wisconsin", WY:"wyoming" };
+  var PREVIEW = {};
   /* ZIP3 prefix ranges by state (state-level routing only). */
   var RANGES = [
     [350,369,"AL","Alabama"],[995,999,"AK","Alaska"],[850,865,"AZ","Arizona"],
     [716,729,"AR","Arkansas"],[900,961,"CA","California"],[800,816,"CO","Colorado"],
-    [60,69,"CT","Connecticut"],[197,199,"DE","Delaware"],[200,205,"DC","District of Columbia"],
-    [320,349,"FL","Florida"],[300,319,"GA","Georgia"],[398,399,"GA","Georgia"],
+    [60,69,"CT","Connecticut"],[197,199,"DE","Delaware"],[201,201,"VA","Virginia"],[200,205,"DC","District of Columbia"],
+    [320,339,"FL","Florida"],[341,349,"FL","Florida"],[300,319,"GA","Georgia"],[398,399,"GA","Georgia"],
     [967,968,"HI","Hawaii"],[832,838,"ID","Idaho"],[600,629,"IL","Illinois"],
     [460,479,"IN","Indiana"],[500,528,"IA","Iowa"],[660,679,"KS","Kansas"],
     [400,427,"KY","Kentucky"],[700,714,"LA","Louisiana"],[39,49,"ME","Maine"],
@@ -25,9 +24,9 @@
     [430,458,"OH","Ohio"],[730,749,"OK","Oklahoma"],[970,979,"OR","Oregon"],
     [150,196,"PA","Pennsylvania"],[28,29,"RI","Rhode Island"],[290,299,"SC","South Carolina"],
     [570,577,"SD","South Dakota"],[370,385,"TN","Tennessee"],[750,799,"TX","Texas"],
-    [840,847,"UT","Utah"],[50,59,"VT","Vermont"],[220,246,"VA","Virginia"],
+    [840,847,"UT","Utah"],[50,54,"VT","Vermont"],[55,55,"MA","Massachusetts"],[56,59,"VT","Vermont"],[220,246,"VA","Virginia"],
     [980,994,"WA","Washington"],[247,268,"WV","West Virginia"],[530,549,"WI","Wisconsin"],
-    [820,831,"WY","Wyoming"],[6,9,"PR","Puerto Rico"]
+    [820,831,"WY","Wyoming"],[6,7,"PR","Puerto Rico"],[8,8,"VI","U.S. Virgin Islands"],[9,9,"PR","Puerto Rico"],[5,5,"NY","New York"],[459,459,"OH","Ohio"],[569,569,"DC","District of Columbia"],[885,885,"TX","Texas"]
   ];
   function stateForZip(zip) {
     if (!/^\d{5}$/.test(zip)) return null;
@@ -119,16 +118,14 @@
       '<p class="vl-sub">USA</p>' +
       '<div class="vl-rule"></div>' +
       '<p class="vl-tag">Your ballot in plain English.</p>' +
-      '<p class="vl-note">Every race, measure, and candidate&rsquo;s money &mdash; checked against ' +
-      'official sources. Free and nonpartisan. Enter your ZIP code and we&rsquo;ll take you to ' +
+      '<p class="vl-note">Races, measures, and candidate money, with sources and caveats shown plainly. Free and nonpartisan. Enter your ZIP code and we&rsquo;ll take you to ' +
       'your state&rsquo;s ballot.</p>' +
       '<form id="vl-zip-form"><label class="vl-note" for="vl-zip" style="width:100%;margin:0">ZIP code</label>' +
       '<input id="vl-zip" name="zip" inputmode="numeric" autocomplete="postal-code" ' +
       'pattern="[0-9]{5}" maxlength="5" placeholder="97355" aria-label="ZIP code">' +
       '<button type="submit">See my ballot</button></form>' +
       '<p class="vl-msg" id="vl-zip-msg" role="status" aria-live="polite"></p>' +
-      '<p class="vl-foot">Oregon is live now. Ten more states are built and in preview; ' +
-      'the rest are on the way. We will tell you plainly if yours is not ready yet.</p>';
+      '<p class="vl-foot">All fifty states are in. Caveats and sources are shown plainly on each state page.</p>';
     document.body.appendChild(door);
     document.body.style.overflow = "hidden";
     var input = door.querySelector("#vl-zip");
@@ -143,7 +140,14 @@
         msg.textContent = "That doesn't look like a 5-digit ZIP code. Check it and try again.";
         return;
       }
-      if (LIVE[st.code]) { enterOregon(zip); return; }
+      if (LIVE[st.code]) {
+        remember(st.code, zip);
+        if (st.code === "OR") { enterOregon(zip); return; }
+        var q = new URLSearchParams(location.search);
+        q.set("state", st.code.toLowerCase()); q.set("zip", zip);
+        location.href = "assets/" + SLUG[st.code] + ".html?" + q.toString();
+        return;
+      }
       remember(st.code, zip);
       setStateParam(st.code);
       if (PREVIEW[st.code]) {
@@ -170,6 +174,13 @@
         (location.hash && location.hash.length > 1 && !urlState && !storedState)) {
       if (urlState !== "OR") setStateParam("OR");
       showChangeChip();
+      return;
+    }
+    var knownLive = urlState || storedState;
+    if (knownLive && LIVE[knownLive] && knownLive !== "OR" && !location.hash) {
+      var q2 = new URLSearchParams(location.search);
+      q2.set("state", knownLive.toLowerCase());
+      location.replace("assets/" + SLUG[knownLive] + ".html?" + q2.toString());
       return;
     }
     showDoor(false);
