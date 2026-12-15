@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>VoterLens USA — Security / Probe Log (admin)</title>
+<style>
+  body{font-family:system-ui,sans-serif;margin:0;padding:16px;max-width:1100px;margin-inline:auto;line-height:1.45}
+  h1{font-size:1.4rem} .warn{background:#fff4e5;border:1px solid #e0a800;padding:10px 12px;border-radius:8px}
+  table{border-collapse:collapse;width:100%;font-size:.85rem} th,td{border:1px solid #ccc;padding:6px;text-align:left;vertical-align:top;word-break:break-word}
+  input,button{font-size:1rem;padding:10px} .row{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0}
+  .high{color:#b00020;font-weight:600} .medium{color:#9a6a00;font-weight:600}
+  @media (max-width:700px){table{font-size:.75rem}}
+</style>
+</head>
+<body>
+<h1>VoterLens USA — Probe Log</h1>
+<p class="warn"><strong>What this can and cannot tell you.</strong> Each row is a request that matched a
+probe pattern (secrets-file hunting, WordPress/CMS scans, internal-file probing, exploit signatures,
+scanner tools, rapid-fire bursts). It shows the IP address, the rough city/region/country of that IP,
+the browser/tool string, the path tried, and when. <strong>An IP identifies a network connection,
+not a person.</strong> Someone on a VPN, Tor, or incognito mode cannot be unmasked from these logs —
+anyone claiming otherwise is selling something that does not exist. Use the IP lookup link to see the
+internet provider (ISP/ASN) that owns the address; that provider is who a report would go to.</p>
+
+<div class="row">
+  <input id="token" type="password" placeholder="Admin dashboard password" autocomplete="current-password">
+  <button id="load">Load probe events</button>
+  <span id="status"></span>
+</div>
+
+<div id="summary"></div>
+<div style="overflow-x:auto"><table id="events" hidden>
+<thead><tr><th>When (UTC)</th><th>Pattern</th><th>IP / rough location</th><th>Path tried</th><th>Tool / browser</th></tr></thead>
+<tbody></tbody></table></div>
+
+<script>
+"use strict";
+// Same Apps Script endpoint the analytics dashboard uses. The admin token is
+// entered here, sent once, never stored. The Apps Script side must support
+// action=probe-list (see docs/SECURITY-PROBE-DETECTION.md for the snippet
+// Allan approves/pastes). Until then this page will say so plainly.
+var ENDPOINT = "https://script.google.com/macros/s/AKfycbwkO6pzkGEMG489WJLG0d-KOC6WO05wMvT-BqaEpIkO0GnymJmi3uukIGLe9btRo0I/exec";
+var statusEl = document.getElementById("status");
+document.getElementById("load").addEventListener("click", function () {
+  var token = document.getElementById("token").value.trim();
+  if (!token) { statusEl.textContent = "Enter the admin password first."; return; }
+  statusEl.textContent = "Loading…";
+  fetch(ENDPOINT, {
+    method: "POST",
+    headers: { "content-type": "text/plain;charset=utf-8" },
+    body: JSON.stringify({ action: "probe-list", token: token })
+  }).then(function (r) { return r.json(); }).then(function (data) {
+    document.getElementById("token").value = "";
+    if (!data || data.ok !== true) {
+      statusEl.textContent = "Not loaded: " + ((data && data.error) || "Apps Script probe-list action not installed yet (see docs).");
+      return;
+    }
+    render(data.events || []);
+    statusEl.textContent = "Loaded " + (data.events || []).length + " events.";
+  }).catch(function () {
+    statusEl.textContent = "Could not reach the log endpoint.";
+  });
+});
+function esc(s){return String(s==null?"":s).replace(/[&<>"']/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]})}
+function render(events) {
+  var byPattern = {}, byIp = {};
+  events.forEach(function (e) {
+    byPattern[e.patternLabel || e.pattern] = (byPattern[e.patternLabel || e.pattern] || 0) + 1;
+    byIp[e.ip] = (byIp[e.ip] || 0) + 1;
+  });
+  var top = Object.keys(byIp).sort(function(a,b){return byIp[b]-byIp[a]}).slice(0,5)
+    .map(function(ip){return esc(ip)+" ("+byIp[ip]+")"}).join(", ");
+  document.getElementById("summary").innerHTML =
+    "<p><strong>" + events.length + " probe events.</strong> By pattern: " +
+    Object.keys(byPattern).map(function(k){return esc(k)+": "+byPattern[k]}).join(" · ") +
+    (top ? "<br>Most frequent IPs: " + top : "") + "</p>";
+  var tbody = document.querySelector("#events tbody");
+  tbody.innerHTML = events.map(function (e) {
+    var loc = [e.city, e.region, e.country].filter(Boolean).join(", ");
+    var lookup = "https://ipinfo.io/" + encodeURIComponent(e.ip || "");
+    return "<tr><td>" + esc(e.timestamp) + "</td>" +
+      "<td class=\"" + esc(e.severity || "") + "\">" + esc(e.patternLabel || e.pattern) + "</td>" +
+      "<td>" + esc(e.ip) + (loc ? "<br>" + esc(loc) : "") +
+      "<br><a href=\"" + lookup + "\" target=\"_blank\" rel=\"noopener\">ISP/ASN lookup</a></td>" +
+      "<td>" + esc(e.method) + " " + esc(e.path) + esc(e.query || "") + "</td>" +
+      "<td>" + esc(e.userAgent) + "</td></tr>";
+  }).join("");
+  document.getElementById("events").hidden = events.length === 0;
+}
+</script>
+</body>
+</html>
