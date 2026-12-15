@@ -1,0 +1,47 @@
+{
+ "state": "Hawaii",
+ "verified": "2026-12-14",
+ "population_source": "U.S. Census Bureau QuickFacts Vintage 2025, July 1 2025 estimates",
+ "counties": [
+  {
+   "name": "City and County of Honolulu",
+   "seat": "Honolulu",
+   "islands": "O‘ahu (plus Northwestern Hawaiian Islands except Midway)",
+   "population_2025_est": 988703,
+   "circuit": "First Circuit (O‘ahu)"
+  },
+  {
+   "name": "Hawai‘i County",
+   "seat": "Hilo",
+   "islands": "Island of Hawai‘i",
+   "population_2025_est": 210043,
+   "circuit": "Third Circuit (Hawai‘i)"
+  },
+  {
+   "name": "Maui County",
+   "seat": "Wailuku",
+   "islands": "Maui, Moloka‘i (except Kalaupapa Peninsula), Lāna‘i, Kaho‘olawe",
+   "population_2025_est": 160592,
+   "circuit": "Second Circuit (Maui)"
+  },
+  {
+   "name": "Kaua‘i County",
+   "seat": "Līhu‘e",
+   "islands": "Kaua‘i, Ni‘ihau",
+   "population_2025_est": 73400,
+   "circuit": "Fifth Circuit (Kaua‘i)"
+  },
+  {
+   "name": "Kalawao County",
+   "seat": "None",
+   "islands": "Kalaupapa Peninsula, Moloka‘i",
+   "population_2025_est": 82,
+   "circuit": "Second Circuit area; services largely via Maui County / state"
+  }
+ ],
+ "notes": [
+  "No municipal governments below county level.",
+  "Kalawao: no elected government, no county seat, administered by Dept. of Health, many services via Maui County.",
+  "Judiciary appointed, no retention elections; circuits First/Second/Third/Fifth, no Fourth; JSC lists, Senate consent, retention by JSC, age-70 limit."
+ ]
+}

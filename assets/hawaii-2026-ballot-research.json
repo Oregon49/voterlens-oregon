@@ -1,0 +1,92 @@
+{
+ "state": "Hawaii",
+ "election": "2026-11-03 general",
+ "final_report_printed": "2026-11-10 20:00 HST",
+ "verified": "2026-12-14",
+ "turnout": {
+  "ballots_cast": 392428,
+  "registered_voters": 853399,
+  "percent": 46.0,
+  "note": "Supersedes preliminary Report 4 (391,251 ballots, 45.8%). Mail split 373,741 mail / 17,510 in person (95.5% mail) is from preliminary report; final split not separately confirmed."
+ },
+ "caveats": [
+  "Signed certification signature page not visually confirmed.",
+  "Percentages are share of all ballots in contest area incl. blank/over, per state report."
+ ],
+ "governor_lt_governor": {
+  "winners": "Josh Green / Derek S.K. Kawakami (D)",
+  "votes": 279445,
+  "pct_all_ballots": 71.2,
+  "opponents": "Gary Cordery / Daniel K. Anthony (R)",
+  "opp_votes": 105258,
+  "blank": 7204,
+  "over": 521
+ },
+ "us_house": [
+  {
+   "district": 1,
+   "winner": "Ed Case (D)",
+   "votes": 126337,
+   "pct": 67.9,
+   "others": [
+    [
+     "Adriel C. Lam (R)",
+     40308
+    ],
+    [
+     "Jordan S. Conley (Green)",
+     7011
+    ],
+    [
+     "Nathan M. Berning (Nonpartisan)",
+     2348
+    ]
+   ],
+   "blank": 9540,
+   "over": 396
+  },
+  {
+   "district": 2,
+   "winner": "Jill N. Tokuda (D)",
+   "votes": 129931,
+   "pct": 62.9,
+   "others": [
+    [
+     "Brenton Awa (R)",
+     65441
+    ]
+   ],
+   "blank": 10822,
+   "over": 294
+  }
+ ],
+ "us_senate": "Not on 2026 ballot",
+ "amendments": [
+  {
+   "q": 1,
+   "title": "Increasing timeframe for Senate to consider/act on judicial appointments (30 to 60 days, Apr 1-Dec 31, out of session)",
+   "result": "passed",
+   "yes": 227129,
+   "no": 133249,
+   "blank": 31645,
+   "over": 405,
+   "yes_pct_all_ballots": 57.88
+  },
+  {
+   "q": 2,
+   "title": "Directing Legislature to establish procedures for counties to issue RISE bonds, exempt from county debt limits",
+   "result": "passed",
+   "yes": 242255,
+   "no": 117758,
+   "blank": 31970,
+   "over": 445,
+   "yes_pct_all_ballots": 61.73
+  }
+ ],
+ "ratification_rule": "Art. XVII secs. 2-3: majority of votes tallied on question constituting at least 50% of total vote cast at election; blanks count against second test.",
+ "legislature": {
+  "senate_on_ballot": "15 of 25 (13 regular + SD18/SD19 special)",
+  "house_on_ballot": "51 of 51",
+  "result": "Senate 22D-2R-1I (Awa R->I post-election); House 44D-6R-1 Green"
+ }
+}

@@ -1,0 +1,512 @@
+{
+ "state": "Hawaii",
+ "legislature": "34th Hawaii State Legislature",
+ "convenes": "2027-01-20T10:00 HST",
+ "verified": "2026-12-14",
+ "composition": {
+  "senate": {
+   "D": 22,
+   "R": 2,
+   "I": 1,
+   "total": 25
+  },
+  "house": {
+   "D": 44,
+   "R": 6,
+   "Green": 1,
+   "total": 51
+  },
+  "vacancies": 0
+ },
+ "caveats": [
+  "Capitol member directory still showed 33rd Legislature when checked 2026-12-14; roster built from Office of Elections FINAL count (2026-11-10) + continuing senators, cross-checked vs 2027-2028 leadership announcements; re-check updated official directory before publishing.",
+  "Signed certification signature page not visually confirmed.",
+  "Leadership titles are announced caucus selections until chambers organize 2027-01-20.",
+  "Sen. Brenton Awa (SD23) Independent since resigning from Republican Party 2026-11-06."
+ ],
+ "senate": [
+  {
+   "district": 1,
+   "name": "Lorraine R. Inouye",
+   "party": "D",
+   "areas": "Hilo, Pauka‘a, Papaikou, Pepe‘ekeo",
+   "status": "Continuing term (not on 2026 ballot); announced Senate Vice President"
+  },
+  {
+   "district": 2,
+   "name": "Joy A. San Buenaventura",
+   "party": "D",
+   "areas": "Puna",
+   "status": "Re-elected Nov 3, 2026"
+  },
+  {
+   "district": 3,
+   "name": "Dru Mamo Kanuha",
+   "party": "D",
+   "areas": "Kona, Ka‘ū, Volcano",
+   "status": "Continuing term; announced Majority Leader"
+  },
+  {
+   "district": 4,
+   "name": "Herbert M. “Tim” Richards III",
+   "party": "D",
+   "areas": "North Hilo, Hāmākua, Kohala, Waimea, Waikoloa, North Kona",
+   "status": "Continuing term"
+  },
+  {
+   "district": 5,
+   "name": "Troy N. Hashimoto",
+   "party": "D",
+   "areas": "Wailuku, Kahului, Waihe‘e, Waikapū, Wai‘ehu",
+   "status": "Re-elected Nov 3, 2026"
+  },
+  {
+   "district": 6,
+   "name": "Angus L.K. McKelvey",
+   "party": "D",
+   "areas": "West Maui, Mā‘alaea, Waikapū, South Maui",
+   "status": "Continuing term"
+  },
+  {
+   "district": 7,
+   "name": "Lynn DeCoite",
+   "party": "D",
+   "areas": "Hāna, East and Upcountry Maui, Moloka‘i, Lāna‘i, Kaho‘olawe",
+   "status": "Continuing term"
+  },
+  {
+   "district": 8,
+   "name": "Ronald D. Kouchi",
+   "party": "D",
+   "areas": "Kaua‘i, Ni‘ihau",
+   "status": "Re-elected Nov 3, 2026; announced Senate President"
+  },
+  {
+   "district": 9,
+   "name": "Stanley Chang",
+   "party": "D",
+   "areas": "Hawai‘i Kai, Kuli‘ou‘ou, Niu, ‘Āina Haina, Wai‘alae-Kāhala, Diamond Head, Kaimukī, Kapahulu",
+   "status": "Re-elected Nov 3, 2026"
+  },
+  {
+   "district": 10,
+   "name": "Jackson D. Sayama",
+   "party": "D",
+   "areas": "Pālolo, St. Louis Heights, Maunalani Heights, Ala Wai mauka, portions of Kaimukī, Kapahulu, Mō‘ili‘ili, McCully",
+   "status": "New to Senate; won Nov 3, 2026 (was House District 21)"
+  },
+  {
+   "district": 11,
+   "name": "Carol Fukunaga",
+   "party": "D",
+   "areas": "Mānoa, Makiki/Punchbowl, Papakōlea, Tantalus, University",
+   "status": "Re-elected Nov 3, 2026"
+  },
+  {
+   "district": 12,
+   "name": "Sharon Y. Moriwaki",
+   "party": "D",
+   "areas": "Waikīkī, Ala Moana, Kaka‘ako, McCully",
+   "status": "Continuing term"
+  },
+  {
+   "district": 13,
+   "name": "Tricia M.K.L. Nakamatsu",
+   "party": "D",
+   "areas": "Dowsett Highlands, Pu‘unui, Nu‘uanu, Pacific Heights, Pauoa, Punchbowl, Pālama, Liliha, Iwilei, Chinatown, Downtown",
+   "status": "New member; won Nov 3, 2026"
+  },
+  {
+   "district": 14,
+   "name": "Donna Mercado Kim",
+   "party": "D",
+   "areas": "Kapālama, ‘Ālewa, Kalihi, Kalihi Valley, Ft. Shafter, Moanalua Gardens & Valley, Red Hill",
+   "status": "Re-elected Nov 3, 2026"
+  },
+  {
+   "district": 15,
+   "name": "Glenn Wakai",
+   "party": "D",
+   "areas": "Kalihi, Māpunapuna, Airport, Salt Lake, Āliamanu, Foster Village, Hickam, Pearl Harbor, portions of ‘Aiea and Pearl City",
+   "status": "Re-elected Nov 3, 2026"
+  },
+  {
+   "district": 16,
+   "name": "Brandon J.C. Elefante",
+   "party": "D",
+   "areas": "‘Aiea, ‘Aiea Heights, Hālawa, Pearlridge, Newtown, Royal Summit, Waimalu, Waiau, Momilani, Pacific Palisades, Pearl City",
+   "status": "Continuing term"
+  },
+  {
+   "district": 17,
+   "name": "Donovan M. Dela Cruz",
+   "party": "D",
+   "areas": "Portion of Mililani, Mililani Mauka, portion of Waipi‘o Acres, Launani Valley, Wahiawā, Whitmore Village",
+   "status": "Re-elected Nov 3, 2026"
+  },
+  {
+   "district": 18,
+   "name": "Danielle M.M. Bass",
+   "party": "D",
+   "areas": "Mililani Town, Waipi‘o Gentry, Crestview, Waikele, portion of Waipahu, Village Park, Royal Kunia",
+   "status": "Appointed Aug 2026; won special election Nov 3, 2026"
+  },
+  {
+   "district": 19,
+   "name": "Rachele F. Lamosao",
+   "party": "D",
+   "areas": "Pearl City, Waipahu, West Loch Estates, Hono‘uli‘uli, Ho‘opili",
+   "status": "Appointed Dec 2025; won special election Nov 3, 2026; announced Majority Floor Leader"
+  },
+  {
+   "district": 20,
+   "name": "Bob McDermott",
+   "party": "R",
+   "areas": "‘Ewa Beach, Ocean Pointe, ‘Ewa by Gentry, Iroquois Point, portion of ‘Ewa Villages",
+   "status": "New to Senate; won Nov 3, 2026; announced Minority Floor Leader"
+  },
+  {
+   "district": 21,
+   "name": "Mike Gabbard",
+   "party": "D",
+   "areas": "Kapolei, Makakilo, Kalaeloa, Honokai Hale, portions of Fernandez Village, ‘Ewa, Ko ‘Olina",
+   "status": "Re-elected Nov 3, 2026"
+  },
+  {
+   "district": 22,
+   "name": "Samantha M. DeCorte",
+   "party": "R",
+   "areas": "Ko ‘Olina, Nānākuli, Mā‘ili, Wai‘anae, Mākaha, Mākua",
+   "status": "Continuing term; announced Minority Leader"
+  },
+  {
+   "district": 23,
+   "name": "Brenton Awa",
+   "party": "I",
+   "areas": "Kāne‘ohe, Kahalu‘u thru Lā‘ie, Kahuku to Mokulē‘ia, Schofield Barracks, Kunia Camp",
+   "status": "Continuing term; left Republican Party Nov 6, 2026, now Independent"
+  },
+  {
+   "district": 24,
+   "name": "Jarrett Keohokalole",
+   "party": "D",
+   "areas": "Kāne‘ohe, Kailua",
+   "status": "Continuing term"
+  },
+  {
+   "district": 25,
+   "name": "Chris Lee",
+   "party": "D",
+   "areas": "Kailua, Waimānalo, Hawai‘i Kai",
+   "status": "Re-elected Nov 3, 2026"
+  }
+ ],
+ "house": [
+  {
+   "district": 1,
+   "name": "Matthias Kusch",
+   "party": "D",
+   "status": ""
+  },
+  {
+   "district": 2,
+   "name": "Sue Keohokapu Lee Loy",
+   "party": "D",
+   "status": ""
+  },
+  {
+   "district": 3,
+   "name": "Christopher L.T. Todd",
+   "party": "D",
+   "status": ""
+  },
+  {
+   "district": 4,
+   "name": "Greggor Ilagan",
+   "party": "D",
+   "status": ""
+  },
+  {
+   "district": 5,
+   "name": "Jeanné Kapela",
+   "party": "D",
+   "status": ""
+  },
+  {
+   "district": 6,
+   "name": "Kirstin Kahaloa",
+   "party": "D",
+   "status": ""
+  },
+  {
+   "district": 7,
+   "name": "Nicole E. Lowen",
+   "party": "D",
+   "status": ""
+  },
+  {
+   "district": 8,
+   "name": "David A. Tarnas",
+   "party": "D",
+   "status": ""
+  },
+  {
+   "district": 9,
+   "name": "Justin H. Woodson",
+   "party": "D",
+   "status": ""
+  },
+  {
+   "district": 10,
+   "name": "Tyson K. Miyake",
+   "party": "D",
+   "status": ""
+  },
+  {
+   "district": 11,
+   "name": "Terez Amato",
+   "party": "D",
+   "status": ""
+  },
+  {
+   "district": 12,
+   "name": "Kyle T. Yamashita",
+   "party": "D",
+   "status": ""
+  },
+  {
+   "district": 13,
+   "name": "Mahina Poepoe",
+   "party": "D",
+   "status": ""
+  },
+  {
+   "district": 14,
+   "name": "Pā‘ele Kiakona",
+   "party": "Green",
+   "status": "New member; first Green Party member elected to the Hawaii Legislature; won by 119 votes in final count"
+  },
+  {
+   "district": 15,
+   "name": "Nadine K. Nakamura",
+   "party": "D",
+   "status": "Announced Speaker"
+  },
+  {
+   "district": 16,
+   "name": "Luke A. Evslin",
+   "party": "D",
+   "status": ""
+  },
+  {
+   "district": 17,
+   "name": "Dee Morikawa",
+   "party": "D",
+   "status": ""
+  },
+  {
+   "district": 18,
+   "name": "James “Jamie” Wataru",
+   "party": "D",
+   "status": "New member; seat changed party (R to D)"
+  },
+  {
+   "district": 19,
+   "name": "Mark J. Hashem",
+   "party": "D",
+   "status": ""
+  },
+  {
+   "district": 20,
+   "name": "Tina Nakada Grandinetti",
+   "party": "D",
+   "status": ""
+  },
+  {
+   "district": 21,
+   "name": "Derek Turbin",
+   "party": "D",
+   "status": "New member"
+  },
+  {
+   "district": 22,
+   "name": "Andrew Takuya Garrett",
+   "party": "D",
+   "status": ""
+  },
+  {
+   "district": 23,
+   "name": "Ikaika Olds",
+   "party": "D",
+   "status": ""
+  },
+  {
+   "district": 24,
+   "name": "Adrian Tam",
+   "party": "D",
+   "status": ""
+  },
+  {
+   "district": 25,
+   "name": "Kim Coco Iwamoto",
+   "party": "D",
+   "status": ""
+  },
+  {
+   "district": 26,
+   "name": "Ian Ross",
+   "party": "D",
+   "status": "New member"
+  },
+  {
+   "district": 27,
+   "name": "Jenna Takenouchi",
+   "party": "D",
+   "status": ""
+  },
+  {
+   "district": 28,
+   "name": "M. Cov Ratcliffe",
+   "party": "D",
+   "status": "Appointed Apr 2026; won election Nov 3, 2026"
+  },
+  {
+   "district": 29,
+   "name": "Ikaika Hussey",
+   "party": "D",
+   "status": ""
+  },
+  {
+   "district": 30,
+   "name": "Shirley Ann Templo",
+   "party": "D",
+   "status": ""
+  },
+  {
+   "district": 31,
+   "name": "Linda Ichiyama",
+   "party": "D",
+   "status": "Announced Vice Speaker"
+  },
+  {
+   "district": 32,
+   "name": "Micah Aiu",
+   "party": "D",
+   "status": "Seat changed party (R to D); won by 134 votes in final count per contemporaneous reporting"
+  },
+  {
+   "district": 33,
+   "name": "Sam Satoru Kong",
+   "party": "D",
+   "status": ""
+  },
+  {
+   "district": 34,
+   "name": "Gregg Takayama",
+   "party": "D",
+   "status": ""
+  },
+  {
+   "district": 35,
+   "name": "Cory M. Chun",
+   "party": "D",
+   "status": ""
+  },
+  {
+   "district": 36,
+   "name": "Daisy Hartsfield",
+   "party": "D",
+   "status": "Appointed Jan 2026; won election Nov 3, 2026"
+  },
+  {
+   "district": 37,
+   "name": "Trish La Chica",
+   "party": "D",
+   "status": ""
+  },
+  {
+   "district": 38,
+   "name": "Lauren Matsumoto",
+   "party": "R",
+   "status": "Announced Minority Leader"
+  },
+  {
+   "district": 39,
+   "name": "Corey Rosenlee",
+   "party": "D",
+   "status": "New member; seat changed party (R to D)"
+  },
+  {
+   "district": 40,
+   "name": "Julie Reyes Oda",
+   "party": "R",
+   "status": ""
+  },
+  {
+   "district": 41,
+   "name": "David Alcos",
+   "party": "R",
+   "status": ""
+  },
+  {
+   "district": 42,
+   "name": "Diamond Garcia",
+   "party": "R",
+   "status": ""
+  },
+  {
+   "district": 43,
+   "name": "Kanani Souza",
+   "party": "R",
+   "status": "Won special do-over election held with general election, by 103 votes in final count"
+  },
+  {
+   "district": 44,
+   "name": "Darius K. Kila",
+   "party": "D",
+   "status": ""
+  },
+  {
+   "district": 45,
+   "name": "Christopher L. Muraoka",
+   "party": "R",
+   "status": ""
+  },
+  {
+   "district": 46,
+   "name": "Amy A. Perruso",
+   "party": "D",
+   "status": ""
+  },
+  {
+   "district": 47,
+   "name": "Sean Quinlan",
+   "party": "D",
+   "status": "Announced Majority Leader"
+  },
+  {
+   "district": 48,
+   "name": "Lisa Kitagawa",
+   "party": "D",
+   "status": ""
+  },
+  {
+   "district": 49,
+   "name": "Scot Z. Matayoshi",
+   "party": "D",
+   "status": ""
+  },
+  {
+   "district": 50,
+   "name": "Mike Lee",
+   "party": "D",
+   "status": ""
+  },
+  {
+   "district": 51,
+   "name": "Lisa Marten",
+   "party": "D",
+   "status": ""
+  }
+ ]
+}
