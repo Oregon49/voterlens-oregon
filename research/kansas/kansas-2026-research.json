@@ -1,0 +1,4455 @@
+{
+ "state": "Kansas",
+ "preview_built": "2026-12-14",
+ "certification": {
+  "election": "2026-11-03",
+  "certified": "2026-12-01",
+  "body": "State Board of Canvassers",
+  "ballots_cast": 1119629,
+  "registered_voters": 2037588,
+  "signed_signature_page_visually_confirmed": false
+ },
+ "composition": {
+  "senate": {
+   "seats": 40,
+   "R": 31,
+   "D": 9,
+   "cycle": "elected 2024, next 2028; specials Dist 24/25 in 2026"
+  },
+  "house": {
+   "seats": 125,
+   "R": 68,
+   "D": 57,
+   "cycle": "elected 2026-11-03"
+  }
+ },
+ "senate": [
+  {
+   "district": 1,
+   "name": "Craig Bowser",
+   "party": "R",
+   "county": "Jackson"
+  },
+  {
+   "district": 2,
+   "name": "Marci Francisco",
+   "party": "D",
+   "county": "Douglas"
+  },
+  {
+   "district": 3,
+   "name": "Rick Kloos",
+   "party": "R",
+   "county": "Shawnee"
+  },
+  {
+   "district": 4,
+   "name": "David Haley",
+   "party": "D",
+   "county": "Wyandotte"
+  },
+  {
+   "district": 5,
+   "name": "Jeff Klemp",
+   "party": "R",
+   "county": "Leavenworth"
+  },
+  {
+   "district": 6,
+   "name": "Pat Pettey",
+   "party": "D",
+   "county": "Wyandotte"
+  },
+  {
+   "district": 7,
+   "name": "Ethan Corson",
+   "party": "D",
+   "county": "Johnson"
+  },
+  {
+   "district": 8,
+   "name": "Cindy Holscher",
+   "party": "D",
+   "county": "Johnson"
+  },
+  {
+   "district": 9,
+   "name": "Beverly Gossage",
+   "party": "R",
+   "county": "Johnson"
+  },
+  {
+   "district": 10,
+   "name": "Mike Thompson",
+   "party": "R",
+   "county": "Johnson"
+  },
+  {
+   "district": 11,
+   "name": "Kellie Warren",
+   "party": "R",
+   "county": "Johnson"
+  },
+  {
+   "district": 12,
+   "name": "Caryn Tyson",
+   "party": "R",
+   "county": "Linn"
+  },
+  {
+   "district": 13,
+   "name": "Tim Shallenburger",
+   "party": "R",
+   "county": "Cherokee"
+  },
+  {
+   "district": 14,
+   "name": "Michael Fagg",
+   "party": "R",
+   "county": "Butler"
+  },
+  {
+   "district": 15,
+   "name": "Virgil Peck",
+   "party": "R",
+   "county": "Montgomery"
+  },
+  {
+   "district": 16,
+   "name": "Ty Masterson",
+   "party": "R",
+   "county": "Butler"
+  },
+  {
+   "district": 17,
+   "name": "Mike Argabright",
+   "party": "R",
+   "county": "Lyon"
+  },
+  {
+   "district": 18,
+   "name": "Kenny Titus",
+   "party": "R",
+   "county": "Pottawatomie"
+  },
+  {
+   "district": 19,
+   "name": "Patrick Schmidt",
+   "party": "D",
+   "county": "Shawnee"
+  },
+  {
+   "district": 20,
+   "name": "Brenda Dietrich",
+   "party": "R",
+   "county": "Shawnee"
+  },
+  {
+   "district": 21,
+   "name": "Dinah Sykes",
+   "party": "D",
+   "county": "Johnson"
+  },
+  {
+   "district": 22,
+   "name": "Brad Starnes",
+   "party": "R",
+   "county": "Riley"
+  },
+  {
+   "district": 23,
+   "name": "Adam Thomas",
+   "party": "R",
+   "county": "Johnson"
+  },
+  {
+   "district": 24,
+   "name": "Scott Hill",
+   "party": "R",
+   "county": "Dickinson"
+  },
+  {
+   "district": 25,
+   "name": "Silas Miller",
+   "party": "D",
+   "county": "Sedgwick"
+  },
+  {
+   "district": 26,
+   "name": "Chase Blasi",
+   "party": "R",
+   "county": "Sedgwick"
+  },
+  {
+   "district": 27,
+   "name": "Joseph Claeys",
+   "party": "R",
+   "county": "Sedgwick"
+  },
+  {
+   "district": 28,
+   "name": "Mike Petersen",
+   "party": "R",
+   "county": "Sedgwick"
+  },
+  {
+   "district": 29,
+   "name": "Oletha Faust-Goudeau",
+   "party": "D",
+   "county": "Sedgwick"
+  },
+  {
+   "district": 30,
+   "name": "Renee Erickson",
+   "party": "R",
+   "county": "Sedgwick"
+  },
+  {
+   "district": 31,
+   "name": "Stephen Owens",
+   "party": "R",
+   "county": "Harvey"
+  },
+  {
+   "district": 32,
+   "name": "Larry Alley",
+   "party": "R",
+   "county": "Cowley"
+  },
+  {
+   "district": 33,
+   "name": "Marie Blew",
+   "party": "R",
+   "county": "Barton"
+  },
+  {
+   "district": 34,
+   "name": "Michael Murphy",
+   "party": "R",
+   "county": "Reno"
+  },
+  {
+   "district": 35,
+   "name": "TJ Rose",
+   "party": "R",
+   "county": "Johnson"
+  },
+  {
+   "district": 36,
+   "name": "Elaine Bowers",
+   "party": "R",
+   "county": "Cloud"
+  },
+  {
+   "district": 37,
+   "name": "Doug Shane",
+   "party": "R",
+   "county": "Miami"
+  },
+  {
+   "district": 38,
+   "name": "Ronald Ryckman",
+   "party": "R",
+   "county": "Meade"
+  },
+  {
+   "district": 39,
+   "name": "William Clifford",
+   "party": "R",
+   "county": "Finney"
+  },
+  {
+   "district": 40,
+   "name": "Rick Billinger",
+   "party": "R",
+   "county": "Sherman"
+  }
+ ],
+ "house_winners": [
+  {
+   "district": 1,
+   "party": "R",
+   "name": "Dale Helwig",
+   "votes": 6279,
+   "pct": 100.0
+  },
+  {
+   "district": 2,
+   "party": "R",
+   "name": "Dan Muter",
+   "votes": 5351,
+   "pct": 65.79
+  },
+  {
+   "district": 3,
+   "party": "R",
+   "name": "D J Perry",
+   "votes": 3551,
+   "pct": 51.3
+  },
+  {
+   "district": 4,
+   "party": "R",
+   "name": "Rick James",
+   "votes": 5780,
+   "pct": 74.88
+  },
+  {
+   "district": 5,
+   "party": "R",
+   "name": "Courtney Sappington",
+   "votes": 6139,
+   "pct": 59.9
+  },
+  {
+   "district": 6,
+   "party": "R",
+   "name": "Samantha M. Poetter Parshall",
+   "votes": 6015,
+   "pct": 62.9
+  },
+  {
+   "district": 7,
+   "party": "R",
+   "name": "Thomas Douglas Allen",
+   "votes": 4130,
+   "pct": 60.31
+  },
+  {
+   "district": 8,
+   "party": "D",
+   "name": "Megan Phillips",
+   "votes": 5919,
+   "pct": 51.34
+  },
+  {
+   "district": 9,
+   "party": "R",
+   "name": "Fred Gardner",
+   "votes": 6964,
+   "pct": 100.0
+  },
+  {
+   "district": 10,
+   "party": "D",
+   "name": "Suzanne Wikle",
+   "votes": 7713,
+   "pct": 100.0
+  },
+  {
+   "district": 11,
+   "party": "R",
+   "name": "Ron Bryce",
+   "votes": 4511,
+   "pct": 68.33
+  },
+  {
+   "district": 12,
+   "party": "R",
+   "name": "Marci Laffen",
+   "votes": 6463,
+   "pct": 76.56
+  },
+  {
+   "district": 13,
+   "party": "R",
+   "name": "Duane Droge",
+   "votes": 5934,
+   "pct": 72.8
+  },
+  {
+   "district": 14,
+   "party": "D",
+   "name": "Sherry Giebler",
+   "votes": 7533,
+   "pct": 55.64
+  },
+  {
+   "district": 15,
+   "party": "D",
+   "name": "Allison Hougland",
+   "votes": 3892,
+   "pct": 57.57
+  },
+  {
+   "district": 16,
+   "party": "D",
+   "name": "Linda Featherston",
+   "votes": 8321,
+   "pct": 100.0
+  },
+  {
+   "district": 17,
+   "party": "D",
+   "name": "Jo Ella Hoye",
+   "votes": 7804,
+   "pct": 62.18
+  },
+  {
+   "district": 18,
+   "party": "D",
+   "name": "Cindy Neighbor",
+   "votes": 7073,
+   "pct": 64.07
+  },
+  {
+   "district": 19,
+   "party": "D",
+   "name": "Stephanie Sawyer Clayton",
+   "votes": 9502,
+   "pct": 67.14
+  },
+  {
+   "district": 20,
+   "party": "D",
+   "name": "Mari-Lynn Poskin",
+   "votes": 9855,
+   "pct": 100.0
+  },
+  {
+   "district": 21,
+   "party": "D",
+   "name": "Jerry Stogsdill",
+   "votes": 10113,
+   "pct": 100.0
+  },
+  {
+   "district": 22,
+   "party": "D",
+   "name": "Reed Krewson",
+   "votes": 7449,
+   "pct": 100.0
+  },
+  {
+   "district": 23,
+   "party": "D",
+   "name": "Susan Ruiz",
+   "votes": 7211,
+   "pct": 100.0
+  },
+  {
+   "district": 24,
+   "party": "D",
+   "name": "Jarrod Ousley",
+   "votes": 7160,
+   "pct": 72.36
+  },
+  {
+   "district": 25,
+   "party": "D",
+   "name": "Rui Xu",
+   "votes": 10935,
+   "pct": 100.0
+  },
+  {
+   "district": 26,
+   "party": "R",
+   "name": "Chip VanHouden",
+   "votes": 6550,
+   "pct": 50.54
+  },
+  {
+   "district": 27,
+   "party": "D",
+   "name": "Sara Kiewiet",
+   "votes": 6997,
+   "pct": 50.3
+  },
+  {
+   "district": 28,
+   "party": "D",
+   "name": "Bryan Mouber",
+   "votes": 6286,
+   "pct": 54.89
+  },
+  {
+   "district": 29,
+   "party": "D",
+   "name": "Heather Meyer",
+   "votes": 8327,
+   "pct": 100.0
+  },
+  {
+   "district": 30,
+   "party": "D",
+   "name": "Amelia Wiederaenders",
+   "votes": 5654,
+   "pct": 53.27
+  },
+  {
+   "district": 31,
+   "party": "D",
+   "name": "Emily Hane",
+   "votes": 4528,
+   "pct": 80.99
+  },
+  {
+   "district": 32,
+   "party": "D",
+   "name": "Pam Curtis",
+   "votes": 3275,
+   "pct": 100.0
+  },
+  {
+   "district": 33,
+   "party": "D",
+   "name": "Emily Blanks",
+   "votes": 4436,
+   "pct": 56.6
+  },
+  {
+   "district": 34,
+   "party": "D",
+   "name": "Valdenia C. Winn",
+   "votes": 3732,
+   "pct": 83.7
+  },
+  {
+   "district": 35,
+   "party": "D",
+   "name": "Wanda Brownlee Paige",
+   "votes": 4469,
+   "pct": 83.64
+  },
+  {
+   "district": 36,
+   "party": "D",
+   "name": "Lynn Melton",
+   "votes": 6521,
+   "pct": 69.22
+  },
+  {
+   "district": 37,
+   "party": "D",
+   "name": "Melissa M Oropeza",
+   "votes": 4403,
+   "pct": 72.06
+  },
+  {
+   "district": 38,
+   "party": "R",
+   "name": "Timothy H. Johnson",
+   "votes": 6579,
+   "pct": 58.9
+  },
+  {
+   "district": 39,
+   "party": "D",
+   "name": "Zach Maier",
+   "votes": 6295,
+   "pct": 54.26
+  },
+  {
+   "district": 40,
+   "party": "R",
+   "name": "David Buehler",
+   "votes": 3841,
+   "pct": 50.46
+  },
+  {
+   "district": 41,
+   "party": "D",
+   "name": "Jeff Pittman",
+   "votes": 2692,
+   "pct": 56.08
+  },
+  {
+   "district": 42,
+   "party": "R",
+   "name": "Lance W. Neelly",
+   "votes": 5156,
+   "pct": 53.61
+  },
+  {
+   "district": 43,
+   "party": "D",
+   "name": "Kristen Schultz",
+   "votes": 4456,
+   "pct": 51.12
+  },
+  {
+   "district": 44,
+   "party": "D",
+   "name": "Barbara W. Ballard",
+   "votes": 9931,
+   "pct": 100.0
+  },
+  {
+   "district": 45,
+   "party": "D",
+   "name": "Mike Amyx",
+   "votes": 10582,
+   "pct": 100.0
+  },
+  {
+   "district": 46,
+   "party": "D",
+   "name": "Brooklynne Mosley",
+   "votes": 6453,
+   "pct": 100.0
+  },
+  {
+   "district": 47,
+   "party": "R",
+   "name": "Paula Newell Ellis",
+   "votes": 6272,
+   "pct": 59.84
+  },
+  {
+   "district": 48,
+   "party": "D",
+   "name": "Dan Osman",
+   "votes": 8015,
+   "pct": 100.0
+  },
+  {
+   "district": 49,
+   "party": "D",
+   "name": "Nikki McDonald",
+   "votes": 6363,
+   "pct": 58.56
+  },
+  {
+   "district": 50,
+   "party": "R",
+   "name": "Kyle McNorton",
+   "votes": 8606,
+   "pct": 100.0
+  },
+  {
+   "district": 51,
+   "party": "R",
+   "name": "Megan D. Steele",
+   "votes": 7909,
+   "pct": 100.0
+  },
+  {
+   "district": 52,
+   "party": "R",
+   "name": "Jesse Borjon",
+   "votes": 6250,
+   "pct": 50.87
+  },
+  {
+   "district": 53,
+   "party": "D",
+   "name": "Kirk Haskins",
+   "votes": 7022,
+   "pct": 100.0
+  },
+  {
+   "district": 54,
+   "party": "R",
+   "name": "Ken Corbet",
+   "votes": 6158,
+   "pct": 61.83
+  },
+  {
+   "district": 55,
+   "party": "D",
+   "name": "Tobias Schlingensiepen",
+   "votes": 5610,
+   "pct": 71.37
+  },
+  {
+   "district": 56,
+   "party": "D",
+   "name": "Virgil Weigel",
+   "votes": 6092,
+   "pct": 63.46
+  },
+  {
+   "district": 57,
+   "party": "D",
+   "name": "John Alcala",
+   "votes": 4816,
+   "pct": 100.0
+  },
+  {
+   "district": 58,
+   "party": "D",
+   "name": "Alexis Simmons",
+   "votes": 4698,
+   "pct": 70.83
+  },
+  {
+   "district": 59,
+   "party": "R",
+   "name": "Rebecca Schmoe",
+   "votes": 5725,
+   "pct": 65.21
+  },
+  {
+   "district": 60,
+   "party": "R",
+   "name": "Mark Schreiber",
+   "votes": 3874,
+   "pct": 50.99
+  },
+  {
+   "district": 61,
+   "party": "R",
+   "name": "Francis Awerkamp",
+   "votes": 6620,
+   "pct": 100.0
+  },
+  {
+   "district": 62,
+   "party": "R",
+   "name": "Sean M. Willcott",
+   "votes": 6045,
+   "pct": 65.05
+  },
+  {
+   "district": 63,
+   "party": "R",
+   "name": "Allen Reavis",
+   "votes": 5274,
+   "pct": 68.86
+  },
+  {
+   "district": 64,
+   "party": "R",
+   "name": "Lewis (Bill) Bloom",
+   "votes": 6604,
+   "pct": 100.0
+  },
+  {
+   "district": 65,
+   "party": "R",
+   "name": "Shawn Chauncey",
+   "votes": 3280,
+   "pct": 100.0
+  },
+  {
+   "district": 66,
+   "party": "D",
+   "name": "Sydney Carlin",
+   "votes": 3363,
+   "pct": 72.45
+  },
+  {
+   "district": 67,
+   "party": "D",
+   "name": "Brenda Bandy",
+   "votes": 5075,
+   "pct": 52.95
+  },
+  {
+   "district": 68,
+   "party": "R",
+   "name": "Nathan (Nate) Butler",
+   "votes": 4043,
+   "pct": 100.0
+  },
+  {
+   "district": 69,
+   "party": "R",
+   "name": "Luci Larson",
+   "votes": 5214,
+   "pct": 63.75
+  },
+  {
+   "district": 70,
+   "party": "R",
+   "name": "Greg H Wilson",
+   "votes": 6230,
+   "pct": 68.21
+  },
+  {
+   "district": 71,
+   "party": "R",
+   "name": "Steven K. Howe",
+   "votes": 6103,
+   "pct": 63.29
+  },
+  {
+   "district": 72,
+   "party": "R",
+   "name": "Avery Anderson",
+   "votes": 4830,
+   "pct": 53.44
+  },
+  {
+   "district": 73,
+   "party": "R",
+   "name": "Lori Shultz",
+   "votes": 5983,
+   "pct": 65.81
+  },
+  {
+   "district": 74,
+   "party": "R",
+   "name": "Mike King",
+   "votes": 6242,
+   "pct": 65.68
+  },
+  {
+   "district": 75,
+   "party": "R",
+   "name": "Tyler Coats",
+   "votes": 5742,
+   "pct": 67.46
+  },
+  {
+   "district": 76,
+   "party": "R",
+   "name": "Russel Stukey",
+   "votes": 6656,
+   "pct": 72.81
+  },
+  {
+   "district": 77,
+   "party": "R",
+   "name": "Kristey S. Williams",
+   "votes": 6006,
+   "pct": 65.32
+  },
+  {
+   "district": 78,
+   "party": "D",
+   "name": "Tim Lundberg",
+   "votes": 5824,
+   "pct": 53.6
+  },
+  {
+   "district": 79,
+   "party": "R",
+   "name": "Webster T Roth",
+   "votes": 5412,
+   "pct": 65.87
+  },
+  {
+   "district": 80,
+   "party": "R",
+   "name": "Bill Rhiley",
+   "votes": 3724,
+   "pct": 55.66
+  },
+  {
+   "district": 81,
+   "party": "R",
+   "name": "Blake Carpenter",
+   "votes": 3933,
+   "pct": 58.95
+  },
+  {
+   "district": 82,
+   "party": "R",
+   "name": "Leah Howell",
+   "votes": 5310,
+   "pct": 57.54
+  },
+  {
+   "district": 83,
+   "party": "D",
+   "name": "Brandon J. Whipple",
+   "votes": 4165,
+   "pct": 63.68
+  },
+  {
+   "district": 84,
+   "party": "D",
+   "name": "Bonita Gooch",
+   "votes": 5500,
+   "pct": 100.0
+  },
+  {
+   "district": 85,
+   "party": "D",
+   "name": "Mackenzi Truelove",
+   "votes": 5547,
+   "pct": 50.78
+  },
+  {
+   "district": 86,
+   "party": "D",
+   "name": "Abi Boatman",
+   "votes": 3761,
+   "pct": 66.8
+  },
+  {
+   "district": 87,
+   "party": "R",
+   "name": "Susan O Estes",
+   "votes": 6072,
+   "pct": 100.0
+  },
+  {
+   "district": 88,
+   "party": "D",
+   "name": "Candace Landers",
+   "votes": 4548,
+   "pct": 56.43
+  },
+  {
+   "district": 89,
+   "party": "D",
+   "name": "Carol Brewer",
+   "votes": 6106,
+   "pct": 100.0
+  },
+  {
+   "district": 90,
+   "party": "R",
+   "name": "Steve Huebert",
+   "votes": 6891,
+   "pct": 64.01
+  },
+  {
+   "district": 91,
+   "party": "R",
+   "name": "Emil M. Bergquist",
+   "votes": 6458,
+   "pct": 57.23
+  },
+  {
+   "district": 92,
+   "party": "D",
+   "name": "John Carmichael",
+   "votes": 5767,
+   "pct": 68.46
+  },
+  {
+   "district": 93,
+   "party": "R",
+   "name": "Brian Bergkamp",
+   "votes": 6566,
+   "pct": 71.05
+  },
+  {
+   "district": 94,
+   "party": "R",
+   "name": "Leo Delperdang",
+   "votes": 7064,
+   "pct": 100.0
+  },
+  {
+   "district": 95,
+   "party": "D",
+   "name": "Tom Sawyer",
+   "votes": 3927,
+   "pct": 100.0
+  },
+  {
+   "district": 96,
+   "party": "D",
+   "name": "Jessica Maldonado",
+   "votes": 2671,
+   "pct": 54.47
+  },
+  {
+   "district": 97,
+   "party": "R",
+   "name": "Nick Hoheisel",
+   "votes": 3947,
+   "pct": 52.77
+  },
+  {
+   "district": 98,
+   "party": "R",
+   "name": "Cyndi Howerton",
+   "votes": 3033,
+   "pct": 52.03
+  },
+  {
+   "district": 99,
+   "party": "R",
+   "name": "Susan Humphries",
+   "votes": 6591,
+   "pct": 59.79
+  },
+  {
+   "district": 100,
+   "party": "R",
+   "name": "Al Jirak",
+   "votes": 5783,
+   "pct": 54.65
+  },
+  {
+   "district": 101,
+   "party": "R",
+   "name": "Kevin D. O'Brien",
+   "votes": 7267,
+   "pct": 68.21
+  },
+  {
+   "district": 102,
+   "party": "D",
+   "name": "Jason Probst",
+   "votes": 3115,
+   "pct": 53.16
+  },
+  {
+   "district": 103,
+   "party": "D",
+   "name": "Angela Martinez",
+   "votes": 2931,
+   "pct": 76.29
+  },
+  {
+   "district": 104,
+   "party": "R",
+   "name": "Randy Parks",
+   "votes": 6367,
+   "pct": 60.94
+  },
+  {
+   "district": 105,
+   "party": "D",
+   "name": "John Burke",
+   "votes": 3921,
+   "pct": 51.25
+  },
+  {
+   "district": 106,
+   "party": "R",
+   "name": "Lisa M. Moser",
+   "votes": 8305,
+   "pct": 100.0
+  },
+  {
+   "district": 107,
+   "party": "R",
+   "name": "Dawn Wolf",
+   "votes": 6721,
+   "pct": 74.77
+  },
+  {
+   "district": 108,
+   "party": "D",
+   "name": "Brandon Woodard",
+   "votes": 7955,
+   "pct": 100.0
+  },
+  {
+   "district": 109,
+   "party": "R",
+   "name": "Troy L. Waymaster",
+   "votes": 8035,
+   "pct": 100.0
+  },
+  {
+   "district": 110,
+   "party": "R",
+   "name": "Ken Rahjes",
+   "votes": 6903,
+   "pct": 80.01
+  },
+  {
+   "district": 111,
+   "party": "R",
+   "name": "Barb Wasinger",
+   "votes": 5422,
+   "pct": 63.44
+  },
+  {
+   "district": 112,
+   "party": "R",
+   "name": "Sherri Brantley",
+   "votes": 5468,
+   "pct": 74.85
+  },
+  {
+   "district": 113,
+   "party": "R",
+   "name": "Brett Fairchild",
+   "votes": 6589,
+   "pct": 75.37
+  },
+  {
+   "district": 114,
+   "party": "R",
+   "name": "Kevin D. Schwertfeger",
+   "votes": 6845,
+   "pct": 73.64
+  },
+  {
+   "district": 115,
+   "party": "R",
+   "name": "Gary L. White",
+   "votes": 6601,
+   "pct": 100.0
+  },
+  {
+   "district": 116,
+   "party": "R",
+   "name": "Kyle D. Hoffman",
+   "votes": 6511,
+   "pct": 74.99
+  },
+  {
+   "district": 117,
+   "party": "D",
+   "name": "Brandon Holland",
+   "votes": 6693,
+   "pct": 50.66
+  },
+  {
+   "district": 118,
+   "party": "R",
+   "name": "Jim Minnix",
+   "votes": 8449,
+   "pct": 100.0
+  },
+  {
+   "district": 119,
+   "party": "R",
+   "name": "Jason W. Goetz",
+   "votes": 2681,
+   "pct": 100.0
+  },
+  {
+   "district": 120,
+   "party": "R",
+   "name": "Adam Smith",
+   "votes": 7768,
+   "pct": 100.0
+  },
+  {
+   "district": 121,
+   "party": "D",
+   "name": "Kelsey Stock",
+   "votes": 6010,
+   "pct": 54.47
+  },
+  {
+   "district": 122,
+   "party": "R",
+   "name": "Lon E. Pishny",
+   "votes": 4688,
+   "pct": 100.0
+  },
+  {
+   "district": 123,
+   "party": "D",
+   "name": "Becca Burnfin",
+   "votes": 3033,
+   "pct": 51.35
+  },
+  {
+   "district": 124,
+   "party": "R",
+   "name": "Marty Long",
+   "votes": 5272,
+   "pct": 100.0
+  },
+  {
+   "district": 125,
+   "party": "R",
+   "name": "Shannon G Francis",
+   "votes": 3365,
+   "pct": 100.0
+  }
+ ],
+ "counties": [
+  {
+   "county": "Allen",
+   "seat": "Iola"
+  },
+  {
+   "county": "Anderson",
+   "seat": "Garnett"
+  },
+  {
+   "county": "Atchison",
+   "seat": "Atchison"
+  },
+  {
+   "county": "Barber",
+   "seat": "Medicine Lodge"
+  },
+  {
+   "county": "Barton",
+   "seat": "Great Bend"
+  },
+  {
+   "county": "Bourbon",
+   "seat": "Fort Scott"
+  },
+  {
+   "county": "Brown",
+   "seat": "Hiawatha"
+  },
+  {
+   "county": "Butler",
+   "seat": "El Dorado"
+  },
+  {
+   "county": "Chase",
+   "seat": "Cottonwood Falls"
+  },
+  {
+   "county": "Chautauqua",
+   "seat": "Sedan"
+  },
+  {
+   "county": "Cherokee",
+   "seat": "Columbus"
+  },
+  {
+   "county": "Cheyenne",
+   "seat": "Saint Francis"
+  },
+  {
+   "county": "Clark",
+   "seat": "Ashland"
+  },
+  {
+   "county": "Clay",
+   "seat": "Clay Center"
+  },
+  {
+   "county": "Cloud",
+   "seat": "Concordia"
+  },
+  {
+   "county": "Coffey",
+   "seat": "Burlington"
+  },
+  {
+   "county": "Comanche",
+   "seat": "Coldwater"
+  },
+  {
+   "county": "Cowley",
+   "seat": "Winfield"
+  },
+  {
+   "county": "Crawford",
+   "seat": "Girard"
+  },
+  {
+   "county": "Decatur",
+   "seat": "Oberlin"
+  },
+  {
+   "county": "Dickinson",
+   "seat": "Abilene"
+  },
+  {
+   "county": "Doniphan",
+   "seat": "Troy"
+  },
+  {
+   "county": "Douglas",
+   "seat": "Lawrence"
+  },
+  {
+   "county": "Edwards",
+   "seat": "Kinsley"
+  },
+  {
+   "county": "Elk",
+   "seat": "Howard"
+  },
+  {
+   "county": "Ellis",
+   "seat": "Hays"
+  },
+  {
+   "county": "Ellsworth",
+   "seat": "Ellsworth"
+  },
+  {
+   "county": "Finney",
+   "seat": "Garden City"
+  },
+  {
+   "county": "Ford",
+   "seat": "Dodge City"
+  },
+  {
+   "county": "Franklin",
+   "seat": "Ottawa"
+  },
+  {
+   "county": "Geary",
+   "seat": "Junction City"
+  },
+  {
+   "county": "Gove",
+   "seat": "Gove City"
+  },
+  {
+   "county": "Graham",
+   "seat": "Hill City"
+  },
+  {
+   "county": "Grant",
+   "seat": "Ulysses"
+  },
+  {
+   "county": "Gray",
+   "seat": "Cimarron"
+  },
+  {
+   "county": "Greeley",
+   "seat": "Tribune"
+  },
+  {
+   "county": "Greenwood",
+   "seat": "Eureka"
+  },
+  {
+   "county": "Hamilton",
+   "seat": "Syracuse"
+  },
+  {
+   "county": "Harper",
+   "seat": "Anthony"
+  },
+  {
+   "county": "Harvey",
+   "seat": "Newton"
+  },
+  {
+   "county": "Haskell",
+   "seat": "Sublette"
+  },
+  {
+   "county": "Hodgeman",
+   "seat": "Jetmore"
+  },
+  {
+   "county": "Jackson",
+   "seat": "Holton"
+  },
+  {
+   "county": "Jefferson",
+   "seat": "Oskaloosa"
+  },
+  {
+   "county": "Jewell",
+   "seat": "Mankato"
+  },
+  {
+   "county": "Johnson",
+   "seat": "Olathe"
+  },
+  {
+   "county": "Kearny",
+   "seat": "Lakin"
+  },
+  {
+   "county": "Kingman",
+   "seat": "Kingman"
+  },
+  {
+   "county": "Kiowa",
+   "seat": "Greensburg"
+  },
+  {
+   "county": "Labette",
+   "seat": "Oswego"
+  },
+  {
+   "county": "Lane",
+   "seat": "Dighton"
+  },
+  {
+   "county": "Leavenworth",
+   "seat": "Leavenworth"
+  },
+  {
+   "county": "Lincoln",
+   "seat": "Lincoln Center"
+  },
+  {
+   "county": "Linn",
+   "seat": "Mound City"
+  },
+  {
+   "county": "Logan",
+   "seat": "Oakley"
+  },
+  {
+   "county": "Lyon",
+   "seat": "Emporia"
+  },
+  {
+   "county": "Marion",
+   "seat": "Marion"
+  },
+  {
+   "county": "Marshall",
+   "seat": "Marysville"
+  },
+  {
+   "county": "McPherson",
+   "seat": "McPherson"
+  },
+  {
+   "county": "Meade",
+   "seat": "Meade"
+  },
+  {
+   "county": "Miami",
+   "seat": "Paola"
+  },
+  {
+   "county": "Mitchell",
+   "seat": "Beloit"
+  },
+  {
+   "county": "Montgomery",
+   "seat": "Independence"
+  },
+  {
+   "county": "Morris",
+   "seat": "Council Grove"
+  },
+  {
+   "county": "Morton",
+   "seat": "Elkhart"
+  },
+  {
+   "county": "Nemaha",
+   "seat": "Seneca"
+  },
+  {
+   "county": "Neosho",
+   "seat": "Erie"
+  },
+  {
+   "county": "Ness",
+   "seat": "Ness City"
+  },
+  {
+   "county": "Norton",
+   "seat": "Norton"
+  },
+  {
+   "county": "Osage",
+   "seat": "Lyndon"
+  },
+  {
+   "county": "Osborne",
+   "seat": "Osborne"
+  },
+  {
+   "county": "Ottawa",
+   "seat": "Minneapolis"
+  },
+  {
+   "county": "Pawnee",
+   "seat": "Larned"
+  },
+  {
+   "county": "Phillips",
+   "seat": "Phillipsburg"
+  },
+  {
+   "county": "Pottawatomie",
+   "seat": "Westmoreland"
+  },
+  {
+   "county": "Pratt",
+   "seat": "Pratt"
+  },
+  {
+   "county": "Rawlins",
+   "seat": "Atwood"
+  },
+  {
+   "county": "Reno",
+   "seat": "Hutchinson"
+  },
+  {
+   "county": "Republic",
+   "seat": "Belleville"
+  },
+  {
+   "county": "Rice",
+   "seat": "Lyons"
+  },
+  {
+   "county": "Riley",
+   "seat": "Manhattan"
+  },
+  {
+   "county": "Rooks",
+   "seat": "Stockton"
+  },
+  {
+   "county": "Rush",
+   "seat": "La Crosse"
+  },
+  {
+   "county": "Russell",
+   "seat": "Russell"
+  },
+  {
+   "county": "Saline",
+   "seat": "Salina"
+  },
+  {
+   "county": "Scott",
+   "seat": "Scott City"
+  },
+  {
+   "county": "Sedgwick",
+   "seat": "Wichita"
+  },
+  {
+   "county": "Seward",
+   "seat": "Liberal"
+  },
+  {
+   "county": "Shawnee",
+   "seat": "Topeka"
+  },
+  {
+   "county": "Sheridan",
+   "seat": "Hoxie"
+  },
+  {
+   "county": "Sherman",
+   "seat": "Goodland"
+  },
+  {
+   "county": "Smith",
+   "seat": "Smith Center"
+  },
+  {
+   "county": "Stafford",
+   "seat": "Saint John"
+  },
+  {
+   "county": "Stanton",
+   "seat": "Johnson City"
+  },
+  {
+   "county": "Stevens",
+   "seat": "Hugoton"
+  },
+  {
+   "county": "Sumner",
+   "seat": "Wellington"
+  },
+  {
+   "county": "Thomas",
+   "seat": "Colby"
+  },
+  {
+   "county": "Trego",
+   "seat": "WaKeeney"
+  },
+  {
+   "county": "Wabaunsee",
+   "seat": "Alma"
+  },
+  {
+   "county": "Wallace",
+   "seat": "Sharon Springs"
+  },
+  {
+   "county": "Washington",
+   "seat": "Washington"
+  },
+  {
+   "county": "Wichita",
+   "seat": "Leoti"
+  },
+  {
+   "county": "Wilson",
+   "seat": "Fredonia"
+  },
+  {
+   "county": "Woodson",
+   "seat": "Yates Center"
+  },
+  {
+   "county": "Wyandotte",
+   "seat": "Kansas City"
+  }
+ ],
+ "races": {
+  "United States Senate": [
+   {
+    "party": "D",
+    "name": "Adam Hamilton",
+    "votes": 572401,
+    "pct": 51.17
+   },
+   {
+    "party": "R",
+    "name": "Roger Marshall",
+    "votes": 512385,
+    "pct": 45.8
+   },
+   {
+    "party": "L",
+    "name": "David C Graham",
+    "votes": 33947,
+    "pct": 3.03
+   }
+  ],
+  "United States House of Representatives 1": [
+   {
+    "party": "R",
+    "name": "Tracey Mann",
+    "votes": 152521,
+    "pct": 59.18
+   },
+   {
+    "party": "D",
+    "name": "Lauren Reinhold",
+    "votes": 98159,
+    "pct": 38.09
+   },
+   {
+    "party": "L",
+    "name": "Steven Jacob",
+    "votes": 7024,
+    "pct": 2.73
+   }
+  ],
+  "United States House of Representatives 2": [
+   {
+    "party": "R",
+    "name": "Derek Schmidt",
+    "votes": 127189,
+    "pct": 51.06
+   },
+   {
+    "party": "D",
+    "name": "Don Coover",
+    "votes": 112472,
+    "pct": 45.15
+   },
+   {
+    "party": "L",
+    "name": "John Hauer",
+    "votes": 9423,
+    "pct": 3.78
+   }
+  ],
+  "United States House of Representatives 3": [
+   {
+    "party": "D",
+    "name": "Sharice L. Davids",
+    "votes": 204691,
+    "pct": 59.63
+   },
+   {
+    "party": "R",
+    "name": "Eric Jenkins",
+    "votes": 131489,
+    "pct": 38.3
+   },
+   {
+    "party": "L",
+    "name": "Steven A Hohe",
+    "votes": 7089,
+    "pct": 2.07
+   }
+  ],
+  "United States House of Representatives 4": [
+   {
+    "party": "R",
+    "name": "Ron Estes",
+    "votes": 141349,
+    "pct": 53.34
+   },
+   {
+    "party": "D",
+    "name": "Katy Tyndell",
+    "votes": 117291,
+    "pct": 44.26
+   },
+   {
+    "party": "L",
+    "name": "Drew Cranmer",
+    "votes": 6350,
+    "pct": 2.4
+   }
+  ],
+  "Governor / Lt. Governor": [
+   {
+    "party": "D",
+    "name": "Cindy Holscher / KC Ohaebosim",
+    "votes": 562367,
+    "pct": 50.5
+   },
+   {
+    "party": "R",
+    "name": "Ty Masterson / Jeffrey Klemp",
+    "votes": 551225,
+    "pct": 49.5
+   }
+  ],
+  "Secretary of State": [
+   {
+    "party": "R",
+    "name": "Pat Proctor",
+    "votes": 531709,
+    "pct": 48.13
+   },
+   {
+    "party": "D",
+    "name": "Jennifer Day",
+    "votes": 526060,
+    "pct": 47.61
+   },
+   {
+    "party": "UK",
+    "name": "Scott E. Morgan",
+    "votes": 47043,
+    "pct": 4.26
+   }
+  ],
+  "Attorney General": [
+   {
+    "party": "D",
+    "name": "Chris Mann",
+    "votes": 563794,
+    "pct": 50.76
+   },
+   {
+    "party": "R",
+    "name": "Kris Kobach",
+    "votes": 546854,
+    "pct": 49.24
+   }
+  ],
+  "State Treasurer": [
+   {
+    "party": "R",
+    "name": "Steven Johnson",
+    "votes": 561840,
+    "pct": 51.0
+   },
+   {
+    "party": "D",
+    "name": "Juan C. Luengo",
+    "votes": 489753,
+    "pct": 44.45
+   },
+   {
+    "party": "L",
+    "name": "Eric Lund",
+    "votes": 50108,
+    "pct": 4.55
+   }
+  ],
+  "Commissioner of Insurance": [
+   {
+    "party": "R",
+    "name": "Daniel Hawkins",
+    "votes": 538046,
+    "pct": 48.86
+   },
+   {
+    "party": "D",
+    "name": "Dinah Sykes",
+    "votes": 523535,
+    "pct": 47.55
+   },
+   {
+    "party": "L",
+    "name": "Ric Koehn",
+    "votes": 39530,
+    "pct": 3.59
+   }
+  ],
+  "Kansas Senate 24": [
+   {
+    "party": "R",
+    "name": "Scott Hill",
+    "votes": 21564,
+    "pct": 100.0
+   }
+  ],
+  "Kansas Senate 25": [
+   {
+    "party": "D",
+    "name": "Silas J. Miller",
+    "votes": 12659,
+    "pct": 67.65
+   },
+   {
+    "party": "R",
+    "name": "Christopher Parisho",
+    "votes": 6054,
+    "pct": 32.35
+   }
+  ],
+  "Kansas House of Representatives 1": [
+   {
+    "party": "R",
+    "name": "Dale Helwig",
+    "votes": 6279,
+    "pct": 100.0
+   }
+  ],
+  "Kansas House of Representatives 2": [
+   {
+    "party": "R",
+    "name": "Dan Muter",
+    "votes": 5351,
+    "pct": 65.79
+   },
+   {
+    "party": "D",
+    "name": "Avery Rowland",
+    "votes": 2783,
+    "pct": 34.21
+   }
+  ],
+  "Kansas House of Representatives 3": [
+   {
+    "party": "R",
+    "name": "D J Perry",
+    "votes": 3551,
+    "pct": 51.3
+   },
+   {
+    "party": "D",
+    "name": "Isaiah Harris",
+    "votes": 3371,
+    "pct": 48.7
+   }
+  ],
+  "Kansas House of Representatives 4": [
+   {
+    "party": "R",
+    "name": "Rick James",
+    "votes": 5780,
+    "pct": 74.88
+   },
+   {
+    "party": "L",
+    "name": "Rob Hodgkinson",
+    "votes": 1939,
+    "pct": 25.12
+   }
+  ],
+  "Kansas House of Representatives 5": [
+   {
+    "party": "R",
+    "name": "Courtney Sappington",
+    "votes": 6139,
+    "pct": 59.9
+   },
+   {
+    "party": "D",
+    "name": "Henry Johns",
+    "votes": 4110,
+    "pct": 40.1
+   }
+  ],
+  "Kansas House of Representatives 6": [
+   {
+    "party": "R",
+    "name": "Samantha M. Poetter Parshall",
+    "votes": 6015,
+    "pct": 62.9
+   },
+   {
+    "party": "D",
+    "name": "Frank Henderson",
+    "votes": 3548,
+    "pct": 37.1
+   }
+  ],
+  "Kansas House of Representatives 7": [
+   {
+    "party": "R",
+    "name": "Thomas Douglas Allen",
+    "votes": 4130,
+    "pct": 60.31
+   },
+   {
+    "party": "D",
+    "name": "Taylor Moreland",
+    "votes": 2718,
+    "pct": 39.69
+   }
+  ],
+  "Kansas House of Representatives 8": [
+   {
+    "party": "D",
+    "name": "Megan Phillips",
+    "votes": 5919,
+    "pct": 51.34
+   },
+   {
+    "party": "R",
+    "name": "Chris Croft",
+    "votes": 5611,
+    "pct": 48.66
+   }
+  ],
+  "Kansas House of Representatives 9": [
+   {
+    "party": "R",
+    "name": "Fred Gardner",
+    "votes": 6964,
+    "pct": 100.0
+   }
+  ],
+  "Kansas House of Representatives 10": [
+   {
+    "party": "D",
+    "name": "Suzanne Wikle",
+    "votes": 7713,
+    "pct": 100.0
+   }
+  ],
+  "Kansas House of Representatives 11": [
+   {
+    "party": "R",
+    "name": "Ron Bryce",
+    "votes": 4511,
+    "pct": 68.33
+   },
+   {
+    "party": "D",
+    "name": "William Kendall",
+    "votes": 2091,
+    "pct": 31.67
+   }
+  ],
+  "Kansas House of Representatives 12": [
+   {
+    "party": "R",
+    "name": "Marci Laffen",
+    "votes": 6463,
+    "pct": 76.56
+   },
+   {
+    "party": "D",
+    "name": "Pete Ferrell",
+    "votes": 1979,
+    "pct": 23.44
+   }
+  ],
+  "Kansas House of Representatives 13": [
+   {
+    "party": "R",
+    "name": "Duane Droge",
+    "votes": 5934,
+    "pct": 72.8
+   },
+   {
+    "party": "D",
+    "name": "Mark Remmert",
+    "votes": 2217,
+    "pct": 27.2
+   }
+  ],
+  "Kansas House of Representatives 14": [
+   {
+    "party": "D",
+    "name": "Sherry Giebler",
+    "votes": 7533,
+    "pct": 55.64
+   },
+   {
+    "party": "R",
+    "name": "Charlotte Esau",
+    "votes": 6006,
+    "pct": 44.36
+   }
+  ],
+  "Kansas House of Representatives 15": [
+   {
+    "party": "D",
+    "name": "Allison Hougland",
+    "votes": 3892,
+    "pct": 57.57
+   },
+   {
+    "party": "R",
+    "name": "Lauren N. Bohi",
+    "votes": 2868,
+    "pct": 42.43
+   }
+  ],
+  "Kansas House of Representatives 16": [
+   {
+    "party": "D",
+    "name": "Linda Featherston",
+    "votes": 8321,
+    "pct": 100.0
+   }
+  ],
+  "Kansas House of Representatives 17": [
+   {
+    "party": "D",
+    "name": "Jo Ella Hoye",
+    "votes": 7804,
+    "pct": 62.18
+   },
+   {
+    "party": "R",
+    "name": "Jim Eschrich",
+    "votes": 4746,
+    "pct": 37.82
+   }
+  ],
+  "Kansas House of Representatives 18": [
+   {
+    "party": "D",
+    "name": "Cindy Neighbor",
+    "votes": 7073,
+    "pct": 64.07
+   },
+   {
+    "party": "R",
+    "name": "Robert Whitman",
+    "votes": 3966,
+    "pct": 35.93
+   }
+  ],
+  "Kansas House of Representatives 19": [
+   {
+    "party": "D",
+    "name": "Stephanie Sawyer Clayton",
+    "votes": 9502,
+    "pct": 67.14
+   },
+   {
+    "party": "R",
+    "name": "Mark Hermes",
+    "votes": 4650,
+    "pct": 32.86
+   }
+  ],
+  "Kansas House of Representatives 20": [
+   {
+    "party": "D",
+    "name": "Mari-Lynn Poskin",
+    "votes": 9855,
+    "pct": 100.0
+   }
+  ],
+  "Kansas House of Representatives 21": [
+   {
+    "party": "D",
+    "name": "Jerry Stogsdill",
+    "votes": 10113,
+    "pct": 100.0
+   }
+  ],
+  "Kansas House of Representatives 22": [
+   {
+    "party": "D",
+    "name": "Reed Krewson",
+    "votes": 7449,
+    "pct": 100.0
+   }
+  ],
+  "Kansas House of Representatives 23": [
+   {
+    "party": "D",
+    "name": "Susan Ruiz",
+    "votes": 7211,
+    "pct": 100.0
+   }
+  ],
+  "Kansas House of Representatives 24": [
+   {
+    "party": "D",
+    "name": "Jarrod Ousley",
+    "votes": 7160,
+    "pct": 72.36
+   },
+   {
+    "party": "R",
+    "name": "Scott Speicker",
+    "votes": 2735,
+    "pct": 27.64
+   }
+  ],
+  "Kansas House of Representatives 25": [
+   {
+    "party": "D",
+    "name": "Rui Xu",
+    "votes": 10935,
+    "pct": 100.0
+   }
+  ],
+  "Kansas House of Representatives 26": [
+   {
+    "party": "R",
+    "name": "Chip VanHouden",
+    "votes": 6550,
+    "pct": 50.54
+   },
+   {
+    "party": "D",
+    "name": "Laura Johnson",
+    "votes": 6410,
+    "pct": 49.46
+   }
+  ],
+  "Kansas House of Representatives 27": [
+   {
+    "party": "D",
+    "name": "Sara Kiewiet",
+    "votes": 6997,
+    "pct": 50.3
+   },
+   {
+    "party": "R",
+    "name": "Sean E. Tarwater",
+    "votes": 6913,
+    "pct": 49.7
+   }
+  ],
+  "Kansas House of Representatives 28": [
+   {
+    "party": "D",
+    "name": "Bryan Mouber",
+    "votes": 6286,
+    "pct": 54.89
+   },
+   {
+    "party": "R",
+    "name": "Alex. N Bergman",
+    "votes": 5166,
+    "pct": 45.11
+   }
+  ],
+  "Kansas House of Representatives 29": [
+   {
+    "party": "D",
+    "name": "Heather Meyer",
+    "votes": 8327,
+    "pct": 100.0
+   }
+  ],
+  "Kansas House of Representatives 30": [
+   {
+    "party": "D",
+    "name": "Amelia Wiederaenders",
+    "votes": 5654,
+    "pct": 53.27
+   },
+   {
+    "party": "R",
+    "name": "Laura Williams",
+    "votes": 4960,
+    "pct": 46.73
+   }
+  ],
+  "Kansas House of Representatives 31": [
+   {
+    "party": "D",
+    "name": "Emily Hane",
+    "votes": 4528,
+    "pct": 80.99
+   },
+   {
+    "party": "R",
+    "name": "Dennis Grindel",
+    "votes": 1063,
+    "pct": 19.01
+   }
+  ],
+  "Kansas House of Representatives 32": [
+   {
+    "party": "D",
+    "name": "Pam Curtis",
+    "votes": 3275,
+    "pct": 100.0
+   }
+  ],
+  "Kansas House of Representatives 33": [
+   {
+    "party": "D",
+    "name": "Emily Blanks",
+    "votes": 4436,
+    "pct": 56.6
+   },
+   {
+    "party": "R",
+    "name": "Carolyn Caiharr",
+    "votes": 3401,
+    "pct": 43.4
+   }
+  ],
+  "Kansas House of Representatives 34": [
+   {
+    "party": "D",
+    "name": "Valdenia C. Winn",
+    "votes": 3732,
+    "pct": 83.7
+   },
+   {
+    "party": "R",
+    "name": "CeCe Harlin",
+    "votes": 727,
+    "pct": 16.3
+   }
+  ],
+  "Kansas House of Representatives 35": [
+   {
+    "party": "D",
+    "name": "Wanda Brownlee Paige",
+    "votes": 4469,
+    "pct": 83.64
+   },
+   {
+    "party": "R",
+    "name": "Alex Sanchez",
+    "votes": 874,
+    "pct": 16.36
+   }
+  ],
+  "Kansas House of Representatives 36": [
+   {
+    "party": "D",
+    "name": "Lynn Melton",
+    "votes": 6521,
+    "pct": 69.22
+   },
+   {
+    "party": "R",
+    "name": "Brian Dickason",
+    "votes": 2900,
+    "pct": 30.78
+   }
+  ],
+  "Kansas House of Representatives 37": [
+   {
+    "party": "D",
+    "name": "Melissa M Oropeza",
+    "votes": 4403,
+    "pct": 72.06
+   },
+   {
+    "party": "R",
+    "name": "Connie Jo Henry",
+    "votes": 1707,
+    "pct": 27.94
+   }
+  ],
+  "Kansas House of Representatives 38": [
+   {
+    "party": "R",
+    "name": "Timothy H. Johnson",
+    "votes": 6579,
+    "pct": 58.9
+   },
+   {
+    "party": "D",
+    "name": "Richard Paz",
+    "votes": 4591,
+    "pct": 41.1
+   }
+  ],
+  "Kansas House of Representatives 39": [
+   {
+    "party": "D",
+    "name": "Zach Maier",
+    "votes": 6295,
+    "pct": 54.26
+   },
+   {
+    "party": "R",
+    "name": "Angela Stiens",
+    "votes": 5306,
+    "pct": 45.74
+   }
+  ],
+  "Kansas House of Representatives 40": [
+   {
+    "party": "R",
+    "name": "David Buehler",
+    "votes": 3841,
+    "pct": 50.46
+   },
+   {
+    "party": "D",
+    "name": "Mika Stilwell",
+    "votes": 3771,
+    "pct": 49.54
+   }
+  ],
+  "Kansas House of Representatives 41": [
+   {
+    "party": "D",
+    "name": "Jeff Pittman",
+    "votes": 2692,
+    "pct": 56.08
+   },
+   {
+    "party": "R",
+    "name": "Ann Reinhart",
+    "votes": 2108,
+    "pct": 43.92
+   }
+  ],
+  "Kansas House of Representatives 42": [
+   {
+    "party": "R",
+    "name": "Lance W. Neelly",
+    "votes": 5156,
+    "pct": 53.61
+   },
+   {
+    "party": "D",
+    "name": "Brandon Wendt",
+    "votes": 4462,
+    "pct": 46.39
+   }
+  ],
+  "Kansas House of Representatives 43": [
+   {
+    "party": "D",
+    "name": "Kristen Schultz",
+    "votes": 4456,
+    "pct": 51.12
+   },
+   {
+    "party": "R",
+    "name": "William (Bill) Sutton",
+    "votes": 4261,
+    "pct": 48.88
+   }
+  ],
+  "Kansas House of Representatives 44": [
+   {
+    "party": "D",
+    "name": "Barbara W. Ballard",
+    "votes": 9931,
+    "pct": 100.0
+   }
+  ],
+  "Kansas House of Representatives 45": [
+   {
+    "party": "D",
+    "name": "Mike Amyx",
+    "votes": 10582,
+    "pct": 100.0
+   }
+  ],
+  "Kansas House of Representatives 46": [
+   {
+    "party": "D",
+    "name": "Brooklynne Mosley",
+    "votes": 6453,
+    "pct": 100.0
+   }
+  ],
+  "Kansas House of Representatives 47": [
+   {
+    "party": "R",
+    "name": "Paula Newell Ellis",
+    "votes": 6272,
+    "pct": 59.84
+   },
+   {
+    "party": "D",
+    "name": "Mary T. Williams",
+    "votes": 4209,
+    "pct": 40.16
+   }
+  ],
+  "Kansas House of Representatives 48": [
+   {
+    "party": "D",
+    "name": "Dan Osman",
+    "votes": 8015,
+    "pct": 100.0
+   }
+  ],
+  "Kansas House of Representatives 49": [
+   {
+    "party": "D",
+    "name": "Nikki McDonald",
+    "votes": 6363,
+    "pct": 58.56
+   },
+   {
+    "party": "R",
+    "name": "Tricia Sinclair",
+    "votes": 4502,
+    "pct": 41.44
+   }
+  ],
+  "Kansas House of Representatives 50": [
+   {
+    "party": "R",
+    "name": "Kyle McNorton",
+    "votes": 8606,
+    "pct": 100.0
+   }
+  ],
+  "Kansas House of Representatives 51": [
+   {
+    "party": "R",
+    "name": "Megan D. Steele",
+    "votes": 7909,
+    "pct": 100.0
+   }
+  ],
+  "Kansas House of Representatives 52": [
+   {
+    "party": "R",
+    "name": "Jesse Borjon",
+    "votes": 6250,
+    "pct": 50.87
+   },
+   {
+    "party": "D",
+    "name": "Toni Scalia",
+    "votes": 6037,
+    "pct": 49.13
+   }
+  ],
+  "Kansas House of Representatives 53": [
+   {
+    "party": "D",
+    "name": "Kirk Haskins",
+    "votes": 7022,
+    "pct": 100.0
+   }
+  ],
+  "Kansas House of Representatives 54": [
+   {
+    "party": "R",
+    "name": "Ken Corbet",
+    "votes": 6158,
+    "pct": 61.83
+   },
+   {
+    "party": "D",
+    "name": "Chris Tanner",
+    "votes": 3802,
+    "pct": 38.17
+   }
+  ],
+  "Kansas House of Representatives 55": [
+   {
+    "party": "D",
+    "name": "Tobias Schlingensiepen",
+    "votes": 5610,
+    "pct": 71.37
+   },
+   {
+    "party": "R",
+    "name": "Lanell Griffith",
+    "votes": 2250,
+    "pct": 28.63
+   }
+  ],
+  "Kansas House of Representatives 56": [
+   {
+    "party": "D",
+    "name": "Virgil Weigel",
+    "votes": 6092,
+    "pct": 63.46
+   },
+   {
+    "party": "R",
+    "name": "Elvin Fajardo",
+    "votes": 3507,
+    "pct": 36.54
+   }
+  ],
+  "Kansas House of Representatives 57": [
+   {
+    "party": "D",
+    "name": "John Alcala",
+    "votes": 4816,
+    "pct": 100.0
+   }
+  ],
+  "Kansas House of Representatives 58": [
+   {
+    "party": "D",
+    "name": "Alexis Simmons",
+    "votes": 4698,
+    "pct": 70.83
+   },
+   {
+    "party": "R",
+    "name": "Michael H Mathewson",
+    "votes": 1935,
+    "pct": 29.17
+   }
+  ],
+  "Kansas House of Representatives 59": [
+   {
+    "party": "R",
+    "name": "Rebecca Schmoe",
+    "votes": 5725,
+    "pct": 65.21
+   },
+   {
+    "party": "D",
+    "name": "Michael Lewis",
+    "votes": 3055,
+    "pct": 34.79
+   }
+  ],
+  "Kansas House of Representatives 60": [
+   {
+    "party": "R",
+    "name": "Mark Schreiber",
+    "votes": 3874,
+    "pct": 50.99
+   },
+   {
+    "party": "D",
+    "name": "Maddison D. Glover",
+    "votes": 3723,
+    "pct": 49.01
+   }
+  ],
+  "Kansas House of Representatives 61": [
+   {
+    "party": "R",
+    "name": "Francis Awerkamp",
+    "votes": 6620,
+    "pct": 100.0
+   }
+  ],
+  "Kansas House of Representatives 62": [
+   {
+    "party": "R",
+    "name": "Sean M. Willcott",
+    "votes": 6045,
+    "pct": 65.05
+   },
+   {
+    "party": "i",
+    "name": "Jack E. Geiger",
+    "votes": 3248,
+    "pct": 34.95
+   }
+  ],
+  "Kansas House of Representatives 63": [
+   {
+    "party": "R",
+    "name": "Allen Reavis",
+    "votes": 5274,
+    "pct": 68.86
+   },
+   {
+    "party": "D",
+    "name": "Adam Booth",
+    "votes": 2385,
+    "pct": 31.14
+   }
+  ],
+  "Kansas House of Representatives 64": [
+   {
+    "party": "R",
+    "name": "Lewis (Bill) Bloom",
+    "votes": 6604,
+    "pct": 100.0
+   }
+  ],
+  "Kansas House of Representatives 65": [
+   {
+    "party": "R",
+    "name": "Shawn Chauncey",
+    "votes": 3280,
+    "pct": 100.0
+   }
+  ],
+  "Kansas House of Representatives 66": [
+   {
+    "party": "D",
+    "name": "Sydney Carlin",
+    "votes": 3363,
+    "pct": 72.45
+   },
+   {
+    "party": "R",
+    "name": "Noah Perry",
+    "votes": 1128,
+    "pct": 24.3
+   },
+   {
+    "party": "L",
+    "name": "Andrew Frey",
+    "votes": 151,
+    "pct": 3.25
+   }
+  ],
+  "Kansas House of Representatives 67": [
+   {
+    "party": "D",
+    "name": "Brenda Bandy",
+    "votes": 5075,
+    "pct": 52.95
+   },
+   {
+    "party": "R",
+    "name": "Stacy Kohlmeier",
+    "votes": 4509,
+    "pct": 47.05
+   }
+  ],
+  "Kansas House of Representatives 68": [
+   {
+    "party": "R",
+    "name": "Nathan (Nate) Butler",
+    "votes": 4043,
+    "pct": 100.0
+   }
+  ],
+  "Kansas House of Representatives 69": [
+   {
+    "party": "R",
+    "name": "Luci Larson",
+    "votes": 5214,
+    "pct": 63.75
+   },
+   {
+    "party": "D",
+    "name": "Miranda Bachman",
+    "votes": 2965,
+    "pct": 36.25
+   }
+  ],
+  "Kansas House of Representatives 70": [
+   {
+    "party": "R",
+    "name": "Greg H Wilson",
+    "votes": 6230,
+    "pct": 68.21
+   },
+   {
+    "party": "D",
+    "name": "Kylie Christine Kilmer",
+    "votes": 2904,
+    "pct": 31.79
+   }
+  ],
+  "Kansas House of Representatives 71": [
+   {
+    "party": "R",
+    "name": "Steven K. Howe",
+    "votes": 6103,
+    "pct": 63.29
+   },
+   {
+    "party": "D",
+    "name": "Jerry Lonergan",
+    "votes": 3540,
+    "pct": 36.71
+   }
+  ],
+  "Kansas House of Representatives 72": [
+   {
+    "party": "R",
+    "name": "Avery Anderson",
+    "votes": 4830,
+    "pct": 53.44
+   },
+   {
+    "party": "D",
+    "name": "Matthew L Smith",
+    "votes": 4209,
+    "pct": 46.56
+   }
+  ],
+  "Kansas House of Representatives 73": [
+   {
+    "party": "R",
+    "name": "Lori Shultz",
+    "votes": 5983,
+    "pct": 65.81
+   },
+   {
+    "party": "D",
+    "name": "Bobby Joe Robertson Jr",
+    "votes": 3109,
+    "pct": 34.19
+   }
+  ],
+  "Kansas House of Representatives 74": [
+   {
+    "party": "R",
+    "name": "Mike King",
+    "votes": 6242,
+    "pct": 65.68
+   },
+   {
+    "party": "D",
+    "name": "Michele L. Ediger",
+    "votes": 3262,
+    "pct": 34.32
+   }
+  ],
+  "Kansas House of Representatives 75": [
+   {
+    "party": "R",
+    "name": "Tyler Coats",
+    "votes": 5742,
+    "pct": 67.46
+   },
+   {
+    "party": "D",
+    "name": "Randy Quinn",
+    "votes": 2770,
+    "pct": 32.54
+   }
+  ],
+  "Kansas House of Representatives 76": [
+   {
+    "party": "R",
+    "name": "Russel Stukey",
+    "votes": 6656,
+    "pct": 72.81
+   },
+   {
+    "party": "D",
+    "name": "David A. Claridge",
+    "votes": 2486,
+    "pct": 27.19
+   }
+  ],
+  "Kansas House of Representatives 77": [
+   {
+    "party": "R",
+    "name": "Kristey S. Williams",
+    "votes": 6006,
+    "pct": 65.32
+   },
+   {
+    "party": "D",
+    "name": "Troy Nicks",
+    "votes": 3189,
+    "pct": 34.68
+   }
+  ],
+  "Kansas House of Representatives 78": [
+   {
+    "party": "D",
+    "name": "Tim Lundberg",
+    "votes": 5824,
+    "pct": 53.6
+   },
+   {
+    "party": "R",
+    "name": "Robyn R. Essex",
+    "votes": 5042,
+    "pct": 46.4
+   }
+  ],
+  "Kansas House of Representatives 79": [
+   {
+    "party": "R",
+    "name": "Webster T Roth",
+    "votes": 5412,
+    "pct": 65.87
+   },
+   {
+    "party": "D",
+    "name": "Siobhan McIntyre",
+    "votes": 2804,
+    "pct": 34.13
+   }
+  ],
+  "Kansas House of Representatives 80": [
+   {
+    "party": "R",
+    "name": "Bill Rhiley",
+    "votes": 3724,
+    "pct": 55.66
+   },
+   {
+    "party": "i",
+    "name": "Lex Goff",
+    "votes": 2967,
+    "pct": 44.34
+   }
+  ],
+  "Kansas House of Representatives 81": [
+   {
+    "party": "R",
+    "name": "Blake Carpenter",
+    "votes": 3933,
+    "pct": 58.95
+   },
+   {
+    "party": "D",
+    "name": "Kayden Bennett",
+    "votes": 2739,
+    "pct": 41.05
+   }
+  ],
+  "Kansas House of Representatives 82": [
+   {
+    "party": "R",
+    "name": "Leah Howell",
+    "votes": 5310,
+    "pct": 57.54
+   },
+   {
+    "party": "D",
+    "name": "Kyle Beauchamp",
+    "votes": 3550,
+    "pct": 38.47
+   },
+   {
+    "party": "L",
+    "name": "Dean Hayse",
+    "votes": 368,
+    "pct": 3.99
+   }
+  ],
+  "Kansas House of Representatives 83": [
+   {
+    "party": "D",
+    "name": "Brandon J. Whipple",
+    "votes": 4165,
+    "pct": 63.68
+   },
+   {
+    "party": "R",
+    "name": "Zachary Werhan",
+    "votes": 2376,
+    "pct": 36.32
+   }
+  ],
+  "Kansas House of Representatives 84": [
+   {
+    "party": "D",
+    "name": "Bonita Gooch",
+    "votes": 5500,
+    "pct": 100.0
+   }
+  ],
+  "Kansas House of Representatives 85": [
+   {
+    "party": "D",
+    "name": "Mackenzi Truelove",
+    "votes": 5547,
+    "pct": 50.78
+   },
+   {
+    "party": "R",
+    "name": "Steven Brunk",
+    "votes": 5377,
+    "pct": 49.22
+   }
+  ],
+  "Kansas House of Representatives 86": [
+   {
+    "party": "D",
+    "name": "Abi Boatman",
+    "votes": 3761,
+    "pct": 66.8
+   },
+   {
+    "party": "R",
+    "name": "Kevin Thompson",
+    "votes": 1869,
+    "pct": 33.2
+   }
+  ],
+  "Kansas House of Representatives 87": [
+   {
+    "party": "R",
+    "name": "Susan O Estes",
+    "votes": 6072,
+    "pct": 100.0
+   }
+  ],
+  "Kansas House of Representatives 88": [
+   {
+    "party": "D",
+    "name": "Candace Landers",
+    "votes": 4548,
+    "pct": 56.43
+   },
+   {
+    "party": "R",
+    "name": "Sandy Pickert",
+    "votes": 3512,
+    "pct": 43.57
+   }
+  ],
+  "Kansas House of Representatives 89": [
+   {
+    "party": "D",
+    "name": "Carol Brewer",
+    "votes": 6106,
+    "pct": 100.0
+   }
+  ],
+  "Kansas House of Representatives 90": [
+   {
+    "party": "R",
+    "name": "Steve Huebert",
+    "votes": 6891,
+    "pct": 64.01
+   },
+   {
+    "party": "D",
+    "name": "Amy Warhurst",
+    "votes": 3874,
+    "pct": 35.99
+   }
+  ],
+  "Kansas House of Representatives 91": [
+   {
+    "party": "R",
+    "name": "Emil M. Bergquist",
+    "votes": 6458,
+    "pct": 57.23
+   },
+   {
+    "party": "D",
+    "name": "Velma Davis",
+    "votes": 4826,
+    "pct": 42.77
+   }
+  ],
+  "Kansas House of Representatives 92": [
+   {
+    "party": "D",
+    "name": "John Carmichael",
+    "votes": 5767,
+    "pct": 68.46
+   },
+   {
+    "party": "R",
+    "name": "Vail Fruechting",
+    "votes": 2657,
+    "pct": 31.54
+   }
+  ],
+  "Kansas House of Representatives 93": [
+   {
+    "party": "R",
+    "name": "Brian Bergkamp",
+    "votes": 6566,
+    "pct": 71.05
+   },
+   {
+    "party": "D",
+    "name": "Eli Rueda-Vega",
+    "votes": 2676,
+    "pct": 28.95
+   }
+  ],
+  "Kansas House of Representatives 94": [
+   {
+    "party": "R",
+    "name": "Leo Delperdang",
+    "votes": 7064,
+    "pct": 100.0
+   }
+  ],
+  "Kansas House of Representatives 95": [
+   {
+    "party": "D",
+    "name": "Tom Sawyer",
+    "votes": 3927,
+    "pct": 100.0
+   }
+  ],
+  "Kansas House of Representatives 96": [
+   {
+    "party": "D",
+    "name": "Jessica Maldonado",
+    "votes": 2671,
+    "pct": 54.47
+   },
+   {
+    "party": "R",
+    "name": "Tom Kessler",
+    "votes": 2079,
+    "pct": 42.39
+   },
+   {
+    "party": "L",
+    "name": "Josef Trotter",
+    "votes": 154,
+    "pct": 3.14
+   }
+  ],
+  "Kansas House of Representatives 97": [
+   {
+    "party": "R",
+    "name": "Nick Hoheisel",
+    "votes": 3947,
+    "pct": 52.77
+   },
+   {
+    "party": "D",
+    "name": "Rhashanna Grant",
+    "votes": 3533,
+    "pct": 47.23
+   }
+  ],
+  "Kansas House of Representatives 98": [
+   {
+    "party": "R",
+    "name": "Cyndi Howerton",
+    "votes": 3033,
+    "pct": 52.03
+   },
+   {
+    "party": "D",
+    "name": "Erika L. Lewis",
+    "votes": 2796,
+    "pct": 47.97
+   }
+  ],
+  "Kansas House of Representatives 99": [
+   {
+    "party": "R",
+    "name": "Susan Humphries",
+    "votes": 6591,
+    "pct": 59.79
+   },
+   {
+    "party": "D",
+    "name": "Mark B Barlow",
+    "votes": 4432,
+    "pct": 40.21
+   }
+  ],
+  "Kansas House of Representatives 100": [
+   {
+    "party": "R",
+    "name": "Al Jirak",
+    "votes": 5783,
+    "pct": 54.65
+   },
+   {
+    "party": "D",
+    "name": "Amanda Mogoi",
+    "votes": 4799,
+    "pct": 45.35
+   }
+  ],
+  "Kansas House of Representatives 101": [
+   {
+    "party": "R",
+    "name": "Kevin D. O'Brien",
+    "votes": 7267,
+    "pct": 68.21
+   },
+   {
+    "party": "D",
+    "name": "Mary Ann Harmon",
+    "votes": 3387,
+    "pct": 31.79
+   }
+  ],
+  "Kansas House of Representatives 102": [
+   {
+    "party": "D",
+    "name": "Jason Probst",
+    "votes": 3115,
+    "pct": 53.16
+   },
+   {
+    "party": "R",
+    "name": "Kyler Sweely",
+    "votes": 2745,
+    "pct": 46.84
+   }
+  ],
+  "Kansas House of Representatives 103": [
+   {
+    "party": "D",
+    "name": "Angela Martinez",
+    "votes": 2931,
+    "pct": 76.29
+   },
+   {
+    "party": "R",
+    "name": "Jordan Chessher",
+    "votes": 911,
+    "pct": 23.71
+   }
+  ],
+  "Kansas House of Representatives 104": [
+   {
+    "party": "R",
+    "name": "Randy Parks",
+    "votes": 6367,
+    "pct": 60.94
+   },
+   {
+    "party": "D",
+    "name": "Lynnette Krieger-Zook",
+    "votes": 4081,
+    "pct": 39.06
+   }
+  ],
+  "Kansas House of Representatives 105": [
+   {
+    "party": "D",
+    "name": "John Burke",
+    "votes": 3921,
+    "pct": 51.25
+   },
+   {
+    "party": "R",
+    "name": "Jill Ann Ward",
+    "votes": 3730,
+    "pct": 48.75
+   }
+  ],
+  "Kansas House of Representatives 106": [
+   {
+    "party": "R",
+    "name": "Lisa M. Moser",
+    "votes": 8305,
+    "pct": 100.0
+   }
+  ],
+  "Kansas House of Representatives 107": [
+   {
+    "party": "R",
+    "name": "Dawn Wolf",
+    "votes": 6721,
+    "pct": 74.77
+   },
+   {
+    "party": "D",
+    "name": "Cheri Koochel",
+    "votes": 2268,
+    "pct": 25.23
+   }
+  ],
+  "Kansas House of Representatives 108": [
+   {
+    "party": "D",
+    "name": "Brandon Woodard",
+    "votes": 7955,
+    "pct": 100.0
+   }
+  ],
+  "Kansas House of Representatives 109": [
+   {
+    "party": "R",
+    "name": "Troy L. Waymaster",
+    "votes": 8035,
+    "pct": 100.0
+   }
+  ],
+  "Kansas House of Representatives 110": [
+   {
+    "party": "R",
+    "name": "Ken Rahjes",
+    "votes": 6903,
+    "pct": 80.01
+   },
+   {
+    "party": "D",
+    "name": "Mark Schaukowitch",
+    "votes": 1725,
+    "pct": 19.99
+   }
+  ],
+  "Kansas House of Representatives 111": [
+   {
+    "party": "R",
+    "name": "Barb Wasinger",
+    "votes": 5422,
+    "pct": 63.44
+   },
+   {
+    "party": "D",
+    "name": "Melanie McMillan",
+    "votes": 3124,
+    "pct": 36.56
+   }
+  ],
+  "Kansas House of Representatives 112": [
+   {
+    "party": "R",
+    "name": "Sherri Brantley",
+    "votes": 5468,
+    "pct": 74.85
+   },
+   {
+    "party": "D",
+    "name": "Rhys Froetschner",
+    "votes": 1837,
+    "pct": 25.15
+   }
+  ],
+  "Kansas House of Representatives 113": [
+   {
+    "party": "R",
+    "name": "Brett Fairchild",
+    "votes": 6589,
+    "pct": 75.37
+   },
+   {
+    "party": "D",
+    "name": "Jo Ann Roth",
+    "votes": 2153,
+    "pct": 24.63
+   }
+  ],
+  "Kansas House of Representatives 114": [
+   {
+    "party": "R",
+    "name": "Kevin D. Schwertfeger",
+    "votes": 6845,
+    "pct": 73.64
+   },
+   {
+    "party": "D",
+    "name": "Alan Albers",
+    "votes": 2450,
+    "pct": 26.36
+   }
+  ],
+  "Kansas House of Representatives 115": [
+   {
+    "party": "R",
+    "name": "Gary L. White",
+    "votes": 6601,
+    "pct": 100.0
+   }
+  ],
+  "Kansas House of Representatives 116": [
+   {
+    "party": "R",
+    "name": "Kyle D. Hoffman",
+    "votes": 6511,
+    "pct": 74.99
+   },
+   {
+    "party": "D",
+    "name": "Nathan Bales",
+    "votes": 2171,
+    "pct": 25.01
+   }
+  ],
+  "Kansas House of Representatives 117": [
+   {
+    "party": "D",
+    "name": "Brandon Holland",
+    "votes": 6693,
+    "pct": 50.66
+   },
+   {
+    "party": "R",
+    "name": "Adam Turk",
+    "votes": 6519,
+    "pct": 49.34
+   }
+  ],
+  "Kansas House of Representatives 118": [
+   {
+    "party": "R",
+    "name": "Jim Minnix",
+    "votes": 8449,
+    "pct": 100.0
+   }
+  ],
+  "Kansas House of Representatives 119": [
+   {
+    "party": "R",
+    "name": "Jason W. Goetz",
+    "votes": 2681,
+    "pct": 100.0
+   }
+  ],
+  "Kansas House of Representatives 120": [
+   {
+    "party": "R",
+    "name": "Adam Smith",
+    "votes": 7768,
+    "pct": 100.0
+   }
+  ],
+  "Kansas House of Representatives 121": [
+   {
+    "party": "D",
+    "name": "Kelsey Stock",
+    "votes": 6010,
+    "pct": 54.47
+   },
+   {
+    "party": "R",
+    "name": "Thomas Palenske",
+    "votes": 5023,
+    "pct": 45.53
+   }
+  ],
+  "Kansas House of Representatives 122": [
+   {
+    "party": "R",
+    "name": "Lon E. Pishny",
+    "votes": 4688,
+    "pct": 100.0
+   }
+  ],
+  "Kansas House of Representatives 123": [
+   {
+    "party": "D",
+    "name": "Becca Burnfin",
+    "votes": 3033,
+    "pct": 51.35
+   },
+   {
+    "party": "R",
+    "name": "Bob Lewis",
+    "votes": 2874,
+    "pct": 48.65
+   }
+  ],
+  "Kansas House of Representatives 124": [
+   {
+    "party": "R",
+    "name": "Marty Long",
+    "votes": 5272,
+    "pct": 100.0
+   }
+  ],
+  "Kansas House of Representatives 125": [
+   {
+    "party": "R",
+    "name": "Shannon G Francis",
+    "votes": 3365,
+    "pct": 100.0
+   }
+  ],
+  "Member, State Board of Education 1": [
+   {
+    "party": "R",
+    "name": "Amy Cawvey",
+    "votes": 56502,
+    "pct": 54.49
+   },
+   {
+    "party": "D",
+    "name": "Jennifer Lloyd",
+    "votes": 47183,
+    "pct": 45.51
+   }
+  ],
+  "Member, State Board of Education 3": [
+   {
+    "party": "D",
+    "name": "Amy Diediker",
+    "votes": 75997,
+    "pct": 55.26
+   },
+   {
+    "party": "R",
+    "name": "Jim McMullen",
+    "votes": 61533,
+    "pct": 44.74
+   }
+  ],
+  "Member, State Board of Education 5": [
+   {
+    "party": "R",
+    "name": "Jean Clifford",
+    "votes": 66158,
+    "pct": 72.85
+   },
+   {
+    "party": "D",
+    "name": "Lorie Wood",
+    "votes": 24659,
+    "pct": 27.15
+   }
+  ],
+  "Member, State Board of Education 7": [
+   {
+    "party": "R",
+    "name": "Alana McWilliams",
+    "votes": 68337,
+    "pct": 62.67
+   },
+   {
+    "party": "D",
+    "name": "Ann Zimmerman",
+    "votes": 40711,
+    "pct": 37.33
+   }
+  ],
+  "Member, State Board of Education 9": [
+   {
+    "party": "R",
+    "name": "Destry Brown",
+    "votes": 67799,
+    "pct": 68.33
+   },
+   {
+    "party": "D",
+    "name": "Heather Guernsey",
+    "votes": 31430,
+    "pct": 31.67
+   }
+  ],
+  "Supreme Court Justice 4": [
+   {
+    "party": "YES",
+    "name": "Eric S. Rosen",
+    "votes": 624113,
+    "pct": 65.23
+   },
+   {
+    "party": "NO",
+    "name": "Eric S. Rosen",
+    "votes": 332727,
+    "pct": 34.77
+   }
+  ],
+  "Supreme Court Justice 6": [
+   {
+    "party": "YES",
+    "name": "Larkin E. Walsh",
+    "votes": 614581,
+    "pct": 64.91
+   },
+   {
+    "party": "NO",
+    "name": "Larkin E. Walsh",
+    "votes": 332199,
+    "pct": 35.09
+   }
+  ],
+  "Court of Appeals Judge 2": [
+   {
+    "party": "YES",
+    "name": "Lesley Ann Isherwood",
+    "votes": 638429,
+    "pct": 69.22
+   },
+   {
+    "party": "NO",
+    "name": "Lesley Ann Isherwood",
+    "votes": 283951,
+    "pct": 30.78
+   }
+  ],
+  "Court of Appeals Judge 3": [
+   {
+    "party": "YES",
+    "name": "Amy Fellows Cline",
+    "votes": 640168,
+    "pct": 69.76
+   },
+   {
+    "party": "NO",
+    "name": "Amy Fellows Cline",
+    "votes": 277530,
+    "pct": 30.24
+   }
+  ],
+  "Court of Appeals Judge 5": [
+   {
+    "party": "YES",
+    "name": "Kim R. Schroeder",
+    "votes": 696620,
+    "pct": 74.41
+   },
+   {
+    "party": "NO",
+    "name": "Kim R. Schroeder",
+    "votes": 239600,
+    "pct": 25.59
+   }
+  ],
+  "Court of Appeals Judge 7": [
+   {
+    "party": "YES",
+    "name": "Lori Ann Bolton Fleming",
+    "votes": 647693,
+    "pct": 70.78
+   },
+   {
+    "party": "NO",
+    "name": "Lori Ann Bolton Fleming",
+    "votes": 267431,
+    "pct": 29.22
+   }
+  ],
+  "Court of Appeals Judge 13": [
+   {
+    "party": "YES",
+    "name": "Jacy Hurst",
+    "votes": 623975,
+    "pct": 68.22
+   },
+   {
+    "party": "NO",
+    "name": "Jacy Hurst",
+    "votes": 290671,
+    "pct": 31.78
+   },
+   {
+    "party": "YES",
+    "name": "Joan M. Lowdon",
+    "votes": 19115,
+    "pct": 63.82
+   },
+   {
+    "party": "NO",
+    "name": "Joan M. Lowdon",
+    "votes": 10838,
+    "pct": 36.18
+   },
+   {
+    "party": "YES",
+    "name": "John James Bryant, Jr.",
+    "votes": 19214,
+    "pct": 64.24
+   },
+   {
+    "party": "NO",
+    "name": "John James Bryant, Jr.",
+    "votes": 10697,
+    "pct": 35.76
+   },
+   {
+    "party": "YES",
+    "name": "Norbert C. Marek",
+    "votes": 16719,
+    "pct": 69.29
+   },
+   {
+    "party": "NO",
+    "name": "Norbert C. Marek",
+    "votes": 7411,
+    "pct": 30.71
+   },
+   {
+    "party": "YES",
+    "name": "Christopher T. Etzel",
+    "votes": 16076,
+    "pct": 67.95
+   },
+   {
+    "party": "NO",
+    "name": "Christopher T. Etzel",
+    "votes": 7584,
+    "pct": 32.05
+   },
+   {
+    "party": "YES",
+    "name": "Jeff Elder",
+    "votes": 16631,
+    "pct": 68.9
+   },
+   {
+    "party": "NO",
+    "name": "Jeff Elder",
+    "votes": 7506,
+    "pct": 31.1
+   },
+   {
+    "party": "YES",
+    "name": "Jason E. Geier",
+    "votes": 41506,
+    "pct": 68.32
+   },
+   {
+    "party": "NO",
+    "name": "Jason E. Geier",
+    "votes": 19245,
+    "pct": 31.68
+   },
+   {
+    "party": "YES",
+    "name": "Lori Dougherty-Bichsel",
+    "votes": 41880,
+    "pct": 69.38
+   },
+   {
+    "party": "NO",
+    "name": "Lori Dougherty-Bichsel",
+    "votes": 18484,
+    "pct": 30.62
+   },
+   {
+    "party": "YES",
+    "name": "Penny R. Moylan",
+    "votes": 41536,
+    "pct": 69.27
+   },
+   {
+    "party": "NO",
+    "name": "Penny R. Moylan",
+    "votes": 18425,
+    "pct": 30.73
+   },
+   {
+    "party": "YES",
+    "name": "Mary E. Mattivi",
+    "votes": 40805,
+    "pct": 67.13
+   },
+   {
+    "party": "NO",
+    "name": "Mary E. Mattivi",
+    "votes": 19978,
+    "pct": 32.87
+   },
+   {
+    "party": "YES",
+    "name": "Cheryl A. Rios",
+    "votes": 42678,
+    "pct": 69.97
+   },
+   {
+    "party": "NO",
+    "name": "Cheryl A. Rios",
+    "votes": 18316,
+    "pct": 30.03
+   },
+   {
+    "party": "YES",
+    "name": "W. Lee Fowler",
+    "votes": 8871,
+    "pct": 76.85
+   },
+   {
+    "party": "NO",
+    "name": "W. Lee Fowler",
+    "votes": 2672,
+    "pct": 23.15
+   },
+   {
+    "party": "YES",
+    "name": "Amy L. Harth",
+    "votes": 13397,
+    "pct": 65.9
+   },
+   {
+    "party": "NO",
+    "name": "Amy L. Harth",
+    "votes": 6933,
+    "pct": 34.1
+   },
+   {
+    "party": "YES",
+    "name": "Amy J. Hanley",
+    "votes": 32497,
+    "pct": 74.13
+   },
+   {
+    "party": "NO",
+    "name": "Amy J. Hanley",
+    "votes": 11340,
+    "pct": 25.87
+   },
+   {
+    "party": "YES",
+    "name": "Stacey L. Donovan",
+    "votes": 33154,
+    "pct": 77.49
+   },
+   {
+    "party": "NO",
+    "name": "Stacey L. Donovan",
+    "votes": 9633,
+    "pct": 22.51
+   },
+   {
+    "party": "YES",
+    "name": "Ben J. Sexton",
+    "votes": 14697,
+    "pct": 75.98
+   },
+   {
+    "party": "NO",
+    "name": "Ben J. Sexton",
+    "votes": 4646,
+    "pct": 24.02
+   },
+   {
+    "party": "YES",
+    "name": "Keith Collett",
+    "votes": 14149,
+    "pct": 74.06
+   },
+   {
+    "party": "NO",
+    "name": "Keith Collett",
+    "votes": 4957,
+    "pct": 25.94
+   },
+   {
+    "party": "YES",
+    "name": "Marilyn M. Wilder",
+    "votes": 16954,
+    "pct": 76.65
+   },
+   {
+    "party": "NO",
+    "name": "Marilyn M. Wilder",
+    "votes": 5164,
+    "pct": 23.35
+   },
+   {
+    "party": "YES",
+    "name": "Keven M. P. O'Grady",
+    "votes": 182946,
+    "pct": 73.85
+   },
+   {
+    "party": "NO",
+    "name": "Keven M. P. O'Grady",
+    "votes": 64765,
+    "pct": 26.15
+   },
+   {
+    "party": "YES",
+    "name": "Rhonda K. Mason",
+    "votes": 186404,
+    "pct": 75.39
+   },
+   {
+    "party": "NO",
+    "name": "Rhonda K. Mason",
+    "votes": 60850,
+    "pct": 24.61
+   },
+   {
+    "party": "YES",
+    "name": "Erica K. Schoenig",
+    "votes": 189542,
+    "pct": 76.65
+   },
+   {
+    "party": "NO",
+    "name": "Erica K. Schoenig",
+    "votes": 57730,
+    "pct": 23.35
+   },
+   {
+    "party": "YES",
+    "name": "Christina Dunn Gyllenborg",
+    "votes": 187996,
+    "pct": 76.17
+   },
+   {
+    "party": "NO",
+    "name": "Christina Dunn Gyllenborg",
+    "votes": 58812,
+    "pct": 23.83
+   },
+   {
+    "party": "YES",
+    "name": "Kathleen L. Sloan",
+    "votes": 182058,
+    "pct": 73.88
+   },
+   {
+    "party": "NO",
+    "name": "Kathleen L. Sloan",
+    "votes": 64378,
+    "pct": 26.12
+   },
+   {
+    "party": "YES",
+    "name": "Michael Patrick Joyce",
+    "votes": 178469,
+    "pct": 72.59
+   },
+   {
+    "party": "NO",
+    "name": "Michael Patrick Joyce",
+    "votes": 67392,
+    "pct": 27.41
+   },
+   {
+    "party": "YES",
+    "name": "Neil B. Foth",
+    "votes": 182875,
+    "pct": 74.5
+   },
+   {
+    "party": "NO",
+    "name": "Neil B. Foth",
+    "votes": 62585,
+    "pct": 25.5
+   },
+   {
+    "party": "YES",
+    "name": "Thomas Kelly Ryan",
+    "votes": 181844,
+    "pct": 74.09
+   },
+   {
+    "party": "NO",
+    "name": "Thomas Kelly Ryan",
+    "votes": 63606,
+    "pct": 25.91
+   },
+   {
+    "party": "YES",
+    "name": "Timothy P. McCarthy",
+    "votes": 185447,
+    "pct": 75.44
+   },
+   {
+    "party": "NO",
+    "name": "Timothy P. McCarthy",
+    "votes": 60367,
+    "pct": 24.56
+   },
+   {
+    "party": "YES",
+    "name": "Jacquelyn Ellen Rokusek",
+    "votes": 181462,
+    "pct": 74.03
+   },
+   {
+    "party": "NO",
+    "name": "Jacquelyn Ellen Rokusek",
+    "votes": 63668,
+    "pct": 25.97
+   },
+   {
+    "party": "YES",
+    "name": "Fred W. Johnson, Jr.",
+    "votes": 14745,
+    "pct": 67.14
+   },
+   {
+    "party": "NO",
+    "name": "Fred W. Johnson, Jr.",
+    "votes": 7215,
+    "pct": 32.86
+   },
+   {
+    "party": "YES",
+    "name": "Kurtis I. Loy",
+    "votes": 15520,
+    "pct": 69.95
+   },
+   {
+    "party": "NO",
+    "name": "Kurtis I. Loy",
+    "votes": 6666,
+    "pct": 30.05
+   },
+   {
+    "party": "YES",
+    "name": "Steven A. Stockard",
+    "votes": 15059,
+    "pct": 68.16
+   },
+   {
+    "party": "NO",
+    "name": "Steven A. Stockard",
+    "votes": 7034,
+    "pct": 31.84
+   },
+   {
+    "party": "YES",
+    "name": "Jennifer R. O'Hare",
+    "votes": 8688,
+    "pct": 77.45
+   },
+   {
+    "party": "NO",
+    "name": "Jennifer R. O'Hare",
+    "votes": 2529,
+    "pct": 22.55
+   },
+   {
+    "party": "R",
+    "name": "Janette L. Satterfield",
+    "votes": 24339,
+    "pct": 100.0
+   },
+   {
+    "party": "R",
+    "name": "Chad M. Crum",
+    "votes": 24451,
+    "pct": 100.0
+   },
+   {
+    "party": "R",
+    "name": "F. William Cullins",
+    "votes": 8468,
+    "pct": 100.0
+   },
+   {
+    "party": "R",
+    "name": "Jeffrey D. Gossard",
+    "votes": 8689,
+    "pct": 100.0
+   },
+   {
+    "party": "R",
+    "name": "Daniel M. Reynolds",
+    "votes": 8673,
+    "pct": 100.0
+   },
+   {
+    "party": "R",
+    "name": "Sidney R. Thomas",
+    "votes": 10069,
+    "pct": 100.0
+   },
+   {
+    "party": "R",
+    "name": "Paula D. Langworthy",
+    "votes": 111919,
+    "pct": 100.0
+   },
+   {
+    "party": "R",
+    "name": "Seth L. Rundle",
+    "votes": 111868,
+    "pct": 100.0
+   },
+   {
+    "party": "R",
+    "name": "Rodger L. Woods Jr",
+    "votes": 111303,
+    "pct": 100.0
+   },
+   {
+    "party": "R",
+    "name": "Richard A. \"Rick\" Macias",
+    "votes": 111722,
+    "pct": 100.0
+   },
+   {
+    "party": "R",
+    "name": "Grant Brazill",
+    "votes": 110997,
+    "pct": 100.0
+   },
+   {
+    "party": "R",
+    "name": "Kathleen Watson",
+    "votes": 108746,
+    "pct": 100.0
+   },
+   {
+    "party": "R",
+    "name": "Michael L. Fessinger",
+    "votes": 110580,
+    "pct": 100.0
+   },
+   {
+    "party": "R",
+    "name": "Faith Johnson",
+    "votes": 110454,
+    "pct": 100.0
+   },
+   {
+    "party": "R",
+    "name": "Michael Jeffrey Hoelscher",
+    "votes": 110531,
+    "pct": 100.0
+   },
+   {
+    "party": "R",
+    "name": "Shawn Elliott",
+    "votes": 110733,
+    "pct": 100.0
+   },
+   {
+    "party": "R",
+    "name": "Francessca Montes-Williams",
+    "votes": 110673,
+    "pct": 100.0
+   },
+   {
+    "party": "R",
+    "name": "Jennifer Passiglia",
+    "votes": 8759,
+    "pct": 100.0
+   },
+   {
+    "party": "R",
+    "name": "Carey Hipp",
+    "votes": 15680,
+    "pct": 100.0
+   },
+   {
+    "party": "YES",
+    "name": "John F. Bosch",
+    "votes": 15262,
+    "pct": 72.74
+   },
+   {
+    "party": "NO",
+    "name": "John F. Bosch",
+    "votes": 5719,
+    "pct": 27.26
+   },
+   {
+    "party": "YES",
+    "name": "Grant Bannister",
+    "votes": 16081,
+    "pct": 77.11
+   },
+   {
+    "party": "NO",
+    "name": "Grant Bannister",
+    "votes": 4773,
+    "pct": 22.89
+   },
+   {
+    "party": "R",
+    "name": "Laura Johnson-McNish",
+    "votes": 12057,
+    "pct": 100.0
+   },
+   {
+    "party": "R",
+    "name": "Bruce T. Gatterman",
+    "votes": 6175,
+    "pct": 100.0
+   },
+   {
+    "party": "YES",
+    "name": "Natalie K. Morlock",
+    "votes": 8817,
+    "pct": 70.38
+   },
+   {
+    "party": "NO",
+    "name": "Natalie K. Morlock",
+    "votes": 3711,
+    "pct": 29.62
+   },
+   {
+    "party": "YES",
+    "name": "Kristi M. Cott",
+    "votes": 8803,
+    "pct": 70.37
+   },
+   {
+    "party": "NO",
+    "name": "Kristi M. Cott",
+    "votes": 3706,
+    "pct": 29.63
+   },
+   {
+    "party": "R",
+    "name": "Bradley E. Ambrosier",
+    "votes": 7647,
+    "pct": 100.0
+   },
+   {
+    "party": "R",
+    "name": "Linda Gilmore",
+    "votes": 7716,
+    "pct": 100.0
+   },
+   {
+    "party": "R",
+    "name": "Thomas A. \"Tad\" Dower",
+    "votes": 17036,
+    "pct": 100.0
+   },
+   {
+    "party": "R",
+    "name": "Daniel D. Gilligan",
+    "votes": 16706,
+    "pct": 100.0
+   },
+   {
+    "party": "D",
+    "name": "Delia Maria York",
+    "votes": 33078,
+    "pct": 100.0
+   },
+   {
+    "party": "D",
+    "name": "William P. Mahoney",
+    "votes": 32890,
+    "pct": 100.0
+   },
+   {
+    "party": "D",
+    "name": "Kayla Roehler",
+    "votes": 32237,
+    "pct": 100.0
+   },
+   {
+    "party": "D",
+    "name": "Kate Lynch",
+    "votes": 32843,
+    "pct": 100.0
+   },
+   {
+    "party": "D",
+    "name": "Allison Williamson",
+    "votes": 32076,
+    "pct": 100.0
+   },
+   {
+    "party": "D",
+    "name": "Timothy L. Dupree",
+    "votes": 31316,
+    "pct": 100.0
+   },
+   {
+    "party": "D",
+    "name": "Candice Alcaraz",
+    "votes": 31984,
+    "pct": 100.0
+   },
+   {
+    "party": "D",
+    "name": "Aaron T. Roberts",
+    "votes": 32057,
+    "pct": 100.0
+   },
+   {
+    "party": "D",
+    "name": "Damon D. Mitchell",
+    "votes": 31614,
+    "pct": 100.0
+   },
+   {
+    "party": "YES",
+    "name": "Francis E. Meisenheimer",
+    "votes": 12007,
+    "pct": 72.61
+   },
+   {
+    "party": "NO",
+    "name": "Francis E. Meisenheimer",
+    "votes": 4529,
+    "pct": 27.39
+   },
+   {
+    "party": "YES",
+    "name": "Gaten Thomas Wood",
+    "votes": 11546,
+    "pct": 70.76
+   },
+   {
+    "party": "NO",
+    "name": "Gaten Thomas Wood",
+    "votes": 4770,
+    "pct": 29.24
+   },
+   {
+    "party": "YES",
+    "name": "Shawn Robert Dejarnett",
+    "votes": 11477,
+    "pct": 70.67
+   },
+   {
+    "party": "NO",
+    "name": "Shawn Robert Dejarnett",
+    "votes": 4763,
+    "pct": 29.33
+   },
+   {
+    "party": "YES",
+    "name": "Brian Yearout",
+    "votes": 4848,
+    "pct": 69.59
+   },
+   {
+    "party": "NO",
+    "name": "Brian Yearout",
+    "votes": 2119,
+    "pct": 30.41
+   },
+   {
+    "party": "YES",
+    "name": "Angela M. Anderson",
+    "votes": 2231,
+    "pct": 75.86
+   },
+   {
+    "party": "NO",
+    "name": "Angela M. Anderson",
+    "votes": 710,
+    "pct": 24.14
+   },
+   {
+    "party": "YES",
+    "name": "Lori D. Breshears",
+    "votes": 3916,
+    "pct": 69.14
+   },
+   {
+    "party": "NO",
+    "name": "Lori D. Breshears",
+    "votes": 1748,
+    "pct": 30.86
+   },
+   {
+    "party": "YES",
+    "name": "David M. Braun",
+    "votes": 5817,
+    "pct": 67.74
+   },
+   {
+    "party": "NO",
+    "name": "David M. Braun",
+    "votes": 2770,
+    "pct": 32.26
+   },
+   {
+    "party": "YES",
+    "name": "Douglas P. Jones",
+    "votes": 933,
+    "pct": 84.9
+   },
+   {
+    "party": "NO",
+    "name": "Douglas P. Jones",
+    "votes": 166,
+    "pct": 15.1
+   },
+   {
+    "party": "YES",
+    "name": "Amy C. Coppola",
+    "votes": 4631,
+    "pct": 75.73
+   },
+   {
+    "party": "NO",
+    "name": "Amy C. Coppola",
+    "votes": 1484,
+    "pct": 24.27
+   },
+   {
+    "party": "YES",
+    "name": "Amanda Faber",
+    "votes": 7483,
+    "pct": 74.87
+   },
+   {
+    "party": "NO",
+    "name": "Amanda Faber",
+    "votes": 2511,
+    "pct": 25.13
+   },
+   {
+    "party": "YES",
+    "name": "Jenifer J. Ashford",
+    "votes": 183590,
+    "pct": 74.79
+   },
+   {
+    "party": "NO",
+    "name": "Jenifer J. Ashford",
+    "votes": 61881,
+    "pct": 25.21
+   },
+   {
+    "party": "YES",
+    "name": "Angela R. Hecke",
+    "votes": 890,
+    "pct": 75.04
+   },
+   {
+    "party": "NO",
+    "name": "Angela R. Hecke",
+    "votes": 296,
+    "pct": 24.96
+   },
+   {
+    "party": "YES",
+    "name": "Regine Lucy Thompson",
+    "votes": 1505,
+    "pct": 79.34
+   },
+   {
+    "party": "NO",
+    "name": "Regine Lucy Thompson",
+    "votes": 392,
+    "pct": 20.66
+   },
+   {
+    "party": "YES",
+    "name": "Jason C Cohorst",
+    "votes": 1599,
+    "pct": 82.08
+   },
+   {
+    "party": "NO",
+    "name": "Jason C Cohorst",
+    "votes": 349,
+    "pct": 17.92
+   },
+   {
+    "party": "R",
+    "name": "Karl Harris",
+    "votes": 1189,
+    "pct": 100.0
+   },
+   {
+    "party": "R",
+    "name": "Jody Enfield",
+    "votes": 1658,
+    "pct": 100.0
+   },
+   {
+    "party": "R",
+    "name": "David Lowden",
+    "votes": 108367,
+    "pct": 100.0
+   },
+   {
+    "party": "R",
+    "name": "Lindell W. Crowe",
+    "votes": 8535,
+    "pct": 100.0
+   },
+   {
+    "party": "YES",
+    "name": "John McNish",
+    "votes": 2506,
+    "pct": 80.29
+   },
+   {
+    "party": "NO",
+    "name": "John McNish",
+    "votes": 615,
+    "pct": 19.71
+   },
+   {
+    "party": "R",
+    "name": "Scott Anson",
+    "votes": 3944,
+    "pct": 100.0
+   },
+   {
+    "party": "R",
+    "name": "Brendon J. Boone",
+    "votes": 1050,
+    "pct": 100.0
+   },
+   {
+    "party": "R",
+    "name": "Travis Phillips",
+    "votes": 789,
+    "pct": 57.05
+   },
+   {
+    "party": "D",
+    "name": "Richard Hanks",
+    "votes": 594,
+    "pct": 42.95
+   },
+   {
+    "party": "R",
+    "name": "R Scott Barrows",
+    "votes": 982,
+    "pct": 100.0
+   },
+   {
+    "party": "YES",
+    "name": "Wade M. Dixon",
+    "votes": 338,
+    "pct": 76.64
+   },
+   {
+    "party": "NO",
+    "name": "Wade M. Dixon",
+    "votes": 103,
+    "pct": 23.36
+   },
+   {
+    "party": "YES",
+    "name": "Timothy R. Woods",
+    "votes": 5678,
+    "pct": 65.24
+   },
+   {
+    "party": "NO",
+    "name": "Timothy R. Woods",
+    "votes": 3025,
+    "pct": 34.76
+   },
+   {
+    "party": "YES",
+    "name": "Jennifer L. Oliver",
+    "votes": 1698,
+    "pct": 77.82
+   },
+   {
+    "party": "NO",
+    "name": "Jennifer L. Oliver",
+    "votes": 484,
+    "pct": 22.18
+   },
+   {
+    "party": "YES",
+    "name": "Candace R. Lattin",
+    "votes": 1144,
+    "pct": 75.07
+   },
+   {
+    "party": "NO",
+    "name": "Candace R. Lattin",
+    "votes": 380,
+    "pct": 24.93
+   },
+   {
+    "party": "YES",
+    "name": "Roseanna K. Mathis",
+    "votes": 2255,
+    "pct": 78.76
+   },
+   {
+    "party": "NO",
+    "name": "Roseanna K. Mathis",
+    "votes": 608,
+    "pct": 21.24
+   },
+   {
+    "party": "YES",
+    "name": "Zelda Schlotterbeck",
+    "votes": 537,
+    "pct": 51.09
+   },
+   {
+    "party": "NO",
+    "name": "Zelda Schlotterbeck",
+    "votes": 514,
+    "pct": 48.91
+   }
+  ],
+  "Constitutional Amendment": [
+   {
+    "party": "YES",
+    "name": "Constitutional Amendment",
+    "votes": 685147,
+    "pct": 63.61
+   },
+   {
+    "party": "NO",
+    "name": "Constitutional Amendment",
+    "votes": 391957,
+    "pct": 36.39
+   }
+  ]
+ },
+ "amendments": [
+  {
+   "date": "2026-08-04",
+   "subject": "Elections for Supreme Court justices",
+   "yes": 243915,
+   "no": 387951,
+   "result": "failed",
+   "caveat": "secondary reporting of SOS totals; re-pull official primary PDF"
+  },
+  {
+   "date": "2026-11-03",
+   "subject": "Citizenship voting clarification (HCR 5004)",
+   "yes": 685147,
+   "no": 391957,
+   "result": "passed"
+  }
+ ],
+ "caveats": [
+  "signed Dec 1 canvass signature page not visually confirmed",
+  "2027 leadership not confirmed",
+  "Senate Dist 8 vacancy expected Jan 11 2027 (Holscher to governor), successor unnamed",
+  "county seats not seat-by-seat officially verified",
+  "no lawmaker or judicial grades"
+ ]
+}
