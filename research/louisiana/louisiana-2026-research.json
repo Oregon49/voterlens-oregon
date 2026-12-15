@@ -1,0 +1,1118 @@
+{
+ "state": "Louisiana",
+ "built": "2026-12-14",
+ "preview_only": true,
+ "grades": null,
+ "election": {
+  "system": "Closed party primaries (Act 1, 2024 1st Extraordinary Session) for U.S. Senate/House, Supreme Court, PSC, BESE from 2026; U.S. House 2026 moved to fall open primary by Act 7 of 2026 after Louisiana v. Callais; other offices open (jungle) primary with Dec runoff",
+  "party_primary": "2026-05-16",
+  "party_primary_runoff": "2026-06-27",
+  "general_open_primary": "2026-11-03",
+  "runoff": "2026-12-12",
+  "certification_caveat": "Promulgation due by 14th day (2026-11-17) absent contest; secondary trackers reported Nov 3 results official by Nov 23; signed canvass signature page not visually confirmed; Dec 12 returns complete but unofficial at build time."
+ },
+ "legislature": {
+  "seats": {
+   "senate": 39,
+   "house": 105
+  },
+  "term_years": 4,
+  "regular_elections": "odd years; next fall 2027, all 144 seats",
+  "seated_2026_12_14": {
+   "senate": {
+    "R": 28,
+    "D": 10,
+    "vacant": 1
+   },
+   "house": {
+    "R": 70,
+    "D": 33,
+    "vacant": 2
+   }
+  },
+  "senate_members": [
+   {
+    "district": 1,
+    "name": "Robert \"Bob\" Owen",
+    "party": "R",
+    "note": null
+   },
+   {
+    "district": 2,
+    "name": "Edward J. Price",
+    "party": "D",
+    "note": null
+   },
+   {
+    "district": 3,
+    "name": "Sidney Barthelemy II",
+    "party": "D",
+    "note": null
+   },
+   {
+    "district": 4,
+    "name": "Jimmy Harris",
+    "party": "D",
+    "note": null
+   },
+   {
+    "district": 5,
+    "name": "Royce Duplessis",
+    "party": "D",
+    "note": null
+   },
+   {
+    "district": 6,
+    "name": "Rick Edmonds",
+    "party": "R",
+    "note": null
+   },
+   {
+    "district": 7,
+    "name": "Gary Carter",
+    "party": "D",
+    "note": null
+   },
+   {
+    "district": 8,
+    "name": "Patrick Connick",
+    "party": "R",
+    "note": null
+   },
+   {
+    "district": 9,
+    "name": "Cameron Henry",
+    "party": "R",
+    "note": "President of the Senate."
+   },
+   {
+    "district": 10,
+    "name": "Kirk Talbot",
+    "party": "R",
+    "note": null
+   },
+   {
+    "district": 11,
+    "name": "Patrick McMath",
+    "party": "R",
+    "note": null
+   },
+   {
+    "district": 12,
+    "name": "Beth Mizell",
+    "party": "R",
+    "note": null
+   },
+   {
+    "district": 13,
+    "name": "Valarie Hodges",
+    "party": "R",
+    "note": null
+   },
+   {
+    "district": 14,
+    "name": "Vacant",
+    "party": null,
+    "note": "Vacant since Sen. Larry Selders (D) died July 7, 2026. Cleo Fields (D) won the Dec 12, 2026 special election 12,584 (81.7%) to Joel Porter (no party) 2,813 (18.3%), complete unofficial returns; seating pending certification."
+   },
+   {
+    "district": 15,
+    "name": "Regina Barrow",
+    "party": "D",
+    "note": "President Pro Tempore."
+   },
+   {
+    "district": 16,
+    "name": "Franklin J. Foil",
+    "party": "R",
+    "note": null
+   },
+   {
+    "district": 17,
+    "name": "Caleb Kleinpeter",
+    "party": "R",
+    "note": null
+   },
+   {
+    "district": 18,
+    "name": "Eddie J. Lambert",
+    "party": "R",
+    "note": null
+   },
+   {
+    "district": 19,
+    "name": "Gregory A. Miller",
+    "party": "R",
+    "note": null
+   },
+   {
+    "district": 20,
+    "name": "Michael \"Big Mike\" Fesi",
+    "party": "R",
+    "note": null
+   },
+   {
+    "district": 21,
+    "name": "Robert Allain",
+    "party": "R",
+    "note": null
+   },
+   {
+    "district": 22,
+    "name": "Blake Miguez",
+    "party": "R",
+    "note": "Won the Dec 12, 2026 U.S. House District 6 runoff; expected to resign Jan 3, 2027 to take that seat, opening this district."
+   },
+   {
+    "district": 23,
+    "name": "Brach Jerad Myers",
+    "party": "R",
+    "note": null
+   },
+   {
+    "district": 24,
+    "name": "Gerald Boudreaux",
+    "party": "D",
+    "note": null
+   },
+   {
+    "district": 25,
+    "name": "Mark Abraham",
+    "party": "R",
+    "note": null
+   },
+   {
+    "district": 26,
+    "name": "Bob Hensgens",
+    "party": "R",
+    "note": null
+   },
+   {
+    "district": 27,
+    "name": "Jeremy Stine",
+    "party": "R",
+    "note": null
+   },
+   {
+    "district": 28,
+    "name": "Heather Cloud",
+    "party": "R",
+    "note": null
+   },
+   {
+    "district": 29,
+    "name": "Jay Luneau",
+    "party": "D",
+    "note": null
+   },
+   {
+    "district": 30,
+    "name": "Mike Reese",
+    "party": "R",
+    "note": null
+   },
+   {
+    "district": 31,
+    "name": "Alan Seabaugh",
+    "party": "R",
+    "note": null
+   },
+   {
+    "district": 32,
+    "name": "Glen Womack",
+    "party": "R",
+    "note": null
+   },
+   {
+    "district": 33,
+    "name": "Stewart Cathey Jr.",
+    "party": "R",
+    "note": null
+   },
+   {
+    "district": 34,
+    "name": "Katrina R. Jackson-Andrews",
+    "party": "D",
+    "note": null
+   },
+   {
+    "district": 35,
+    "name": "John C. \"Jay\" Morris",
+    "party": "R",
+    "note": null
+   },
+   {
+    "district": 36,
+    "name": "Adam Bass",
+    "party": "R",
+    "note": null
+   },
+   {
+    "district": 37,
+    "name": "William \"Bill\" Wheat Jr.",
+    "party": "R",
+    "note": null
+   },
+   {
+    "district": 38,
+    "name": "Thomas A. Pressly",
+    "party": "R",
+    "note": null
+   },
+   {
+    "district": 39,
+    "name": "Sam Jenkins",
+    "party": "D",
+    "note": null
+   }
+  ],
+  "house_members": [
+   {
+    "district": 1,
+    "name": "Danny McCormick",
+    "party": "R",
+    "note": null
+   },
+   {
+    "district": 2,
+    "name": "Steven Jackson",
+    "party": "D",
+    "note": null
+   },
+   {
+    "district": 3,
+    "name": "Tammy T. Phelps",
+    "party": "D",
+    "note": null
+   },
+   {
+    "district": 4,
+    "name": "Joy Walters",
+    "party": "D",
+    "note": null
+   },
+   {
+    "district": 5,
+    "name": "Dennis Bamburg Jr.",
+    "party": "R",
+    "note": null
+   },
+   {
+    "district": 6,
+    "name": "Michael Melerine",
+    "party": "R",
+    "note": null
+   },
+   {
+    "district": 7,
+    "name": "Larry A. Bagley",
+    "party": "R",
+    "note": null
+   },
+   {
+    "district": 8,
+    "name": "Raymond J. Crews",
+    "party": "R",
+    "note": null
+   },
+   {
+    "district": 9,
+    "name": "Dodie Horton",
+    "party": "R",
+    "note": null
+   },
+   {
+    "district": 10,
+    "name": "Wayne McMahen",
+    "party": "R",
+    "note": null
+   },
+   {
+    "district": 11,
+    "name": "Rashid Armand Young",
+    "party": "D",
+    "note": null
+   },
+   {
+    "district": 12,
+    "name": "Christopher Turner",
+    "party": "R",
+    "note": null
+   },
+   {
+    "district": 13,
+    "name": "Jack McFarland",
+    "party": "R",
+    "note": null
+   },
+   {
+    "district": 14,
+    "name": "Michael Charles Echols",
+    "party": "R",
+    "note": null
+   },
+   {
+    "district": 15,
+    "name": "Foy Bryan Gadberry",
+    "party": "R",
+    "note": null
+   },
+   {
+    "district": 16,
+    "name": "Adrian Fisher",
+    "party": "D",
+    "note": null
+   },
+   {
+    "district": 17,
+    "name": "Pat Moore",
+    "party": "D",
+    "note": null
+   },
+   {
+    "district": 18,
+    "name": "Jeremy LaCombe",
+    "party": "R",
+    "note": null
+   },
+   {
+    "district": 19,
+    "name": "Francis C. Thompson",
+    "party": "R",
+    "note": null
+   },
+   {
+    "district": 20,
+    "name": "Neil Riser",
+    "party": "R",
+    "note": null
+   },
+   {
+    "district": 21,
+    "name": "C. Travis Johnson",
+    "party": "D",
+    "note": null
+   },
+   {
+    "district": 22,
+    "name": "Michael \"Gabe\" Firment",
+    "party": "R",
+    "note": "Won the Dec 12, 2026 U.S. House District 5 runoff; expected to resign Jan 3, 2027 to take that seat, opening this district."
+   },
+   {
+    "district": 23,
+    "name": "Shaun Raphael Mena",
+    "party": "D",
+    "note": null
+   },
+   {
+    "district": 24,
+    "name": "Rodney Schamerhorn",
+    "party": "R",
+    "note": null
+   },
+   {
+    "district": 25,
+    "name": "Jason Brian DeWitt",
+    "party": "R",
+    "note": null
+   },
+   {
+    "district": 26,
+    "name": "Ed Larvadain III",
+    "party": "D",
+    "note": null
+   },
+   {
+    "district": 27,
+    "name": "Mike Johnson",
+    "party": "R",
+    "note": null
+   },
+   {
+    "district": 28,
+    "name": "Daryl Andrew Deshotel",
+    "party": "R",
+    "note": null
+   },
+   {
+    "district": 29,
+    "name": "Edmond Jordan",
+    "party": "D",
+    "note": null
+   },
+   {
+    "district": 30,
+    "name": "Charles Owen",
+    "party": "R",
+    "note": null
+   },
+   {
+    "district": 31,
+    "name": "Troy Jude Hebert",
+    "party": "R",
+    "note": null
+   },
+   {
+    "district": 32,
+    "name": "R. Dewith Carrier",
+    "party": "R",
+    "note": null
+   },
+   {
+    "district": 33,
+    "name": "Les Farnum",
+    "party": "R",
+    "note": null
+   },
+   {
+    "district": 34,
+    "name": "Wilford Carter Sr.",
+    "party": "D",
+    "note": null
+   },
+   {
+    "district": 35,
+    "name": "Brett F. Geymann",
+    "party": "R",
+    "note": null
+   },
+   {
+    "district": 36,
+    "name": "Phillip Eric Tarver",
+    "party": "R",
+    "note": null
+   },
+   {
+    "district": 37,
+    "name": "Reese \"Skip\" Broussard",
+    "party": "R",
+    "note": null
+   },
+   {
+    "district": 38,
+    "name": "Rhonda Gaye Butler",
+    "party": "R",
+    "note": null
+   },
+   {
+    "district": 39,
+    "name": "Doyle Boudreaux",
+    "party": "R",
+    "note": null
+   },
+   {
+    "district": 40,
+    "name": "Dustin Miller",
+    "party": "D",
+    "note": null
+   },
+   {
+    "district": 41,
+    "name": "Phillip DeVillier",
+    "party": "R",
+    "note": "Speaker of the House."
+   },
+   {
+    "district": 42,
+    "name": "Chance Keith Henry",
+    "party": "R",
+    "note": null
+   },
+   {
+    "district": 43,
+    "name": "Josh Carlson",
+    "party": "R",
+    "note": null
+   },
+   {
+    "district": 44,
+    "name": "Tehmi Jahi Chassion",
+    "party": "D",
+    "note": null
+   },
+   {
+    "district": 45,
+    "name": "Annie Spell",
+    "party": "R",
+    "note": null
+   },
+   {
+    "district": 46,
+    "name": "Chad Michael Boyer",
+    "party": "R",
+    "note": null
+   },
+   {
+    "district": 47,
+    "name": "Ryan Bourriaque",
+    "party": "R",
+    "note": null
+   },
+   {
+    "district": 48,
+    "name": "Gerald \"Beau\" Beaullieu IV",
+    "party": "R",
+    "note": null
+   },
+   {
+    "district": 49,
+    "name": "Jacob Jules Landry",
+    "party": "R",
+    "note": null
+   },
+   {
+    "district": 50,
+    "name": "Vincent \"Vinney\" St. Blanc III",
+    "party": "R",
+    "note": null
+   },
+   {
+    "district": 51,
+    "name": "Beryl Amed\u00e9e",
+    "party": "R",
+    "note": null
+   },
+   {
+    "district": 52,
+    "name": "Jerome Zeringue",
+    "party": "R",
+    "note": null
+   },
+   {
+    "district": 53,
+    "name": "Jessica Domangue",
+    "party": "R",
+    "note": null
+   },
+   {
+    "district": 54,
+    "name": "Joseph A. Orgeron",
+    "party": "R",
+    "note": null
+   },
+   {
+    "district": 55,
+    "name": "Bryan Fontenot",
+    "party": "R",
+    "note": null
+   },
+   {
+    "district": 56,
+    "name": "Beth Anne Billings",
+    "party": "R",
+    "note": null
+   },
+   {
+    "district": 57,
+    "name": "Sylvia Elaine Taylor",
+    "party": "D",
+    "note": null
+   },
+   {
+    "district": 58,
+    "name": "Ken Brass",
+    "party": "D",
+    "note": null
+   },
+   {
+    "district": 59,
+    "name": "Tony Bacala",
+    "party": "R",
+    "note": null
+   },
+   {
+    "district": 60,
+    "name": "Chasity Martinez",
+    "party": "D",
+    "note": null
+   },
+   {
+    "district": 61,
+    "name": "C. Denise Marcelle",
+    "party": "D",
+    "note": null
+   },
+   {
+    "district": 62,
+    "name": "Roy Daryl Adams",
+    "party": "D",
+    "note": null
+   },
+   {
+    "district": 63,
+    "name": "Barbara Carpenter",
+    "party": "D",
+    "note": null
+   },
+   {
+    "district": 64,
+    "name": "Kellee Hennessy Dickerson",
+    "party": "R",
+    "note": null
+   },
+   {
+    "district": 65,
+    "name": "Lauren Ventrella",
+    "party": "R",
+    "note": null
+   },
+   {
+    "district": 66,
+    "name": "Emily Chenevert",
+    "party": "R",
+    "note": null
+   },
+   {
+    "district": 67,
+    "name": "Terry Landry Jr.",
+    "party": "D",
+    "note": null
+   },
+   {
+    "district": 68,
+    "name": "Dixon Wallace McMakin",
+    "party": "R",
+    "note": null
+   },
+   {
+    "district": 69,
+    "name": "Paul Sawyer",
+    "party": "R",
+    "note": null
+   },
+   {
+    "district": 70,
+    "name": "Barbara Reich Freiberg",
+    "party": "R",
+    "note": null
+   },
+   {
+    "district": 71,
+    "name": "Roger William Wilder III",
+    "party": "R",
+    "note": null
+   },
+   {
+    "district": 72,
+    "name": "Robby Carter",
+    "party": "D",
+    "note": null
+   },
+   {
+    "district": 73,
+    "name": "Kimberly Landry Coates",
+    "party": "R",
+    "note": null
+   },
+   {
+    "district": 74,
+    "name": "Peter F. Egan Sr.",
+    "party": "R",
+    "note": null
+   },
+   {
+    "district": 75,
+    "name": "John E. Wyble",
+    "party": "R",
+    "note": null
+   },
+   {
+    "district": 76,
+    "name": "Stephanie H. Berault",
+    "party": "R",
+    "note": null
+   },
+   {
+    "district": 77,
+    "name": "Vacant",
+    "party": null,
+    "note": "Vacant since Rep. Mark Wright (R) resigned Sept 7, 2026 for a state transportation post. Special primary Feb 6, 2027; special general Mar 13, 2027 if needed."
+   },
+   {
+    "district": 78,
+    "name": "John R. Illg Jr.",
+    "party": "R",
+    "note": null
+   },
+   {
+    "district": 79,
+    "name": "Debbie Villio",
+    "party": "R",
+    "note": null
+   },
+   {
+    "district": 80,
+    "name": "Polly Thomas",
+    "party": "R",
+    "note": null
+   },
+   {
+    "district": 81,
+    "name": "Jeffrey \"Jeff\" Wiley",
+    "party": "R",
+    "note": null
+   },
+   {
+    "district": 82,
+    "name": "Laurie Schlegel",
+    "party": "R",
+    "note": null
+   },
+   {
+    "district": 83,
+    "name": "Kyle M. Green Jr.",
+    "party": "D",
+    "note": null
+   },
+   {
+    "district": 84,
+    "name": "Timothy P. Kerner",
+    "party": "R",
+    "note": null
+   },
+   {
+    "district": 85,
+    "name": "Vincent E. Cox III",
+    "party": "R",
+    "note": null
+   },
+   {
+    "district": 86,
+    "name": "Nicholas Muscarello",
+    "party": "R",
+    "note": null
+   },
+   {
+    "district": 87,
+    "name": "Rodney Lyons",
+    "party": "D",
+    "note": null
+   },
+   {
+    "district": 88,
+    "name": "Kathy Edmonston",
+    "party": "R",
+    "note": null
+   },
+   {
+    "district": 89,
+    "name": "Kim Carver",
+    "party": "R",
+    "note": null
+   },
+   {
+    "district": 90,
+    "name": "Brian Leonard Glorioso",
+    "party": "R",
+    "note": null
+   },
+   {
+    "district": 91,
+    "name": "Mandie Landry",
+    "party": "D",
+    "note": null
+   },
+   {
+    "district": 92,
+    "name": "Gregory W. Carroll",
+    "party": "D",
+    "note": "Won the Nov 3, 2026 special election outright (57.6%), succeeding Joe Stagni (R)."
+   },
+   {
+    "district": 93,
+    "name": "Alonzo L. Knox",
+    "party": "D",
+    "note": null
+   },
+   {
+    "district": 94,
+    "name": "Stephanie Hilferty",
+    "party": "R",
+    "note": "Elected to the Public Service Commission, District 1; expected to leave the House Jan 1, 2027. Special election not yet called at build time."
+   },
+   {
+    "district": 95,
+    "name": "Shane Mack",
+    "party": "R",
+    "note": null
+   },
+   {
+    "district": 96,
+    "name": "Marcus Anthony Bryant",
+    "party": "D",
+    "note": null
+   },
+   {
+    "district": 97,
+    "name": "Ed Murray",
+    "party": "D",
+    "note": null
+   },
+   {
+    "district": 98,
+    "name": "Aimee Adatto Freeman",
+    "party": "D",
+    "note": null
+   },
+   {
+    "district": 99,
+    "name": "Candace N. Newell",
+    "party": "D",
+    "note": "Elected to Orleans Civil District Court; expected to take the bench Jan 1, 2027. Special election not yet called at build time."
+   },
+   {
+    "district": 100,
+    "name": "Dana Henry",
+    "party": "D",
+    "note": null
+   },
+   {
+    "district": 101,
+    "name": "Vanessa Caston LaFleur",
+    "party": "D",
+    "note": null
+   },
+   {
+    "district": 102,
+    "name": "Delisha Boyd",
+    "party": "D",
+    "note": null
+   },
+   {
+    "district": 103,
+    "name": "Vacant",
+    "party": null,
+    "note": "Vacant since Rep. Michael Bayham Jr. (R) died Nov 12, 2026. The official House district page still listed him at build time. Special primary Feb 6, 2027; special general Mar 13, 2027 if needed."
+   },
+   {
+    "district": 104,
+    "name": "Jack \"Jay\" William Gall\u00e9 Jr.",
+    "party": "R",
+    "note": null
+   },
+   {
+    "district": 105,
+    "name": "Jacob Braud",
+    "party": "R",
+    "note": null
+   }
+  ]
+ },
+ "federal": {
+  "us_senate_2026": {
+   "winner": "Julia Letlow (R)",
+   "votes": 746466,
+   "pct": 50.88,
+   "runner_up": "Jamie Davis (D)",
+   "runner_up_votes": 720516,
+   "runner_up_pct": 49.12,
+   "succeeds": "Bill Cassidy (R), eliminated in May primary"
+  },
+  "us_house_2026": [
+   {
+    "district": 1,
+    "winner": "Steve Scalise (R)",
+    "pct": 60.7
+   },
+   {
+    "district": 2,
+    "winner": "Troy Carter (D)",
+    "pct": 79.9
+   },
+   {
+    "district": 3,
+    "winner": "Clay Higgins (R)",
+    "pct": 55.0
+   },
+   {
+    "district": 4,
+    "winner": "Mike Johnson (R)",
+    "pct": 58.5
+   },
+   {
+    "district": 5,
+    "winner": "Gabe Firment (R)",
+    "runoff_votes": 83499,
+    "runoff_pct": 57.9,
+    "runner_up": "Pat Moore (D)",
+    "runner_up_votes": 60718
+   },
+   {
+    "district": 6,
+    "winner": "Blake Miguez (R)",
+    "runoff_votes": 80132,
+    "runoff_pct": 56.3,
+    "runner_up": "Chauna Banks (D)",
+    "runner_up_votes": 62091
+   }
+  ]
+ },
+ "amendments": {
+  "may_16_2026": [
+   {
+    "no": 1,
+    "subject": "Legislature to add/remove unclassified state civil-service positions",
+    "result": "Failed, about 22% yes"
+   },
+   {
+    "no": 2,
+    "subject": "St. George community school system treated as a parish for school funding/taxing",
+    "result": "Failed, about 36% yes"
+   },
+   {
+    "no": 3,
+    "subject": "Use education-fund savings from teacher-retirement debt paydown for $2,250 teacher / $1,125 support-staff raises",
+    "result": "Failed, about 42% yes"
+   },
+   {
+    "no": 4,
+    "subject": "Optional parish relief from business-inventory property tax, with state payments",
+    "result": "Failed, about 34% yes"
+   },
+   {
+    "no": 5,
+    "subject": "Raise mandatory judicial retirement age from 70 to 75",
+    "result": "Failed, about 23% yes"
+   }
+  ],
+  "nov_3_2026": [
+   {
+    "no": 1,
+    "act": "Act 39 (2026)",
+    "subject": "One-time transfer of a disabled veteran&rsquo;s surviving spouse&rsquo;s additional property-tax exemption to another qualifying home",
+    "result": "Passed, 74.3% yes"
+   },
+   {
+    "no": 2,
+    "act": "Act 273 (2026)",
+    "subject": "Let a local taxing authority keep a lower millage rate without losing the ability to adjust back to its authorized maximum after reassessment",
+    "result": "Failed, 42.0% yes"
+   },
+   {
+    "no": 3,
+    "act": "Act 271 (2026)",
+    "subject": "Prohibit post-conviction bail for defendants convicted of certain aggravated offenses against a minor child",
+    "result": "Passed, 67.8% yes"
+   },
+   {
+    "no": 4,
+    "act": "Act 414 (2026)",
+    "subject": "Lifetime limit: no one who has served more than one and a half terms as governor may be elected governor again",
+    "result": "Passed, 55.9% yes"
+   },
+   {
+    "no": 5,
+    "act": "Act 606 (2026)",
+    "subject": "Let retirement systems apply nonrecurring funds to any unfunded accrued liability, not only the oldest",
+    "result": "Failed, 37.6% yes"
+   },
+   {
+    "no": 6,
+    "act": "Act 274 (2026)",
+    "subject": "Optional additional property-tax exemption for qualifying homeowners age 65 and older, if local voters/taxing authorities adopt it",
+    "result": "Passed, 63.6% yes"
+   },
+   {
+    "no": 7,
+    "act": "Act 607 (2026)",
+    "subject": "Allow public funds to identify, inventory, remove, or replace certain hazardous drinking-water service lines, including on private property",
+    "result": "Passed, 65.3% yes"
+   },
+   {
+    "no": 8,
+    "act": "Act 277 (2026)",
+    "subject": "Prohibit expropriation of property by foreign adversaries and their agents",
+    "result": "Passed, 62.1% yes"
+   },
+   {
+    "no": 9,
+    "act": "Act 220 (2025)",
+    "subject": "Raise the income ceiling for the special property-assessment level (assessment freeze) to $150,000",
+    "result": "Passed, 58.2% yes"
+   },
+   {
+    "no": 10,
+    "act": "Act 272 (2026)",
+    "subject": "Property-tax exemption for rehabilitated blighted or derelict property, under conditions set by law",
+    "result": "Failed, 46.8% yes"
+   }
+  ],
+  "citizen_initiative": false,
+  "procedure": "La. Const. art. XIII sec.1: joint resolution, two-thirds of elected members of each house (26 Senate, 70 House), no governor submission, majority of those voting on the amendment ratifies"
+ },
+ "parishes": {
+  "count": 64,
+  "names": [
+   "Acadia",
+   "Allen",
+   "Ascension",
+   "Assumption",
+   "Avoyelles",
+   "Beauregard",
+   "Bienville",
+   "Bossier",
+   "Caddo",
+   "Calcasieu",
+   "Caldwell",
+   "Cameron",
+   "Catahoula",
+   "Claiborne",
+   "Concordia",
+   "De Soto",
+   "East Baton Rouge",
+   "East Carroll",
+   "East Feliciana",
+   "Evangeline",
+   "Franklin",
+   "Grant",
+   "Iberia",
+   "Iberville",
+   "Jackson",
+   "Jefferson",
+   "Jefferson Davis",
+   "Lafayette",
+   "Lafourche",
+   "LaSalle",
+   "Lincoln",
+   "Livingston",
+   "Madison",
+   "Morehouse",
+   "Natchitoches",
+   "Orleans",
+   "Ouachita",
+   "Plaquemines",
+   "Pointe Coupee",
+   "Rapides",
+   "Red River",
+   "Richland",
+   "Sabine",
+   "St. Bernard",
+   "St. Charles",
+   "St. Helena",
+   "St. James",
+   "St. John the Baptist",
+   "St. Landry",
+   "St. Martin",
+   "St. Mary",
+   "St. Tammany",
+   "Tangipahoa",
+   "Tensas",
+   "Terrebonne",
+   "Union",
+   "Vermilion",
+   "Vernon",
+   "Washington",
+   "Webster",
+   "West Baton Rouge",
+   "West Carroll",
+   "West Feliciana",
+   "Winn"
+  ]
+ },
+ "courts": {
+  "supreme_court_justices": 7,
+  "courts_of_appeal_circuits": 5,
+  "judge_term_years": 10
+ }
+}
