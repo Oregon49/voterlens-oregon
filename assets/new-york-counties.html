@@ -6,37 +6,19 @@
   *{box-sizing:border-box}
   body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:var(--page);color:var(--ink);line-height:1.6}
   header{background:var(--navy);color:#fff;padding:22px 16px 20px;text-align:center}
-  header .kicker{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#bcd0e4;margin:0 0 6px}
+  header.kicker{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#bcd0e4;margin:0 0 6px}
   header h1{margin:0;font-size:26px;line-height:1.25}
-  header p{margin:8px auto 0;max-width:640px;color:#d7e2ee;font-size:15px}
-  .accent{height:3px;background:var(--red)}
-  main{max-width:720px;margin:0 auto;padding:16px 14px 48px}
-  .card{background:var(--card);border:1px solid var(--border);border-radius:14px;padding:20px 18px;margin:0 0 16px;box-shadow:0 1px 3px rgba(0,0,0,.06)}
+  header p{margin:8px auto 0;max-width:640px;color:#d7e2ee;font-size:15px}.accent{height:3px;background:var(--red)}
+  main{max-width:720px;margin:0 auto;padding:16px 14px 48px}.card{background:var(--card);border:1px solid var(--border);border-radius:14px;padding:20px 18px;margin:0 0 16px;box-shadow:0 1px 3px rgba(0,0,0,.06)}
   h2{font-size:21px;line-height:1.3;margin:0 0 10px;color:var(--navy)}
   h3{font-size:17px;margin:18px 0 8px;color:var(--navy)}
-  p{margin:0 0 12px} ul,ol{margin:0 0 12px;padding-left:22px} li{margin-bottom:6px}
-  .notice{background:#fff3cd;border:2px solid #8a6d00;border-radius:10px;padding:14px;margin:0 0 14px;font-weight:600}
-  .pending{background:#eef4fb;border:1px solid #c9d9ec;border-radius:10px;padding:14px;margin:14px 0}
-  .sources{font-size:13px;color:var(--muted)}
-  .door{display:block;border:2px solid var(--navy);border-radius:12px;padding:16px 18px;margin:0 0 12px;background:#fff;color:var(--ink);text-decoration:none}
-  .door strong{display:block;font-size:18px;color:var(--navy)}
-  .door span{color:var(--ink)}
-  .door.disabled{border-color:#999;background:#f4f4f4}
-  .door.disabled strong{color:#555}
-  .tag{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;background:#fff3cd;border:1px solid #8a6d00;border-radius:4px;padding:2px 6px;margin-left:6px;vertical-align:middle}
+  p{margin:0 0 12px} ul,ol{margin:0 0 12px;padding-left:22px} li{margin-bottom:6px}.notice{background:#fff3cd;border:2px solid #8a6d00;border-radius:10px;padding:14px;margin:0 0 14px;font-weight:600}.pending{background:#eef4fb;border:1px solid #c9d9ec;border-radius:10px;padding:14px;margin:14px 0}.sources{font-size:13px;color:var(--muted)}.door{display:block;border:2px solid var(--navy);border-radius:12px;padding:16px 18px;margin:0 0 12px;background:#fff;color:var(--ink);text-decoration:none}.door strong{display:block;font-size:18px;color:var(--navy)}.door span{color:var(--ink)}.door.disabled{border-color:#999;background:#f4f4f4}.door.disabled strong{color:#555}.tag{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;background:#fff3cd;border:1px solid #8a6d00;border-radius:4px;padding:2px 6px;margin-left:6px;vertical-align:middle}
   table{border-collapse:collapse;width:100%;margin:0 0 12px;font-size:15px}
   th,td{border:1px solid var(--border);padding:8px 10px;text-align:left;vertical-align:top}
-  th{background:#f6f8fb;color:var(--navy)}
-  .result-pass{color:#145a1e;font-weight:700}.result-fail{color:#8d261d;font-weight:700}
-  .fig{font-size:13px;color:var(--muted)}
-  .search-wrap{margin:0 0 14px}.search-wrap label{font-weight:700;display:block;margin-bottom:4px}
-  .search-wrap input{width:100%;max-width:480px;padding:10px 12px;font-size:1rem;border:2px solid var(--navy);border-radius:6px;box-sizing:border-box}
-  .row{padding:12px;border:1px solid var(--border);border-radius:10px;margin:0 0 10px;background:#fff}
-  .row-name{font-weight:800;font-size:1.05rem}.row-sub{display:block;color:#333}
-  .row-note{display:block;color:#444;font-size:.92rem}
+  th{background:#f6f8fb;color:var(--navy)}.result-pass{color:#145a1e;font-weight:700}.result-fail{color:#8d261d;font-weight:700}.fig{font-size:13px;color:var(--muted)}.search-wrap{margin:0 0 14px}.search-wrap label{font-weight:700;display:block;margin-bottom:4px}.search-wrap input{width:100%;max-width:480px;padding:10px 12px;font-size:1rem;border:2px solid var(--navy);border-radius:6px;box-sizing:border-box}.row{padding:12px;border:1px solid var(--border);border-radius:10px;margin:0 0 10px;background:#fff}.row-name{font-weight:800;font-size:1.05rem}.row-sub{display:block;color:#333}.row-note{display:block;color:#444;font-size:.92rem}
   #no-match{display:none;font-weight:700;padding:12px;background:#fdecea;border:2px solid #8d261d;border-radius:6px}
   footer{max-width:720px;margin:0 auto;padding:0 14px 40px;color:var(--muted);font-size:13px;text-align:center}
-</style></head><body>
+</style><style>/* portrait tables */@media (max-width:560px){table{display:block;overflow-x:auto;-webkit-overflow-scrolling:touch;max-width:100%}th,td{padding:6px 8px}body{overflow-x:hidden}}</style></head><body>
 <header><p class="kicker">VoterLens &middot; New York</p><h1>New York Counties &amp; Courts</h1><p>All 62 counties and how the court system is organized.</p></header><div class="accent" aria-hidden="true"></div><main>
 
 <section class="card"><h2>New York&rsquo;s 62 counties</h2><p>Population: U.S. Census Bureau Vintage 2025 estimates, July 1, 2025 (state total 20,002,427). Largest: Kings County (Brooklyn), 2,653,963. Smallest: Hamilton County, 5,006. Largest by land area: St. Lawrence County; smallest: New York County (Manhattan). The five New York City boroughs are each a county (New York, Kings, Bronx, Queens, Richmond) with no official county seat; county government there is largely merged into city government. Outside the city, counties are run by a county legislature or board of supervisors, with an elected county executive in charter counties or an appointed manager/administrator in others.</p>
@@ -47,9 +29,9 @@
 <li><strong>Appellate Division of the Supreme Court:</strong> the intermediate appellate court, sitting as four departments (First and Second covering New York City, Long Island and the lower Hudson Valley; Third and Fourth covering the rest of the state). Justices are designated by the Governor from elected Supreme Court justices.</li>
 <li><strong>Supreme Court:</strong> New York&rsquo;s trial court of general jurisdiction, with a branch in each of the 62 counties; justices are elected to 14-year terms. In New York, &ldquo;Supreme Court&rdquo; is the trial court &mdash; appeals go up to the Appellate Division, then the Court of Appeals.</li>
 <li><strong>Other trial courts:</strong> County Court in each of the 57 counties outside New York City (felony criminal cases), Family Court and Surrogate&rsquo;s Court in every county, Court of Claims (claims against the state), plus city, town and village courts and, in the city, Civil and Criminal Courts.</li></ul>
-<p>Sources: New York State Unified Court System outline and introductory guide (nycourts.gov). Data file: <code>assets/new-york-counties.json</code>.</p>
-<p><a href="new-york.html?v=20261214">New York front door</a> &middot; <a href="../index.html">VoterLens home</a></p></section>
+<p>Sources: New York State Unified Court System outline and introductory guide (nycourts.gov). Data file: <code></code>.</p>
+<p><a href="new-york.html?v=20261215">New York front door</a> &middot; <a href="../index.html?v=20261215">VoterLens home</a></p></section>
 
 </main>
 <footer>VoterLens &middot; New York preview &mdash; built Dec 14, 2026. Factual and nonpartisan; no lawmaker grades exist yet for New York.</footer>
-<script>window.addEventListener('pageshow',function(e){if(e.persisted){window.location.reload();}});</script></body></html>
+<script>window.addEventListener('pageshow',function(e){if(e.persisted){window.location.reload();}});</script><script>(function(){if('serviceWorker' in navigator){navigator.serviceWorker.register('../sw.js').then(function(reg){if(reg.update)reg.update();}).catch(function(){});var r=false;navigator.serviceWorker.addEventListener('controllerchange',function(){if(r)return;r=true;window.location.reload();});}})();</script></body></html>
