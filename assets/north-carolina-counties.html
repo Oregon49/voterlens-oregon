@@ -14,7 +14,7 @@
   table{border-collapse:collapse;width:100%;margin:0 0 12px;font-size:15px} th,td{border:1px solid var(--border);padding:8px 10px;text-align:left;vertical-align:top} th{background:#f6f8fb;color:var(--navy)}
   .sources{font-size:13px;color:var(--muted)} footer{max-width:720px;margin:0 auto;padding:0 14px 40px;color:var(--muted);font-size:13px;text-align:center}
   .search-wrap{margin:0 0 14px}.search-wrap input{width:100%;padding:10px 12px;font-size:1rem;border:2px solid var(--navy);border-radius:6px}
-</style></head><body>
+body{overflow-x:hidden}table{display:block;overflow-x:auto;max-width:100%;-webkit-overflow-scrolling:touch}a{overflow-wrap:anywhere}@media(max-width:480px){th,td{padding:6px 7px;font-size:14px}header h1{font-size:23px}.card{padding:16px 12px}}</style></head><body>
 <header><p class="kicker">VoterLens &middot; North Carolina</p><h1>North Carolina Counties &amp; Courts</h1><p>All 100 counties, and how North Carolina&rsquo;s courts are organized.</p></header><div class="accent" aria-hidden="true"></div><main>
 
 <div class="notice">North Carolina has 100 counties (G.S. 153A-10 lists them). Raleigh (Wake County) is the capital; Charlotte (Mecklenburg County) is the largest city. District courts sit in the county seat of each county, and each county elects a clerk of superior court.</div>
@@ -129,9 +129,9 @@
 <tr><td>Yancey</td><td>Burnsville</td></tr>
 </tbody></table>
 <p class="sources">County list: G.S. 153A-10 (100 of 100). County seats cross-checked against the standard North Carolina county-seat table (100 of 100). Population figures are not shown in this preview rather than mixing Census vintages.</p>
-<p><a href="north-carolina.html?v=20261214">North Carolina front door</a></p></section>
+<p><a href="north-carolina.html?v=20261214b">North Carolina front door</a></p></section>
 <script>document.getElementById('q').addEventListener('input',function(e){var q=e.target.value.toLowerCase();document.querySelectorAll('tbody tr').forEach(function(r){r.style.display=r.textContent.toLowerCase().includes(q)?'':'none';});});</script>
 
 </main>
-<footer>VoterLens &middot; North Carolina preview &mdash; built Dec 14, 2026. Factual and nonpartisan; no lawmaker grades exist yet for North Carolina. How this was gathered: official North Carolina sources first (NC State Board of Elections, ncleg.gov, governor.nc.gov, nc.gov Judicial Branch), cross-checked against independent reporting; thin spots flagged on each page.</footer>
-<script>window.addEventListener('pageshow',function(e){if(e.persisted){window.location.reload();}});</script></body></html>
+<p class="sources">Official sources: <a href="https://www.ncsbe.gov/news/press-releases/2026/11/24/state-board-unanimously-certifies-midterm-elections">NC State Board of Elections certification release (Nov. 24, 2026)</a>, its <a href="https://dl.ncsbe.gov/?prefix=State_Board_Meeting_Docs/2026-11-24/Canvass/">canvass documents folder</a>, and the State Board&rsquo;s <a href="https://er.ncsbe.gov/contest_details.html?election_dt=11/03/2026&amp;county_id=0&amp;contest_id=1230">House District 62 contest results</a>. A signed certification page has not been visually confirmed, and no explicit state-certificate notice for House District 62 or District Attorney District 21 was located &mdash; both remain open confirmation items.</p><footer>VoterLens &middot; North Carolina preview &mdash; built Dec 14, 2026. Factual and nonpartisan; no lawmaker grades exist yet for North Carolina. How this was gathered: official North Carolina sources first (NC State Board of Elections, ncleg.gov, governor.nc.gov, nc.gov Judicial Branch), cross-checked against independent reporting; limits and open items noted on each page.</footer>
+<script>window.addEventListener('pageshow',function(e){if(e.persisted){window.location.reload();}});</script><script>if('serviceWorker' in navigator){navigator.serviceWorker.register('../sw.js').catch(function(){});}</script></body></html>

@@ -1,1 +1,76 @@
-{"headers":[{"headers":[{"key":"Cache-Control","value":"no-cache"}],"source":"/"},{"headers":[{"key":"Cache-Control","value":"no-cache"}],"source":"/index.html"},{"headers":[{"key":"Cache-Control","value":"no-cache"}],"source":"/sw.js"}]}
+{
+  "headers": [
+    {
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "no-cache"
+        }
+      ],
+      "source": "/"
+    },
+    {
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "no-cache"
+        }
+      ],
+      "source": "/index.html"
+    },
+    {
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "no-cache"
+        }
+      ],
+      "source": "/sw.js"
+    },
+    {
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "no-cache"
+        }
+      ],
+      "source": "/assets/north-carolina-ballot.html"
+    },
+    {
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "no-cache"
+        }
+      ],
+      "source": "/assets/north-carolina-counties.html"
+    },
+    {
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "no-cache"
+        }
+      ],
+      "source": "/assets/north-carolina-lawmaker-roster.html"
+    },
+    {
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "no-cache"
+        }
+      ],
+      "source": "/assets/north-carolina-referendum.html"
+    },
+    {
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "no-cache"
+        }
+      ],
+      "source": "/assets/north-carolina.html"
+    }
+  ]
+}
