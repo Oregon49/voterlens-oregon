@@ -1,0 +1,173 @@
+{
+  "generated": "2026-12-14",
+  "source": "U.S. Census Bureau Vintage 2025 estimates, July 1, 2025",
+  "state_total": 2125498,
+  "county_sum_verified_by_code": 2125498,
+  "counties": [
+    {
+      "county": "Bernalillo",
+      "seat": "Albuquerque",
+      "population_july1_2025_est": 667601
+    },
+    {
+      "county": "Catron",
+      "seat": "Reserve",
+      "population_july1_2025_est": 3827
+    },
+    {
+      "county": "Chaves",
+      "seat": "Roswell",
+      "population_july1_2025_est": 63364
+    },
+    {
+      "county": "Cibola",
+      "seat": "Grants",
+      "population_july1_2025_est": 26807
+    },
+    {
+      "county": "Colfax",
+      "seat": "Raton",
+      "population_july1_2025_est": 12184
+    },
+    {
+      "county": "Curry",
+      "seat": "Clovis",
+      "population_july1_2025_est": 46655
+    },
+    {
+      "county": "De Baca",
+      "seat": "Fort Sumner",
+      "population_july1_2025_est": 1647
+    },
+    {
+      "county": "Doña Ana",
+      "seat": "Las Cruces",
+      "population_july1_2025_est": 229091
+    },
+    {
+      "county": "Eddy",
+      "seat": "Carlsbad",
+      "population_july1_2025_est": 62509
+    },
+    {
+      "county": "Grant",
+      "seat": "Silver City",
+      "population_july1_2025_est": 27252
+    },
+    {
+      "county": "Guadalupe",
+      "seat": "Santa Rosa",
+      "population_july1_2025_est": 4343
+    },
+    {
+      "county": "Harding",
+      "seat": "Mosquero",
+      "population_july1_2025_est": 617
+    },
+    {
+      "county": "Hidalgo",
+      "seat": "Lordsburg",
+      "population_july1_2025_est": 3929
+    },
+    {
+      "county": "Lea",
+      "seat": "Lovington",
+      "population_july1_2025_est": 74749
+    },
+    {
+      "county": "Lincoln",
+      "seat": "Carrizozo",
+      "population_july1_2025_est": 19844
+    },
+    {
+      "county": "Los Alamos",
+      "seat": "Los Alamos",
+      "population_july1_2025_est": 19407
+    },
+    {
+      "county": "Luna",
+      "seat": "Deming",
+      "population_july1_2025_est": 25407
+    },
+    {
+      "county": "McKinley",
+      "seat": "Gallup",
+      "population_july1_2025_est": 68119
+    },
+    {
+      "county": "Mora",
+      "seat": "Mora",
+      "population_july1_2025_est": 4051
+    },
+    {
+      "county": "Otero",
+      "seat": "Alamogordo",
+      "population_july1_2025_est": 70368
+    },
+    {
+      "county": "Quay",
+      "seat": "Tucumcari",
+      "population_july1_2025_est": 8454
+    },
+    {
+      "county": "Rio Arriba",
+      "seat": "Tierra Amarilla",
+      "population_july1_2025_est": 39832
+    },
+    {
+      "county": "Roosevelt",
+      "seat": "Portales",
+      "population_july1_2025_est": 18615
+    },
+    {
+      "county": "Sandoval",
+      "seat": "Bernalillo",
+      "population_july1_2025_est": 159565
+    },
+    {
+      "county": "San Juan",
+      "seat": "Aztec",
+      "population_july1_2025_est": 120340
+    },
+    {
+      "county": "San Miguel",
+      "seat": "Las Vegas",
+      "population_july1_2025_est": 26260
+    },
+    {
+      "county": "Santa Fe",
+      "seat": "Santa Fe",
+      "population_july1_2025_est": 156907
+    },
+    {
+      "county": "Sierra",
+      "seat": "Truth or Consequences",
+      "population_july1_2025_est": 11395
+    },
+    {
+      "county": "Socorro",
+      "seat": "Socorro",
+      "population_july1_2025_est": 15838
+    },
+    {
+      "county": "Taos",
+      "seat": "Taos",
+      "population_july1_2025_est": 34564
+    },
+    {
+      "county": "Torrance",
+      "seat": "Estancia",
+      "population_july1_2025_est": 16100
+    },
+    {
+      "county": "Union",
+      "seat": "Clayton",
+      "population_july1_2025_est": 3844
+    },
+    {
+      "county": "Valencia",
+      "seat": "Los Lunas",
+      "population_july1_2025_est": 82013
+    }
+  ]
+}

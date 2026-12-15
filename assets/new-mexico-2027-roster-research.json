@@ -1,0 +1,700 @@
+{
+  "generated": "2026-12-14",
+  "legislature": "58th",
+  "session_convenes": "2027-01-19",
+  "senate_composition": {
+    "D": 26,
+    "R": 16
+  },
+  "house_composition_elected": {
+    "D": 47,
+    "R": 23
+  },
+  "pre_election": {
+    "senate": {
+      "D": 26,
+      "R": 16
+    },
+    "house": {
+      "D": 44,
+      "R": 26
+    }
+  },
+  "notes": "Senate 4yr elected 2024, not on 2026 ballot except SD33 special (Wilson R). House flips D 7/38/39/57, R 4. HD64 Reeb resigned Oct 15 2026, re-elected unopposed, announced taking seat. Leadership for 58th not chosen at Dec 14 check - not listed.",
+  "senate": [
+    {
+      "district": 1,
+      "name": "William Sharer",
+      "party": "R",
+      "status": "Holdover (elected 2024, next 2028)"
+    },
+    {
+      "district": 2,
+      "name": "Steve D. Lanier",
+      "party": "R",
+      "status": "Holdover (elected 2024, next 2028)"
+    },
+    {
+      "district": 3,
+      "name": "Shannon Pinto",
+      "party": "D",
+      "status": "Holdover (elected 2024, next 2028)"
+    },
+    {
+      "district": 4,
+      "name": "George Muñoz",
+      "party": "D",
+      "status": "Holdover (elected 2024, next 2028)"
+    },
+    {
+      "district": 5,
+      "name": "Leo Jaramillo",
+      "party": "D",
+      "status": "Holdover (elected 2024, next 2028)"
+    },
+    {
+      "district": 6,
+      "name": "Roberto Gonzales",
+      "party": "D",
+      "status": "Holdover (elected 2024, next 2028)"
+    },
+    {
+      "district": 7,
+      "name": "Pat Woods",
+      "party": "R",
+      "status": "Holdover (elected 2024, next 2028)"
+    },
+    {
+      "district": 8,
+      "name": "Pete Campos",
+      "party": "D",
+      "status": "Holdover (elected 2024, next 2028)"
+    },
+    {
+      "district": 9,
+      "name": "Cindy Nava",
+      "party": "D",
+      "status": "Holdover (elected 2024, next 2028)"
+    },
+    {
+      "district": 10,
+      "name": "Katy Duhigg",
+      "party": "D",
+      "status": "Holdover (elected 2024, next 2028)"
+    },
+    {
+      "district": 11,
+      "name": "Linda M. Lopez",
+      "party": "D",
+      "status": "Holdover (elected 2024, next 2028)"
+    },
+    {
+      "district": 12,
+      "name": "Jay C. Block",
+      "party": "R",
+      "status": "Holdover (elected 2024, next 2028)"
+    },
+    {
+      "district": 13,
+      "name": "Debbie O'Malley",
+      "party": "D",
+      "status": "Holdover (elected 2024, next 2028)"
+    },
+    {
+      "district": 14,
+      "name": "Michael Padilla",
+      "party": "D",
+      "status": "Holdover (elected 2024, next 2028)"
+    },
+    {
+      "district": 15,
+      "name": "Heather Berghmans",
+      "party": "D",
+      "status": "Holdover (elected 2024, next 2028)"
+    },
+    {
+      "district": 16,
+      "name": "Antoinette Sedillo Lopez",
+      "party": "D",
+      "status": "Holdover (elected 2024, next 2028)"
+    },
+    {
+      "district": 17,
+      "name": "Mimi Stewart",
+      "party": "D",
+      "status": "Holdover (elected 2024, next 2028)"
+    },
+    {
+      "district": 18,
+      "name": "Natalie Figueroa",
+      "party": "D",
+      "status": "Holdover (elected 2024, next 2028)"
+    },
+    {
+      "district": 19,
+      "name": "Ant Thornton",
+      "party": "R",
+      "status": "Holdover (elected 2024, next 2028)"
+    },
+    {
+      "district": 20,
+      "name": "Martin Hickey",
+      "party": "D",
+      "status": "Holdover (elected 2024, next 2028)"
+    },
+    {
+      "district": 21,
+      "name": "Nicole Tobiassen",
+      "party": "R",
+      "status": "Holdover (elected 2024, next 2028)"
+    },
+    {
+      "district": 22,
+      "name": "Benny Shendo",
+      "party": "D",
+      "status": "Holdover (elected 2024, next 2028)"
+    },
+    {
+      "district": 23,
+      "name": "Harold Pope Jr.",
+      "party": "D",
+      "status": "Holdover (elected 2024, next 2028)"
+    },
+    {
+      "district": 24,
+      "name": "Linda Trujillo",
+      "party": "D",
+      "status": "Holdover (elected 2024, next 2028)"
+    },
+    {
+      "district": 25,
+      "name": "Peter Wirth",
+      "party": "D",
+      "status": "Holdover (elected 2024, next 2028)"
+    },
+    {
+      "district": 26,
+      "name": "Antonio \"Moe\" Maestas",
+      "party": "D",
+      "status": "Holdover (elected 2024, next 2028)"
+    },
+    {
+      "district": 27,
+      "name": "Pat Boone",
+      "party": "R",
+      "status": "Holdover (elected 2024, next 2028)"
+    },
+    {
+      "district": 28,
+      "name": "Gabriel Ramos",
+      "party": "R",
+      "status": "Holdover (elected 2024, next 2028)"
+    },
+    {
+      "district": 29,
+      "name": "Joshua A. Sanchez",
+      "party": "R",
+      "status": "Holdover (elected 2024, next 2028)"
+    },
+    {
+      "district": 30,
+      "name": "Angel Charley",
+      "party": "D",
+      "status": "Holdover (elected 2024, next 2028)"
+    },
+    {
+      "district": 31,
+      "name": "Joe Cervantes",
+      "party": "D",
+      "status": "Holdover (elected 2024, next 2028)"
+    },
+    {
+      "district": 32,
+      "name": "Candy Ezzell",
+      "party": "R",
+      "status": "Holdover (elected 2024, next 2028)"
+    },
+    {
+      "district": 33,
+      "name": "Rex Wilson",
+      "party": "R",
+      "status": "Elected 2026 special election"
+    },
+    {
+      "district": 34,
+      "name": "James G. Townsend",
+      "party": "R",
+      "status": "Holdover (elected 2024, next 2028)"
+    },
+    {
+      "district": 35,
+      "name": "Crystal Brantley",
+      "party": "R",
+      "status": "Holdover (elected 2024, next 2028)"
+    },
+    {
+      "district": 36,
+      "name": "Jeff Steinborn",
+      "party": "D",
+      "status": "Holdover (elected 2024, next 2028)"
+    },
+    {
+      "district": 37,
+      "name": "William Soules",
+      "party": "D",
+      "status": "Holdover (elected 2024, next 2028)"
+    },
+    {
+      "district": 38,
+      "name": "Carrie Hamblen",
+      "party": "D",
+      "status": "Holdover (elected 2024, next 2028)"
+    },
+    {
+      "district": 39,
+      "name": "Liz Stefanics",
+      "party": "D",
+      "status": "Holdover (elected 2024, next 2028)"
+    },
+    {
+      "district": 40,
+      "name": "Craig Brandt",
+      "party": "R",
+      "status": "Holdover (elected 2024, next 2028)"
+    },
+    {
+      "district": 41,
+      "name": "David Gallegos",
+      "party": "R",
+      "status": "Holdover (elected 2024, next 2028)"
+    },
+    {
+      "district": 42,
+      "name": "Larry R. Scott",
+      "party": "R",
+      "status": "Holdover (elected 2024, next 2028)"
+    }
+  ],
+  "house": [
+    {
+      "district": 1,
+      "name": "Rod Montoya",
+      "party": "R",
+      "status": "Re-elected"
+    },
+    {
+      "district": 2,
+      "name": "Mark Duncan",
+      "party": "R",
+      "status": "Re-elected"
+    },
+    {
+      "district": 3,
+      "name": "Bill Hall",
+      "party": "R",
+      "status": "Re-elected"
+    },
+    {
+      "district": 4,
+      "name": "Heather Ellison",
+      "party": "R",
+      "status": "New member (incumbent withdrew Aug 25, 2026; ran unopposed) — seat flipped D to R"
+    },
+    {
+      "district": 5,
+      "name": "Doreen Wonda Johnson",
+      "party": "D",
+      "status": "Re-elected"
+    },
+    {
+      "district": 6,
+      "name": "Martha Garcia",
+      "party": "D",
+      "status": "Re-elected"
+    },
+    {
+      "district": 7,
+      "name": "Rickie Gonzales II",
+      "party": "D",
+      "status": "New member — defeated incumbent Tanya Mirabal Moya; seat flipped R to D"
+    },
+    {
+      "district": 8,
+      "name": "Brian Baca",
+      "party": "R",
+      "status": "Re-elected"
+    },
+    {
+      "district": 9,
+      "name": "Patricia Lundstrom",
+      "party": "D",
+      "status": "Re-elected"
+    },
+    {
+      "district": 10,
+      "name": "G. Andrés Romero",
+      "party": "D",
+      "status": "Re-elected"
+    },
+    {
+      "district": 11,
+      "name": "Javier Martínez",
+      "party": "D",
+      "status": "Re-elected"
+    },
+    {
+      "district": 12,
+      "name": "Art De La Cruz",
+      "party": "D",
+      "status": "Re-elected"
+    },
+    {
+      "district": 13,
+      "name": "Patricia Roybal Caballero",
+      "party": "D",
+      "status": "Re-elected"
+    },
+    {
+      "district": 14,
+      "name": "Miguel Garcia",
+      "party": "D",
+      "status": "Re-elected"
+    },
+    {
+      "district": 15,
+      "name": "Dayan Hochman-Vigil",
+      "party": "D",
+      "status": "Re-elected"
+    },
+    {
+      "district": 16,
+      "name": "Yanira Gurrola",
+      "party": "D",
+      "status": "Re-elected"
+    },
+    {
+      "district": 17,
+      "name": "Cynthia Borrego",
+      "party": "D",
+      "status": "Re-elected"
+    },
+    {
+      "district": 18,
+      "name": "Marianna Anaya",
+      "party": "D",
+      "status": "Re-elected"
+    },
+    {
+      "district": 19,
+      "name": "Janelle Anyanonu",
+      "party": "D",
+      "status": "Re-elected"
+    },
+    {
+      "district": 20,
+      "name": "Meredith Dixon",
+      "party": "D",
+      "status": "Re-elected"
+    },
+    {
+      "district": 21,
+      "name": "Debra M. Sariñana",
+      "party": "D",
+      "status": "Re-elected"
+    },
+    {
+      "district": 22,
+      "name": "Stefani Lord",
+      "party": "R",
+      "status": "Re-elected"
+    },
+    {
+      "district": 23,
+      "name": "Alan Martinez",
+      "party": "R",
+      "status": "Re-elected"
+    },
+    {
+      "district": 24,
+      "name": "Elizabeth Thomson",
+      "party": "D",
+      "status": "Re-elected"
+    },
+    {
+      "district": 25,
+      "name": "Cristina Parajón",
+      "party": "D",
+      "status": "Re-elected"
+    },
+    {
+      "district": 26,
+      "name": "Eleanor Chávez",
+      "party": "D",
+      "status": "Re-elected"
+    },
+    {
+      "district": 27,
+      "name": "Abby Foster",
+      "party": "D",
+      "status": "New member (succeeds Marian Matthews)"
+    },
+    {
+      "district": 28,
+      "name": "Pamelya Herndon",
+      "party": "D",
+      "status": "Re-elected"
+    },
+    {
+      "district": 29,
+      "name": "Joy Garratt",
+      "party": "D",
+      "status": "Re-elected"
+    },
+    {
+      "district": 30,
+      "name": "Diane Torres-Velásquez",
+      "party": "D",
+      "status": "Re-elected"
+    },
+    {
+      "district": 31,
+      "name": "Nicole Chavez",
+      "party": "R",
+      "status": "Re-elected"
+    },
+    {
+      "district": 32,
+      "name": "Jenifer Jones",
+      "party": "R",
+      "status": "Re-elected"
+    },
+    {
+      "district": 33,
+      "name": "Micaela Lara Cadena",
+      "party": "D",
+      "status": "Re-elected"
+    },
+    {
+      "district": 34,
+      "name": "Raymundo Lara",
+      "party": "D",
+      "status": "Re-elected"
+    },
+    {
+      "district": 35,
+      "name": "Angelica Rubio",
+      "party": "D",
+      "status": "Re-elected"
+    },
+    {
+      "district": 36,
+      "name": "Nathan Small",
+      "party": "D",
+      "status": "Re-elected"
+    },
+    {
+      "district": 37,
+      "name": "Lori Martinez",
+      "party": "D",
+      "status": "New member (succeeds Joanne Ferrary)"
+    },
+    {
+      "district": 38,
+      "name": "David Mooney",
+      "party": "D",
+      "status": "New member — defeated incumbent Rebecca Dow; seat flipped R to D"
+    },
+    {
+      "district": 39,
+      "name": "Raul Turrieta",
+      "party": "D",
+      "status": "New member — defeated incumbent Luis Terrazas; seat flipped R to D"
+    },
+    {
+      "district": 40,
+      "name": "Joseph L. Sanchez",
+      "party": "D",
+      "status": "Re-elected"
+    },
+    {
+      "district": 41,
+      "name": "Yolanda Jaramillo",
+      "party": "D",
+      "status": "New member (succeeds Susan K. Herrera)"
+    },
+    {
+      "district": 42,
+      "name": "Kristina Ortez",
+      "party": "D",
+      "status": "Re-elected"
+    },
+    {
+      "district": 43,
+      "name": "Christine Chandler",
+      "party": "D",
+      "status": "Re-elected"
+    },
+    {
+      "district": 44,
+      "name": "Kathleen Cates",
+      "party": "D",
+      "status": "Re-elected"
+    },
+    {
+      "district": 45,
+      "name": "Linda Serrato",
+      "party": "D",
+      "status": "Re-elected"
+    },
+    {
+      "district": 46,
+      "name": "Andrea Romero",
+      "party": "D",
+      "status": "Re-elected"
+    },
+    {
+      "district": 47,
+      "name": "Reena Szczepanski",
+      "party": "D",
+      "status": "Re-elected"
+    },
+    {
+      "district": 48,
+      "name": "Tara Lujan",
+      "party": "D",
+      "status": "Re-elected"
+    },
+    {
+      "district": 49,
+      "name": "Gail Armstrong",
+      "party": "R",
+      "status": "Re-elected"
+    },
+    {
+      "district": 50,
+      "name": "Sarah Boses",
+      "party": "D",
+      "status": "New member (succeeds Matthew McQueen)"
+    },
+    {
+      "district": 51,
+      "name": "John Block",
+      "party": "R",
+      "status": "Re-elected"
+    },
+    {
+      "district": 52,
+      "name": "Doreen Gallegos",
+      "party": "D",
+      "status": "Re-elected"
+    },
+    {
+      "district": 53,
+      "name": "Sarah Silva",
+      "party": "D",
+      "status": "Re-elected"
+    },
+    {
+      "district": 54,
+      "name": "Jonathan Henry",
+      "party": "R",
+      "status": "Re-elected"
+    },
+    {
+      "district": 55,
+      "name": "Cathrynn Brown",
+      "party": "R",
+      "status": "Re-elected"
+    },
+    {
+      "district": 56,
+      "name": "Harlan Vincent",
+      "party": "R",
+      "status": "Re-elected"
+    },
+    {
+      "district": 57,
+      "name": "Chriselle Martinez",
+      "party": "D",
+      "status": "New member — defeated incumbent Catherine Cullen; seat flipped R to D"
+    },
+    {
+      "district": 58,
+      "name": "Angelita Meija",
+      "party": "R",
+      "status": "Re-elected"
+    },
+    {
+      "district": 59,
+      "name": "Stephen Dodson",
+      "party": "R",
+      "status": "New member (succeeds Mark Murphy)"
+    },
+    {
+      "district": 60,
+      "name": "Joshua Hernandez",
+      "party": "R",
+      "status": "Re-elected"
+    },
+    {
+      "district": 61,
+      "name": "Randall Pettigrew",
+      "party": "R",
+      "status": "Re-elected"
+    },
+    {
+      "district": 62,
+      "name": "Elaine Sena Cortez",
+      "party": "R",
+      "status": "Re-elected"
+    },
+    {
+      "district": 63,
+      "name": "Seth Martin",
+      "party": "R",
+      "status": "New member (succeeds Martin R. Zamora)"
+    },
+    {
+      "district": 64,
+      "name": "Andrea Reeb",
+      "party": "R",
+      "status": "Re-elected unopposed after resigning Oct 15, 2026; announced she will take the seat"
+    },
+    {
+      "district": 65,
+      "name": "Derrick J. Lente",
+      "party": "D",
+      "status": "Re-elected"
+    },
+    {
+      "district": 66,
+      "name": "Leanne Gandy",
+      "party": "R",
+      "status": "New member (succeeds Jimmy Mason)"
+    },
+    {
+      "district": 67,
+      "name": "Jack Chatfield",
+      "party": "R",
+      "status": "Re-elected"
+    },
+    {
+      "district": 68,
+      "name": "Charlotte Little",
+      "party": "D",
+      "status": "Re-elected"
+    },
+    {
+      "district": 69,
+      "name": "Michelle Paulene Abeyta",
+      "party": "D",
+      "status": "Re-elected"
+    },
+    {
+      "district": 70,
+      "name": "Anita Gonzales",
+      "party": "D",
+      "status": "Re-elected"
+    }
+  ]
+}
