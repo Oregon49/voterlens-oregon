@@ -6,46 +6,28 @@
   *{box-sizing:border-box}
   body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:var(--page);color:var(--ink);line-height:1.6}
   header{background:var(--navy);color:#fff;padding:22px 16px 20px;text-align:center}
-  header .kicker{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#bcd0e4;margin:0 0 6px}
+  header.kicker{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#bcd0e4;margin:0 0 6px}
   header h1{margin:0;font-size:26px;line-height:1.25}
-  header p{margin:8px auto 0;max-width:640px;color:#d7e2ee;font-size:15px}
-  .accent{height:3px;background:var(--red)}
-  main{max-width:720px;margin:0 auto;padding:16px 14px 48px}
-  .card{background:var(--card);border:1px solid var(--border);border-radius:14px;padding:20px 18px;margin:0 0 16px;box-shadow:0 1px 3px rgba(0,0,0,.06)}
+  header p{margin:8px auto 0;max-width:640px;color:#d7e2ee;font-size:15px}.accent{height:3px;background:var(--red)}
+  main{max-width:720px;margin:0 auto;padding:16px 14px 48px}.card{background:var(--card);border:1px solid var(--border);border-radius:14px;padding:20px 18px;margin:0 0 16px;box-shadow:0 1px 3px rgba(0,0,0,.06)}
   h2{font-size:21px;line-height:1.3;margin:0 0 10px;color:var(--navy)}
   h3{font-size:17px;margin:18px 0 8px;color:var(--navy)}
-  p{margin:0 0 12px} ul,ol{margin:0 0 12px;padding-left:22px} li{margin-bottom:6px}
-  .notice{background:#fff3cd;border:2px solid #8a6d00;border-radius:10px;padding:14px;margin:0 0 14px;font-weight:600}
-  .pending{background:#eef4fb;border:1px solid #c9d9ec;border-radius:10px;padding:14px;margin:14px 0}
-  .sources{font-size:13px;color:var(--muted)}
-  .door{display:block;border:2px solid var(--navy);border-radius:12px;padding:16px 18px;margin:0 0 12px;background:#fff;color:var(--ink);text-decoration:none}
-  .door strong{display:block;font-size:18px;color:var(--navy)}
-  .door span{color:var(--ink)}
-  .door.disabled{border-color:#999;background:#f4f4f4}
-  .door.disabled strong{color:#555}
-  .tag{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;background:#fff3cd;border:1px solid #8a6d00;border-radius:4px;padding:2px 6px;margin-left:6px;vertical-align:middle}
+  p{margin:0 0 12px} ul,ol{margin:0 0 12px;padding-left:22px} li{margin-bottom:6px}.notice{background:#fff3cd;border:2px solid #8a6d00;border-radius:10px;padding:14px;margin:0 0 14px;font-weight:600}.pending{background:#eef4fb;border:1px solid #c9d9ec;border-radius:10px;padding:14px;margin:14px 0}.sources{font-size:13px;color:var(--muted)}.door{display:block;border:2px solid var(--navy);border-radius:12px;padding:16px 18px;margin:0 0 12px;background:#fff;color:var(--ink);text-decoration:none}.door strong{display:block;font-size:18px;color:var(--navy)}.door span{color:var(--ink)}.door.disabled{border-color:#999;background:#f4f4f4}.door.disabled strong{color:#555}.tag{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;background:#fff3cd;border:1px solid #8a6d00;border-radius:4px;padding:2px 6px;margin-left:6px;vertical-align:middle}
   table{border-collapse:collapse;width:100%;margin:0 0 12px;font-size:15px}
   th,td{border:1px solid var(--border);padding:8px 10px;text-align:left;vertical-align:top}
-  th{background:#f6f8fb;color:var(--navy)}
-  .result-pass{color:#145a1e;font-weight:700}.result-fail{color:#8d261d;font-weight:700}
-  .fig{font-size:13px;color:var(--muted)}
-  .search-wrap{margin:0 0 14px}.search-wrap label{font-weight:700;display:block;margin-bottom:4px}
-  .search-wrap input{width:100%;max-width:480px;padding:10px 12px;font-size:1rem;border:2px solid var(--navy);border-radius:6px;box-sizing:border-box}
-  .row{padding:12px;border:1px solid var(--border);border-radius:10px;margin:0 0 10px;background:#fff}
-  .row-name{font-weight:800;font-size:1.05rem}.row-sub{display:block;color:#333}
-  .row-note{display:block;color:#444;font-size:.92rem}
+  th{background:#f6f8fb;color:var(--navy)}.result-pass{color:#145a1e;font-weight:700}.result-fail{color:#8d261d;font-weight:700}.fig{font-size:13px;color:var(--muted)}.search-wrap{margin:0 0 14px}.search-wrap label{font-weight:700;display:block;margin-bottom:4px}.search-wrap input{width:100%;max-width:480px;padding:10px 12px;font-size:1rem;border:2px solid var(--navy);border-radius:6px;box-sizing:border-box}.row{padding:12px;border:1px solid var(--border);border-radius:10px;margin:0 0 10px;background:#fff}.row-name{font-weight:800;font-size:1.05rem}.row-sub{display:block;color:#333}.row-note{display:block;color:#444;font-size:.92rem}
   #no-match{display:none;font-weight:700;padding:12px;background:#fdecea;border:2px solid #8d261d;border-radius:6px}
   footer{max-width:720px;margin:0 auto;padding:0 14px 40px;color:var(--muted);font-size:13px;text-align:center}
-</style></head><body>
-<header><p class="kicker">VoterLens &middot; Florida</p><h1>Florida</h1><p>Your Florida ballot in plain English &mdash; every race and measure, checked against official sources.</p></header><div class="accent" aria-hidden="true"></div><main>
-<div class="notice">2026&ndash;2028 Legislature &mdash; organized Nov 17, 2026; 2027 regular session convenes Mar 2, 2027. Nov 3, 2026 results certified Nov 17, 2026 by the Elections Canvassing Commission (signed certificate page <strong>not visually confirmed</strong> in this pass, flagged plainly). Senate 25R&ndash;13D&ndash;1 no party affiliation&ndash;1 vacant (District 39); House 70R&ndash;50D. House Districts 111 and 112 resignations are effective Apr 5, 2027, so both members still serve in this preview.</div>
+</style><style>/* portrait tables */@media (max-width:560px){table{display:block;overflow-x:auto;-webkit-overflow-scrolling:touch;max-width:100%}th,td{padding:6px 8px}body{overflow-x:hidden}}</style></head><body>
+<header><p class="kicker">VoterLens &middot; Florida</p><h1>Florida</h1><p>Florida in plain English &mdash; a preview. Statewide and federal results, constitutional amendments, judicial retention, the 2026–2028 roster, counties and courts, and how amendments reach the ballot. Local races are not included.</p></header><div class="accent" aria-hidden="true"></div><main>
+<div class="notice">2026&ndash;2028 Legislature &mdash; organized Nov 17, 2026; 2027 regular session convenes Mar 2, 2027. Nov 3, 2026 results certified Nov 17, 2026 by the Elections Canvassing Commission (signed certificate page <strong>not visually confirmed</strong> in the sources checked, noted plainly). Senate 25R&ndash;13D&ndash;1 no party affiliation&ndash;1 vacant (District 39); House 70R&ndash;50D. House Districts 111 and 112 resignations are effective Apr 5, 2027, so both members still serve in this preview.</div>
 <section aria-label="What are you here for?"><h2>What are you here for?</h2>
-<a class="door" href="florida-ballot.html?v=20261214"><strong>My ballot</strong><span>Your Nov 3, 2026 Florida ballot &mdash; governor, U.S. Senate, Cabinet, congressional delegation, and three constitutional amendments (Amendment 3 passed; 1 and 2 failed).</span></a>
-<a class="door" href="florida-lawmaker-roster.html?v=20261214"><strong>Lawmaker roster</strong><span>All 160 seats &mdash; 40 senators and 120 representatives, searchable by name or district, with the District 39 vacancy shown.</span></a>
+<a class="door" href="florida-ballot.html?v=20261215"><strong>My ballot</strong><span>Your Nov 3, 2026 Florida ballot &mdash; governor, U.S. Senate, Cabinet, congressional delegation, and three constitutional amendments (Amendment 3 passed; 1 and 2 failed).</span></a>
+<a class="door" href="florida-lawmaker-roster.html?v=20261215"><strong>Lawmaker roster</strong><span>All 160 seats &mdash; 40 senators and 120 representatives, searchable by name or district, with the District 39 vacancy shown.</span></a>
 <div class="door disabled"><strong>Lawmaker grades<span class="tag">Not yet built</span></strong><span>Florida lawmaker grades do not exist yet. No grades or scores are shown anywhere on this site for Florida lawmakers.</span></div>
-<a class="door" href="florida-referendum.html?v=20261214"><strong>Referendum &amp; initiatives</strong><span>How Floridians put a constitutional amendment on the ballot, in plain words &mdash; and why 60% decides.</span></a>
-<a class="door" href="florida-counties.html?v=20261214"><strong>Counties &amp; courts</strong><span>All 67 counties &mdash; county seat, population, and court structure.</span></a></section>
-<section class="card"><h2>About this preview</h2><p>VoterLens is building out state by state. Florida is a preview: roster, ballot guide, counties, and referendum pages built from research verified Dec 14, 2026, official sources first. How it was gathered, in brief: certified totals and the official amendment booklet from the Florida Department of State / Division of Elections, chamber organization and session dates from the Florida Senate, cross-checked against independent reporting. Thin spots are flagged on each page &mdash; including the unconfirmed signed certification page, one secondary source counting the Senate differently, name-form variants, and county populations taken from a secondary compilation of Census Vintage 2025 estimates.</p><p><a href="../index.html">VoterLens home (Oregon)</a></p></section>
-</main>
+<a class="door" href="florida-referendum.html?v=20261215"><strong>Referendum &amp; initiatives</strong><span>How Floridians put a constitutional amendment on the ballot, in plain words &mdash; and why 60% decides.</span></a>
+<a class="door" href="florida-counties.html?v=20261215"><strong>Counties &amp; courts</strong><span>All 67 counties &mdash; county seat, population, and court structure.</span></a></section>
+<section class="card"><h2>About this preview</h2><p>VoterLens is building out state by state. Florida is a preview: roster, ballot guide, counties, and referendum pages built from research verified Dec 14, 2026, official sources first. How it was gathered, in brief: certified totals and the official amendment booklet from the Florida Department of State / Division of Elections, chamber organization and session dates from the Florida Senate, cross-checked against independent reporting. Open questions are noted on each page &mdash; including the unconfirmed signed certification page, one secondary source counting the Senate differently, name-form variants, and county populations taken from a secondary compilation of Census Vintage 2025 estimates.</p><p><a href="../index.html?v=20261215">VoterLens home (Oregon)</a></p></section>
+<section class="card"><h2>Official sources</h2><ul><li><a href="https://floridaelectionwatch.gov/TrackCounty/DES">Florida Election Watch — official results (Division of Elections)</a></li><li><a href="https://floridaelectionwatch.gov/JudicialOffices">Florida Election Watch — judicial retention results</a></li><li><a href="https://dos.fl.gov/media/711369/eng-2026-booklet-constitutional-amendpub-updated-20260903.pdf">Florida Department of State — 2026 constitutional amendments booklet</a></li><li><a href="https://www.flsenate.gov/Home/11-17-2026?Tab=SenateFloor">Florida Senate — organization session, Nov 17, 2026</a></li></ul><p>How this was gathered, in brief: official sources first, cross-checked against independent reporting.</p></section></main>
 <footer>VoterLens &middot; Florida preview &mdash; built Dec 14, 2026. Factual and nonpartisan; no lawmaker grades exist yet for Florida.</footer>
-<script>window.addEventListener('pageshow',function(e){if(e.persisted){window.location.reload();}});</script></body></html>
+<script>window.addEventListener('pageshow',function(e){if(e.persisted){window.location.reload();}});</script><script>(function(){if('serviceWorker' in navigator){navigator.serviceWorker.register('../sw.js').then(function(reg){if(reg.update)reg.update();}).catch(function(){});var r=false;navigator.serviceWorker.addEventListener('controllerchange',function(){if(r)return;r=true;window.location.reload();});}})();</script></body></html>
