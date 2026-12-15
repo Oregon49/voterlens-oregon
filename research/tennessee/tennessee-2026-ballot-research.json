@@ -1,0 +1,141 @@
+{
+ "state": "Tennessee",
+ "preview": true,
+ "built": "2026-12-14",
+ "election": "2026-11-03",
+ "certification": "Secretary of State official results posted Dec 1, 2026 for constitutional amendments, U.S. Senate, U.S. House, Tennessee Senate and Tennessee House; governor official results post only upon General Assembly certification in January 2027 (final unofficial count used here).",
+ "governor": {
+  "winner": "Marsha Blackburn (R)",
+  "votes": 957136,
+  "share": 45.52,
+  "runner_up": "Jerri Green (D)",
+  "runner_up_votes": 902953,
+  "runner_up_share": 42.95,
+  "third": "David Hatley (I)",
+  "third_votes": 195564,
+  "third_share": 9.3,
+  "total_votes": 2102474,
+  "margin_votes": 54183,
+  "status": "final unofficial, not yet certified by General Assembly",
+  "note": "Open seat; Bill Lee (R) term-limited. Blackburn would be Tennessee's first woman governor; oath scheduled Jan 16, 2027 (first Saturday after Jan 14, Tenn. Code 8-1-101); term dates from Jan 15. Some secondary sources say Jan 17 - flagged."
+ },
+ "us_senate": {
+  "winner": "Bill Hagerty (R, incumbent)",
+  "votes": 1138901,
+  "share": 55.07,
+  "runner_up": "Marquita Bradshaw (D)",
+  "runner_up_votes": 887622,
+  "runner_up_share": 42.92,
+  "note": "Second term. Other senator Marsha Blackburn (R), term to Jan 2031, expected to resign to become governor; appointee would serve until Nov 2028 special election."
+ },
+ "us_house": {
+  "composition_after": "8R-1D",
+  "composition_before": "8R-1D",
+  "flips": [
+   "District 4 Victoria Broderick (D) over Scott DesJarlais (R)",
+   "District 9 Brent Taylor (R) over Justin J. Pearson (D)"
+  ],
+  "members_elect": [
+   {
+    "district": 1,
+    "name": "Diana Harshbarger",
+    "party": "R",
+    "share": 67.4
+   },
+   {
+    "district": 2,
+    "name": "Tim Burchett",
+    "party": "R",
+    "share": 57.7
+   },
+   {
+    "district": 3,
+    "name": "Chuck Fleischmann",
+    "party": "R",
+    "share": 57.6
+   },
+   {
+    "district": 4,
+    "name": "Victoria Broderick",
+    "party": "D",
+    "share": 48.9
+   },
+   {
+    "district": 5,
+    "name": "Charlie Hatcher",
+    "party": "R",
+    "share": 51.7
+   },
+   {
+    "district": 6,
+    "name": "Johnny Garrett",
+    "party": "R",
+    "share": 50.8
+   },
+   {
+    "district": 7,
+    "name": "Matt Van Epps",
+    "party": "R",
+    "share": 50.3
+   },
+   {
+    "district": 8,
+    "name": "David Kustoff",
+    "party": "R",
+    "share": 51.6
+   },
+   {
+    "district": 9,
+    "name": "Brent Taylor",
+    "party": "R",
+    "share": 49.6
+   }
+  ]
+ },
+ "amendments": [
+  {
+   "number": 1,
+   "subject": "Bail (Art. I, sec. 15)",
+   "yes": 1331554,
+   "no": 651751,
+   "yes_share": 67.14,
+   "result": "passed"
+  },
+  {
+   "number": 2,
+   "subject": "State property tax ban (Art. II, sec. 28)",
+   "yes": 1334764,
+   "no": 665146,
+   "yes_share": 66.74,
+   "result": "passed"
+  },
+  {
+   "number": 3,
+   "subject": "Crime victims' rights (Art. I, sec. 35)",
+   "yes": 1527117,
+   "no": 480820,
+   "yes_share": 76.05,
+   "result": "passed"
+  }
+ ],
+ "amendment_threshold": {
+  "governor_total_votes_final_unofficial": 2102474,
+  "yes_votes_needed_more_than_half": 1051238,
+  "note": "Yes must exceed no AND exceed half of all votes cast for governor (Art. XI, sec. 3; SOS guidance). All three yes totals clear the threshold on the final unofficial governor count; governor certification in January 2027 is the formal last step."
+ },
+ "general_assembly": {
+  "senate_seats_up": 17,
+  "senate_districts_up": "odd-numbered",
+  "senate_after": "27R-6D",
+  "house_seats_up": 99,
+  "house_after": "69R-30D",
+  "house_before": "75R-24D",
+  "convenes": "2027-01-12 noon CST",
+  "assembly": "115th"
+ },
+ "caveats": [
+  "Governor totals are final unofficial until General Assembly certification Jan 2027; some trackers still show an earlier 955,298/902,615 count.",
+  "Senate District 31: Brent Taylor won both re-election and U.S. House District 9; expected to resign the state seat, triggering interim appointment and special election - not yet vacant in official 115th listing.",
+  "House District 93 had no qualified ballot candidate; John Bradley won as a write-in (2,053 votes, 79.8%) and is listed as a Democrat in the official House directory."
+ ]
+}

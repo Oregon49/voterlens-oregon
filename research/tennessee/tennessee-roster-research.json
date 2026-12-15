@@ -1,0 +1,674 @@
+{
+ "state": "Tennessee",
+ "preview": true,
+ "built": "2026-12-14",
+ "assembly": "115th General Assembly, convenes Jan 12, 2027 noon CST",
+ "senate_composition": "27R-6D",
+ "house_composition": "69R-30D",
+ "vacancies_official_listing": 0,
+ "senate": [
+  {
+   "district": 1,
+   "name": "J. Adam Lowe",
+   "party": "R"
+  },
+  {
+   "district": 2,
+   "name": "Tom Hatcher",
+   "party": "R"
+  },
+  {
+   "district": 3,
+   "name": "Rusty Crowe",
+   "party": "R"
+  },
+  {
+   "district": 4,
+   "name": "Bobby Harshbarger",
+   "party": "R"
+  },
+  {
+   "district": 5,
+   "name": "Jimmy Matlock",
+   "party": "R"
+  },
+  {
+   "district": 6,
+   "name": "Becky Massey",
+   "party": "R"
+  },
+  {
+   "district": 7,
+   "name": "Richard Briggs",
+   "party": "R"
+  },
+  {
+   "district": 8,
+   "name": "Jessie Seal",
+   "party": "R"
+  },
+  {
+   "district": 9,
+   "name": "Steve Southerland",
+   "party": "R"
+  },
+  {
+   "district": 10,
+   "name": "Todd Gardenhire",
+   "party": "R"
+  },
+  {
+   "district": 11,
+   "name": "Bo Watson",
+   "party": "R"
+  },
+  {
+   "district": 12,
+   "name": "Ken Yager",
+   "party": "R"
+  },
+  {
+   "district": 13,
+   "name": "Dawn White",
+   "party": "R"
+  },
+  {
+   "district": 14,
+   "name": "Shane Reeves",
+   "party": "R"
+  },
+  {
+   "district": 15,
+   "name": "Paul Bailey",
+   "party": "R"
+  },
+  {
+   "district": 16,
+   "name": "Janice Bowling",
+   "party": "R"
+  },
+  {
+   "district": 17,
+   "name": "Mark Pody",
+   "party": "R"
+  },
+  {
+   "district": 18,
+   "name": "Ferrell Haile",
+   "party": "R"
+  },
+  {
+   "district": 19,
+   "name": "Charlane Oliver",
+   "party": "D"
+  },
+  {
+   "district": 20,
+   "name": "Heidi Campbell",
+   "party": "D"
+  },
+  {
+   "district": 21,
+   "name": "Jeff Yarbro",
+   "party": "D"
+  },
+  {
+   "district": 22,
+   "name": "Bill Powers",
+   "party": "R"
+  },
+  {
+   "district": 23,
+   "name": "Kerry Roberts",
+   "party": "R"
+  },
+  {
+   "district": 24,
+   "name": "John Stevens",
+   "party": "R"
+  },
+  {
+   "district": 25,
+   "name": "Ed Jackson",
+   "party": "R"
+  },
+  {
+   "district": 26,
+   "name": "Page Walley",
+   "party": "R"
+  },
+  {
+   "district": 27,
+   "name": "Jack Johnson",
+   "party": "R"
+  },
+  {
+   "district": 28,
+   "name": "Joey Hensley",
+   "party": "R"
+  },
+  {
+   "district": 29,
+   "name": "Raumesh Akbari",
+   "party": "D"
+  },
+  {
+   "district": 30,
+   "name": "Sara Kyle",
+   "party": "D"
+  },
+  {
+   "district": 31,
+   "name": "Brent Taylor",
+   "party": "R"
+  },
+  {
+   "district": 32,
+   "name": "Paul Rose",
+   "party": "R"
+  },
+  {
+   "district": 33,
+   "name": "London Lamar",
+   "party": "D"
+  }
+ ],
+ "house": [
+  {
+   "district": 1,
+   "name": "Jessica Means",
+   "party": "R"
+  },
+  {
+   "district": 2,
+   "name": "Gary Stidham",
+   "party": "R"
+  },
+  {
+   "district": 3,
+   "name": "Timothy Hill",
+   "party": "R"
+  },
+  {
+   "district": 4,
+   "name": "Renea Jones",
+   "party": "R"
+  },
+  {
+   "district": 5,
+   "name": "David B. Hawk",
+   "party": "R"
+  },
+  {
+   "district": 6,
+   "name": "Tim Hicks",
+   "party": "R"
+  },
+  {
+   "district": 7,
+   "name": "Rebecca K. Alexander",
+   "party": "R"
+  },
+  {
+   "district": 8,
+   "name": "Jordan Henderson",
+   "party": "R"
+  },
+  {
+   "district": 9,
+   "name": "Gary Hicks",
+   "party": "R"
+  },
+  {
+   "district": 10,
+   "name": "Rick Eldridge",
+   "party": "R"
+  },
+  {
+   "district": 11,
+   "name": "Kenny Cody",
+   "party": "R"
+  },
+  {
+   "district": 12,
+   "name": "Fred Atchley",
+   "party": "R"
+  },
+  {
+   "district": 13,
+   "name": "Brett Windrow",
+   "party": "D"
+  },
+  {
+   "district": 14,
+   "name": "Jason Zachary",
+   "party": "R"
+  },
+  {
+   "district": 15,
+   "name": "Sam McKenzie",
+   "party": "D"
+  },
+  {
+   "district": 16,
+   "name": "Michele Carringer",
+   "party": "R"
+  },
+  {
+   "district": 17,
+   "name": "Andrew Farmer",
+   "party": "R"
+  },
+  {
+   "district": 18,
+   "name": "Bryan Goldberg",
+   "party": "D"
+  },
+  {
+   "district": 19,
+   "name": "Dave Wright",
+   "party": "R"
+  },
+  {
+   "district": 20,
+   "name": "Tom Stinnett",
+   "party": "R"
+  },
+  {
+   "district": 21,
+   "name": "Lowell Russell",
+   "party": "R"
+  },
+  {
+   "district": 22,
+   "name": "Dan Howell",
+   "party": "R"
+  },
+  {
+   "district": 23,
+   "name": "Mark Cochran",
+   "party": "R"
+  },
+  {
+   "district": 24,
+   "name": "Kevin Raper",
+   "party": "R"
+  },
+  {
+   "district": 25,
+   "name": "Cameron Sexton",
+   "party": "R"
+  },
+  {
+   "district": 26,
+   "name": "Greg Martin",
+   "party": "R"
+  },
+  {
+   "district": 27,
+   "name": "Michele Reneau",
+   "party": "R"
+  },
+  {
+   "district": 28,
+   "name": "Yusuf Hakeem",
+   "party": "D"
+  },
+  {
+   "district": 29,
+   "name": "Greg Vital",
+   "party": "R"
+  },
+  {
+   "district": 30,
+   "name": "Esther Helton-Haynes",
+   "party": "R"
+  },
+  {
+   "district": 31,
+   "name": "Andy J. Swafford",
+   "party": "R"
+  },
+  {
+   "district": 32,
+   "name": "Jack L. Stockton",
+   "party": "R"
+  },
+  {
+   "district": 33,
+   "name": "Rick Scarbrough",
+   "party": "R"
+  },
+  {
+   "district": 34,
+   "name": "Owen Farnsworth",
+   "party": "D"
+  },
+  {
+   "district": 35,
+   "name": "William Slater",
+   "party": "R"
+  },
+  {
+   "district": 36,
+   "name": "Noah Smith",
+   "party": "R"
+  },
+  {
+   "district": 37,
+   "name": "Charlie Baum",
+   "party": "R"
+  },
+  {
+   "district": 38,
+   "name": "Kelly Keisling",
+   "party": "R"
+  },
+  {
+   "district": 39,
+   "name": "Iris Rudder",
+   "party": "R"
+  },
+  {
+   "district": 40,
+   "name": "Michael Hale",
+   "party": "R"
+  },
+  {
+   "district": 41,
+   "name": "Ed Butler",
+   "party": "R"
+  },
+  {
+   "district": 42,
+   "name": "Ryan Williams",
+   "party": "R"
+  },
+  {
+   "district": 43,
+   "name": "Paul Sherrell",
+   "party": "R"
+  },
+  {
+   "district": 44,
+   "name": "William Lamberth",
+   "party": "R"
+  },
+  {
+   "district": 45,
+   "name": "Brian Stewart",
+   "party": "R"
+  },
+  {
+   "district": 46,
+   "name": "Clark Boyd",
+   "party": "R"
+  },
+  {
+   "district": 47,
+   "name": "Rush Bricken",
+   "party": "R"
+  },
+  {
+   "district": 48,
+   "name": "Bryan Terry",
+   "party": "R"
+  },
+  {
+   "district": 49,
+   "name": "Connie Casha",
+   "party": "D"
+  },
+  {
+   "district": 50,
+   "name": "Bo Mitchell",
+   "party": "D"
+  },
+  {
+   "district": 51,
+   "name": "Aftyn Behn",
+   "party": "D"
+  },
+  {
+   "district": 52,
+   "name": "Justin Jones",
+   "party": "D"
+  },
+  {
+   "district": 53,
+   "name": "Jason Powell",
+   "party": "D"
+  },
+  {
+   "district": 54,
+   "name": "Vincent Dixie",
+   "party": "D"
+  },
+  {
+   "district": 55,
+   "name": "John Ray Clemmons",
+   "party": "D"
+  },
+  {
+   "district": 56,
+   "name": "Bob Freeman",
+   "party": "D"
+  },
+  {
+   "district": 57,
+   "name": "Susan M. Lynn",
+   "party": "R"
+  },
+  {
+   "district": 58,
+   "name": "Harold Love Jr.",
+   "party": "D"
+  },
+  {
+   "district": 59,
+   "name": "Mark Proctor",
+   "party": "D"
+  },
+  {
+   "district": 60,
+   "name": "Shaundelle Brooks",
+   "party": "D"
+  },
+  {
+   "district": 61,
+   "name": "Gino Bulso",
+   "party": "R"
+  },
+  {
+   "district": 62,
+   "name": "Pat Marsh",
+   "party": "R"
+  },
+  {
+   "district": 63,
+   "name": "Jake McCalmon",
+   "party": "R"
+  },
+  {
+   "district": 64,
+   "name": "Scott Cepicky",
+   "party": "R"
+  },
+  {
+   "district": 65,
+   "name": "Lee Reeves",
+   "party": "R"
+  },
+  {
+   "district": 66,
+   "name": "Sabi \"Doc\" Kumar",
+   "party": "R"
+  },
+  {
+   "district": 67,
+   "name": "Ronnie Glynn",
+   "party": "D"
+  },
+  {
+   "district": 68,
+   "name": "Aron Maberry",
+   "party": "R"
+  },
+  {
+   "district": 69,
+   "name": "Jody Barrett",
+   "party": "R"
+  },
+  {
+   "district": 70,
+   "name": "Clay Doggett",
+   "party": "R"
+  },
+  {
+   "district": 71,
+   "name": "Kip Capley",
+   "party": "R"
+  },
+  {
+   "district": 72,
+   "name": "Kirk Haston",
+   "party": "R"
+  },
+  {
+   "district": 73,
+   "name": "Chris Todd",
+   "party": "R"
+  },
+  {
+   "district": 74,
+   "name": "Jay Reedy",
+   "party": "R"
+  },
+  {
+   "district": 75,
+   "name": "Allie Phillips",
+   "party": "D"
+  },
+  {
+   "district": 76,
+   "name": "Tandy Darby",
+   "party": "R"
+  },
+  {
+   "district": 77,
+   "name": "Rusty Grills",
+   "party": "R"
+  },
+  {
+   "district": 78,
+   "name": "Perry Keenan",
+   "party": "R"
+  },
+  {
+   "district": 79,
+   "name": "Brock Martin",
+   "party": "R"
+  },
+  {
+   "district": 80,
+   "name": "Andrea Bond Johnson",
+   "party": "D"
+  },
+  {
+   "district": 81,
+   "name": "Brett Giannini",
+   "party": "R"
+  },
+  {
+   "district": 82,
+   "name": "Chris Hurt",
+   "party": "R"
+  },
+  {
+   "district": 83,
+   "name": "Mark White",
+   "party": "R"
+  },
+  {
+   "district": 84,
+   "name": "Matthew Szalaj",
+   "party": "D"
+  },
+  {
+   "district": 85,
+   "name": "Jesse Chism",
+   "party": "D"
+  },
+  {
+   "district": 86,
+   "name": "Justin J. Pearson",
+   "party": "D"
+  },
+  {
+   "district": 87,
+   "name": "Karen Camper",
+   "party": "D"
+  },
+  {
+   "district": 88,
+   "name": "Larry J. Miller",
+   "party": "D"
+  },
+  {
+   "district": 89,
+   "name": "Justin Lafferty",
+   "party": "R"
+  },
+  {
+   "district": 90,
+   "name": "Gloria Johnson",
+   "party": "D"
+  },
+  {
+   "district": 91,
+   "name": "Torrey Harris",
+   "party": "D"
+  },
+  {
+   "district": 92,
+   "name": "Todd Warner",
+   "party": "R"
+  },
+  {
+   "district": 93,
+   "name": "John Bradley",
+   "party": "D"
+  },
+  {
+   "district": 94,
+   "name": "Ron Gant",
+   "party": "R"
+  },
+  {
+   "district": 95,
+   "name": "Kevin Vaughan",
+   "party": "R"
+  },
+  {
+   "district": 96,
+   "name": "Telisa Franklin",
+   "party": "D"
+  },
+  {
+   "district": 97,
+   "name": "Jesse Huseth",
+   "party": "D"
+  },
+  {
+   "district": 98,
+   "name": "Antonio Parkinson",
+   "party": "D"
+  },
+  {
+   "district": 99,
+   "name": "Tom Leatherwood",
+   "party": "R"
+  }
+ ],
+ "caveat": "Official Senate directory lists 34 names because outgoing Lt. Gov. Randy McNally (no district shown) appears alongside incoming District 5 senator Jimmy Matlock; counting one senator per district gives 33 (27R-6D), matching the official composition page. Brent Taylor (District 31) also won U.S. House District 9 and is expected to resign the state seat; interim appointment/special election pending, so District 31 is shown as elected, not yet vacant."
+}

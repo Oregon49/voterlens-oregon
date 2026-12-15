@@ -1,0 +1,485 @@
+{
+ "state": "Tennessee",
+ "preview": true,
+ "built": "2026-12-14",
+ "county_count": 95,
+ "population_source": "2020 Census (PL 94-171)",
+ "state_population_2020": 6910840,
+ "counties": [
+  {
+   "name": "Anderson",
+   "seat": "Clinton",
+   "population_2020": 77123
+  },
+  {
+   "name": "Bedford",
+   "seat": "Shelbyville",
+   "population_2020": 50237
+  },
+  {
+   "name": "Benton",
+   "seat": "Camden",
+   "population_2020": 15864
+  },
+  {
+   "name": "Bledsoe",
+   "seat": "Pikeville",
+   "population_2020": 14913
+  },
+  {
+   "name": "Blount",
+   "seat": "Maryville",
+   "population_2020": 135280
+  },
+  {
+   "name": "Bradley",
+   "seat": "Cleveland",
+   "population_2020": 108620
+  },
+  {
+   "name": "Campbell",
+   "seat": "Jacksboro",
+   "population_2020": 39272
+  },
+  {
+   "name": "Cannon",
+   "seat": "Woodbury",
+   "population_2020": 14506
+  },
+  {
+   "name": "Carroll",
+   "seat": "Huntingdon",
+   "population_2020": 28440
+  },
+  {
+   "name": "Carter",
+   "seat": "Elizabethton",
+   "population_2020": 56356
+  },
+  {
+   "name": "Cheatham",
+   "seat": "Ashland City",
+   "population_2020": 41072
+  },
+  {
+   "name": "Chester",
+   "seat": "Henderson",
+   "population_2020": 17341
+  },
+  {
+   "name": "Claiborne",
+   "seat": "Tazewell",
+   "population_2020": 32043
+  },
+  {
+   "name": "Clay",
+   "seat": "Celina",
+   "population_2020": 7581
+  },
+  {
+   "name": "Cocke",
+   "seat": "Newport",
+   "population_2020": 35999
+  },
+  {
+   "name": "Coffee",
+   "seat": "Manchester",
+   "population_2020": 57889
+  },
+  {
+   "name": "Crockett",
+   "seat": "Alamo",
+   "population_2020": 13911
+  },
+  {
+   "name": "Cumberland",
+   "seat": "Crossville",
+   "population_2020": 61145
+  },
+  {
+   "name": "Davidson",
+   "seat": "Nashville",
+   "population_2020": 715884
+  },
+  {
+   "name": "Decatur",
+   "seat": "Decaturville",
+   "population_2020": 11435
+  },
+  {
+   "name": "DeKalb",
+   "seat": "Smithville",
+   "population_2020": 20080
+  },
+  {
+   "name": "Dickson",
+   "seat": "Charlotte",
+   "population_2020": 54315
+  },
+  {
+   "name": "Dyer",
+   "seat": "Dyersburg",
+   "population_2020": 36801
+  },
+  {
+   "name": "Fayette",
+   "seat": "Somerville",
+   "population_2020": 41990
+  },
+  {
+   "name": "Fentress",
+   "seat": "Jamestown",
+   "population_2020": 18489
+  },
+  {
+   "name": "Franklin",
+   "seat": "Winchester",
+   "population_2020": 42774
+  },
+  {
+   "name": "Gibson",
+   "seat": "Trenton",
+   "population_2020": 50429
+  },
+  {
+   "name": "Giles",
+   "seat": "Pulaski",
+   "population_2020": 30346
+  },
+  {
+   "name": "Grainger",
+   "seat": "Rutledge",
+   "population_2020": 23527
+  },
+  {
+   "name": "Greene",
+   "seat": "Greeneville",
+   "population_2020": 70152
+  },
+  {
+   "name": "Grundy",
+   "seat": "Altamont",
+   "population_2020": 13529
+  },
+  {
+   "name": "Hamblen",
+   "seat": "Morristown",
+   "population_2020": 64499
+  },
+  {
+   "name": "Hamilton",
+   "seat": "Chattanooga",
+   "population_2020": 366207
+  },
+  {
+   "name": "Hancock",
+   "seat": "Sneedville",
+   "population_2020": 6662
+  },
+  {
+   "name": "Hardeman",
+   "seat": "Bolivar",
+   "population_2020": 25462
+  },
+  {
+   "name": "Hardin",
+   "seat": "Savannah",
+   "population_2020": 26831
+  },
+  {
+   "name": "Hawkins",
+   "seat": "Rogersville",
+   "population_2020": 56721
+  },
+  {
+   "name": "Haywood",
+   "seat": "Brownsville",
+   "population_2020": 17864
+  },
+  {
+   "name": "Henderson",
+   "seat": "Lexington",
+   "population_2020": 27842
+  },
+  {
+   "name": "Henry",
+   "seat": "Paris",
+   "population_2020": 32199
+  },
+  {
+   "name": "Hickman",
+   "seat": "Centerville",
+   "population_2020": 24925
+  },
+  {
+   "name": "Houston",
+   "seat": "Erin",
+   "population_2020": 8283
+  },
+  {
+   "name": "Humphreys",
+   "seat": "Waverly",
+   "population_2020": 18990
+  },
+  {
+   "name": "Jackson",
+   "seat": "Gainesboro",
+   "population_2020": 11617
+  },
+  {
+   "name": "Jefferson",
+   "seat": "Dandridge",
+   "population_2020": 54683
+  },
+  {
+   "name": "Johnson",
+   "seat": "Mountain City",
+   "population_2020": 17948
+  },
+  {
+   "name": "Knox",
+   "seat": "Knoxville",
+   "population_2020": 478971
+  },
+  {
+   "name": "Lake",
+   "seat": "Tiptonville",
+   "population_2020": 7005
+  },
+  {
+   "name": "Lauderdale",
+   "seat": "Ripley",
+   "population_2020": 25143
+  },
+  {
+   "name": "Lawrence",
+   "seat": "Lawrenceburg",
+   "population_2020": 44159
+  },
+  {
+   "name": "Lewis",
+   "seat": "Hohenwald",
+   "population_2020": 12582
+  },
+  {
+   "name": "Lincoln",
+   "seat": "Fayetteville",
+   "population_2020": 35319
+  },
+  {
+   "name": "Loudon",
+   "seat": "Loudon",
+   "population_2020": 54886
+  },
+  {
+   "name": "Macon",
+   "seat": "Lafayette",
+   "population_2020": 25216
+  },
+  {
+   "name": "Madison",
+   "seat": "Jackson",
+   "population_2020": 98823
+  },
+  {
+   "name": "Marion",
+   "seat": "Jasper",
+   "population_2020": 28837
+  },
+  {
+   "name": "Marshall",
+   "seat": "Lewisburg",
+   "population_2020": 34318
+  },
+  {
+   "name": "Maury",
+   "seat": "Columbia",
+   "population_2020": 100974
+  },
+  {
+   "name": "McMinn",
+   "seat": "Athens",
+   "population_2020": 53276
+  },
+  {
+   "name": "McNairy",
+   "seat": "Selmer",
+   "population_2020": 25866
+  },
+  {
+   "name": "Meigs",
+   "seat": "Decatur",
+   "population_2020": 12758
+  },
+  {
+   "name": "Monroe",
+   "seat": "Madisonville",
+   "population_2020": 46250
+  },
+  {
+   "name": "Montgomery",
+   "seat": "Clarksville",
+   "population_2020": 220069
+  },
+  {
+   "name": "Moore",
+   "seat": "Lynchburg",
+   "population_2020": 6461
+  },
+  {
+   "name": "Morgan",
+   "seat": "Wartburg",
+   "population_2020": 21035
+  },
+  {
+   "name": "Obion",
+   "seat": "Union City",
+   "population_2020": 30787
+  },
+  {
+   "name": "Overton",
+   "seat": "Livingston",
+   "population_2020": 22511
+  },
+  {
+   "name": "Perry",
+   "seat": "Linden",
+   "population_2020": 8366
+  },
+  {
+   "name": "Pickett",
+   "seat": "Byrdstown",
+   "population_2020": 5001
+  },
+  {
+   "name": "Polk",
+   "seat": "Benton",
+   "population_2020": 17544
+  },
+  {
+   "name": "Putnam",
+   "seat": "Cookeville",
+   "population_2020": 79854
+  },
+  {
+   "name": "Rhea",
+   "seat": "Dayton",
+   "population_2020": 32870
+  },
+  {
+   "name": "Roane",
+   "seat": "Kingston",
+   "population_2020": 53404
+  },
+  {
+   "name": "Robertson",
+   "seat": "Springfield",
+   "population_2020": 72803
+  },
+  {
+   "name": "Rutherford",
+   "seat": "Murfreesboro",
+   "population_2020": 341486
+  },
+  {
+   "name": "Scott",
+   "seat": "Huntsville",
+   "population_2020": 21850
+  },
+  {
+   "name": "Sequatchie",
+   "seat": "Dunlap",
+   "population_2020": 15826
+  },
+  {
+   "name": "Sevier",
+   "seat": "Sevierville",
+   "population_2020": 98380
+  },
+  {
+   "name": "Shelby",
+   "seat": "Memphis",
+   "population_2020": 929744
+  },
+  {
+   "name": "Smith",
+   "seat": "Carthage",
+   "population_2020": 19904
+  },
+  {
+   "name": "Stewart",
+   "seat": "Dover",
+   "population_2020": 13657
+  },
+  {
+   "name": "Sullivan",
+   "seat": "Blountville",
+   "population_2020": 158163
+  },
+  {
+   "name": "Sumner",
+   "seat": "Gallatin",
+   "population_2020": 196281
+  },
+  {
+   "name": "Tipton",
+   "seat": "Covington",
+   "population_2020": 60970
+  },
+  {
+   "name": "Trousdale",
+   "seat": "Hartsville",
+   "population_2020": 11615
+  },
+  {
+   "name": "Unicoi",
+   "seat": "Erwin",
+   "population_2020": 17928
+  },
+  {
+   "name": "Union",
+   "seat": "Maynardville",
+   "population_2020": 19802
+  },
+  {
+   "name": "Van Buren",
+   "seat": "Spencer",
+   "population_2020": 6168
+  },
+  {
+   "name": "Warren",
+   "seat": "McMinnville",
+   "population_2020": 40953
+  },
+  {
+   "name": "Washington",
+   "seat": "Jonesborough",
+   "population_2020": 133001
+  },
+  {
+   "name": "Wayne",
+   "seat": "Waynesboro",
+   "population_2020": 16232
+  },
+  {
+   "name": "Weakley",
+   "seat": "Dresden",
+   "population_2020": 32902
+  },
+  {
+   "name": "White",
+   "seat": "Sparta",
+   "population_2020": 27351
+  },
+  {
+   "name": "Williamson",
+   "seat": "Franklin",
+   "population_2020": 247726
+  },
+  {
+   "name": "Wilson",
+   "seat": "Lebanon",
+   "population_2020": 147737
+  }
+ ]
+}
