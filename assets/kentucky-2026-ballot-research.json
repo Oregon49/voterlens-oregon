@@ -1,0 +1,120 @@
+{
+ "state": "Kentucky",
+ "election": "2026-11-03",
+ "built": "2026-12-14",
+ "status": "preview, not live",
+ "certification": {
+  "state_board_deadline_and_meeting": "2026-11-23",
+  "note": "Kentucky State Board of Elections met Nov 23, 2026 and voted to certify after small post-election adjustments (reported); signed certification document not visually confirmed - publish gate. Official results listing totals used here; some mirrors differ by 1 vote and still label counts unofficial."
+ },
+ "governor": {
+  "election_2026": null,
+  "incumbent": "Andy Beshear (D)",
+  "next_election": 2027,
+  "note": "No governor or other statewide executive office was on the 2026 ballot; Kentucky's seven statewide officers are next elected in 2027."
+ },
+ "us_senate": {
+  "seat_up": true,
+  "incumbent_retiring": "Mitch McConnell (R)",
+  "winner": "Andy Barr (R)",
+  "votes": 784869,
+  "share_pct": 55.0,
+  "runner_up": "Charles Booker (D)",
+  "runner_up_votes": 612357,
+  "runner_up_share_pct": 42.9,
+  "other": "Christopher Campbell (Kentucky Party) 29,892 (2.1%)",
+  "other_senator": "Rand Paul (R), not up in 2026, next contested 2028"
+ },
+ "us_house": [
+  {
+   "district": 1,
+   "winner": "James Comer (R, incumbent)",
+   "votes": 154910,
+   "share_pct": 67.6,
+   "runner_up": "John \"Drew\" Williams (D)",
+   "runner_up_votes": 74260
+  },
+  {
+   "district": 2,
+   "winner": "Brett Guthrie (R, incumbent)",
+   "votes": 145139,
+   "share_pct": 62.8,
+   "runner_up": "Megan Wingfield (D)",
+   "runner_up_votes": 81112
+  },
+  {
+   "district": 3,
+   "winner": "Morgan McGarvey (D, incumbent)",
+   "votes": 174781,
+   "share_pct": 70.3,
+   "runner_up": "Maria Teresa Rodriguez (R)",
+   "runner_up_votes": 73719
+  },
+  {
+   "district": 4,
+   "winner": "Ed Gallrein (R)",
+   "votes": 137623,
+   "share_pct": 54.2,
+   "runner_up": "Melissa Claire Strange (D)",
+   "runner_up_votes": 103713,
+   "note": "Thomas Massie (R) lost renomination in the primary."
+  },
+  {
+   "district": 5,
+   "winner": "Hal Rogers (R, incumbent)",
+   "votes": 139808,
+   "share_pct": 71.2,
+   "runner_up": "Ned Pillersdorf (D)",
+   "runner_up_votes": 49805
+  },
+  {
+   "district": 6,
+   "winner": "Zach Dembo (D)",
+   "votes": 138777,
+   "share_pct": 52.7,
+   "runner_up": "Ralph Alvarado (R)",
+   "runner_up_votes": 114030,
+   "note": "Flip R to D; open seat vacated by Andy Barr's Senate run."
+  }
+ ],
+ "measures": [
+  {
+   "name": "Constitutional Amendment 1",
+   "subject": "Limit governor's pardon/commutation power near a gubernatorial election (Section 77; Senate Bill 10, 2026)",
+   "yes": 896220,
+   "no": 371660,
+   "yes_share_pct": 70.7,
+   "result": "approved"
+  }
+ ],
+ "legislature": {
+  "senate": "30 Republican, 8 Democratic (was 32-6); 19 of 38 seats on the 2026 ballot",
+  "house": "74 Republican, 26 Democratic (was 80-20); all 100 seats on the 2026 ballot",
+  "convenes": "2027-01-05",
+  "party_flips": [
+   "Senate 6 Christian Furman (D) over Lindsey Tichenor (R)",
+   "Senate 36 Sarah Cole McIntosh (D) over Julie Raque Adams (R)",
+   "House 28, 29, 31, 33, 39, 48, 65 R to D",
+   "House 95 Tanner Hesterberg (R) over Ashley Laferty (D), D to R"
+  ]
+ },
+ "judicial": {
+  "supreme_court": "District 3: Chief Justice Debra Hembree Lambert re-elected unopposed (only Supreme Court district up in 2026).",
+  "court_of_appeals_special_elections": [
+   "3rd Appellate District, Division 2: Greg Lay, unopposed; sworn in Nov 23, 2026, term through 2030 (Kentucky Court of Justice).",
+   "5th Appellate District, Division 1: Lucy Ferguson VanMeter elected (58.6% in unofficial tally) over appointed incumbent Will Moynahan."
+  ],
+  "district_court": "All District Court judgeships were on the 2026 ballot (four-year terms, nonpartisan); district-by-district winners not compiled in this preview."
+ },
+ "discrepancies_flagged": [
+  "Amendment 1 totals: official listing/Wikipedia/GSM 896,220-371,660 (70.69%) vs Ballotpedia mirror 896,391-371,812 (70.68%, Nov 9, 95% precincts). Preview uses the official listing.",
+  "U.S. Senate totals differ by 1-2 votes between election-night, official-listing and later mirrors (Barr 784,867 / 784,869 / 784,870). Winner and shares unaffected.",
+  "House District 5 share is 71.2% of all votes; a two-candidate-only share (73.7%) appears in one summary. Preview uses share of all votes.",
+  "Certification status wording differs by source after the Nov 23 State Board meeting; signed certification not visually confirmed."
+ ],
+ "not_compiled": [
+  "County and local offices and questions",
+  "District Court and Circuit Court district-by-district winners",
+  "Candidate grades (none exist yet)"
+ ]
+}
