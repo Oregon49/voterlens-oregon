@@ -13,6 +13,28 @@
   var memoryToken="vl-session-"+randomId();
   var sessionId="vls-"+randomId();
   var tokenState=getTokenState(isAdminRequest);
+  var refIdentity=getReferralIdentity();
+  function shortCode(){var alphabet="ABCDEFGHJKMNPQRSTUVWXYZ23456789",out="";try{var b=new Uint8Array(6);crypto.getRandomValues(b);for(var i=0;i<6;i++)out+=alphabet[b[i]%alphabet.length]}catch(e){for(var j=0;j<6;j++)out+=alphabet[Math.floor(Math.random()*alphabet.length)]}return out}
+  function getReferralIdentity(){
+    var incomingRef=(params.get("ref")||"").slice(0,40);
+    var legacyParent=orgTag||(viaChain.length?viaChain[viaChain.length-1]:"");
+    var code="",parent="",name="",minted=false;
+    try{
+      code=localStorage.getItem("vl-ref-code")||"";
+      parent=localStorage.getItem("vl-ref-parent")||"";
+      name=localStorage.getItem("vl-ref-name")||"";
+      if(!code){
+        code=shortCode();minted=true;
+        parent=incomingRef||legacyParent||"fresh-start";
+        localStorage.setItem("vl-ref-code",code);
+        localStorage.setItem("vl-ref-parent",parent);
+      }else if(!parent&&(incomingRef||legacyParent)){
+        parent=incomingRef||legacyParent;
+        localStorage.setItem("vl-ref-parent",parent);
+      }
+    }catch(e){ if(!code){code=shortCode();minted=true;parent=incomingRef||legacyParent||"fresh-start"} }
+    return{code:code,parent:parent||"fresh-start",name:name,minted:minted,incomingRef:incomingRef};
+  }
   var state={zip:"",city:"",district:"",races:[],quizCompleted:false,outcome:"",shareOuts:0,votingMethod:getSessionMethod(),returnCount:tokenState.returnCount};
   var zipCities={"97402":"Eugene","97355":"Lebanon","97424":"Cottage Grove","97321":"Albany","97322":"Albany","97301":"Salem","97302":"Salem","97303":"Salem","97304":"Salem","97305":"Salem","97306":"Salem","97317":"Salem","97071":"Woodburn","97122":"Hebo","97501":"Medford","97504":"Medford","97026":"Gervais","97103":"Knappa","97058":"The Dalles","38671":"Southaven","84041":"Layton","84040":"Layton","84770":"St. George","84771":"St. George","84790":"St. George","97019":"Corbett","97024":"Fairview","97030":"Gresham","97060":"Troutdale","97080":"Gresham","97201":"Portland","97202":"Portland","97203":"Portland","97204":"Portland","97205":"Portland","97206":"Portland","97209":"Portland","97210":"Portland","97211":"Portland","97212":"Portland","97213":"Portland","97214":"Portland","97215":"Portland","97216":"Portland","97217":"Portland","97218":"Portland","97219":"Portland","97220":"Portland","97221":"Portland","97227":"Portland","97230":"Portland","97231":"Portland","97232":"Portland","97233":"Portland","97236":"Portland","97239":"Portland","97266":"Portland","97003":"Beaverton","97005":"Beaverton","97006":"Beaverton","97007":"Beaverton","97008":"Beaverton","97062":"Tualatin","97078":"Beaverton","97106":"Banks","97109":"Buxton","97113":"Cornelius","97116":"Forest Grove","97117":"Gales Creek","97119":"Gaston","97123":"Hillsboro","97124":"Hillsboro","97129":"Rock Creek","97133":"North Plains","97140":"Sherwood","97223":"Tigard","97224":"Tigard","97225":"Cedar Mill","97229":"Bethany","97015":"Clackamas","97034":"Lake Oswego","97035":"Lake Oswego","97045":"Oregon City","97068":"West Linn","97070":"Wilsonville","97086":"Happy Valley","97128":"McMinnville · Yamhill County","97132":"Newberg · Yamhill County","97410":"Azalea","97416":"Camas Valley","97417":"Canyonville","97426":"Curtin","97429":"Days Creek","97432":"Dillard","97435":"Drain","97436":"Elkton","97441":"Gardiner","97442":"Glendale","97443":"Glide","97447":"Idleyld Park","97455":"Milo","97457":"Myrtle Creek","97462":"Oakland","97467":"Reedsport","97469":"Riddle","97470":"Roseburg","97471":"Roseburg","97473":"Scottsburg","97477":"Springfield","97478":"Springfield","97479":"Sutherlin","97481":"Tenmile","97484":"Tiller","97486":"Umpqua","97494":"Wilbur","97495":"Winchester","97496":"Winston","97497":"Wolf Creek · Josephine County","97499":"Yoncalla","97520":"Ashland · Jackson County","97523":"Cave Junction · Josephine County","97526":"Grants Pass · Josephine County","97527":"Grants Pass · Josephine County","97528":"Grants Pass (PO Box) · Josephine County","97531":"Kerby · Josephine County","97532":"Merlin · Josephine County","97533":"Murphy · Josephine County","97534":"O'Brien · Josephine County","97538":"Selma · Josephine County","97543":"Wilderville · Josephine County","97544":"Williams · Josephine County","97601":"Klamath Falls","97602":"Klamath Falls","97603":"Klamath Falls","97621":"Beatty","97622":"Bly","97623":"Bonanza","97624":"Chiloquin","97625":"Dairy","97626":"Fort Klamath","97627":"Keno","97632":"Malin","97633":"Merrill","97634":"Midland","97639":"Sprague River","97701":"Bend","97702":"Bend","97703":"Bend","97707":"Sunriver","97731":"Chemult","97733":"Crescent","97737":"Gilchrist","97739":"La Pine","97756":"Redmond"};
 
@@ -20,7 +42,7 @@
   function getTokenState(adminMode){var key="voterlens-anon-token",visitsKey="voterlens-anon-visits";try{var test="__vl_storage_test__";localStorage.setItem(test,"1");localStorage.removeItem(test);var token=localStorage.getItem(key);if(!token){token="vl-"+randomId();localStorage.setItem(key,token)}var visits=parseInt(localStorage.getItem(visitsKey)||"0",10);if(!adminMode){visits++;localStorage.setItem(visitsKey,String(visits))}return{token:token,persistence:"persistent",returnCount:visits,sessionStorage:false,scope:"persistent"}}catch(err){try{var sessionKey="voterlens-session-token",sessionVisitsKey="voterlens-session-visits",sessionToken=sessionStorage.getItem(sessionKey);if(!sessionToken){sessionToken="vlsession-"+randomId();sessionStorage.setItem(sessionKey,sessionToken)}var sessionVisits=parseInt(sessionStorage.getItem(sessionVisitsKey)||"0",10);if(!adminMode){sessionVisits++;sessionStorage.setItem(sessionVisitsKey,String(sessionVisits))}return{token:sessionToken,persistence:"session",returnCount:sessionVisits,sessionStorage:true,scope:"tab"}}catch(sessionErr){return{token:memoryToken,persistence:"session",returnCount:adminMode?0:1,sessionStorage:false,scope:"memory"}}}}
   function getSessionMethod(){try{return sessionStorage.getItem("voterlens-voting-method")||"unanswered"}catch(err){return"unanswered"}}
   function setSessionMethod(method){try{sessionStorage.setItem("voterlens-voting-method",method)}catch(err){}}
-  function payload(type,detail,attribution){var eventDepth=attribution?attribution.depth:incomingShareDepth,eventSource=attribution?attribution.src:(orgTag||sourceTag),eventVia=attribution?attribution.via:viaChain,eventDetail={session_id:sessionId,share_depth:eventDepth,races_viewed:state.races.slice(),quiz_completed:state.quizCompleted,quiz_outcome_bucket:state.outcome,share_outs:state.shareOuts,token_persistence:tokenState.persistence,token_scope:tokenState.scope,return_visit_count:state.returnCount,voting_method:state.votingMethod};if(orgTag)eventDetail.org_tag=orgTag;if(detail&&typeof detail==="object"&&!Array.isArray(detail)){Object.keys(detail).forEach(function(key){eventDetail[key]=detail[key]})}return{timestamp:new Date().toISOString(),device_token:String(tokenState.token||""),src_tag:String(eventSource||"direct"),via_chain:eventVia.join(">"),zip:String(state.zip||""),city:String(state.city||""),district:String(state.district||""),event_type:String(type||""),detail:eventDetail}}
+  function payload(type,detail,attribution){var eventDepth=attribution?attribution.depth:incomingShareDepth,eventSource=attribution?attribution.src:(orgTag||sourceTag),eventVia=attribution?attribution.via:viaChain,eventDetail={session_id:sessionId,share_depth:eventDepth,races_viewed:state.races.slice(),quiz_completed:state.quizCompleted,quiz_outcome_bucket:state.outcome,share_outs:state.shareOuts,token_persistence:tokenState.persistence,token_scope:tokenState.scope,return_visit_count:state.returnCount,voting_method:state.votingMethod,ref_code:refIdentity.code,ref_parent:refIdentity.parent,ref_name:refIdentity.name||"",ref_minted:!!refIdentity.minted};if(orgTag)eventDetail.org_tag=orgTag;if(detail&&typeof detail==="object"&&!Array.isArray(detail)){Object.keys(detail).forEach(function(key){eventDetail[key]=detail[key]})}return{timestamp:new Date().toISOString(),device_token:String(tokenState.token||""),src_tag:String(eventSource||"direct"),via_chain:eventVia.join(">"),zip:String(state.zip||""),city:String(state.city||""),district:String(state.district||""),event_type:String(type||""),detail:eventDetail}}
   function beaconFallback(body){
     try{
       if(navigator.sendBeacon){
@@ -51,14 +73,37 @@
   function setGeo(zip,city,district){if(zip)state.zip=zip;if(city)state.city=city;if(district)state.district=district;post("geo_selected",{})}
   function deriveDistrict(button){if(button.dataset.ward)return"Lebanon Ward "+button.dataset.ward;if(button.dataset.albanyArea)return"Albany Ward "+(button.dataset.albanyArea==="north"?"1 North":button.dataset.albanyArea);if(button.dataset.cottageScope)return button.dataset.cottageScope==="city"?"Cottage Grove city":"Lane County unincorporated";return""}
   function uniquePush(array,value){if(value&&array.indexOf(value)===-1)array.push(value)}
-  function shareAttribution(){var chain=viaChain.slice();chain.push(String(tokenState.token||memoryToken).slice(0,100));return{src:orgTag||sourceTag||"direct",via:chain,depth:incomingShareDepth+1}}
-  function makeShareUrl(){var attribution=shareAttribution(),url=SITE_BASE_URL+"?src="+encodeURIComponent(attribution.src)+"&depth="+attribution.depth+"&via="+encodeURIComponent(attribution.via.join(">"));if(orgTag)url+="&org="+encodeURIComponent(orgTag);var views=["ballot","grades","votes","match","measures","method","feedback"],view=params.get("view")||"",zip=params.get("zip")||"";if(views.indexOf(view)<0){var tab=document.querySelector('.tab[aria-selected="true"]');view=tab&&tab.dataset.view?tab.dataset.view:""}if(!/^\d{5}$/.test(zip)){var inp=document.getElementById("zip-code");zip=inp&&/^\d{5}$/.test(inp.value.trim())?inp.value.trim():""}if(view)url+="&view="+encodeURIComponent(view);if(zip)url+="&zip="+encodeURIComponent(zip);return url}
+  function shareAttribution(){var chain=viaChain.slice();chain.push(refIdentity.code);return{src:orgTag||sourceTag||"direct",via:chain,depth:incomingShareDepth+1}}
+  function makeShareUrl(){var attribution=shareAttribution(),url=SITE_BASE_URL+"?ref="+encodeURIComponent(refIdentity.code)+"&src="+encodeURIComponent(attribution.src)+"&depth="+attribution.depth+"&via="+encodeURIComponent(attribution.via.join(">"));if(orgTag)url+="&org="+encodeURIComponent(orgTag);var views=["ballot","grades","votes","match","measures","method","feedback"],view=params.get("view")||"",zip=params.get("zip")||"";if(views.indexOf(view)<0){var tab=document.querySelector('.tab[aria-selected="true"]');view=tab&&tab.dataset.view?tab.dataset.view:""}if(!/^\d{5}$/.test(zip)){var inp=document.getElementById("zip-code");zip=inp&&/^\d{5}$/.test(inp.value.trim())?inp.value.trim():""}if(view)url+="&view="+encodeURIComponent(view);if(zip)url+="&zip="+encodeURIComponent(zip);return url}
   function shareDetail(attribution,detail){var result={outbound_src:attribution.src,outbound_via_chain:attribution.via.join(">"),outbound_share_depth:attribution.depth};if(detail)Object.keys(detail).forEach(function(key){result[key]=detail[key]});return result}
   function copyShare(node){var attribution=shareAttribution(),url=makeShareUrl();state.shareOuts++;post("share_generated",shareDetail(attribution,{url_tagged:true,entry_point:"link"}),attribution);node.textContent=url;function copyStatus(copied){post("share_copy_status",shareDetail(attribution,{copied:copied,entry_point:"link"}),attribution);if(copied)node.setAttribute("title","Tagged share link copied")}
     if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(url).then(function(){copyStatus(true)},function(){copyStatus(false)})}else{var t=document.createElement("textarea");t.value=url;t.style.position="fixed";t.style.opacity="0";document.body.appendChild(t);t.select();var copied=false;try{copied=document.execCommand("copy")}catch(err){}document.body.removeChild(t);copyStatus(!!copied)}}
   function recordShare(entry,method){var attribution=shareAttribution();state.shareOuts++;post("share_generated",shareDetail(attribution,{url_tagged:true,entry_point:String(entry||"unknown"),share_method:String(method||"unknown")}),attribution)}
-  window.VOTERLENS_ANALYTICS={makeShareUrl:makeShareUrl,recordShare:recordShare,recordEvent:function(type,detail){post(String(type||""),detail||{})},recordPrompt:function(context){post("share_prompt_shown",{prompt_context:String(context||"unknown")})},recordCopyStatus:function(copied,entry){var attribution=shareAttribution();post("share_copy_status",shareDetail(attribution,{copied:!!copied,entry_point:String(entry||"unknown")}),attribution)}};
+  window.VOTERLENS_ANALYTICS={referral:refIdentity,setReferralName:function(n){refIdentity.name=String(n||"").trim().slice(0,40);try{localStorage.setItem("vl-ref-name",refIdentity.name)}catch(e){}post("referral_name_set",{});return refIdentity.name},makeShareUrl:makeShareUrl,recordShare:recordShare,recordEvent:function(type,detail){post(String(type||""),detail||{})},recordPrompt:function(context){post("share_prompt_shown",{prompt_context:String(context||"unknown")})},recordCopyStatus:function(copied,entry){var attribution=shareAttribution();post("share_copy_status",shareDetail(attribution,{copied:!!copied,entry_point:String(entry||"unknown")}),attribution)}};
 
+  function renderReferralPanel(){
+    if(document.getElementById("vl-referral-panel"))return;
+    var footer=document.querySelector(".site-footer");
+    var panel=document.createElement("section");
+    panel.id="vl-referral-panel";
+    panel.setAttribute("aria-label","Your VoterLens share code");
+    panel.style.cssText="max-width:640px;margin:24px auto;padding:18px;border:2px solid #888;border-radius:12px;text-align:center;font-size:1.05rem";
+    var url=makeShareUrl();
+    panel.innerHTML="<h2 style=\"margin-top:0\">Your share code: "+escapeHtml(refIdentity.code)+"</h2>"+
+      "<p>Share VoterLens with this link or QR code. When someone opens it, they get their own code under yours, so we can see how sharing spreads. No name or phone number is collected.</p>"+
+      "<div id=\"vl-ref-qr\" style=\"display:flex;justify-content:center;margin:12px 0\"></div>"+
+      "<p style=\"word-break:break-all\"><a href=\""+escapeHtml(url)+"\">"+escapeHtml(url)+"</a></p>"+
+      "<label>Optional first name for your code: <input id=\"vl-ref-name\" maxlength=\"40\" value=\""+escapeHtml(refIdentity.name||"")+"\" style=\"font-size:1rem;padding:6px\"></label> "+
+      "<button type=\"button\" id=\"vl-ref-save\" style=\"font-size:1rem;padding:8px 14px\">Save name</button> "+
+      "<button type=\"button\" data-share-action data-share-entry=\"referral-panel\" style=\"font-size:1rem;padding:8px 14px\">Share VoterLens</button>"+
+      "<p id=\"vl-ref-status\" role=\"status\"></p>";
+    if(footer&&footer.parentNode)footer.parentNode.insertBefore(panel,footer);else document.body.appendChild(panel);
+    try{if(window.QRCode)new QRCode(document.getElementById("vl-ref-qr"),{text:url,width:180,height:180})}catch(e){}
+    document.getElementById("vl-ref-save").addEventListener("click",function(){
+      var n=window.VOTERLENS_ANALYTICS.setReferralName(document.getElementById("vl-ref-name").value);
+      document.getElementById("vl-ref-status").textContent=n?("Saved. Your code "+refIdentity.code+" is labeled "+n+"."):"Name cleared. Your code stays anonymous.";
+    });
+  }
   function bindVoterAnalytics(){
     var methodBox=document.getElementById("voting-method-box");
     if(methodBox){methodBox.hidden=state.votingMethod!=="unanswered";methodBox.querySelectorAll("button[data-method]").forEach(function(button){button.addEventListener("click",function(){state.votingMethod=button.dataset.method;setSessionMethod(state.votingMethod);methodBox.hidden=true;post("voting_method_selected",{method:state.votingMethod});document.dispatchEvent(new CustomEvent("voterlens:mode-selected",{detail:{method:state.votingMethod}}))})})}
@@ -76,6 +121,8 @@
     var displayMode="browser";
     try{if(window.matchMedia&&window.matchMedia("(display-mode: standalone)").matches)displayMode="standalone";else if(window.navigator.standalone)displayMode="standalone"}catch(err){}
     post("session_started",{returning:state.returnCount>1,display_mode:displayMode});
+    if(refIdentity.minted)post("referral_minted",{});
+    renderReferralPanel();
   }
 
   var sampleEvents=makeSampleEvents(),dashboardEvents=sampleEvents,dashboardSummary=null;
@@ -127,7 +174,37 @@
     var depths={};events.forEach(function(e){var d=Number.isFinite(e.shareDepth)?e.shareDepth:e.via.length;depths[d+" hop"+(d===1?"":"s")]=(depths[d+" hop"+(d===1?"":"s")]||0)+1});renderBars("chain-bars",entriesSorted(depths),total);
     var hours=groupCounts(events,function(e){var d=new Date(e.timestamp);return d.toLocaleDateString([], {weekday:"short"})+" · "+d.toLocaleTimeString([], {hour:"numeric"})});renderBars("time-bars",entriesSorted(hours).slice(0,8),total);
     document.getElementById("engagement-copy").textContent=deep+" of "+total+" sessions viewed 3+ races or completed a quiz.";document.getElementById("share-copy").textContent=shares+" tagged share-out"+(shares===1?"":"s")+" across "+total+" sessions.";
-    renderQrTable(events);renderPenetration(events);populateOrgReport(events)
+    renderQrTable(events);renderPenetration(events);populateOrgReport(events);renderReferralTree(events)
+  }
+  function renderReferralTree(events){
+    var host=document.getElementById("chain-bars");if(!host)return;
+    var box=document.getElementById("referral-tree");
+    if(!box){box=document.createElement("div");box.id="referral-tree";host.parentNode.appendChild(box)}
+    var nodes={};
+    function node(code){if(!nodes[code])nodes[code]={code:code,name:"",parent:"",scans:0,children:{}};return nodes[code]}
+    events.forEach(function(e){
+      var code=e.refCode||(e.via&&e.via.length?e.via[e.via.length-1]:"");
+      if(!code)return;
+      var n=node(code);n.scans++;
+      if(e.refName)n.name=e.refName;
+      var parent=e.refParent||(e.via&&e.via.length>1?e.via[e.via.length-2]:"")||e.src||"fresh-start";
+      if(parent&&parent!==code)n.parent=parent;
+    });
+    Object.keys(nodes).forEach(function(c){var p=nodes[c].parent;if(p&&nodes[p])nodes[p].children[c]=nodes[c]});
+    var roots=Object.keys(nodes).filter(function(c){var p=nodes[c].parent;return !p||!nodes[p]});
+    function label(n){return escapeHtml(n.name?n.name+" ("+n.code+")":n.code)+" — "+n.scans+" scan"+(n.scans===1?"":"s")}
+    function branch(n,seen){
+      if(seen[n.code])return "";
+      seen[n.code]=true;
+      var kids=Object.keys(n.children).map(function(c){return n.children[c]}).sort(function(a,b){return b.scans-a.scans});
+      var html="<li>"+label(n);
+      if(kids.length)html+="<ul>"+kids.map(function(k){return branch(k,seen)}).join("")+"</ul>";
+      return html+"</li>";
+    }
+    if(!roots.length){box.innerHTML="<h3>Referral tree</h3><p>No referral codes in these events yet. Codes appear after visitors open the updated page.</p>";return}
+    var seen={};
+    box.innerHTML="<h3>Referral tree</h3><p>Each code was minted under the person or tag that brought that visitor. Counts are sessions in the current filter.</p><ul>"+
+      roots.map(function(c){return nodes[c]}).sort(function(a,b){return b.scans-a.scans}).map(function(n){return branch(n,seen)}).join("")+"</ul>";
   }
   function renderQrTable(events){var groups={};events.forEach(function(e){if(!groups[e.src])groups[e.src]={tag:e.src,scans:0,deep:0,shares:0,org:org(e.src)};var g=groups[e.src];g.scans++;if(e.races.length>=3||e.quiz==="Y")g.deep++;g.shares+=e.shares});var rows=Object.keys(groups).map(function(k){return groups[k]}).sort(function(a,b){return b.scans-a.scans});document.getElementById("qr-table-body").innerHTML=rows.length?rows.map(function(r){return'<tr><td data-label="QR tag"><code>'+escapeHtml(r.tag)+'</code></td><td data-label="Org">'+escapeHtml(r.org)+'</td><td data-label="Scans">'+r.scans+'</td><td data-label="Deep sessions">'+r.deep+'</td><td data-label="Shares">'+r.shares+'</td></tr>'}).join(""):'<tr><td colspan="5">No matching sample events.</td></tr>'}
   function renderPenetration(events){var uniqueByDistrict={};events.forEach(function(e){if(!uniqueByDistrict[e.district])uniqueByDistrict[e.district]=new Set();uniqueByDistrict[e.district].add(e.token)});var now=Date.now(),days=Math.max(0,Math.ceil((new Date(ELECTION_DATE)-now)/86400000)),times=events.map(function(e){return new Date(e.timestamp).getTime()}).filter(isFinite),elapsed=times.length?(now-Math.min.apply(null,times))/86400000:0,canProject=elapsed>=1&&times.length>=2;document.getElementById("penetration-body").innerHTML=registeredVoters.map(function(d,i){var reached=uniqueByDistrict[d.district]?uniqueByDistrict[d.district].size:0,p=+((reached/Math.max(d.registered,1))*100).toFixed(2),projected=canProject&&reached?Math.min(100,p+(p/elapsed)*days):null,milestone=p>=100?"100%":p>=75?"75%":p>=50?"50%":p>=25?"25%":"—";return'<tr><td data-label="District">'+escapeHtml(d.district)+'</td><td data-label="Registered"><input class="registered-input" inputmode="numeric" min="0" type="number" data-index="'+i+'" value="'+d.registered+'" aria-label="Registered voters for '+escapeHtml(d.district)+'"></td><td data-label="Unique">'+reached+'</td><td data-label="Penetration">'+p+'%</td><td data-label="Milestone">'+milestone+'</td><td data-label="Election-day projection">'+(projected===null?"Unavailable":projected.toFixed(1)+"%")+'</td></tr>'}).join("");document.getElementById("days-left").textContent=days+" days to election day"+(canProject?" · projection uses "+elapsed.toFixed(1)+" days of observed activity":" · projection needs at least one full day of activity");document.querySelectorAll(".registered-input").forEach(function(input){input.addEventListener("change",function(){registeredVoters[Number(input.dataset.index)].registered=Math.max(0,Number(input.value)||0);renderPenetration(filteredEvents())})})}
@@ -159,7 +236,8 @@
       var via=Array.isArray(r.via_chain)?r.via_chain:String(r.via_chain||"").split(">").map(function(v){return v.trim()}).filter(Boolean),g=sessions[sid];
       if(!g){g=sessions[sid]={id:sid,sessionId:sid,timestamp:r.timestamp||new Date().toISOString(),src:String(r.src_tag||r.src||"direct"),via:via,city:String(r.city||(r.geo&&r.geo.city)||""),zip:String(r.zip||(r.geo&&r.geo.zip)||""),district:String(r.district||(r.geo&&r.geo.district)||""),races:[],quiz:"N",outcome:"",shares:0,returnCount:Number(detail.return_visit_count||r.return_visit_count)||1,method:detail.voting_method||r.voting_method||"unanswered",token:token||sid,persistence:detail.token_persistence||r.token_persistence||"session",scope:detail.token_scope||r.token_scope||"memory",shareDepth:Number(detail.share_depth||r.share_depth)||via.length,installed:false,standalone:false,promptShown:false,promptAccepted:false,promptDismissed:false}}
       if(r.timestamp&&r.timestamp<g.timestamp)g.timestamp=r.timestamp;if(r.src_tag||r.src)g.src=String(r.src_tag||r.src);if(via.length)g.via=via;if(Number(detail.share_depth||r.share_depth)>g.shareDepth)g.shareDepth=Number(detail.share_depth||r.share_depth);g.city=String(r.city||(r.geo&&r.geo.city)||g.city);g.zip=String(r.zip||(r.geo&&r.geo.zip)||g.zip);g.district=String(r.district||(r.geo&&r.geo.district)||g.district);
-      var viewed=Array.isArray(detail.races_viewed)?detail.races_viewed:Array.isArray(r.races_viewed)?r.races_viewed:[];if(viewed.length>=g.races.length)g.races=viewed.slice();if(r.event_type==="pwa_installed")g.installed=true;
+      var viewed=Array.isArray(detail.races_viewed)?detail.races_viewed:Array.isArray(r.races_viewed)?r.races_viewed:[];if(viewed.length>=g.races.length)g.races=viewed.slice();if(detail.ref_code)g.refCode=String(detail.ref_code);if(detail.ref_parent)g.refParent=String(detail.ref_parent);if(detail.ref_name)g.refName=String(detail.ref_name);
+      if(r.event_type==="pwa_installed")g.installed=true;
       if(r.event_type==="pwa_prompt_available")g.promptShown=true;
       if(r.event_type==="pwa_install_accepted")g.promptAccepted=true;
       if(r.event_type==="pwa_install_dismissed")g.promptDismissed=true;
