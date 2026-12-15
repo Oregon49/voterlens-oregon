@@ -1,0 +1,776 @@
+{
+  "state": "Colorado",
+  "preview": true,
+  "certified": "2026-11-27",
+  "turnout_active_pct": 66.68,
+  "ballots_cast": 2738648,
+  "active_voters": 4106918,
+  "statewide": [
+    {
+      "office": "Governor / Lt. Governor",
+      "winner": "Phil Weiser / Lesley Dahlkemper (D)",
+      "pct": 61.13,
+      "runner_up": "Victor Marx (R) 33.21%"
+    },
+    {
+      "office": "U.S. Senate",
+      "winner": "John Hickenlooper (D)",
+      "pct": 60.5,
+      "runner_up": "Mark Baisley (R) 34.98%"
+    },
+    {
+      "office": "Attorney General",
+      "winner": "Jena Griswold (D)",
+      "pct": 59.03,
+      "runner_up": "Michael Allen (R) 40.97%"
+    },
+    {
+      "office": "Secretary of State",
+      "winner": "Amanda Gonzalez (D)",
+      "pct": 60.21,
+      "runner_up": "James Wiley (R) 36.7%"
+    },
+    {
+      "office": "State Treasurer",
+      "winner": "Jeff Bridges (D)",
+      "pct": 58.85,
+      "runner_up": "Kevin Grantham (R) 38.52%"
+    }
+  ],
+  "us_house": [
+    {
+      "district": 1,
+      "winner": "Melat Kiros (D)",
+      "pct": 78.35
+    },
+    {
+      "district": 2,
+      "winner": "Joe Neguse (D)",
+      "pct": 74.68
+    },
+    {
+      "district": 3,
+      "winner": "Jeff Hurd (R)",
+      "pct": 49.25
+    },
+    {
+      "district": 4,
+      "winner": "Eileen Laubacher (D) \u2014 flip",
+      "pct": 48.79
+    },
+    {
+      "district": 5,
+      "winner": "Jessica Killin (D) \u2014 flip",
+      "pct": 50.66
+    },
+    {
+      "district": 6,
+      "winner": "Jason Crow (D)",
+      "pct": 65.73
+    },
+    {
+      "district": 7,
+      "winner": "Brittany Pettersen (D)",
+      "pct": 60.71
+    },
+    {
+      "district": 8,
+      "winner": "Manny Rutinel (D) \u2014 flip",
+      "pct": 55.51
+    }
+  ],
+  "legislature": {
+    "senate": "24D-11R",
+    "house": "49D-16R",
+    "senate_roster": [
+      {
+        "district": 1,
+        "name": "Byron Pelton",
+        "party": "R"
+      },
+      {
+        "district": 2,
+        "name": "Lisa Frizell",
+        "party": "R"
+      },
+      {
+        "district": 3,
+        "name": "Aaron Gutierrez",
+        "party": "D"
+      },
+      {
+        "district": 4,
+        "name": "Teddy Collins",
+        "party": "R"
+      },
+      {
+        "district": 5,
+        "name": "Marc Catlin",
+        "party": "R"
+      },
+      {
+        "district": 6,
+        "name": "Cleave Simpson",
+        "party": "R"
+      },
+      {
+        "district": 7,
+        "name": "Janice Rich",
+        "party": "R"
+      },
+      {
+        "district": 8,
+        "name": "Dylan Roberts",
+        "party": "D"
+      },
+      {
+        "district": 9,
+        "name": "Terri Carver",
+        "party": "R"
+      },
+      {
+        "district": 10,
+        "name": "Larry Liston",
+        "party": "R"
+      },
+      {
+        "district": 11,
+        "name": "Tony Exum Sr",
+        "party": "D"
+      },
+      {
+        "district": 12,
+        "name": "Marc Snyder",
+        "party": "D"
+      },
+      {
+        "district": 13,
+        "name": "Scott Bright",
+        "party": "R"
+      },
+      {
+        "district": 14,
+        "name": "Cathy Kipp",
+        "party": "D"
+      },
+      {
+        "district": 15,
+        "name": "Janice Marchman",
+        "party": "D"
+      },
+      {
+        "district": 16,
+        "name": "Chris Kolker",
+        "party": "D"
+      },
+      {
+        "district": 17,
+        "name": "Katie Wallace",
+        "party": "D"
+      },
+      {
+        "district": 18,
+        "name": "Judy Amabile",
+        "party": "D"
+      },
+      {
+        "district": 19,
+        "name": "Lindsey Daugherty",
+        "party": "D"
+      },
+      {
+        "district": 20,
+        "name": "Sheila Lieder",
+        "party": "D"
+      },
+      {
+        "district": 21,
+        "name": "Adrienne Benavidez",
+        "party": "D"
+      },
+      {
+        "district": 22,
+        "name": "Monica Irasema Duran",
+        "party": "D"
+      },
+      {
+        "district": 23,
+        "name": "Barbara Kirkmeyer",
+        "party": "R"
+      },
+      {
+        "district": 24,
+        "name": "Kyle Mullica",
+        "party": "D"
+      },
+      {
+        "district": 25,
+        "name": "William Lindstedt",
+        "party": "D"
+      },
+      {
+        "district": 26,
+        "name": "Jeff Bridges",
+        "party": "D"
+      },
+      {
+        "district": 27,
+        "name": "Tom Sullivan",
+        "party": "D"
+      },
+      {
+        "district": 28,
+        "name": "Mike Weissman",
+        "party": "D"
+      },
+      {
+        "district": 29,
+        "name": "Iman Jodeh",
+        "party": "D"
+      },
+      {
+        "district": 30,
+        "name": "Kevin Leung",
+        "party": "D"
+      },
+      {
+        "district": 31,
+        "name": "Matt Ball",
+        "party": "D"
+      },
+      {
+        "district": 32,
+        "name": "Emily Sirota",
+        "party": "D"
+      },
+      {
+        "district": 33,
+        "name": "James Coleman",
+        "party": "D"
+      },
+      {
+        "district": 34,
+        "name": "Chela Garcia Irlando",
+        "party": "D"
+      },
+      {
+        "district": 35,
+        "name": "Rod Pelton",
+        "party": "R"
+      }
+    ],
+    "house_roster": [
+      {
+        "district": 1,
+        "name": "Javier Mabrey",
+        "party": "D"
+      },
+      {
+        "district": 2,
+        "name": "Scott Baldermann",
+        "party": "D"
+      },
+      {
+        "district": 3,
+        "name": "Gena Ozols",
+        "party": "D"
+      },
+      {
+        "district": 4,
+        "name": "Cecelia Espenoza",
+        "party": "D"
+      },
+      {
+        "district": 5,
+        "name": "Justine Sandoval",
+        "party": "D"
+      },
+      {
+        "district": 6,
+        "name": "Iris Halpern",
+        "party": "D"
+      },
+      {
+        "district": 7,
+        "name": "Jennifer Bacon",
+        "party": "D"
+      },
+      {
+        "district": 8,
+        "name": "Lindsay Gilchrist",
+        "party": "D"
+      },
+      {
+        "district": 9,
+        "name": "Monica VanBuskirk",
+        "party": "D"
+      },
+      {
+        "district": 10,
+        "name": "Junie Joseph",
+        "party": "D"
+      },
+      {
+        "district": 11,
+        "name": "Karen McCormick",
+        "party": "D"
+      },
+      {
+        "district": 12,
+        "name": "Kyle Brown",
+        "party": "D"
+      },
+      {
+        "district": 13,
+        "name": "Consuelo Redhorse",
+        "party": "D"
+      },
+      {
+        "district": 14,
+        "name": "Ava Flanell",
+        "party": "R"
+      },
+      {
+        "district": 15,
+        "name": "Jeff K. Livingston",
+        "party": "D"
+      },
+      {
+        "district": 16,
+        "name": "Steph Vigil",
+        "party": "D"
+      },
+      {
+        "district": 17,
+        "name": "Regina English",
+        "party": "D"
+      },
+      {
+        "district": 18,
+        "name": "Amy T Paschal",
+        "party": "D"
+      },
+      {
+        "district": 19,
+        "name": "Jillaire McMillan",
+        "party": "D"
+      },
+      {
+        "district": 20,
+        "name": "Jarvis Caldwell",
+        "party": "R"
+      },
+      {
+        "district": 21,
+        "name": "Michelle Tweed",
+        "party": "D"
+      },
+      {
+        "district": 22,
+        "name": "Ken deGraaf",
+        "party": "R"
+      },
+      {
+        "district": 23,
+        "name": "Alexis Hoffkling",
+        "party": "D"
+      },
+      {
+        "district": 24,
+        "name": "Lisa Feret",
+        "party": "D"
+      },
+      {
+        "district": 25,
+        "name": "Tammy Story",
+        "party": "D"
+      },
+      {
+        "district": 26,
+        "name": "Meghan Lukens",
+        "party": "D"
+      },
+      {
+        "district": 27,
+        "name": "Danielle Varda",
+        "party": "D"
+      },
+      {
+        "district": 28,
+        "name": "David Rein",
+        "party": "D"
+      },
+      {
+        "district": 29,
+        "name": "Lori Goldstein",
+        "party": "D"
+      },
+      {
+        "district": 30,
+        "name": "Rebekah Stewart",
+        "party": "D"
+      },
+      {
+        "district": 31,
+        "name": "Gabriel Cervantes",
+        "party": "D"
+      },
+      {
+        "district": 32,
+        "name": "Chris VanDijk",
+        "party": "D"
+      },
+      {
+        "district": 33,
+        "name": "Kenny Van Nguyen",
+        "party": "D"
+      },
+      {
+        "district": 34,
+        "name": "Jenny Willford",
+        "party": "D"
+      },
+      {
+        "district": 35,
+        "name": "Lorena Garcia",
+        "party": "D"
+      },
+      {
+        "district": 36,
+        "name": "Michael Carter",
+        "party": "D"
+      },
+      {
+        "district": 37,
+        "name": "Chad Clifford",
+        "party": "D"
+      },
+      {
+        "district": 38,
+        "name": "Gretchen Rydin",
+        "party": "D"
+      },
+      {
+        "district": 39,
+        "name": "Brandi Bradley",
+        "party": "R"
+      },
+      {
+        "district": 40,
+        "name": "Naquetta Ricks",
+        "party": "D"
+      },
+      {
+        "district": 41,
+        "name": "Jamie Jackson",
+        "party": "D"
+      },
+      {
+        "district": 42,
+        "name": "Sarah Amelia Woodson",
+        "party": "D"
+      },
+      {
+        "district": 43,
+        "name": "Robert 'Bob' Marshall",
+        "party": "D"
+      },
+      {
+        "district": 44,
+        "name": "Anthony Hartsook",
+        "party": "R"
+      },
+      {
+        "district": 45,
+        "name": "Max Brooks",
+        "party": "R"
+      },
+      {
+        "district": 46,
+        "name": "Tisha Mauro",
+        "party": "D"
+      },
+      {
+        "district": 47,
+        "name": "Ty Winter",
+        "party": "R"
+      },
+      {
+        "district": 48,
+        "name": "Carlos Barron",
+        "party": "R"
+      },
+      {
+        "district": 49,
+        "name": "Lesley Smith",
+        "party": "D"
+      },
+      {
+        "district": 50,
+        "name": "Tommy Butler",
+        "party": "D"
+      },
+      {
+        "district": 51,
+        "name": "Jacki Marsh",
+        "party": "D"
+      },
+      {
+        "district": 52,
+        "name": "Yara Zokaie",
+        "party": "D"
+      },
+      {
+        "district": 53,
+        "name": "Andy Boesenecker",
+        "party": "D"
+      },
+      {
+        "district": 54,
+        "name": "Jason Bias",
+        "party": "R"
+      },
+      {
+        "district": 55,
+        "name": "Rick Taggart",
+        "party": "R"
+      },
+      {
+        "district": 56,
+        "name": "Chris Richardson",
+        "party": "R"
+      },
+      {
+        "district": 57,
+        "name": "Elizabeth Velasco",
+        "party": "D"
+      },
+      {
+        "district": 58,
+        "name": "Larry Don Suckla",
+        "party": "R"
+      },
+      {
+        "district": 59,
+        "name": "Katie Stewart",
+        "party": "D"
+      },
+      {
+        "district": 60,
+        "name": "Matt Alexander",
+        "party": "R"
+      },
+      {
+        "district": 61,
+        "name": "Eliza Hamrick",
+        "party": "D"
+      },
+      {
+        "district": 62,
+        "name": "Matthew Martinez",
+        "party": "D"
+      },
+      {
+        "district": 63,
+        "name": "Dusty Johnson",
+        "party": "R"
+      },
+      {
+        "district": 64,
+        "name": "Scott L. Slaugh",
+        "party": "R"
+      },
+      {
+        "district": 65,
+        "name": "Lori Garcia Sander",
+        "party": "R"
+      }
+    ],
+    "caveats": [
+      "SD6 Cleave Simpson reported leaving to serve as agriculture commissioner \u2014 vacancy/appointment to confirm before publish.",
+      "SD26 Jeff Bridges elected State Treasurer \u2014 Senate vacancy/appointment to confirm before publish.",
+      "Roster names cross-checked against Polling Forecast/Open States tables dated Dec 10, 2026 (members as of Nov 14) plus leadership reporting; official 76th General Assembly roster not yet published at build time."
+    ]
+  },
+  "measures": [
+    {
+      "measure": "Amendment 81",
+      "title": "Law enforcement communication with federal immigration authorities",
+      "result": "Failed",
+      "yes_pct": 44.67,
+      "threshold": "55%"
+    },
+    {
+      "measure": "Amendment 82",
+      "title": "Constitutional right to purchase and sell natural gas",
+      "result": "Failed",
+      "yes_pct": 46.27,
+      "threshold": "55%"
+    },
+    {
+      "measure": "Amendment 83",
+      "title": "Constitutional right to hunt and fish",
+      "result": "Failed",
+      "yes_pct": 45.14,
+      "threshold": "55%"
+    },
+    {
+      "measure": "Amendment 84",
+      "title": "Mail ballot voter identification",
+      "result": "Failed",
+      "yes_pct": 36.62,
+      "threshold": "55%"
+    },
+    {
+      "measure": "Amendment 85",
+      "title": "Plain-language ballot titles (8th-grade reading level)",
+      "result": "Failed \u2014 majority, short of 55%",
+      "yes_pct": 51.15,
+      "threshold": "55%"
+    },
+    {
+      "measure": "Amendment 86",
+      "title": "Requirements for off-cycle congressional redistricting",
+      "result": "Failed",
+      "yes_pct": 46.88,
+      "threshold": "55%"
+    },
+    {
+      "measure": "Amendment 87",
+      "title": "Graduated income tax",
+      "result": "Passed",
+      "yes_pct": 51.72,
+      "threshold": "Majority (repeal-only exception)"
+    },
+    {
+      "measure": "Proposition NN",
+      "title": "Keep and spend money for education and other purposes",
+      "result": "Passed",
+      "yes_pct": 57.07,
+      "threshold": "Majority"
+    },
+    {
+      "measure": "Proposition 132",
+      "title": "Increase penalties for fentanyl crimes",
+      "result": "Passed",
+      "yes_pct": 52.64,
+      "threshold": "Majority"
+    },
+    {
+      "measure": "Proposition 133",
+      "title": "Penalties for human trafficking of a minor",
+      "result": "Passed",
+      "yes_pct": 62.13,
+      "threshold": "Majority"
+    },
+    {
+      "measure": "Proposition 134",
+      "title": "Male and female participation in school and collegiate sports",
+      "result": "Passed",
+      "yes_pct": 52.16,
+      "threshold": "Majority"
+    },
+    {
+      "measure": "Proposition 135",
+      "title": "Prohibit surgery on minors in response to perception of sex or gender",
+      "result": "Passed",
+      "yes_pct": 51.9,
+      "threshold": "Majority"
+    },
+    {
+      "measure": "Proposition 136",
+      "title": "Income tax rate limit (4.4% cap)",
+      "result": "Failed",
+      "yes_pct": 47.16,
+      "threshold": "Majority"
+    },
+    {
+      "measure": "Proposition 137",
+      "title": "Direct sporting goods sales tax revenue for conservation",
+      "result": "Passed",
+      "yes_pct": 52.0,
+      "threshold": "Majority"
+    }
+  ],
+  "retention": {
+    "supreme_court": "William W. Hood III retained, 65.88% yes",
+    "court_of_appeals": "All six retained: Freyre 68.71%, Harris 67.13%, Lum 68.51%, Moultrie 67.73%, Schock 67.41%, Sullivan 66.57%"
+  },
+  "counties": [
+    "Adams",
+    "Alamosa",
+    "Arapahoe",
+    "Archuleta",
+    "Baca",
+    "Bent",
+    "Boulder",
+    "Broomfield",
+    "Chaffee",
+    "Cheyenne",
+    "Clear Creek",
+    "Conejos",
+    "Costilla",
+    "Crowley",
+    "Custer",
+    "Delta",
+    "Denver",
+    "Dolores",
+    "Douglas",
+    "Eagle",
+    "Elbert",
+    "El Paso",
+    "Fremont",
+    "Garfield",
+    "Gilpin",
+    "Grand",
+    "Gunnison",
+    "Hinsdale",
+    "Huerfano",
+    "Jackson",
+    "Jefferson",
+    "Kiowa",
+    "Kit Carson",
+    "Lake",
+    "La Plata",
+    "Larimer",
+    "Las Animas",
+    "Lincoln",
+    "Logan",
+    "Mesa",
+    "Mineral",
+    "Moffat",
+    "Montezuma",
+    "Montrose",
+    "Morgan",
+    "Otero",
+    "Ouray",
+    "Park",
+    "Phillips",
+    "Pitkin",
+    "Prowers",
+    "Pueblo",
+    "Rio Blanco",
+    "Rio Grande",
+    "Routt",
+    "Saguache",
+    "San Juan",
+    "San Miguel",
+    "Sedgwick",
+    "Summit",
+    "Teller",
+    "Washington",
+    "Weld",
+    "Yuma"
+  ],
+  "judicial_districts": 23,
+  "initiative": {
+    "signatures": "5% of total votes cast for Secretary of State at previous general election (124,238 for 2023-2026 cycle; 132,896 reported for 2027-2030)",
+    "constitutional_extra": "At least 2% of registered electors in each of 35 state senate districts",
+    "passage": "Constitutional amendments 55%, except repeal-only amendments need a simple majority; initiated statutes majority"
+  },
+  "caveats": [
+    "Amendment 87: lawsuit filed Nov 19, 2026 (Kirkmeyer/Pelton, via Advance Colorado) challenging TABOR/single-measure structure and Blue Book figures \u2014 pending, implementation uncertain.",
+    "CD2 share: certified table 74.68%; one election-week roundup printed 75.4% \u2014 preview uses 74.68%.",
+    "No grades invented for Colorado in this preview."
+  ]
+}
