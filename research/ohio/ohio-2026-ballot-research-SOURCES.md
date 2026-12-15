@@ -16,3 +16,7 @@ Cross-checks (winners/shares/composition):
 Flags:
 - Certified canvass vote totals != election-night totals on many trackers; page shows rounded shares only.
 - Official chamber directories still on 136th GA at check time; roster caveated accordingly.
+
+## QA fix Dec 14, 2026
+- HD-44 stale narrative fixed: Lucas County 2,567 omitted early ballots (Oct 6-7, database rebuild, paper ballots never lost); Schimmel +40 certified Nov 23 -> amended Dec 1 Fournier 27,363-27,051 (+312, 675 HD44 votes restored); recount certified Dec 4 confirms Fournier. Sources: Lucas County Dec 1 release via Ohio Capital Journal reporting, AP/WTOL/Ohio Capital Journal Dec 4-5, SOS Dec 4 release (amended certification possible, Lucas noted). Roster already Fournier D - now ballot matches. Audits/review open; Sylvania Issue 14 also flipped (local, not on page).
+- Signed page: SOS certified-results PDF located via Dec 4 release link; signature not visually confirmed (text extraction empty) - publish gate.

@@ -14,7 +14,7 @@
   table{border-collapse:collapse;width:100%;margin:0 0 12px;font-size:15px} th,td{border:1px solid var(--border);padding:8px 10px;text-align:left;vertical-align:top} th{background:#f6f8fb;color:var(--navy)}
   .sources{font-size:13px;color:var(--muted)} footer{max-width:720px;margin:0 auto;padding:0 14px 40px;color:var(--muted);font-size:13px;text-align:center}
   .search-wrap{margin:0 0 14px}.search-wrap input{width:100%;padding:10px 12px;font-size:1rem;border:2px solid var(--navy);border-radius:6px}
-</style></head><body>
+body{overflow-x:hidden}table{display:block;overflow-x:auto;max-width:100%;-webkit-overflow-scrolling:touch}a{overflow-wrap:anywhere}@media(max-width:480px){th,td{padding:6px 7px;font-size:14px}header h1{font-size:23px}.card{padding:16px 12px}}</style></head><body>
 <header><p class="kicker">VoterLens &middot; Ohio</p><h1>Ohio Counties &amp; Courts</h1><p>All 88 counties, and how Ohio&rsquo;s courts are organized.</p></header><div class="accent" aria-hidden="true"></div><main>
 
 <div class="notice">Ohio has 88 counties. Each county has a Court of Common Pleas. Franklin County (Columbus, the capital) is the most populous; Vinton County is among the smallest.</div>
@@ -117,8 +117,8 @@
 <tr><td>Wyandot</td><td>Upper Sandusky</td></tr>
 </tbody></table>
 <p class="sources">County/seat list cross-checked against the Census county list and standard Ohio county tables (88 of 88). Population figures are not shown in this preview rather than mixing Census vintages.</p>
-<p><a href="ohio.html?v=20261214">Ohio front door</a></p></section>
+<p><a href="ohio.html?v=20261214b">Ohio front door</a></p></section>
 <script>document.getElementById('q').addEventListener('input',function(e){var q=e.target.value.toLowerCase();document.querySelectorAll('tbody tr').forEach(function(r){r.style.display=r.textContent.toLowerCase().includes(q)?'':'none';});});</script>
 </main>
-<footer>VoterLens &middot; Ohio preview &mdash; built Dec 14, 2026. Factual and nonpartisan; no lawmaker grades exist yet for Ohio. How this was gathered: official Ohio sources first (Ohio Secretary of State, ohiohouse.gov, ohiosenate.gov, codes.ohio.gov, Supreme Court of Ohio), cross-checked against independent reporting; thin spots flagged on each page.</footer>
-<script>window.addEventListener('pageshow',function(e){if(e.persisted){window.location.reload();}});</script></body></html>
+<p class="sources">Official sources: <a href="https://www.OhioSos.Gov/office/media-center/categories/press-releases/2026-12-04">Ohio Secretary of State certification release (Dec. 4, 2026)</a> and the <a href="https://www.ohiosos.gov/assets/2026-11-03-certified-election-results.pdf">certified-results document (PDF)</a> linked from it. The signed page of that document has not been visually confirmed &mdash; that remains an open confirmation item.</p><footer>VoterLens &middot; Ohio preview &mdash; built Dec 14, 2026. Factual and nonpartisan; no lawmaker grades exist yet for Ohio. How this was gathered: official Ohio sources first (Ohio Secretary of State, ohiohouse.gov, ohiosenate.gov, codes.ohio.gov, Supreme Court of Ohio), cross-checked against independent reporting; limits and open items noted on each page.</footer>
+<script>window.addEventListener('pageshow',function(e){if(e.persisted){window.location.reload();}});</script><script>if('serviceWorker' in navigator){navigator.serviceWorker.register('../sw.js').catch(function(){});}</script></body></html>
