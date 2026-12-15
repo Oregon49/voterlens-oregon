@@ -36,15 +36,21 @@
   .row-note{display:block;color:#444;font-size:.92rem}
   #no-match{display:none;font-weight:700;padding:12px;background:#fdecea;border:2px solid #8d261d;border-radius:6px}
   footer{max-width:720px;margin:0 auto;padding:0 14px 40px;color:var(--muted);font-size:13px;text-align:center}
+
+  .table-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:0 0 12px}
+  .table-wrap table{margin:0;min-width:320px}
+  img,svg{max-width:100%;height:auto}
+  a{overflow-wrap:break-word}
+  @media (max-width:480px){table{font-size:13px}th,td{padding:6px}header h1{font-size:23px}}
 </style></head><body>
 <header><p class="kicker">VoterLens &middot; Delaware</p><h1>Delaware Counties &amp; Courts</h1></header><div class="accent" aria-hidden="true"></div><main>
 
 <section class="card"><h2>Delaware&rsquo;s 3 counties</h2><p>Delaware has three counties, the fewest of any state: New Castle in the north, Kent in the center, and Sussex in the south. Population: U.S. Census Bureau Vintage 2025 estimates, July 1, 2025 (state total 1,059,952; county figures sum to the state total). 2020 Census counts are shown for comparison. Each county elects a legislative body &mdash; a County Council in New Castle and Sussex, the Levy Court in Kent &mdash; but much that counties run elsewhere, including courts and law enforcement, is centralized at the state level in Delaware.</p>
-<table><thead><tr><th>County</th><th>County seat</th><th>Population (July 1, 2025 est.)</th><th>2020 Census</th></tr></thead><tbody>
+<div class="table-wrap"><table><thead><tr><th>County</th><th>County seat</th><th>Population (July 1, 2025 est.)</th><th>2020 Census</th></tr></thead><tbody>
 <tr><td>New Castle</td><td>Wilmington</td><td>588,026</td><td>570,719</td></tr>
 <tr><td>Kent</td><td>Dover</td><td>194,786</td><td>181,851</td></tr>
 <tr><td>Sussex</td><td>Georgetown</td><td>277,140</td><td>237,378</td></tr>
-</tbody></table>
+</tbody></table></div>
 <p>Dover, in Kent County, is the state capital; the General Assembly meets at Legislative Hall there.</p></section>
 <section class="card"><h2>How Delaware courts are organized</h2><p>The Delaware Judiciary is composed of six courts. Judges are appointed, not elected, so no judge appears on your ballot.</p><ul>
 <li><strong>Supreme Court:</strong> the state&rsquo;s appellate court of last resort; it receives direct appeals from the Court of Chancery, the Superior Court, and the Family Court. There is no intermediate appellate court.</li>
@@ -53,9 +59,10 @@
 <li><strong>Family Court:</strong> extensive jurisdiction over virtually all family and juvenile matters &mdash; divorce, custody, support, adoption, and juvenile offenses.</li>
 <li><strong>Court of Common Pleas:</strong> criminal misdemeanors and motor-vehicle offenses (except felonies), preliminary hearings, and civil cases up to $75,000.</li>
 <li><strong>Justice of the Peace Court:</strong> the entry level for most citizens &mdash; civil cases under $25,000, certain misdemeanors, and most motor-vehicle cases.</li></ul>
-<p>Sources: Delaware Judiciary, &ldquo;An Overview of the Delaware Court System&rdquo; (courts.delaware.gov); U.S. Census Bureau QuickFacts (Vintage 2025). Data file: <code>assets/delaware-counties.json</code>.</p>
-<p><a href="delaware.html?v=20261214">Delaware front door</a> &middot; <a href="../index.html">VoterLens home</a></p></section>
+<p>Sources: Delaware Judiciary, &ldquo;An Overview of the Delaware Court System&rdquo; (courts.delaware.gov); U.S. Census Bureau QuickFacts (Vintage 2025). Data file:.</p>
+<p><a href="delaware.html?v=20261215">Delaware front door</a> &middot; <a href="../index.html?v=20261215">VoterLens home</a></p></section>
 
-</main>
+<section class="card"><h2>Official sources</h2><p class="sources">Official sources (clickable), checked Dec 14&ndash;15, 2026. The signed canvass signature page has not yet been visually confirmed.</p><ul><li><a href="https://elections.delaware.gov/results/enr/GE2026.html">Delaware Department of Elections — 2026 general election official results</a></li><li><a href="https://legis.delaware.gov/Senate/District">Delaware General Assembly — Senate districts</a></li><li><a href="https://legis.delaware.gov/House/District">Delaware General Assembly — House districts</a></li><li><a href="https://courts.delaware.gov/overview.aspx">Delaware Judiciary — court system overview</a></li></ul></section></main>
 <footer>VoterLens &middot; Delaware preview &mdash; built Dec 14, 2026. Factual and nonpartisan; no lawmaker grades exist yet for Delaware.</footer>
-<script>window.addEventListener('pageshow',function(e){if(e.persisted){window.location.reload();}});</script></body></html>
+<script>window.addEventListener('pageshow',function(e){if(e.persisted){window.location.reload();}});
+if('serviceWorker' in navigator){navigator.serviceWorker.register('../sw.js').catch(function(){});}</script></body></html>
