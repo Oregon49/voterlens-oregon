@@ -36,12 +36,12 @@
   .row-note{display:block;color:#444;font-size:.92rem}
   #no-match{display:none;font-weight:700;padding:12px;background:#fdecea;border:2px solid #8d261d;border-radius:6px}
   footer{max-width:720px;margin:0 auto;padding:0 14px 40px;color:var(--muted);font-size:13px;text-align:center}
-</style></head><body>
+@media (max-width:640px){table{display:block;overflow-x:auto;-webkit-overflow-scrolling:touch}th,td{min-width:110px;overflow-wrap:break-word}}</style></head><body>
 <header><p class="kicker">VoterLens &middot; Idaho</p><h1>Idaho Counties &amp; Courts</h1>
 <p>All 44 counties &mdash; county seat, population, and how Idaho courts are organized.</p></header>
 <div class="accent" aria-hidden="true"></div>
 <main>
-<p><a href="idaho.html?v=20261212">&larr; Back to Idaho front door</a> &middot; <a href="../index.html">VoterLens home</a></p>
+<p><a href="idaho.html?v=20261214b">&larr; Back to Idaho front door</a> &middot; <a href="../index.html?v=20261214b">VoterLens home</a></p>
 <section class="card"><h2>Idaho&rsquo;s 44 counties</h2>
 <p>Ada County (Boise) holds about 27% of Idaho&rsquo;s roughly 2.03 million people; the four largest counties &mdash; Ada, Canyon, Kootenai, and Bonneville &mdash; hold about half. At the other end, Clark County has fewer than 800 people. Every county belongs to one of seven judicial districts, shown with each county below.</p>
 <div class="search-wrap"><label for="county-search">Find your county</label>
@@ -53,10 +53,10 @@
 <p><strong>Supreme Court:</strong> 5 justices, elected statewide in nonpartisan elections to six-year terms; the justices choose one of their own as chief justice. The court of last resort on Idaho law, and it supervises the whole court system.</p>
 <p><strong>Court of Appeals:</strong> 4 judges, elected statewide to six-year terms, sitting in panels of three. It hears appeals the Supreme Court assigns to it &mdash; there are no geographic appellate divisions.</p>
 <p><strong>District courts:</strong> the general-jurisdiction trial courts, organized into seven judicial districts covering all 44 counties. District judges (four-year terms, nonpartisan elections) hear felonies, larger civil cases, and appeals from the magistrate division. The districts are: First (Benewah, Bonner, Boundary, Kootenai, Shoshone); Second (Clearwater, Idaho, Latah, Lewis, Nez Perce); Third (Adams, Canyon, Gem, Owyhee, Payette, Washington); Fourth (Ada, Boise, Elmore, Valley); Fifth (Blaine, Camas, Cassia, Gooding, Jerome, Lincoln, Minidoka, Twin Falls); Sixth (Bannock, Bear Lake, Caribou, Franklin, Oneida, Power); Seventh (Bingham, Bonneville, Butte, Clark, Custer, Fremont, Jefferson, Lemhi, Madison, Teton).</p>
-<p><strong>Magistrate division:</strong> a division of the district court in every county. Magistrate judges handle misdemeanors, traffic, small claims, family, probate, juvenile, and eviction cases, and the first hearings in felony cases. They are appointed first by a district magistrates commission and then stand in retention-style elections &mdash; the one place Idaho uses anything like a retention vote.</p>
-<p class="sources">County seats and populations: Census Bureau Vintage 2025 estimates (July 1, 2025) via Census-derived tables &mdash; secondary; pull the Census county file directly before publishing. Judicial-district assignments cross-checked across two court-structure summaries. Judge headcounts vary between sources and are not published here.</p></section>
+<p><strong>Magistrate division:</strong> a division of the district court in every county. Magistrate judges handle misdemeanors, traffic, small claims, family, probate, juvenile, and eviction cases, and the first hearings in felony cases. They are appointed first by a district magistrates commission, serve an 18-month probationary term, and then stand in a retention election at the general election &mdash; a yes-or-no vote on keeping them for another four years (Idaho Code 1-2220). That retention vote applies to magistrates only; Supreme Court, Court of Appeals, and district judges run in contested nonpartisan elections.</p>
+<p class="sources">County seats and populations: Census Bureau Vintage 2025 estimates (July 1, 2025) via Census-derived tables. Judicial structure: <a href="https://legislature.idaho.gov/statutesrules/idstat/Title1/T1CH22/SECT1-2220/">Idaho Code 1-2220 (magistrate retention)</a> and court-structure summaries cross-checked against each other. Judge headcounts vary between sources and are not shown here.</p></section>
 <script>(function(){var input=document.getElementById('county-search'),count=document.getElementById('county-count'),noMatch=document.getElementById('no-match'),rows=Array.prototype.slice.call(document.querySelectorAll('.county-row'));function apply(){var q=input.value.trim().toLowerCase(),shown=0;rows.forEach(function(r){var hit=!q||r.getAttribute('data-name').indexOf(q)>=0||r.getAttribute('data-seat').indexOf(q)>=0;r.style.display=hit?'':'none';if(hit)shown++;});count.textContent='Showing '+shown+' of 44 counties.';noMatch.style.display=shown===0?'block':'none';}input.addEventListener('input',apply);})();</script>
 
 </main>
-<footer>VoterLens &middot; Idaho preview &mdash; built Dec 12, 2026. Factual and nonpartisan; no lawmaker grades exist yet for Idaho.</footer>
-<script>window.addEventListener('pageshow',function(e){if(e.persisted){window.location.reload();}});</script></body></html>
+<footer>VoterLens &middot; Idaho preview &mdash; preview updated Dec 14, 2026. Factual and nonpartisan; no lawmaker grades exist yet for Idaho.</footer>
+<script>if('serviceWorker' in navigator){navigator.serviceWorker.register('../sw.js').catch(function(){});}window.addEventListener('pageshow',function(e){if(e.persisted){window.location.reload();}});</script></body></html>
