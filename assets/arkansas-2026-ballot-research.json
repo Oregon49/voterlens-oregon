@@ -1,0 +1,344 @@
+{
+  "state": "Arkansas",
+  "election": "2026-11-03 general election",
+  "built": "2026-12-14",
+  "status": "preview, not live",
+  "certification": {
+    "congressional_and_measures": "Certified tabulation declared by Governor Nov 24, 2026 (Ark. Code Ann. 7-5-703(b) congressional; 7-9-119(d)(1)(A) measures), based on Secretary of State Cole Jester certification.",
+    "statewide_executive": "Totals are Secretary of State tally posted Nov 24, 2026 (2,768 of 2,768 precincts), cross-checked across independent tallies. No separate state certification record for the governor/statewide races was located in Dec 14 checks; flagged, not assumed.",
+    "turnout_note": "About 48% of roughly 1.8 million registered voters cast ballots (Arkansas Ballot Issues Newsletter, Nov 2026, unofficial). Exact ballots-cast/registered-voter certified pair not located; not invented."
+  },
+  "races": {
+    "us_senate": {
+      "candidates": [
+        {
+          "name": "Tom Cotton",
+          "party": "Republican",
+          "votes": 481495,
+          "share": 54.21,
+          "incumbent": true
+        },
+        {
+          "name": "Hallie Shoffner",
+          "party": "Democratic",
+          "votes": 377108,
+          "share": 42.46,
+          "incumbent": false
+        },
+        {
+          "name": "Jeff Wadlin",
+          "party": "Libertarian",
+          "votes": 29539,
+          "share": 3.33,
+          "incumbent": false
+        }
+      ],
+      "total_votes_in_contest": 888142
+    },
+    "us_house_1": {
+      "candidates": [
+        {
+          "name": "Rick Crawford",
+          "party": "Republican",
+          "votes": 127253,
+          "share": 65.41,
+          "incumbent": true
+        },
+        {
+          "name": "Terri Yarbrough Green",
+          "party": "Democratic",
+          "votes": 60338,
+          "share": 31.01,
+          "incumbent": false
+        },
+        {
+          "name": "Steve G. Parsons",
+          "party": "Libertarian",
+          "votes": 6955,
+          "share": 3.57,
+          "incumbent": false
+        }
+      ],
+      "total_votes_in_contest": 194546
+    },
+    "us_house_2": {
+      "candidates": [
+        {
+          "name": "French Hill",
+          "party": "Republican",
+          "votes": 127649,
+          "share": 50.81,
+          "incumbent": true
+        },
+        {
+          "name": "Chris Jones",
+          "party": "Democratic",
+          "votes": 123567,
+          "share": 49.19,
+          "incumbent": false
+        }
+      ],
+      "total_votes_in_contest": 251216
+    },
+    "us_house_3": {
+      "candidates": [
+        {
+          "name": "Steve Womack",
+          "party": "Republican",
+          "votes": 192101,
+          "share": 64.65,
+          "incumbent": true
+        },
+        {
+          "name": "Robb Ryerse",
+          "party": "Democratic",
+          "votes": 96591,
+          "share": 32.51,
+          "incumbent": false
+        },
+        {
+          "name": "Bobby Wilson",
+          "party": "Libertarian",
+          "votes": 8427,
+          "share": 2.84,
+          "incumbent": false
+        }
+      ],
+      "total_votes_in_contest": 297119
+    },
+    "us_house_4": {
+      "candidates": [
+        {
+          "name": "Bruce Westerman",
+          "party": "Republican",
+          "votes": 131513,
+          "share": 65.47,
+          "incumbent": true
+        },
+        {
+          "name": "James \"Rus\" Russell III",
+          "party": "Democratic",
+          "votes": 69376,
+          "share": 34.53,
+          "incumbent": false
+        }
+      ],
+      "total_votes_in_contest": 200889
+    },
+    "governor": {
+      "candidates": [
+        {
+          "name": "Sarah Huckabee Sanders",
+          "party": "Republican",
+          "votes": 477996,
+          "share": 53.82,
+          "incumbent": true
+        },
+        {
+          "name": "Fredrick Love",
+          "party": "Democratic",
+          "votes": 343057,
+          "share": 38.63,
+          "incumbent": false
+        },
+        {
+          "name": "Colt Shelby",
+          "party": "Libertarian",
+          "votes": 67025,
+          "share": 7.55,
+          "incumbent": false
+        }
+      ],
+      "total_votes_in_contest": 888078
+    },
+    "lt_governor": {
+      "candidates": [
+        {
+          "name": "Leslie Rutledge",
+          "party": "Republican",
+          "votes": 537118,
+          "share": 63.85,
+          "incumbent": true
+        },
+        {
+          "name": "Michael Kalagias",
+          "party": "Libertarian",
+          "votes": 304115,
+          "share": 36.15,
+          "incumbent": false
+        }
+      ],
+      "total_votes_in_contest": 841233
+    },
+    "attorney_general": {
+      "candidates": [
+        {
+          "name": "Tim Griffin",
+          "party": "Republican",
+          "votes": 684321,
+          "share": 100.0,
+          "incumbent": true
+        }
+      ],
+      "total_votes_in_contest": 684321
+    },
+    "secretary_of_state": {
+      "candidates": [
+        {
+          "name": "Kim Hammer",
+          "party": "Republican",
+          "votes": 491308,
+          "share": 55.8,
+          "incumbent": false
+        },
+        {
+          "name": "Kelly Grappe",
+          "party": "Democratic",
+          "votes": 348873,
+          "share": 39.63,
+          "incumbent": false
+        },
+        {
+          "name": "Michael Pakko",
+          "party": "Libertarian",
+          "votes": 40236,
+          "share": 4.57,
+          "incumbent": false
+        }
+      ],
+      "total_votes_in_contest": 880417
+    },
+    "treasurer": {
+      "candidates": [
+        {
+          "name": "John Thurston",
+          "party": "Republican",
+          "votes": 681382,
+          "share": 100.0,
+          "incumbent": true
+        }
+      ],
+      "total_votes_in_contest": 681382
+    },
+    "auditor": {
+      "candidates": [
+        {
+          "name": "Dennis Milligan",
+          "party": "Republican",
+          "votes": 673238,
+          "share": 100.0,
+          "incumbent": true
+        }
+      ],
+      "total_votes_in_contest": 673238
+    },
+    "lands_commissioner": {
+      "candidates": [
+        {
+          "name": "Cole Jester",
+          "party": "Republican",
+          "votes": 528090,
+          "share": 64.04,
+          "incumbent": false
+        },
+        {
+          "name": "Christopher Olson",
+          "party": "Libertarian",
+          "votes": 296595,
+          "share": 35.96,
+          "incumbent": false
+        }
+      ],
+      "total_votes_in_contest": 824685
+    }
+  },
+  "measures": [
+    {
+      "issue": 1,
+      "title": "Citizens Only Voting Amendment",
+      "description": "Constitutional amendment specifying that only a U.S. citizen meeting the qualifications of an elector under the Arkansas Constitution may vote in an election in the state.",
+      "for": 598428,
+      "against": 268196,
+      "result": "passed",
+      "referred_by": "General Assembly",
+      "total": 866624,
+      "for_share": 69.05
+    },
+    {
+      "issue": 2,
+      "title": "Right to Keep and Bear Arms Amendment",
+      "description": "Constitutional amendment to Article 2, section 5 protecting the right to keep and bear arms, including lawful hunting and recreational use and possession/use of ammunition, firearm accessories and components as described in referred text summaries.",
+      "for": 615028,
+      "against": 254035,
+      "result": "passed",
+      "referred_by": "General Assembly",
+      "total": 869063,
+      "for_share": 70.77
+    },
+    {
+      "issue": 3,
+      "title": "Economic Development Districts Amendment",
+      "description": "Constitutional amendment authorizing the General Assembly to provide for creation of economic development districts within cities, counties or cooperative areas.",
+      "for": 420406,
+      "against": 432164,
+      "result": "failed",
+      "referred_by": "General Assembly",
+      "total": 852570,
+      "for_share": 49.31
+    },
+    {
+      "issue": 4,
+      "title": "Arkansas Water, Waste Disposal, and Pollution Abatement Facilities Financing Act of 2025",
+      "description": "Referred act authorizing up to $500 million in bonds for water, wastewater and pollution-abatement projects through the Arkansas Natural Resources Commission, with periodic issuance limits described in summaries.",
+      "for": 475964,
+      "against": 368381,
+      "result": "passed",
+      "referred_by": "General Assembly",
+      "total": 844345,
+      "for_share": 56.37
+    }
+  ],
+  "legislature": {
+    "senate_seats_on_ballot": 17,
+    "house_seats_on_ballot": 100,
+    "house_2027": {
+      "Republican": 70,
+      "Democratic": 30
+    },
+    "senate_2027_as_of_2026_12_14": {
+      "Republican": 27,
+      "Democratic": 7,
+      "Vacant": 1
+    },
+    "senate_district_18": "Vacant after Jonathan Dismang (R) resigned Sept 15, 2026; special election Dec 15, 2026 (date moved up from Jan 5, 2027 in later reporting). If a Republican wins, Senate would be 28R-7D; some tallies already label the vacant seat R.",
+    "party_changes": [
+      "House 10, 11, 13, 15, 19, 32, 55, 62, 67, 71 flipped Republican to Democratic",
+      "Senate 13 flipped Republican to Democratic"
+    ]
+  },
+  "judicial": {
+    "note": "Nonpartisan judicial general election held with Mar 3, 2026 primary; majority winners decided then, runoffs Nov 3 if needed.",
+    "supreme_court_position_3": {
+      "winner": "Nicholas Bronni",
+      "votes": 217332,
+      "opponent": "John Adams",
+      "opponent_votes": 179940,
+      "caveat": "Appointed justices Bronni and Hiland ran for each other's seats; some sources swap position labels. Winner names agree."
+    },
+    "supreme_court_position_6": {
+      "winner": "J. Cody Hiland",
+      "note": "Only filer; election cancelled, elected without appearing on ballot."
+    },
+    "court_of_appeals_note": "District 2 Position 1 Bart Virden re-elected unopposed/cancelled; District 3 Position 1 Sarah Capp defeated Brandon Carter about 63%-37% (Mar 3). Circuit/district judicial races and any Nov runoffs not compiled name-by-name in preview."
+  },
+  "discrepancies_flagged": [
+    "Jeff Wadlin U.S. Senate votes: Secretary of State tally and multiple independent tallies show 29,539 (total 888,142); the governor's Nov 24 congressional proclamation as published prints 25,539. Preview uses 29,539 and flags the proclamation figure.",
+    "Senate composition: 27R-7D-1 vacant seated/elected as of Dec 14 vs 28R-7D in tallies counting vacant District 18 by its prior party / projected special-election outcome.",
+    "Senate District 21: Jeremy Wooldridge (R) defeated incumbent Blake Johnson in Mar 3 primary and won general; some roster tables still list Johnson \u2014 stale, not used."
+  ],
+  "not_compiled": [
+    "County, municipal, school and other local contests",
+    "Circuit and district judge races name-by-name",
+    "Prosecuting attorney and other district contests"
+  ]
+}

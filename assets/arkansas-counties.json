@@ -1,0 +1,390 @@
+{
+  "state": "Arkansas",
+  "county_count": 75,
+  "dual_seat_counties": 10,
+  "population_note": "July 1, 2025 population estimates (county table citing U.S. Census Bureau QuickFacts, retrieved Apr 2, 2026); county estimates sum to 3,114,791, matching the July 1, 2025 state estimate, checked by code.",
+  "county_population_sum_checked": 3114791,
+  "counties": [
+    {
+      "county": "Arkansas",
+      "county_seat": "Stuttgart, DeWitt",
+      "population_estimate": 15836
+    },
+    {
+      "county": "Ashley",
+      "county_seat": "Hamburg",
+      "population_estimate": 17831
+    },
+    {
+      "county": "Baxter",
+      "county_seat": "Mountain Home",
+      "population_estimate": 42982
+    },
+    {
+      "county": "Benton",
+      "county_seat": "Bentonville",
+      "population_estimate": 332554
+    },
+    {
+      "county": "Boone",
+      "county_seat": "Harrison",
+      "population_estimate": 38628
+    },
+    {
+      "county": "Bradley",
+      "county_seat": "Warren",
+      "population_estimate": 9828
+    },
+    {
+      "county": "Calhoun",
+      "county_seat": "Hampton",
+      "population_estimate": 4632
+    },
+    {
+      "county": "Carroll",
+      "county_seat": "Berryville, Eureka Springs",
+      "population_estimate": 29263
+    },
+    {
+      "county": "Chicot",
+      "county_seat": "Lake Village",
+      "population_estimate": 9107
+    },
+    {
+      "county": "Clark",
+      "county_seat": "Arkadelphia",
+      "population_estimate": 20938
+    },
+    {
+      "county": "Clay",
+      "county_seat": "Piggott, Corning",
+      "population_estimate": 14052
+    },
+    {
+      "county": "Cleburne",
+      "county_seat": "Heber Springs",
+      "population_estimate": 25672
+    },
+    {
+      "county": "Cleveland",
+      "county_seat": "Rison",
+      "population_estimate": 7224
+    },
+    {
+      "county": "Columbia",
+      "county_seat": "Magnolia",
+      "population_estimate": 21894
+    },
+    {
+      "county": "Conway",
+      "county_seat": "Morrilton",
+      "population_estimate": 21393
+    },
+    {
+      "county": "Craighead",
+      "county_seat": "Jonesboro, Lake City",
+      "population_estimate": 116957
+    },
+    {
+      "county": "Crawford",
+      "county_seat": "Van Buren",
+      "population_estimate": 62657
+    },
+    {
+      "county": "Crittenden",
+      "county_seat": "Marion",
+      "population_estimate": 46210
+    },
+    {
+      "county": "Cross",
+      "county_seat": "Wynne",
+      "population_estimate": 16186
+    },
+    {
+      "county": "Dallas",
+      "county_seat": "Fordyce",
+      "population_estimate": 6011
+    },
+    {
+      "county": "Desha",
+      "county_seat": "Arkansas City",
+      "population_estimate": 9984
+    },
+    {
+      "county": "Drew",
+      "county_seat": "Monticello",
+      "population_estimate": 17054
+    },
+    {
+      "county": "Faulkner",
+      "county_seat": "Conway",
+      "population_estimate": 133979
+    },
+    {
+      "county": "Franklin",
+      "county_seat": "Ozark, Charleston",
+      "population_estimate": 17725
+    },
+    {
+      "county": "Fulton",
+      "county_seat": "Salem",
+      "population_estimate": 12492
+    },
+    {
+      "county": "Garland",
+      "county_seat": "Hot Springs",
+      "population_estimate": 99695
+    },
+    {
+      "county": "Grant",
+      "county_seat": "Sheridan",
+      "population_estimate": 18756
+    },
+    {
+      "county": "Greene",
+      "county_seat": "Paragould",
+      "population_estimate": 47411
+    },
+    {
+      "county": "Hempstead",
+      "county_seat": "Hope",
+      "population_estimate": 19080
+    },
+    {
+      "county": "Hot Spring",
+      "county_seat": "Malvern",
+      "population_estimate": 33451
+    },
+    {
+      "county": "Howard",
+      "county_seat": "Nashville",
+      "population_estimate": 12306
+    },
+    {
+      "county": "Independence",
+      "county_seat": "Batesville",
+      "population_estimate": 38785
+    },
+    {
+      "county": "Izard",
+      "county_seat": "Melbourne",
+      "population_estimate": 14405
+    },
+    {
+      "county": "Jackson",
+      "county_seat": "Newport",
+      "population_estimate": 16741
+    },
+    {
+      "county": "Jefferson",
+      "county_seat": "Pine Bluff",
+      "population_estimate": 62987
+    },
+    {
+      "county": "Johnson",
+      "county_seat": "Clarksville",
+      "population_estimate": 26225
+    },
+    {
+      "county": "Lafayette",
+      "county_seat": "Lewisville",
+      "population_estimate": 5888
+    },
+    {
+      "county": "Lawrence",
+      "county_seat": "Walnut Ridge",
+      "population_estimate": 16273
+    },
+    {
+      "county": "Lee",
+      "county_seat": "Marianna",
+      "population_estimate": 8029
+    },
+    {
+      "county": "Lincoln",
+      "county_seat": "Star City",
+      "population_estimate": 12764
+    },
+    {
+      "county": "Little River",
+      "county_seat": "Ashdown",
+      "population_estimate": 11763
+    },
+    {
+      "county": "Logan",
+      "county_seat": "Booneville, Paris",
+      "population_estimate": 21633
+    },
+    {
+      "county": "Lonoke",
+      "county_seat": "Lonoke",
+      "population_estimate": 76664
+    },
+    {
+      "county": "Madison",
+      "county_seat": "Huntsville",
+      "population_estimate": 18410
+    },
+    {
+      "county": "Marion",
+      "county_seat": "Yellville",
+      "population_estimate": 17593
+    },
+    {
+      "county": "Miller",
+      "county_seat": "Texarkana",
+      "population_estimate": 42357
+    },
+    {
+      "county": "Mississippi",
+      "county_seat": "Blytheville, Osceola",
+      "population_estimate": 37828
+    },
+    {
+      "county": "Monroe",
+      "county_seat": "Clarendon",
+      "population_estimate": 6244
+    },
+    {
+      "county": "Montgomery",
+      "county_seat": "Mount Ida",
+      "population_estimate": 8579
+    },
+    {
+      "county": "Nevada",
+      "county_seat": "Prescott",
+      "population_estimate": 7942
+    },
+    {
+      "county": "Newton",
+      "county_seat": "Jasper",
+      "population_estimate": 7026
+    },
+    {
+      "county": "Ouachita",
+      "county_seat": "Camden",
+      "population_estimate": 21731
+    },
+    {
+      "county": "Perry",
+      "county_seat": "Perryville",
+      "population_estimate": 10309
+    },
+    {
+      "county": "Phillips",
+      "county_seat": "Helena",
+      "population_estimate": 14255
+    },
+    {
+      "county": "Pike",
+      "county_seat": "Murfreesboro",
+      "population_estimate": 9964
+    },
+    {
+      "county": "Poinsett",
+      "county_seat": "Harrisburg",
+      "population_estimate": 22483
+    },
+    {
+      "county": "Polk",
+      "county_seat": "Mena",
+      "population_estimate": 19486
+    },
+    {
+      "county": "Pope",
+      "county_seat": "Russellville",
+      "population_estimate": 64976
+    },
+    {
+      "county": "Prairie",
+      "county_seat": "Des Arc, DeValls Bluff",
+      "population_estimate": 7923
+    },
+    {
+      "county": "Pulaski",
+      "county_seat": "Little Rock",
+      "population_estimate": 404611
+    },
+    {
+      "county": "Randolph",
+      "county_seat": "Pocahontas",
+      "population_estimate": 18876
+    },
+    {
+      "county": "St. Francis",
+      "county_seat": "Forrest City",
+      "population_estimate": 21800
+    },
+    {
+      "county": "Saline",
+      "county_seat": "Benton",
+      "population_estimate": 133288
+    },
+    {
+      "county": "Scott",
+      "county_seat": "Waldron",
+      "population_estimate": 9965
+    },
+    {
+      "county": "Searcy",
+      "county_seat": "Marshall",
+      "population_estimate": 7848
+    },
+    {
+      "county": "Sebastian",
+      "county_seat": "Fort Smith, Greenwood",
+      "population_estimate": 130641
+    },
+    {
+      "county": "Sevier",
+      "county_seat": "De Queen",
+      "population_estimate": 15758
+    },
+    {
+      "county": "Sharp",
+      "county_seat": "Ash Flat",
+      "population_estimate": 18122
+    },
+    {
+      "county": "Stone",
+      "county_seat": "Mountain View",
+      "population_estimate": 12703
+    },
+    {
+      "county": "Union",
+      "county_seat": "El Dorado",
+      "population_estimate": 36926
+    },
+    {
+      "county": "Van Buren",
+      "county_seat": "Clinton",
+      "population_estimate": 16238
+    },
+    {
+      "county": "Washington",
+      "county_seat": "Fayetteville",
+      "population_estimate": 271213
+    },
+    {
+      "county": "White",
+      "county_seat": "Searcy",
+      "population_estimate": 80085
+    },
+    {
+      "county": "Woodruff",
+      "county_seat": "Augusta",
+      "population_estimate": 5710
+    },
+    {
+      "county": "Yell",
+      "county_seat": "Dardanelle, Danville",
+      "population_estimate": 19956
+    }
+  ],
+  "courts": {
+    "supreme_court": "7 justices (chief + 6 associates), 8-year nonpartisan terms",
+    "court_of_appeals": "12 judges, 7 election districts, 8-year nonpartisan terms",
+    "circuit_courts": "28 judicial districts/circuits, general jurisdiction, 6-year nonpartisan terms; judge count varies by source/date (121-126 in sources checked) \u2014 not stated as fixed",
+    "district_courts": "Limited jurisdiction; state and local district courts"
+  }
+}

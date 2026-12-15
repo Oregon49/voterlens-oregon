@@ -1,0 +1,708 @@
+{
+  "state": "Arkansas",
+  "assembly": "96th General Assembly",
+  "convenes": "2027-01-11",
+  "built": "2026-12-14",
+  "composition_tallied_by_code": {
+    "senate": {
+      "Republican": 27,
+      "Democratic": 7,
+      "Vacant": 1
+    },
+    "house": {
+      "Republican": 70,
+      "Democratic": 30
+    }
+  },
+  "leadership": {
+    "senate_president": "Leslie Rutledge (R), Lieutenant Governor",
+    "senate_president_pro_tempore": "Joshua P. Bryant (R, District 32)",
+    "senate_majority_leader": "Tyler Dees (R)",
+    "senate_minority_leader": "Stephanie Flowers (D)",
+    "house_speaker": "Brian S. Evans (R, District 68), speaker-designate; formal election Jan 11, 2027"
+  },
+  "senate": [
+    {
+      "district": 1,
+      "name": "Harrell Wilson",
+      "party": "Republican"
+    },
+    {
+      "district": 2,
+      "name": "Matt Stone",
+      "party": "Republican"
+    },
+    {
+      "district": 3,
+      "name": "Steve Crowell",
+      "party": "Republican"
+    },
+    {
+      "district": 4,
+      "name": "Jimmy Hickey Jr.",
+      "party": "Republican"
+    },
+    {
+      "district": 5,
+      "name": "Terry Rice",
+      "party": "Republican"
+    },
+    {
+      "district": 6,
+      "name": "Matt McKee",
+      "party": "Republican"
+    },
+    {
+      "district": 7,
+      "name": "Alan Clark",
+      "party": "Republican"
+    },
+    {
+      "district": 8,
+      "name": "Stephanie Flowers",
+      "party": "Democratic"
+    },
+    {
+      "district": 9,
+      "name": "Jessie McGruder",
+      "party": "Democratic"
+    },
+    {
+      "district": 10,
+      "name": "Ron Caldwell",
+      "party": "Republican"
+    },
+    {
+      "district": 11,
+      "name": "Ricky Hill",
+      "party": "Republican"
+    },
+    {
+      "district": 12,
+      "name": "Jamie Scott",
+      "party": "Democratic"
+    },
+    {
+      "district": 13,
+      "name": "Allison Sweatman",
+      "party": "Democratic"
+    },
+    {
+      "district": 14,
+      "name": "Clarke Tucker",
+      "party": "Democratic"
+    },
+    {
+      "district": 15,
+      "name": "Tara Shephard",
+      "party": "Democratic"
+    },
+    {
+      "district": 16,
+      "name": "Rodney Wright",
+      "party": "Republican"
+    },
+    {
+      "district": 17,
+      "name": "Mark Johnson",
+      "party": "Republican"
+    },
+    {
+      "district": 18,
+      "name": "Vacant \u2014 special election Dec 15, 2026",
+      "party": "Vacant"
+    },
+    {
+      "district": 19,
+      "name": "Dave Wallace",
+      "party": "Republican"
+    },
+    {
+      "district": 20,
+      "name": "Dan Sullivan",
+      "party": "Republican"
+    },
+    {
+      "district": 21,
+      "name": "Jeremy Wooldridge",
+      "party": "Republican"
+    },
+    {
+      "district": 22,
+      "name": "John Payton",
+      "party": "Republican"
+    },
+    {
+      "district": 23,
+      "name": "Scott Flippo",
+      "party": "Republican"
+    },
+    {
+      "district": 24,
+      "name": "Missy Irvin",
+      "party": "Republican"
+    },
+    {
+      "district": 25,
+      "name": "Breanne Davis",
+      "party": "Republican"
+    },
+    {
+      "district": 26,
+      "name": "Brad Simon",
+      "party": "Republican"
+    },
+    {
+      "district": 27,
+      "name": "Justin Boyd",
+      "party": "Republican"
+    },
+    {
+      "district": 28,
+      "name": "Bryan King",
+      "party": "Republican"
+    },
+    {
+      "district": 29,
+      "name": "Jim Petty",
+      "party": "Republican"
+    },
+    {
+      "district": 30,
+      "name": "Denise Garner",
+      "party": "Democratic"
+    },
+    {
+      "district": 31,
+      "name": "Clint Penzo",
+      "party": "Republican"
+    },
+    {
+      "district": 32,
+      "name": "Joshua P. Bryant",
+      "party": "Republican"
+    },
+    {
+      "district": 33,
+      "name": "Bart Hester",
+      "party": "Republican"
+    },
+    {
+      "district": 34,
+      "name": "Jim Dotson",
+      "party": "Republican"
+    },
+    {
+      "district": 35,
+      "name": "Tyler Dees",
+      "party": "Republican"
+    }
+  ],
+  "house": [
+    {
+      "district": 1,
+      "name": "Mark Nichols",
+      "party": "Republican"
+    },
+    {
+      "district": 2,
+      "name": "Trey Steimel",
+      "party": "Republican"
+    },
+    {
+      "district": 3,
+      "name": "Stetson Painter",
+      "party": "Republican"
+    },
+    {
+      "district": 4,
+      "name": "Jason Nazarenko",
+      "party": "Republican"
+    },
+    {
+      "district": 5,
+      "name": "Mike Bishop",
+      "party": "Republican"
+    },
+    {
+      "district": 6,
+      "name": "Cody Rogers",
+      "party": "Republican"
+    },
+    {
+      "district": 7,
+      "name": "Brit McKenzie",
+      "party": "Republican"
+    },
+    {
+      "district": 8,
+      "name": "Brian Armas",
+      "party": "Republican"
+    },
+    {
+      "district": 9,
+      "name": "Diana Gonzales Worthen",
+      "party": "Democratic"
+    },
+    {
+      "district": 10,
+      "name": "Jacob Allen",
+      "party": "Democratic"
+    },
+    {
+      "district": 11,
+      "name": "Rey Hernandez",
+      "party": "Democratic"
+    },
+    {
+      "district": 12,
+      "name": "Hope Hendren Duke",
+      "party": "Republican"
+    },
+    {
+      "district": 13,
+      "name": "Mitchell Smith",
+      "party": "Democratic"
+    },
+    {
+      "district": 14,
+      "name": "Nick Burkes",
+      "party": "Republican"
+    },
+    {
+      "district": 15,
+      "name": "Daniel Holtmeyer",
+      "party": "Democratic"
+    },
+    {
+      "district": 16,
+      "name": "Kendon Underwood",
+      "party": "Republican"
+    },
+    {
+      "district": 17,
+      "name": "Randy Torres",
+      "party": "Republican"
+    },
+    {
+      "district": 18,
+      "name": "Robin Lundstrum",
+      "party": "Republican"
+    },
+    {
+      "district": 19,
+      "name": "Jamie Atkinson",
+      "party": "Democratic"
+    },
+    {
+      "district": 20,
+      "name": "Max Deitchler",
+      "party": "Democratic"
+    },
+    {
+      "district": 21,
+      "name": "Nicole Clowney",
+      "party": "Democratic"
+    },
+    {
+      "district": 22,
+      "name": "David Whitaker",
+      "party": "Democratic"
+    },
+    {
+      "district": 23,
+      "name": "Kendra Moore",
+      "party": "Republican"
+    },
+    {
+      "district": 24,
+      "name": "Charlene Fite",
+      "party": "Republican"
+    },
+    {
+      "district": 25,
+      "name": "Chad Puryear",
+      "party": "Republican"
+    },
+    {
+      "district": 26,
+      "name": "James Eaton",
+      "party": "Republican"
+    },
+    {
+      "district": 27,
+      "name": "Steven Walker",
+      "party": "Republican"
+    },
+    {
+      "district": 28,
+      "name": "Bart Schulz",
+      "party": "Republican"
+    },
+    {
+      "district": 29,
+      "name": "Rick McClure",
+      "party": "Republican"
+    },
+    {
+      "district": 30,
+      "name": "Josh Longmire",
+      "party": "Republican"
+    },
+    {
+      "district": 31,
+      "name": "Jimmy Gazaway",
+      "party": "Republican"
+    },
+    {
+      "district": 32,
+      "name": "Erika Askeland",
+      "party": "Democratic"
+    },
+    {
+      "district": 33,
+      "name": "Jon Milligan",
+      "party": "Republican"
+    },
+    {
+      "district": 34,
+      "name": "Joey L. Carr",
+      "party": "Republican"
+    },
+    {
+      "district": 35,
+      "name": "Audrey Willis",
+      "party": "Democratic"
+    },
+    {
+      "district": 36,
+      "name": "Johnny Rye",
+      "party": "Republican"
+    },
+    {
+      "district": 37,
+      "name": "Steve Hollowell",
+      "party": "Republican"
+    },
+    {
+      "district": 38,
+      "name": "Dwight Tosh",
+      "party": "Republican"
+    },
+    {
+      "district": 39,
+      "name": "Wayne Long",
+      "party": "Republican"
+    },
+    {
+      "district": 40,
+      "name": "Shad Pearce",
+      "party": "Republican"
+    },
+    {
+      "district": 41,
+      "name": "Alyssa Brown",
+      "party": "Republican"
+    },
+    {
+      "district": 42,
+      "name": "Jeremy Riddle",
+      "party": "Republican"
+    },
+    {
+      "district": 43,
+      "name": "Rick Beck",
+      "party": "Republican"
+    },
+    {
+      "district": 44,
+      "name": "Bill Teeter",
+      "party": "Republican"
+    },
+    {
+      "district": 45,
+      "name": "Aaron Pilkington",
+      "party": "Republican"
+    },
+    {
+      "district": 46,
+      "name": "Tonya Fletcher",
+      "party": "Republican"
+    },
+    {
+      "district": 47,
+      "name": "Lee Johnson",
+      "party": "Republican"
+    },
+    {
+      "district": 48,
+      "name": "Ryan A. Rose",
+      "party": "Republican"
+    },
+    {
+      "district": 49,
+      "name": "Jay Richardson",
+      "party": "Democratic"
+    },
+    {
+      "district": 50,
+      "name": "Zachary Gramlich",
+      "party": "Republican"
+    },
+    {
+      "district": 51,
+      "name": "Cindy Crawford",
+      "party": "Republican"
+    },
+    {
+      "district": 52,
+      "name": "Brent Montgomery",
+      "party": "Republican"
+    },
+    {
+      "district": 53,
+      "name": "Matt Duffield",
+      "party": "Republican"
+    },
+    {
+      "district": 54,
+      "name": "Mary Bentley",
+      "party": "Republican"
+    },
+    {
+      "district": 55,
+      "name": "Cynthia Nations",
+      "party": "Democratic"
+    },
+    {
+      "district": 56,
+      "name": "Stephen Magie",
+      "party": "Democratic"
+    },
+    {
+      "district": 57,
+      "name": "Cameron Cooper",
+      "party": "Republican"
+    },
+    {
+      "district": 58,
+      "name": "Les Eaves",
+      "party": "Republican"
+    },
+    {
+      "district": 59,
+      "name": "Jim Wooten",
+      "party": "Republican"
+    },
+    {
+      "district": 60,
+      "name": "Roger Lynch",
+      "party": "Republican"
+    },
+    {
+      "district": 61,
+      "name": "Jeremiah Moore",
+      "party": "Republican"
+    },
+    {
+      "district": 62,
+      "name": "Dexter Miller",
+      "party": "Democratic"
+    },
+    {
+      "district": 63,
+      "name": "Lincoln Barnett",
+      "party": "Democratic"
+    },
+    {
+      "district": 64,
+      "name": "Ken Ferguson",
+      "party": "Democratic"
+    },
+    {
+      "district": 65,
+      "name": "Glenn Barnes",
+      "party": "Democratic"
+    },
+    {
+      "district": 66,
+      "name": "Mark Perry",
+      "party": "Democratic"
+    },
+    {
+      "district": 67,
+      "name": "Andrew Eberly",
+      "party": "Democratic"
+    },
+    {
+      "district": 68,
+      "name": "Brian S. Evans",
+      "party": "Republican"
+    },
+    {
+      "district": 69,
+      "name": "David Ray",
+      "party": "Republican"
+    },
+    {
+      "district": 70,
+      "name": "Alex Holladay",
+      "party": "Democratic"
+    },
+    {
+      "district": 71,
+      "name": "Cassandra Mayes",
+      "party": "Democratic"
+    },
+    {
+      "district": 72,
+      "name": "Talesha Dokes",
+      "party": "Democratic"
+    },
+    {
+      "district": 73,
+      "name": "Andrew Collins",
+      "party": "Democratic"
+    },
+    {
+      "district": 74,
+      "name": "Tippi McCullough",
+      "party": "Democratic"
+    },
+    {
+      "district": 75,
+      "name": "Ashley Hudson",
+      "party": "Democratic"
+    },
+    {
+      "district": 76,
+      "name": "Joy Springer",
+      "party": "Democratic"
+    },
+    {
+      "district": 77,
+      "name": "Steven Person",
+      "party": "Democratic"
+    },
+    {
+      "district": 78,
+      "name": "Keith Brooks",
+      "party": "Republican"
+    },
+    {
+      "district": 79,
+      "name": "Michael Mason",
+      "party": "Democratic"
+    },
+    {
+      "district": 80,
+      "name": "Denise Ennett",
+      "party": "Democratic"
+    },
+    {
+      "district": 81,
+      "name": "R. J. Hawk",
+      "party": "Republican"
+    },
+    {
+      "district": 82,
+      "name": "Tony Furman",
+      "party": "Republican"
+    },
+    {
+      "district": 83,
+      "name": "Paul Childress",
+      "party": "Republican"
+    },
+    {
+      "district": 84,
+      "name": "Les Warren",
+      "party": "Republican"
+    },
+    {
+      "district": 85,
+      "name": "Richard McGrew",
+      "party": "Republican"
+    },
+    {
+      "district": 86,
+      "name": "John Maddox",
+      "party": "Republican"
+    },
+    {
+      "district": 87,
+      "name": "DeAnn Vaught",
+      "party": "Republican"
+    },
+    {
+      "district": 88,
+      "name": "Dolly Henley",
+      "party": "Republican"
+    },
+    {
+      "district": 89,
+      "name": "Justin Gonzales",
+      "party": "Republican"
+    },
+    {
+      "district": 90,
+      "name": "Richard Womack",
+      "party": "Republican"
+    },
+    {
+      "district": 91,
+      "name": "Bruce Cozart",
+      "party": "Republican"
+    },
+    {
+      "district": 92,
+      "name": "Dawn Creekmore",
+      "party": "Republican"
+    },
+    {
+      "district": 93,
+      "name": "Mike Holcomb",
+      "party": "Republican"
+    },
+    {
+      "district": 94,
+      "name": "John Day",
+      "party": "Republican"
+    },
+    {
+      "district": 95,
+      "name": "Howard Beaty",
+      "party": "Republican"
+    },
+    {
+      "district": 96,
+      "name": "Sonia Eubanks Barker",
+      "party": "Republican"
+    },
+    {
+      "district": 97,
+      "name": "Jim Andrews",
+      "party": "Republican"
+    },
+    {
+      "district": 98,
+      "name": "Wade Andrews",
+      "party": "Republican"
+    },
+    {
+      "district": 99,
+      "name": "Beth Anne Rankin Baker",
+      "party": "Republican"
+    },
+    {
+      "district": 100,
+      "name": "Carol Dalby",
+      "party": "Republican"
+    }
+  ],
+  "caveats": [
+    "District 18 vacant Dec 14; special election Dec 15, 2026.",
+    "Name-form variants exist across sources (e.g. Brit/Britt McKenzie, Zachary/Zack Gramlich, Beth Anne Rankin Baker); fuller/official forms used where found.",
+    "Roster cross-checked: arkleg.state.ar.us 2027/2027R committee rosters and Arkansas Senate 96th lists (official), 96th General Assembly member tables, MultiState Jan 2027 member lists. Party tallies computed by code from tables in this file."
+  ]
+}
