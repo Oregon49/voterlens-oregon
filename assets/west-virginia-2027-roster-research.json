@@ -1,0 +1,843 @@
+{
+  "generated": "2026-12-14",
+  "legislature": "88th",
+  "terms_began": "2026-12-01",
+  "session_convenes": "2027-01-13",
+  "senate_composition_elected": {
+    "R": 30,
+    "D": 4
+  },
+  "house_composition_elected": {
+    "R": 79,
+    "D": 21
+  },
+  "house_seated": {
+    "R": 78,
+    "D": 21,
+    "vacant": 1
+  },
+  "vacancy": "House District 23: Evan Worrell (R) elected, resigned Dec 3, 2026; nominee list due Dec 18, 2026",
+  "pre_election": {
+    "senate": {
+      "R": 32,
+      "D": 2
+    },
+    "house": {
+      "R": 91,
+      "D": 9
+    }
+  },
+  "senate": [
+    {
+      "district": 1,
+      "name": "Laura Wakim Chapman",
+      "party": "R",
+      "status": "Elected 2026"
+    },
+    {
+      "district": 1,
+      "name": "Ryan Weld",
+      "party": "R",
+      "status": "Holdover (next election 2028)"
+    },
+    {
+      "district": 2,
+      "name": "Toby Heaney",
+      "party": "R",
+      "status": "Elected 2026 (open seat)"
+    },
+    {
+      "district": 2,
+      "name": "Chris Rose",
+      "party": "R",
+      "status": "Holdover"
+    },
+    {
+      "district": 3,
+      "name": "Mike Azinger",
+      "party": "R",
+      "status": "Elected 2026"
+    },
+    {
+      "district": 3,
+      "name": "Trenton Barnhart",
+      "party": "R",
+      "status": "Elected 2026, unexpired term"
+    },
+    {
+      "district": 4,
+      "name": "Eric Tarr",
+      "party": "R",
+      "status": "Elected 2026"
+    },
+    {
+      "district": 4,
+      "name": "Amy Grady",
+      "party": "R",
+      "status": "Holdover"
+    },
+    {
+      "district": 5,
+      "name": "DuRon Jackson",
+      "party": "D",
+      "status": "Elected 2026 (open seat)"
+    },
+    {
+      "district": 5,
+      "name": "Scott Fuller",
+      "party": "R",
+      "status": "Holdover"
+    },
+    {
+      "district": 6,
+      "name": "Mark Maynard",
+      "party": "R",
+      "status": "Elected 2026"
+    },
+    {
+      "district": 6,
+      "name": "Craig Hart",
+      "party": "R",
+      "status": "Holdover"
+    },
+    {
+      "district": 7,
+      "name": "Zack Maynard",
+      "party": "R",
+      "status": "Elected 2026"
+    },
+    {
+      "district": 7,
+      "name": "Rupie Phillips",
+      "party": "R",
+      "status": "Holdover"
+    },
+    {
+      "district": 8,
+      "name": "Lance Wheeler",
+      "party": "R",
+      "status": "Elected 2026 (open seat)"
+    },
+    {
+      "district": 8,
+      "name": "Glenn Jeffries",
+      "party": "R",
+      "status": "Holdover"
+    },
+    {
+      "district": 9,
+      "name": "Rollan Roberts",
+      "party": "R",
+      "status": "Elected 2026"
+    },
+    {
+      "district": 9,
+      "name": "Brian Helton",
+      "party": "R",
+      "status": "Holdover"
+    },
+    {
+      "district": 10,
+      "name": "Vince Deeds",
+      "party": "R",
+      "status": "Elected 2026"
+    },
+    {
+      "district": 10,
+      "name": "Jack Woodrum",
+      "party": "R",
+      "status": "Holdover"
+    },
+    {
+      "district": 11,
+      "name": "Bill Hamilton",
+      "party": "R",
+      "status": "Elected 2026"
+    },
+    {
+      "district": 11,
+      "name": "Robbie Morris",
+      "party": "R",
+      "status": "Holdover"
+    },
+    {
+      "district": 12,
+      "name": "Ben Queen",
+      "party": "R",
+      "status": "Elected 2026"
+    },
+    {
+      "district": 12,
+      "name": "Patrick Martin",
+      "party": "R",
+      "status": "Holdover"
+    },
+    {
+      "district": 13,
+      "name": "John Williams",
+      "party": "D",
+      "status": "Elected 2026 (defeated incumbent)"
+    },
+    {
+      "district": 13,
+      "name": "Joey Garcia",
+      "party": "D",
+      "status": "Holdover"
+    },
+    {
+      "district": 14,
+      "name": "Jay Taylor",
+      "party": "R",
+      "status": "Elected 2026"
+    },
+    {
+      "district": 14,
+      "name": "Randy Smith",
+      "party": "R",
+      "status": "Holdover"
+    },
+    {
+      "district": 15,
+      "name": "Darren Thorne",
+      "party": "R",
+      "status": "Elected 2026"
+    },
+    {
+      "district": 15,
+      "name": "Tom Willis",
+      "party": "R",
+      "status": "Holdover"
+    },
+    {
+      "district": 16,
+      "name": "Jason Barrett",
+      "party": "R",
+      "status": "Elected 2026"
+    },
+    {
+      "district": 16,
+      "name": "Patricia Rucker",
+      "party": "R",
+      "status": "Holdover"
+    },
+    {
+      "district": 17,
+      "name": "Tom Takubo",
+      "party": "R",
+      "status": "Elected 2026"
+    },
+    {
+      "district": 17,
+      "name": "Richie Robb",
+      "party": "D",
+      "status": "Elected 2026, unexpired term (defeated appointed incumbent)"
+    }
+  ],
+  "house": [
+    {
+      "district": 1,
+      "name": "Pat McGeehan",
+      "party": "R",
+      "status": "Re-elected"
+    },
+    {
+      "district": 2,
+      "name": "Tony Viola",
+      "party": "R",
+      "status": "New member"
+    },
+    {
+      "district": 3,
+      "name": "Jimmy Willis",
+      "party": "R",
+      "status": "Re-elected"
+    },
+    {
+      "district": 4,
+      "name": "Derek Ennis",
+      "party": "R",
+      "status": "New member"
+    },
+    {
+      "district": 5,
+      "name": "Karen Shuler Stakem",
+      "party": "D",
+      "status": "New member"
+    },
+    {
+      "district": 6,
+      "name": "Don Dewitt",
+      "party": "R",
+      "status": "New member"
+    },
+    {
+      "district": 7,
+      "name": "Chuck Sheedy",
+      "party": "R",
+      "status": "Re-elected"
+    },
+    {
+      "district": 8,
+      "name": "Steven Smith",
+      "party": "R",
+      "status": "New member"
+    },
+    {
+      "district": 9,
+      "name": "Kerry Murphy",
+      "party": "R",
+      "status": "New member"
+    },
+    {
+      "district": 10,
+      "name": "Justin Beanard",
+      "party": "R",
+      "status": "New member"
+    },
+    {
+      "district": 11,
+      "name": "Jeffrey Sandy",
+      "party": "R",
+      "status": "New member"
+    },
+    {
+      "district": 12,
+      "name": "Dennis Rempel",
+      "party": "D",
+      "status": "Changed party"
+    },
+    {
+      "district": 13,
+      "name": "Melissa McCrady",
+      "party": "R",
+      "status": "New member"
+    },
+    {
+      "district": 14,
+      "name": "Dave Foggin",
+      "party": "R",
+      "status": "Re-elected"
+    },
+    {
+      "district": 15,
+      "name": "Erica Moore",
+      "party": "R",
+      "status": "Re-elected"
+    },
+    {
+      "district": 16,
+      "name": "Joe Parsons",
+      "party": "R",
+      "status": "Re-elected"
+    },
+    {
+      "district": 17,
+      "name": "Jonathan Pinson",
+      "party": "R",
+      "status": "Re-elected"
+    },
+    {
+      "district": 18,
+      "name": "Jim Butler",
+      "party": "R",
+      "status": "Re-elected"
+    },
+    {
+      "district": 19,
+      "name": "Kathie Hess Crouse",
+      "party": "R",
+      "status": "Re-elected"
+    },
+    {
+      "district": 20,
+      "name": "Sarah Drennan",
+      "party": "R",
+      "status": "Re-elected"
+    },
+    {
+      "district": 21,
+      "name": "C. D. Caldwell",
+      "party": "R",
+      "status": "New member"
+    },
+    {
+      "district": 22,
+      "name": "Aaron Holley",
+      "party": "R",
+      "status": "Re-elected"
+    },
+    {
+      "district": 23,
+      "name": "VACANT (Evan Worrell, R, elected then resigned Dec 3, 2026)",
+      "party": "R",
+      "status": "Vacant"
+    },
+    {
+      "district": 24,
+      "name": "Steve Williams",
+      "party": "D",
+      "status": "Changed party"
+    },
+    {
+      "district": 25,
+      "name": "Sean Hornbuckle",
+      "party": "D",
+      "status": "Re-elected"
+    },
+    {
+      "district": 26,
+      "name": "Matthew Rohrbach",
+      "party": "R",
+      "status": "Re-elected"
+    },
+    {
+      "district": 27,
+      "name": "Ric Griffith",
+      "party": "D",
+      "status": "Changed party"
+    },
+    {
+      "district": 28,
+      "name": "Ryan Browning",
+      "party": "R",
+      "status": "Re-elected"
+    },
+    {
+      "district": 29,
+      "name": "Henry Dillon",
+      "party": "R",
+      "status": "Re-elected"
+    },
+    {
+      "district": 30,
+      "name": "Jeff Eldridge",
+      "party": "R",
+      "status": "Re-elected"
+    },
+    {
+      "district": 31,
+      "name": "Margitta Mazzocchi",
+      "party": "R",
+      "status": "Re-elected"
+    },
+    {
+      "district": 32,
+      "name": "Josh Holstein",
+      "party": "R",
+      "status": "Re-elected"
+    },
+    {
+      "district": 33,
+      "name": "Chris Tipton",
+      "party": "R",
+      "status": "New member"
+    },
+    {
+      "district": 34,
+      "name": "Barry Marcum",
+      "party": "R",
+      "status": "New member"
+    },
+    {
+      "district": 35,
+      "name": "John Morgan",
+      "party": "R",
+      "status": "New member"
+    },
+    {
+      "district": 36,
+      "name": "David Green",
+      "party": "R",
+      "status": "Re-elected"
+    },
+    {
+      "district": 37,
+      "name": "Marty Gearheart",
+      "party": "R",
+      "status": "Re-elected"
+    },
+    {
+      "district": 38,
+      "name": "Joe Ellington",
+      "party": "R",
+      "status": "Re-elected"
+    },
+    {
+      "district": 39,
+      "name": "Samuel Lusk",
+      "party": "R",
+      "status": "New member"
+    },
+    {
+      "district": 40,
+      "name": "Roy Gale Cooper",
+      "party": "R",
+      "status": "Re-elected"
+    },
+    {
+      "district": 41,
+      "name": "Jordan Maynor",
+      "party": "R",
+      "status": "Re-elected"
+    },
+    {
+      "district": 42,
+      "name": "John Jordan",
+      "party": "R",
+      "status": "Re-elected"
+    },
+    {
+      "district": 43,
+      "name": "Chris Toney",
+      "party": "R",
+      "status": "Re-elected"
+    },
+    {
+      "district": 44,
+      "name": "Carl Roop",
+      "party": "R",
+      "status": "Re-elected"
+    },
+    {
+      "district": 45,
+      "name": "Eric Brooks",
+      "party": "R",
+      "status": "Re-elected"
+    },
+    {
+      "district": 46,
+      "name": "Jeff Campbell",
+      "party": "R",
+      "status": "Re-elected"
+    },
+    {
+      "district": 47,
+      "name": "Ray Canterbury",
+      "party": "R",
+      "status": "Re-elected"
+    },
+    {
+      "district": 48,
+      "name": "Mackenzie Holdren",
+      "party": "R",
+      "status": "New member"
+    },
+    {
+      "district": 49,
+      "name": "Newt McCutcheon",
+      "party": "R",
+      "status": "New member"
+    },
+    {
+      "district": 50,
+      "name": "Mathew Anderson",
+      "party": "D",
+      "status": "Changed party"
+    },
+    {
+      "district": 51,
+      "name": "Cy Persinger",
+      "party": "R",
+      "status": "New member"
+    },
+    {
+      "district": 52,
+      "name": "Tresa Howell",
+      "party": "R",
+      "status": "Re-elected"
+    },
+    {
+      "district": 53,
+      "name": "Tristan Leavitt",
+      "party": "R",
+      "status": "Re-elected"
+    },
+    {
+      "district": 54,
+      "name": "Mike Pushkin",
+      "party": "D",
+      "status": "Re-elected"
+    },
+    {
+      "district": 55,
+      "name": "J.B. Akers",
+      "party": "R",
+      "status": "Re-elected"
+    },
+    {
+      "district": 56,
+      "name": "Kayla Young",
+      "party": "D",
+      "status": "Re-elected"
+    },
+    {
+      "district": 57,
+      "name": "Hollis Lewis",
+      "party": "D",
+      "status": "Re-elected"
+    },
+    {
+      "district": 58,
+      "name": "Marisa Jackson",
+      "party": "D",
+      "status": "Changed party"
+    },
+    {
+      "district": 59,
+      "name": "Andy Shamblin",
+      "party": "R",
+      "status": "Re-elected"
+    },
+    {
+      "district": 60,
+      "name": "Dana Ferrell",
+      "party": "R",
+      "status": "Re-elected"
+    },
+    {
+      "district": 61,
+      "name": "Dean Jeffries",
+      "party": "R",
+      "status": "Re-elected"
+    },
+    {
+      "district": 62,
+      "name": "Roger Hanshaw",
+      "party": "R",
+      "status": "Re-elected"
+    },
+    {
+      "district": 63,
+      "name": "Lori Dittman",
+      "party": "R",
+      "status": "Re-elected"
+    },
+    {
+      "district": 64,
+      "name": "Adam Burkhammer",
+      "party": "R",
+      "status": "Re-elected"
+    },
+    {
+      "district": 65,
+      "name": "Carl Martin",
+      "party": "R",
+      "status": "Re-elected"
+    },
+    {
+      "district": 66,
+      "name": "Jonathan Kyle",
+      "party": "R",
+      "status": "Re-elected"
+    },
+    {
+      "district": 67,
+      "name": "Les Mallow",
+      "party": "R",
+      "status": "New member"
+    },
+    {
+      "district": 68,
+      "name": "Chris Phillips",
+      "party": "R",
+      "status": "Re-elected"
+    },
+    {
+      "district": 69,
+      "name": "Danny Hamrick",
+      "party": "R",
+      "status": "New member"
+    },
+    {
+      "district": 70,
+      "name": "Shannon Welsh",
+      "party": "D",
+      "status": "Changed party"
+    },
+    {
+      "district": 71,
+      "name": "Tim McNeely",
+      "party": "R",
+      "status": "New member"
+    },
+    {
+      "district": 72,
+      "name": "Clay Riley",
+      "party": "R",
+      "status": "Re-elected"
+    },
+    {
+      "district": 73,
+      "name": "Frank Sturm",
+      "party": "R",
+      "status": "New member"
+    },
+    {
+      "district": 74,
+      "name": "Guy Ward",
+      "party": "R",
+      "status": "Re-elected"
+    },
+    {
+      "district": 75,
+      "name": "Linda Longstreth",
+      "party": "D",
+      "status": "Changed party"
+    },
+    {
+      "district": 76,
+      "name": "Richard James Garcia",
+      "party": "D",
+      "status": "Re-elected"
+    },
+    {
+      "district": 77,
+      "name": "Joe Statler",
+      "party": "R",
+      "status": "Re-elected"
+    },
+    {
+      "district": 78,
+      "name": "Michael Wendell",
+      "party": "D",
+      "status": "Changed party"
+    },
+    {
+      "district": 79,
+      "name": "Evan Hansen",
+      "party": "D",
+      "status": "Re-elected"
+    },
+    {
+      "district": 80,
+      "name": "Olivia Miller",
+      "party": "D",
+      "status": "New member"
+    },
+    {
+      "district": 81,
+      "name": "Anitra Hamilton",
+      "party": "D",
+      "status": "Re-elected"
+    },
+    {
+      "district": 82,
+      "name": "Eddie Wagoner",
+      "party": "D",
+      "status": "Changed party"
+    },
+    {
+      "district": 83,
+      "name": "George Street",
+      "party": "R",
+      "status": "Re-elected"
+    },
+    {
+      "district": 84,
+      "name": "Buck Jennings",
+      "party": "R",
+      "status": "Re-elected"
+    },
+    {
+      "district": 85,
+      "name": "Alex Bosley",
+      "party": "R",
+      "status": "New member"
+    },
+    {
+      "district": 86,
+      "name": "Steven Schetrom",
+      "party": "R",
+      "status": "New member"
+    },
+    {
+      "district": 87,
+      "name": "Gary Howell",
+      "party": "R",
+      "status": "Re-elected"
+    },
+    {
+      "district": 88,
+      "name": "Rick Hillenbrand",
+      "party": "R",
+      "status": "Re-elected"
+    },
+    {
+      "district": 89,
+      "name": "David Cannon",
+      "party": "R",
+      "status": "Re-elected"
+    },
+    {
+      "district": 90,
+      "name": "George Miller",
+      "party": "R",
+      "status": "Re-elected"
+    },
+    {
+      "district": 91,
+      "name": "Chris Clagett",
+      "party": "R",
+      "status": "New member"
+    },
+    {
+      "district": 92,
+      "name": "Mike Hite",
+      "party": "R",
+      "status": "Re-elected"
+    },
+    {
+      "district": 93,
+      "name": "Mike Hornby",
+      "party": "R",
+      "status": "Re-elected"
+    },
+    {
+      "district": 94,
+      "name": "Donald L. Bennett",
+      "party": "R",
+      "status": "Re-elected"
+    },
+    {
+      "district": 95,
+      "name": "Charles Horst Sr.",
+      "party": "R",
+      "status": "Re-elected"
+    },
+    {
+      "district": 96,
+      "name": "Katie Rose",
+      "party": "R",
+      "status": "New member"
+    },
+    {
+      "district": 97,
+      "name": "Lucia Valentine",
+      "party": "D",
+      "status": "Changed party"
+    },
+    {
+      "district": 98,
+      "name": "Joe Funkhouser",
+      "party": "R",
+      "status": "Re-elected"
+    },
+    {
+      "district": 99,
+      "name": "Regina Dyer",
+      "party": "D",
+      "status": "Changed party"
+    },
+    {
+      "district": 100,
+      "name": "Jenny Thacker",
+      "party": "D",
+      "status": "Changed party"
+    }
+  ],
+  "flags": [
+    "Legislature roster pages still pre-election membership early Dec 2026; used only for holdover senators",
+    "2026 winners from SOS unofficial results cross-checked vs independent member lists",
+    "No state certification announcement found Dec 14, 2026"
+  ]
+}

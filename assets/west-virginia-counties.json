@@ -1,0 +1,283 @@
+{
+  "generated": "2026-12-14",
+  "source": "U.S. Census Bureau Vintage 2025 estimates, July 1, 2025",
+  "state_total": 1766147,
+  "county_sum_verified_by_code": 1766147,
+  "counties": [
+    {
+      "county": "Barbour",
+      "seat": "Philippi",
+      "population_july1_2025_est": 15414
+    },
+    {
+      "county": "Berkeley",
+      "seat": "Martinsburg",
+      "population_july1_2025_est": 139522
+    },
+    {
+      "county": "Boone",
+      "seat": "Madison",
+      "population_july1_2025_est": 20251
+    },
+    {
+      "county": "Braxton",
+      "seat": "Sutton",
+      "population_july1_2025_est": 11885
+    },
+    {
+      "county": "Brooke",
+      "seat": "Wellsburg",
+      "population_july1_2025_est": 21142
+    },
+    {
+      "county": "Cabell",
+      "seat": "Huntington",
+      "population_july1_2025_est": 91183
+    },
+    {
+      "county": "Calhoun",
+      "seat": "Grantsville",
+      "population_july1_2025_est": 5978
+    },
+    {
+      "county": "Clay",
+      "seat": "Clay",
+      "population_july1_2025_est": 7538
+    },
+    {
+      "county": "Doddridge",
+      "seat": "West Union",
+      "population_july1_2025_est": 7634
+    },
+    {
+      "county": "Fayette",
+      "seat": "Fayetteville",
+      "population_july1_2025_est": 38165
+    },
+    {
+      "county": "Gilmer",
+      "seat": "Glenville",
+      "population_july1_2025_est": 7085
+    },
+    {
+      "county": "Grant",
+      "seat": "Petersburg",
+      "population_july1_2025_est": 11041
+    },
+    {
+      "county": "Greenbrier",
+      "seat": "Lewisburg",
+      "population_july1_2025_est": 31578
+    },
+    {
+      "county": "Hampshire",
+      "seat": "Romney",
+      "population_july1_2025_est": 24105
+    },
+    {
+      "county": "Hancock",
+      "seat": "New Cumberland",
+      "population_july1_2025_est": 27729
+    },
+    {
+      "county": "Hardy",
+      "seat": "Moorefield",
+      "population_july1_2025_est": 14337
+    },
+    {
+      "county": "Harrison",
+      "seat": "Clarksburg",
+      "population_july1_2025_est": 64221
+    },
+    {
+      "county": "Jackson",
+      "seat": "Ripley",
+      "population_july1_2025_est": 27450
+    },
+    {
+      "county": "Jefferson",
+      "seat": "Charles Town",
+      "population_july1_2025_est": 63102
+    },
+    {
+      "county": "Kanawha",
+      "seat": "Charleston",
+      "population_july1_2025_est": 172381
+    },
+    {
+      "county": "Lewis",
+      "seat": "Weston",
+      "population_july1_2025_est": 16394
+    },
+    {
+      "county": "Lincoln",
+      "seat": "Hamlin",
+      "population_july1_2025_est": 19177
+    },
+    {
+      "county": "Logan",
+      "seat": "Logan",
+      "population_july1_2025_est": 30375
+    },
+    {
+      "county": "McDowell",
+      "seat": "Welch",
+      "population_july1_2025_est": 16878
+    },
+    {
+      "county": "Marion",
+      "seat": "Fairmont",
+      "population_july1_2025_est": 55584
+    },
+    {
+      "county": "Marshall",
+      "seat": "Moundsville",
+      "population_july1_2025_est": 29159
+    },
+    {
+      "county": "Mason",
+      "seat": "Point Pleasant",
+      "population_july1_2025_est": 24707
+    },
+    {
+      "county": "Mercer",
+      "seat": "Princeton",
+      "population_july1_2025_est": 57503
+    },
+    {
+      "county": "Mineral",
+      "seat": "Keyser",
+      "population_july1_2025_est": 26792
+    },
+    {
+      "county": "Mingo",
+      "seat": "Williamson",
+      "population_july1_2025_est": 21455
+    },
+    {
+      "county": "Monongalia",
+      "seat": "Morgantown",
+      "population_july1_2025_est": 107991
+    },
+    {
+      "county": "Monroe",
+      "seat": "Union",
+      "population_july1_2025_est": 12491
+    },
+    {
+      "county": "Morgan",
+      "seat": "Berkeley Springs",
+      "population_july1_2025_est": 18027
+    },
+    {
+      "county": "Nicholas",
+      "seat": "Summersville",
+      "population_july1_2025_est": 23848
+    },
+    {
+      "county": "Ohio",
+      "seat": "Wheeling",
+      "population_july1_2025_est": 40496
+    },
+    {
+      "county": "Pendleton",
+      "seat": "Franklin",
+      "population_july1_2025_est": 5826
+    },
+    {
+      "county": "Pleasants",
+      "seat": "Saint Marys",
+      "population_july1_2025_est": 7338
+    },
+    {
+      "county": "Pocahontas",
+      "seat": "Marlinton",
+      "population_july1_2025_est": 7602
+    },
+    {
+      "county": "Preston",
+      "seat": "Kingwood",
+      "population_july1_2025_est": 34004
+    },
+    {
+      "county": "Putnam",
+      "seat": "Winfield",
+      "population_july1_2025_est": 56885
+    },
+    {
+      "county": "Raleigh",
+      "seat": "Beckley",
+      "population_july1_2025_est": 71775
+    },
+    {
+      "county": "Randolph",
+      "seat": "Elkins",
+      "population_july1_2025_est": 26882
+    },
+    {
+      "county": "Ritchie",
+      "seat": "Harrisville",
+      "population_july1_2025_est": 8034
+    },
+    {
+      "county": "Roane",
+      "seat": "Spencer",
+      "population_july1_2025_est": 13317
+    },
+    {
+      "county": "Summers",
+      "seat": "Hinton",
+      "population_july1_2025_est": 11532
+    },
+    {
+      "county": "Taylor",
+      "seat": "Grafton",
+      "population_july1_2025_est": 16287
+    },
+    {
+      "county": "Tucker",
+      "seat": "Parsons",
+      "population_july1_2025_est": 6540
+    },
+    {
+      "county": "Tyler",
+      "seat": "Middlebourne",
+      "population_july1_2025_est": 7881
+    },
+    {
+      "county": "Upshur",
+      "seat": "Buckhannon",
+      "population_july1_2025_est": 23758
+    },
+    {
+      "county": "Wayne",
+      "seat": "Wayne",
+      "population_july1_2025_est": 37309
+    },
+    {
+      "county": "Webster",
+      "seat": "Webster Springs",
+      "population_july1_2025_est": 7760
+    },
+    {
+      "county": "Wetzel",
+      "seat": "New Martinsville",
+      "population_july1_2025_est": 13734
+    },
+    {
+      "county": "Wirt",
+      "seat": "Elizabeth",
+      "population_july1_2025_est": 4879
+    },
+    {
+      "county": "Wood",
+      "seat": "Parkersburg",
+      "population_july1_2025_est": 82385
+    },
+    {
+      "county": "Wyoming",
+      "seat": "Pineville",
+      "population_july1_2025_est": 19801
+    }
+  ]
+}
