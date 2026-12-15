@@ -1,0 +1,1098 @@
+{
+  "generated": "2026-12-14",
+  "election_date": "2026-11-03",
+  "session": "2027-28 General Assembly convenes Wednesday Jan 6, 2027 (Vt. Const. ch. II sec. 7). All 30 Senate and 150 House seats up in 2026 (two-year terms). 16 Senate districts, 109 House districts, many multi-member.",
+  "certification": "State canvassing committee met Nov 10, 2026 (17 V.S.A. 2592, one week after election); SOS winner listing dated Nov 12, 2026; 311,510 ballots counted. FLAG: signed canvass signature page NOT visually confirmed in this pass. Clerk of the House district lists dated Nov 30, 2026 carry 'unofficial' in filename - cross-checked vs SOS winner listing. Only recount: Caledonia Senate, Beck (R) confirmed over Roth 5,306-5,131.",
+  "summary": {
+    "senate": "20D-8R-1P-1I",
+    "house": "102D-38R-7P-3I",
+    "total_seats": 180,
+    "note": "Party counted by first-listed affiliation (D/P counts D, P/D counts P, R/D counts R), matching Clerk totals. D+P combined: Senate 21, House 109."
+  },
+  "vacancies": "None found as of Dec 14, 2026: Clerk district lists name 30 senators + 150 representatives.",
+  "leadership": "Caucus nominations only until Jan 6, 2027 chamber votes: Lori Houghton (D) nominated for Speaker Dec 5, 2026 (81-19 over Kate McCann); Andrew Perchlik (D/P) nominated for Senate president pro tempore Nov 16, 2026.",
+  "senate": [
+    {
+      "district": "Addison",
+      "name": "Ruth Hardy",
+      "party": "D",
+      "town": "Middlebury"
+    },
+    {
+      "district": "Addison",
+      "name": "Hannah Sessions",
+      "party": "D",
+      "town": "Leicester"
+    },
+    {
+      "district": "Bennington",
+      "name": "Seth Bongartz",
+      "party": "D",
+      "town": "Manchester"
+    },
+    {
+      "district": "Bennington",
+      "name": "Rob Plunkett",
+      "party": "D",
+      "town": "Bennington"
+    },
+    {
+      "district": "Caledonia",
+      "name": "Scott Beck",
+      "party": "R",
+      "town": "St. Johnsbury"
+    },
+    {
+      "district": "Chittenden-Central",
+      "name": "Nikhil Goyal",
+      "party": "D/P",
+      "town": "Burlington"
+    },
+    {
+      "district": "Chittenden-Central",
+      "name": "Martine Gulick",
+      "party": "D",
+      "town": "Burlington"
+    },
+    {
+      "district": "Chittenden-Central",
+      "name": "Tanya Vyhovsky",
+      "party": "P/D",
+      "town": "Essex Town"
+    },
+    {
+      "district": "Chittenden-North",
+      "name": "Irene Wrenner",
+      "party": "D",
+      "town": "Essex"
+    },
+    {
+      "district": "Chittenden-Southeast",
+      "name": "Thomas Chittenden",
+      "party": "D",
+      "town": "South Burlington"
+    },
+    {
+      "district": "Chittenden-Southeast",
+      "name": "Ginny Lyons",
+      "party": "D",
+      "town": "Williston"
+    },
+    {
+      "district": "Chittenden-Southeast",
+      "name": "Kesha Ram Hinsdale",
+      "party": "D",
+      "town": "Shelburne"
+    },
+    {
+      "district": "Essex",
+      "name": "Russ Ingalls",
+      "party": "R/D",
+      "town": "Newport City"
+    },
+    {
+      "district": "Franklin",
+      "name": "Randy Brock",
+      "party": "R",
+      "town": "Swanton"
+    },
+    {
+      "district": "Franklin",
+      "name": "Robert Norris",
+      "party": "R",
+      "town": "Sheldon"
+    },
+    {
+      "district": "Grand Isle",
+      "name": "Kim Gleason",
+      "party": "D",
+      "town": "Grand Isle"
+    },
+    {
+      "district": "Lamoille",
+      "name": "Richard A. Westman",
+      "party": "R/D",
+      "town": "Cambridge"
+    },
+    {
+      "district": "Orange",
+      "name": "Monique Priestley",
+      "party": "D/P",
+      "town": "Bradford"
+    },
+    {
+      "district": "Orleans",
+      "name": "John Morley",
+      "party": "R/D",
+      "town": "Barton"
+    },
+    {
+      "district": "Rutland",
+      "name": "Brian Collamore",
+      "party": "R/D",
+      "town": "Rutland Town"
+    },
+    {
+      "district": "Rutland",
+      "name": "David Weeks",
+      "party": "R",
+      "town": "Proctor"
+    },
+    {
+      "district": "Rutland",
+      "name": "Dave Wolk",
+      "party": "I",
+      "town": "Rutland Town"
+    },
+    {
+      "district": "Washington",
+      "name": "Ann Cummings",
+      "party": "D",
+      "town": "Montpelier"
+    },
+    {
+      "district": "Washington",
+      "name": "Andrew Perchlik",
+      "party": "D/P",
+      "town": "Marshfield"
+    },
+    {
+      "district": "Washington",
+      "name": "Anne Watson",
+      "party": "D/P",
+      "town": "Barre City"
+    },
+    {
+      "district": "Windham",
+      "name": "Wendy Harrison",
+      "party": "D",
+      "town": "Brattleboro"
+    },
+    {
+      "district": "Windham",
+      "name": "Nader Hashim",
+      "party": "D",
+      "town": "Dummerston"
+    },
+    {
+      "district": "Windsor",
+      "name": "Elizabeth Burrows",
+      "party": "D/P",
+      "town": "West Windsor"
+    },
+    {
+      "district": "Windsor",
+      "name": "Joe Major",
+      "party": "D",
+      "town": "Hartford"
+    },
+    {
+      "district": "Windsor",
+      "name": "Becca White",
+      "party": "D",
+      "town": "Hartford"
+    }
+  ],
+  "house": [
+    {
+      "district": "ADD-1",
+      "name": "Mike Roy",
+      "party": "D",
+      "town": "Middlebury"
+    },
+    {
+      "district": "ADD-1",
+      "name": "Robin Scheu",
+      "party": "D",
+      "town": "Middlebury"
+    },
+    {
+      "district": "ADD-2",
+      "name": "Tanya Byker",
+      "party": "D",
+      "town": "Cornwall"
+    },
+    {
+      "district": "ADD-3",
+      "name": "Ariel Bolles",
+      "party": "D/P",
+      "town": "Ferrisburgh"
+    },
+    {
+      "district": "ADD-3",
+      "name": "John Stroup",
+      "party": "D",
+      "town": "Vergennes"
+    },
+    {
+      "district": "ADD-4",
+      "name": "Jeanne Albert",
+      "party": "D",
+      "town": "Lincoln"
+    },
+    {
+      "district": "ADD-4",
+      "name": "Karen Lueders",
+      "party": "D",
+      "town": "Lincoln"
+    },
+    {
+      "district": "ADD-5",
+      "name": "Jubilee McGill",
+      "party": "D",
+      "town": "Bridport"
+    },
+    {
+      "district": "ADD-RUT",
+      "name": "Jonathan Hescock",
+      "party": "D",
+      "town": "Shoreham"
+    },
+    {
+      "district": "BEN-1",
+      "name": "Jonathan Cooper",
+      "party": "D",
+      "town": "Pownal"
+    },
+    {
+      "district": "BEN-2",
+      "name": "Timothy R. Corcoran, II",
+      "party": "D",
+      "town": "Bennington"
+    },
+    {
+      "district": "BEN-2",
+      "name": "William “Will” Greer",
+      "party": "D",
+      "town": "Bennington"
+    },
+    {
+      "district": "BEN-3",
+      "name": "David K. Durfee",
+      "party": "D",
+      "town": "Shaftsbury"
+    },
+    {
+      "district": "BEN-4",
+      "name": "Robert Hunter",
+      "party": "D",
+      "town": "Manchester"
+    },
+    {
+      "district": "BEN-4",
+      "name": "Thomas West",
+      "party": "D",
+      "town": "Manchester"
+    },
+    {
+      "district": "BEN-5",
+      "name": "Thomas “Tom” Blakely",
+      "party": "D",
+      "town": "Bennington"
+    },
+    {
+      "district": "BEN-5",
+      "name": "Michael Nigro",
+      "party": "D",
+      "town": "Bennington"
+    },
+    {
+      "district": "BEN-RUT",
+      "name": "Mike Rice",
+      "party": "D",
+      "town": "Dorset"
+    },
+    {
+      "district": "CAL-1",
+      "name": "David Tucker",
+      "party": "D",
+      "town": "Waterford"
+    },
+    {
+      "district": "CAL-2",
+      "name": "Michael Southworth",
+      "party": "R",
+      "town": "Walden"
+    },
+    {
+      "district": "CAL-3",
+      "name": "Dennis R. Labounty",
+      "party": "D",
+      "town": "Lyndon"
+    },
+    {
+      "district": "CAL-3",
+      "name": "Beth M. Quimby",
+      "party": "R",
+      "town": "Lyndon"
+    },
+    {
+      "district": "CAL-ESX",
+      "name": "Amanda Cochrane",
+      "party": "D",
+      "town": "St. Johnsbury"
+    },
+    {
+      "district": "CAL-ESX",
+      "name": "Deborah Cordz Dolgin",
+      "party": "R",
+      "town": "St. Johnsbury"
+    },
+    {
+      "district": "CAL-WAS",
+      "name": "Greg Burtt",
+      "party": "R",
+      "town": "Cabot"
+    },
+    {
+      "district": "CHI-1",
+      "name": "Jana Brown",
+      "party": "D",
+      "town": "Richmond"
+    },
+    {
+      "district": "CHI-2",
+      "name": "Angela Arsenault",
+      "party": "D",
+      "town": "Williston"
+    },
+    {
+      "district": "CHI-2",
+      "name": "Erin Brady",
+      "party": "D",
+      "town": "Williston"
+    },
+    {
+      "district": "CHI-3",
+      "name": "Edye Graning",
+      "party": "D",
+      "town": "Jericho"
+    },
+    {
+      "district": "CHI-3",
+      "name": "Trevor Squirrel",
+      "party": "D",
+      "town": "Underhill"
+    },
+    {
+      "district": "CHI-4",
+      "name": "Kelsey Pasteris",
+      "party": "D",
+      "town": "Hinesburg"
+    },
+    {
+      "district": "CHI-5",
+      "name": "Chea Waters",
+      "party": "D",
+      "town": "Charlotte"
+    },
+    {
+      "district": "CHI-6",
+      "name": "Kate Lalley",
+      "party": "D",
+      "town": "Shelburne"
+    },
+    {
+      "district": "CHI-7",
+      "name": "Shawn J. Sweeney",
+      "party": "D",
+      "town": "Shelburne"
+    },
+    {
+      "district": "CHI-8",
+      "name": "Bridget Marie Burkhardt",
+      "party": "D",
+      "town": "South Burlington"
+    },
+    {
+      "district": "CHI-9",
+      "name": "Emilie Krasnow",
+      "party": "D",
+      "town": "South Burlington"
+    },
+    {
+      "district": "CHI-10",
+      "name": "Kate Nugent",
+      "party": "D",
+      "town": "South Burlington"
+    },
+    {
+      "district": "CHI-11",
+      "name": "Brian Minier",
+      "party": "D",
+      "town": "South Burlington"
+    },
+    {
+      "district": "CHI-12",
+      "name": "Martin J. LaLonde",
+      "party": "D",
+      "town": "South Burlington"
+    },
+    {
+      "district": "CHI-13",
+      "name": "Bram Kleppner",
+      "party": "D",
+      "town": "Burlington"
+    },
+    {
+      "district": "CHI-13",
+      "name": "Karen Paul",
+      "party": "D",
+      "town": "Burlington"
+    },
+    {
+      "district": "CHI-14",
+      "name": "Elizabeth Allen-Pennebaker",
+      "party": "D",
+      "town": "Burlington"
+    },
+    {
+      "district": "CHI-14",
+      "name": "Adam Franz",
+      "party": "P/D",
+      "town": "Burlington"
+    },
+    {
+      "district": "CHI-15",
+      "name": "Ben Bosley",
+      "party": "D",
+      "town": "Burlington"
+    },
+    {
+      "district": "CHI-15",
+      "name": "Brian Cina",
+      "party": "P/D",
+      "town": "Burlington"
+    },
+    {
+      "district": "CHI-16",
+      "name": "Trang Do",
+      "party": "P/D",
+      "town": "Burlington"
+    },
+    {
+      "district": "CHI-16",
+      "name": "Jeffrey Peterson",
+      "party": "P/D",
+      "town": "Burlington"
+    },
+    {
+      "district": "CHI-17",
+      "name": "Abbey Duke",
+      "party": "D",
+      "town": "Burlington"
+    },
+    {
+      "district": "CHI-18",
+      "name": "Ali Dieng",
+      "party": "D",
+      "town": "Burlington"
+    },
+    {
+      "district": "CHI-18",
+      "name": "Carol Ode",
+      "party": "D",
+      "town": "Burlington"
+    },
+    {
+      "district": "CHI-19",
+      "name": "Sarita Austin",
+      "party": "D",
+      "town": "Colchester"
+    },
+    {
+      "district": "CHI-19",
+      "name": "Wendy Critchlow",
+      "party": "D",
+      "town": "Colchester"
+    },
+    {
+      "district": "CHI-20",
+      "name": "Doug Bishop",
+      "party": "D",
+      "town": "Colchester"
+    },
+    {
+      "district": "CHI-20",
+      "name": "Gayle Pezzo",
+      "party": "D",
+      "town": "Colchester"
+    },
+    {
+      "district": "CHI-21",
+      "name": "Daisy Berbeco",
+      "party": "D",
+      "town": "Winooski"
+    },
+    {
+      "district": "CHI-21",
+      "name": "Matt Gile",
+      "party": "P/D",
+      "town": "Winooski"
+    },
+    {
+      "district": "CHI-22",
+      "name": "Karen Dolan",
+      "party": "D",
+      "town": "Essex Junction"
+    },
+    {
+      "district": "CHI-22",
+      "name": "Lori Houghton",
+      "party": "D",
+      "town": "Essex Junction"
+    },
+    {
+      "district": "CHI-23",
+      "name": "Golrang “Rey” Garofano",
+      "party": "D",
+      "town": "Essex"
+    },
+    {
+      "district": "CHI-23",
+      "name": "Erik Post",
+      "party": "D",
+      "town": "Essex"
+    },
+    {
+      "district": "CHI-24",
+      "name": "Alyssa Black",
+      "party": "D",
+      "town": "Essex"
+    },
+    {
+      "district": "CHI-25",
+      "name": "Julia Andrews",
+      "party": "D",
+      "town": "Westford"
+    },
+    {
+      "district": "CHI-FRA",
+      "name": "Henry A. Bonges, III",
+      "party": "D",
+      "town": "Milton"
+    },
+    {
+      "district": "CHI-FRA",
+      "name": "Natalie Cashen",
+      "party": "D",
+      "town": "Milton"
+    },
+    {
+      "district": "ESX-CAL",
+      "name": "John Kascenska",
+      "party": "R/D",
+      "town": "Burke"
+    },
+    {
+      "district": "ESX-ORL",
+      "name": "David M. Jacobs",
+      "party": "R",
+      "town": "Holland"
+    },
+    {
+      "district": "FRA-1",
+      "name": "Keith Billado",
+      "party": "R",
+      "town": "Fairfax"
+    },
+    {
+      "district": "FRA-1",
+      "name": "Caroline Bright",
+      "party": "D",
+      "town": "Georgia"
+    },
+    {
+      "district": "FRA-2",
+      "name": "Eileen “Lynn” Dickinson",
+      "party": "R",
+      "town": "St. Albans Town"
+    },
+    {
+      "district": "FRA-3",
+      "name": "Suzanne Kenyon",
+      "party": "D",
+      "town": "St. Albans City"
+    },
+    {
+      "district": "FRA-4",
+      "name": "Thomas “Tom” Oliver",
+      "party": "R",
+      "town": "Sheldon"
+    },
+    {
+      "district": "FRA-4",
+      "name": "Matthew E. Walker",
+      "party": "R",
+      "town": "Swanton"
+    },
+    {
+      "district": "FRA-5",
+      "name": "Lisa A. Hango",
+      "party": "R/D",
+      "town": "Berkshire"
+    },
+    {
+      "district": "FRA-5",
+      "name": "Wayne A. Laroche",
+      "party": "R/D",
+      "town": "Franklin"
+    },
+    {
+      "district": "FRA-6",
+      "name": "James A.R. Gregoire",
+      "party": "R/D",
+      "town": "Fairfield"
+    },
+    {
+      "district": "FRA-7",
+      "name": "Allen “Penny” Demar",
+      "party": "R/D",
+      "town": "Enosburgh"
+    },
+    {
+      "district": "FRA-8",
+      "name": "Zach Scheffler",
+      "party": "D",
+      "town": "St. Albans City"
+    },
+    {
+      "district": "GI-CHI",
+      "name": "Michael R. Morgan",
+      "party": "R",
+      "town": "Milton"
+    },
+    {
+      "district": "GI-CHI",
+      "name": "Dave Skinner",
+      "party": "D",
+      "town": "Grand Isle"
+    },
+    {
+      "district": "LAM-1",
+      "name": "Jed Lipsky",
+      "party": "I",
+      "town": "Stowe"
+    },
+    {
+      "district": "LAM-2",
+      "name": "James “Jim” Lipinski",
+      "party": "D",
+      "town": "Hyde Park"
+    },
+    {
+      "district": "LAM-2",
+      "name": "Daniel Noyes",
+      "party": "D",
+      "town": "Wolcott"
+    },
+    {
+      "district": "LAM-3",
+      "name": "Adam Howard",
+      "party": "I",
+      "town": "Cambridge"
+    },
+    {
+      "district": "LAM-WAS",
+      "name": "Saudia LaMont",
+      "party": "D",
+      "town": "Morristown"
+    },
+    {
+      "district": "LAM-WAS",
+      "name": "David Yacovone",
+      "party": "D",
+      "town": "Morristown"
+    },
+    {
+      "district": "ORA-1",
+      "name": "Michael “Mike” Tagliavia",
+      "party": "R",
+      "town": "Corinth"
+    },
+    {
+      "district": "ORA-2",
+      "name": "Lance V. Mills",
+      "party": "D",
+      "town": "Fairlee"
+    },
+    {
+      "district": "ORA-3",
+      "name": "Fran Covey",
+      "party": "R",
+      "town": "Williamstown"
+    },
+    {
+      "district": "ORA-CAL",
+      "name": "Tom Otterman",
+      "party": "R",
+      "town": "Topsham"
+    },
+    {
+      "district": "ORA-WAS-ADD",
+      "name": "Emery Mattheis",
+      "party": "P/D",
+      "town": "Randolph"
+    },
+    {
+      "district": "ORA-WAS-ADD",
+      "name": "Larry Satcowitz",
+      "party": "D",
+      "town": "Randolph"
+    },
+    {
+      "district": "ORL-1",
+      "name": "Richard M. Nelson",
+      "party": "R",
+      "town": "Derby"
+    },
+    {
+      "district": "ORL-2",
+      "name": "Woodman H. “Woody” Page",
+      "party": "R",
+      "town": "Newport City"
+    },
+    {
+      "district": "ORL-3",
+      "name": "Kenneth L. Wells",
+      "party": "R",
+      "town": "Brownington"
+    },
+    {
+      "district": "ORL-4",
+      "name": "Leanne Harple",
+      "party": "D",
+      "town": "Glover"
+    },
+    {
+      "district": "ORL-LAM",
+      "name": "Mark Higley",
+      "party": "R/D",
+      "town": "Lowell"
+    },
+    {
+      "district": "ORL-LAM",
+      "name": "Praneet Menon",
+      "party": "R/D",
+      "town": "Coventry"
+    },
+    {
+      "district": "RUT-1",
+      "name": "Patricia A. McCoy",
+      "party": "R",
+      "town": "Poultney"
+    },
+    {
+      "district": "RUT-2",
+      "name": "David “Dave” Bosch",
+      "party": "R",
+      "town": "Clarendon"
+    },
+    {
+      "district": "RUT-2",
+      "name": "Thomas “Tom” Burditt",
+      "party": "R",
+      "town": "West Rutland"
+    },
+    {
+      "district": "RUT-3",
+      "name": "Chris Brown",
+      "party": "R",
+      "town": "Castleton"
+    },
+    {
+      "district": "RUT-4",
+      "name": "Christopher Howland",
+      "party": "R",
+      "town": "Rutland Town"
+    },
+    {
+      "district": "RUT-5",
+      "name": "Eric Maguire",
+      "party": "R",
+      "town": "Rutland City"
+    },
+    {
+      "district": "RUT-6",
+      "name": "Chris Siliski",
+      "party": "D",
+      "town": "Rutland City"
+    },
+    {
+      "district": "RUT-7",
+      "name": "Chris Keyser",
+      "party": "R",
+      "town": "Rutland City"
+    },
+    {
+      "district": "RUT-8",
+      "name": "Alicia Malay",
+      "party": "R",
+      "town": "Pittsford"
+    },
+    {
+      "district": "RUT-9",
+      "name": "Jeff Haylon",
+      "party": "D",
+      "town": "Brandon"
+    },
+    {
+      "district": "RUT-10",
+      "name": "William P. Canfield",
+      "party": "R",
+      "town": "Fair Haven"
+    },
+    {
+      "district": "RUT-11",
+      "name": "Valorie Taylor",
+      "party": "R",
+      "town": "Mendon"
+    },
+    {
+      "district": "RUT-BEN",
+      "name": "Chris Pritchard",
+      "party": "R",
+      "town": "Pawlet"
+    },
+    {
+      "district": "RUT-WDR",
+      "name": "Phoebe Tucker",
+      "party": "D",
+      "town": "Ludlow"
+    },
+    {
+      "district": "WAS-1",
+      "name": "Kenneth W. Goslant",
+      "party": "R/D",
+      "town": "Northfield"
+    },
+    {
+      "district": "WAS-1",
+      "name": "Lucas J. Herring",
+      "party": "R/D",
+      "town": "Northfield"
+    },
+    {
+      "district": "WAS-2",
+      "name": "Dara Torre",
+      "party": "D",
+      "town": "Moretown"
+    },
+    {
+      "district": "WAS-2",
+      "name": "Candice White",
+      "party": "D",
+      "town": "Waitsfield"
+    },
+    {
+      "district": "WAS-3",
+      "name": "Sonya Spaulding",
+      "party": "D",
+      "town": "Barre City"
+    },
+    {
+      "district": "WAS-3",
+      "name": "Edward “Teddy” Waszazak",
+      "party": "D",
+      "town": "Barre City"
+    },
+    {
+      "district": "WAS-4",
+      "name": "Jared Duval",
+      "party": "D/P",
+      "town": "Montpelier"
+    },
+    {
+      "district": "WAS-4",
+      "name": "Kate McCann",
+      "party": "D/P",
+      "town": "Montpelier"
+    },
+    {
+      "district": "WAS-5",
+      "name": "Ela Chapin",
+      "party": "D",
+      "town": "East Montpelier"
+    },
+    {
+      "district": "WAS-6",
+      "name": "Marc Mihaly",
+      "party": "D",
+      "town": "Calais"
+    },
+    {
+      "district": "WAS-CHI",
+      "name": "Katarina Lisaius",
+      "party": "D",
+      "town": "Bolton"
+    },
+    {
+      "district": "WAS-CHI",
+      "name": "Theresa A.M. Wood",
+      "party": "D",
+      "town": "Waterbury"
+    },
+    {
+      "district": "WAS-ORA",
+      "name": "Gina M. Galfetti",
+      "party": "R",
+      "town": "Barre Town"
+    },
+    {
+      "district": "WAS-ORA",
+      "name": "David Soucy",
+      "party": "R",
+      "town": "Barre Town"
+    },
+    {
+      "district": "WDH-1",
+      "name": "Zon Eastes",
+      "party": "D",
+      "town": "Guilford"
+    },
+    {
+      "district": "WDH-2",
+      "name": "Laura Sibilia",
+      "party": "I",
+      "town": "Dover"
+    },
+    {
+      "district": "WDH-3",
+      "name": "Michelle Bos-Lun",
+      "party": "D",
+      "town": "Westminster"
+    },
+    {
+      "district": "WDH-3",
+      "name": "Chris Lundberg",
+      "party": "D",
+      "town": "Rockingham"
+    },
+    {
+      "district": "WDH-4",
+      "name": "Mike Mrowicki",
+      "party": "D",
+      "town": "Putney"
+    },
+    {
+      "district": "WDH-5",
+      "name": "Emily Long",
+      "party": "D",
+      "town": "Newfane"
+    },
+    {
+      "district": "WDH-6",
+      "name": "Emily Carris Duncan",
+      "party": "D",
+      "town": "Whitingham"
+    },
+    {
+      "district": "WDH-7",
+      "name": "Emilie Kornheiser",
+      "party": "D",
+      "town": "Brattleboro"
+    },
+    {
+      "district": "WDH-8",
+      "name": "Daniel Quipp",
+      "party": "D",
+      "town": "Brattleboro"
+    },
+    {
+      "district": "WDH-9",
+      "name": "Ian Goodnow",
+      "party": "D",
+      "town": "Brattleboro"
+    },
+    {
+      "district": "WDH-WDR-BEN",
+      "name": "Chris Morrow",
+      "party": "D",
+      "town": "Weston"
+    },
+    {
+      "district": "WDR-1",
+      "name": "Dylan Morse",
+      "party": "D",
+      "town": "Hartland"
+    },
+    {
+      "district": "WDR-1",
+      "name": "John G. Tansey",
+      "party": "D",
+      "town": "Windsor"
+    },
+    {
+      "district": "WDR-2",
+      "name": "Mark Yuengling",
+      "party": "D",
+      "town": "Weathersfield"
+    },
+    {
+      "district": "WDR-3",
+      "name": "Alice M. Emmons",
+      "party": "D",
+      "town": "Springfield"
+    },
+    {
+      "district": "WDR-3",
+      "name": "Kristi C. Morris",
+      "party": "D",
+      "town": "Springfield"
+    },
+    {
+      "district": "WDR-4",
+      "name": "Michael Hoyt",
+      "party": "D",
+      "town": "Hartford"
+    },
+    {
+      "district": "WDR-5",
+      "name": "Charlie Kimbell",
+      "party": "D",
+      "town": "Woodstock"
+    },
+    {
+      "district": "WDR-6",
+      "name": "James “Jimmy” Coleman",
+      "party": "P/D",
+      "town": "Hartford"
+    },
+    {
+      "district": "WDR-6",
+      "name": "Alanna Ojibway",
+      "party": "D/P",
+      "town": "Hartford"
+    },
+    {
+      "district": "WDR-ADD",
+      "name": "Kirk White",
+      "party": "D",
+      "town": "Bethel"
+    },
+    {
+      "district": "WDR-ORA-1",
+      "name": "John K. O’Brien",
+      "party": "D",
+      "town": "Tunbridge"
+    },
+    {
+      "district": "WDR-ORA-2",
+      "name": "Dee Gish",
+      "party": "D/P",
+      "town": "Sharon"
+    },
+    {
+      "district": "WDR-ORA-2",
+      "name": "Lauren Morando Rhim",
+      "party": "D",
+      "town": "Norwich"
+    },
+    {
+      "district": "WDR-WDH",
+      "name": "William “Will” Hoser",
+      "party": "D",
+      "town": "Chester"
+    }
+  ]
+}

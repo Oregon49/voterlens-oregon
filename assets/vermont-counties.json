@@ -1,0 +1,76 @@
+{
+  "generated": "2026-12-14",
+  "population_series": "Census Bureau Vintage 2025 estimates, July 1, 2025 (QuickFacts + secondary compilations; county sum = state total 644,663). Largest Chittenden 169,115; smallest Essex 6,051.",
+  "counties": [
+    {
+      "name": "Addison",
+      "seat": "Middlebury",
+      "population": 38048
+    },
+    {
+      "name": "Bennington",
+      "seat": "Bennington and Manchester (two shire towns)",
+      "population": 36630
+    },
+    {
+      "name": "Caledonia",
+      "seat": "St. Johnsbury",
+      "population": 30414
+    },
+    {
+      "name": "Chittenden",
+      "seat": "Burlington",
+      "population": 169115
+    },
+    {
+      "name": "Essex",
+      "seat": "Guildhall",
+      "population": 6051
+    },
+    {
+      "name": "Franklin",
+      "seat": "St. Albans",
+      "population": 51177
+    },
+    {
+      "name": "Grand Isle",
+      "seat": "North Hero",
+      "population": 7511
+    },
+    {
+      "name": "Lamoille",
+      "seat": "Hyde Park",
+      "population": 26294
+    },
+    {
+      "name": "Orange",
+      "seat": "Chelsea",
+      "population": 30002
+    },
+    {
+      "name": "Orleans",
+      "seat": "Newport",
+      "population": 27600
+    },
+    {
+      "name": "Rutland",
+      "seat": "Rutland",
+      "population": 59653
+    },
+    {
+      "name": "Washington",
+      "seat": "Montpelier",
+      "population": 59652
+    },
+    {
+      "name": "Windham",
+      "seat": "Newfane",
+      "population": 45204
+    },
+    {
+      "name": "Windsor",
+      "seat": "Woodstock",
+      "population": 57312
+    }
+  ]
+}

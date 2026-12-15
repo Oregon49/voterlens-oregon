@@ -1,0 +1,17 @@
+{
+  "generated": "2026-12-14",
+  "election_date": "2026-11-03",
+  "certification": "State canvassing committee Nov 10, 2026; SOS winner listing Nov 12, 2026; 311,510 ballots counted. FLAG: signed signature page NOT visually confirmed. Candidate percentages are winner-listing share of all ballots counted incl. blanks.",
+  "federal": "U.S. House at-large: Becca Balint (D) 198,758 (63.80% of ballots) over Gerald Malloy (R) 94,078. No U.S. Senate seat up in 2026 (Sanders I, Welch D).",
+  "statewide": "Governor Phil Scott (R) 162,048 (52.02%) over Amanda Janoo (D/P) 141,631 - majority, so General Assembly does not choose. Lt. Gov. Molly Gray (D) 190,988 (61.31%) over John S. Rodgers (R) 112,754. Treasurer Mike Pieciak (D) 185,802; Lynn LaFleur (R) 92,845; Zachary Hampl (P) 19,245. Secretary of State Sarah Copeland Hanzas (D) 174,741; H. Brooke Paige (R) 96,149; Rachel Shaw (P) 24,006. Auditor Tim Ashe (D) 203,376 over Ivar Kronick (R) 90,687. AG Charity R. Clark (D) 200,480 over Edwin Howell Kemon (R) 94,948.",
+  "legislature": "Senate 20D-8R-1P-1I (was 16D-13R-1P); House 102D-38R-7P-3I (was 87D-55R-3P-5I). D+P: 21/30 Senate, 109/150 House - above two-thirds veto-override thresholds (20/100). Only recount: Caledonia Senate, Beck (R) confirmed 5,306-5,131 over Roth.",
+  "ballot_measures": {
+    "passed": [
+      "Proposal 3 right to collectively bargain 73.94% (215,707-76,044), enrolled as Article 23",
+      "Proposal 4 equality of rights 78.60% (230,396-62,737), enrolled as Article 24"
+    ],
+    "failed": []
+  },
+  "judicial": "THIN: judicial retention results not compiled in this pass.",
+  "sources_file": "assets/vermont-2026-ballot-research-SOURCES.md"
+}
