@@ -4,7 +4,7 @@
   :root{--navy:#16265c;--navy-dark:#101d47;--red:#c8102e;--ink:#1a1a1a;--muted:#555;
   --card:#ffffff;--page:#f2f4f7;--border:#e2e6ea}
   *{box-sizing:border-box}
-  body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:var(--page);color:var(--ink);line-height:1.6}
+  body{margin:0;overflow-x:hidden;overflow-wrap:break-word;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:var(--page);color:var(--ink);line-height:1.6}
   header{background:var(--navy);color:#fff;padding:22px 16px 20px;text-align:center}
   header .kicker{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#bcd0e4;margin:0 0 6px}
   header h1{margin:0;font-size:26px;line-height:1.25}
@@ -24,7 +24,7 @@
   .door.disabled{border-color:#999;background:#f4f4f4}
   .door.disabled strong{color:#555}
   .tag{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;background:#fff3cd;border:1px solid #8a6d00;border-radius:4px;padding:2px 6px;margin-left:6px;vertical-align:middle}
-  table{border-collapse:collapse;width:100%;margin:0 0 12px;font-size:15px}
+  table{display:block;overflow-x:auto;border-collapse:collapse;width:100%;max-width:100%;margin:0 0 12px;font-size:15px}
   th,td{border:1px solid var(--border);padding:8px 10px;text-align:left;vertical-align:top}
   th{background:#f6f8fb;color:var(--navy)}
   .result-pass{color:#145a1e;font-weight:700}.result-fail{color:#8d261d;font-weight:700}
@@ -38,27 +38,25 @@
   footer{max-width:720px;margin:0 auto;padding:0 14px 40px;color:var(--muted);font-size:13px;text-align:center}
 </style></head><body>
 <header><p class="kicker">VoterLens &middot; Nevada</p><h1>Nevada</h1>
-<p>Your Nevada ballot in plain English &mdash; every race and measure, checked against official sources.</p></header>
+<p>Nevada races and measures in plain English, with sources linked on each page.</p></header>
 <div class="accent" aria-hidden="true"></div>
 <main>
 <div class="notice">2027 session roster &mdash; official results canvassed Nov 24, 2026. The 84th Legislature convenes Feb 1, 2027. One Senate seat (District 6) is vacant pending appointment.</div>
 <section aria-label="What are you here for?">
 <h2>What are you here for?</h2>
-<a class="door" href="nevada-ballot.html?v=20261211"><strong>My ballot</strong><span>Your Nov 3, 2026 Nevada ballot &mdash; statewide contests, U.S. House, ballot questions, and Supreme Court races. Results official, canvassed Nov 24, 2026.</span></a>
-<a class="door" href="nevada-lawmaker-roster.html?v=20261211"><strong>Lawmaker roster</strong><span>All 63 lawmakers in the 2027 session &mdash; Senate and Assembly, searchable by name or district.</span></a>
+<a class="door" href="nevada-ballot.html?v=20261214"><strong>My ballot</strong><span>Your Nov 3, 2026 Nevada ballot &mdash; statewide contests, U.S. House, ballot questions, and Supreme Court races. Results official, canvassed Nov 24, 2026.</span></a>
+<a class="door" href="nevada-lawmaker-roster.html?v=20261214"><strong>Lawmaker roster</strong><span>62 seated lawmakers plus 1 vacant Senate seat (63 seats) in the 2027 session &mdash; Senate and Assembly, searchable by name or district.</span></a>
 <div class="door disabled"><strong>Lawmaker grades<span class="tag">Not yet built</span></strong><span>Nevada lawmaker grades do not exist yet. No grades or scores are shown anywhere on this site for Nevada lawmakers.</span></div>
-<a class="door" href="nevada-referendum.html?v=20261211"><strong>Referendum &amp; initiatives</strong><span>How Nevadans put a law or a constitutional amendment on the ballot &mdash; or vote to keep or repeal a law. The Nevada process, in plain words.</span></a>
-<a class="door" href="nevada-counties.html?v=20261211"><strong>Counties &amp; courts</strong><span>All 17 county-equivalents &mdash; county seat, population, and judicial district.</span></a>
+<a class="door" href="nevada-referendum.html?v=20261214"><strong>Referendum &amp; initiatives</strong><span>How Nevadans put a law or a constitutional amendment on the ballot &mdash; or vote to keep or repeal a law. The Nevada process, in plain words.</span></a>
+<a class="door" href="nevada-counties.html?v=20261214"><strong>Counties &amp; courts</strong><span>All 17 county-equivalents &mdash; county seat, population, and judicial district.</span></a>
 </section>
 <section class="card">
 <h2>About this preview</h2>
 <p>VoterLens is building out state by state. Nevada is a preview: the roster, ballot guide, counties, and
-referendum pages are built from research verified Dec 11, 2026. The Nov 3, 2026 results were canvassed
-Nov 24, 2026 and are official; vote figures are the Secretary of State final count. Thin spots are flagged
-on each page &mdash; including one vacant Senate seat with an appointment expected after Dec 15, 2026.</p>
-<p><a href="../index.html">VoterLens home (Oregon)</a></p>
+referendum pages are built from official canvass and linked sources, updated Dec 14, 2026. One Senate seat (District 6) was still vacant on Dec 14, with the Clark County Commission scheduled to consider the appointment at its Dec 15, 2026 meeting &mdash; recheck the roster after that meeting.</p>
+<p><a href="../index.html?v=20261214">VoterLens home (Oregon)</a></p>
 </section>
 </main>
-<footer>VoterLens &middot; Nevada preview &mdash; built Dec 11, 2026. Factual and nonpartisan; no lawmaker grades exist yet for Nevada.</footer>
+<footer>VoterLens &middot; Nevada preview &mdash; updated Dec 14, 2026. Factual and nonpartisan; no lawmaker grades exist yet for Nevada.</footer>
 
-<script>window.addEventListener('pageshow',function(e){if(e.persisted){window.location.reload();}});</script></body></html>
+<script>window.addEventListener('pageshow',function(e){if(e.persisted){window.location.reload();}});</script><script>if('serviceWorker' in navigator){navigator.serviceWorker.register('../sw.js').then(function(r){if(r.update)r.update();}).catch(function(){});}</script></body></html>

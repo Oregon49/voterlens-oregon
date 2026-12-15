@@ -4,7 +4,7 @@
   :root{--navy:#16265c;--navy-dark:#101d47;--red:#c8102e;--ink:#1a1a1a;--muted:#555;
   --card:#ffffff;--page:#f2f4f7;--border:#e2e6ea}
   *{box-sizing:border-box}
-  body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:var(--page);color:var(--ink);line-height:1.6}
+  body{margin:0;overflow-x:hidden;overflow-wrap:break-word;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:var(--page);color:var(--ink);line-height:1.6}
   header{background:var(--navy);color:#fff;padding:22px 16px 20px;text-align:center}
   header .kicker{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#bcd0e4;margin:0 0 6px}
   header h1{margin:0;font-size:26px;line-height:1.25}
@@ -24,7 +24,7 @@
   .door.disabled{border-color:#999;background:#f4f4f4}
   .door.disabled strong{color:#555}
   .tag{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;background:#fff3cd;border:1px solid #8a6d00;border-radius:4px;padding:2px 6px;margin-left:6px;vertical-align:middle}
-  table{border-collapse:collapse;width:100%;margin:0 0 12px;font-size:15px}
+  table{display:block;overflow-x:auto;border-collapse:collapse;width:100%;max-width:100%;margin:0 0 12px;font-size:15px}
   th,td{border:1px solid var(--border);padding:8px 10px;text-align:left;vertical-align:top}
   th{background:#f6f8fb;color:var(--navy)}
   .result-pass{color:#145a1e;font-weight:700}.result-fail{color:#8d261d;font-weight:700}
@@ -41,7 +41,7 @@
 <p>All 17 county-equivalents &mdash; county seat, population, and judicial district.</p></header>
 <div class="accent" aria-hidden="true"></div>
 <main>
-<p><a href="nevada.html?v=20261211">&larr; Back to Nevada front door</a> &middot; <a href="../index.html">VoterLens home</a></p>
+<p><a href="nevada.html?v=20261214">&larr; Back to Nevada front door</a> &middot; <a href="../index.html?v=20261214">VoterLens home</a></p>
 <div class="notice">Nevada has 16 counties plus Carson City, an independent city. Clark County (Las Vegas)
 holds about 73% of the state&rsquo;s population; Esmeralda County, at 729 people, is the smallest.
 Populations are Census Bureau July 1, 2025 estimates; Nevada&rsquo;s State Demographer publishes a different,
@@ -62,11 +62,8 @@ claims. <strong>Municipal Courts</strong> (17 courts) handle city-ordinance and 
 <p>Nevada elects essentially all of its judges in nonpartisan elections &mdash; there is no merit-selection or
 retention system. Midterm vacancies on the higher courts are filled by the Governor from three nominees sent by
 the Commission on Judicial Selection, until the next general election.</p></section>
-<section class="card"><h2>Sources</h2><p class="sources">County list, seats, and July 1, 2025 Census estimates via
-Wikipedia&rsquo;s List of counties in Nevada cross-checked against county tables; judicial districts per NRS 3.010
-(leg.state.nv.us); court structure per nvcourts.gov and NRS chapter 3. Full source record:
-<code>assets/nevada-counties.json</code>.</p></section>
+<section class="card"><h2>Sources</h2><p class="sources">How this page was gathered: county list, seats, and July 1, 2025 Census Bureau population estimates; judicial districts per <a href="https://www.leg.state.nv.us/NRS/NRS-003.html" target="_blank" rel="noopener">NRS 3.010</a>; court structure per <a href="https://nvcourts.gov/" target="_blank" rel="noopener">Nevada Courts</a> and NRS chapter 3.</p></section>
 </main>
-<footer>VoterLens &middot; Nevada preview &mdash; built Dec 11, 2026. Factual and nonpartisan; no lawmaker grades exist yet for Nevada.</footer>
+<footer>VoterLens &middot; Nevada preview &mdash; updated Dec 14, 2026. Factual and nonpartisan; no lawmaker grades exist yet for Nevada.</footer>
 <script>(function(){var input=document.getElementById('county-search'),count=document.getElementById('county-count'),noMatch=document.getElementById('no-match'),rows=Array.prototype.slice.call(document.querySelectorAll('.county-row'));function apply(){var q=input.value.trim().toLowerCase().replace(/\s+/g,''),shown=0;rows.forEach(function(r){var hit=!q||r.getAttribute('data-name').replace(/\s+/g,'').indexOf(q)>=0||r.getAttribute('data-seat').replace(/\s+/g,'').indexOf(q)>=0;r.style.display=hit?'':'none';if(hit)shown++;});count.textContent='Showing '+shown+' of 17 county-equivalents.';noMatch.style.display=shown===0?'block':'none';}input.addEventListener('input',apply);})();</script>
-<script>window.addEventListener('pageshow',function(e){if(e.persisted){window.location.reload();}});</script></body></html>
+<script>window.addEventListener('pageshow',function(e){if(e.persisted){window.location.reload();}});</script><script>if('serviceWorker' in navigator){navigator.serviceWorker.register('../sw.js').then(function(r){if(r.update)r.update();}).catch(function(){});}</script></body></html>
