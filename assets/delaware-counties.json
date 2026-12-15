@@ -1,0 +1,32 @@
+{
+  "state": "Delaware",
+  "counties": [
+    {
+      "name": "New Castle",
+      "seat": "Wilmington",
+      "population_2025_estimate": 588026,
+      "population_2020_census": 570719
+    },
+    {
+      "name": "Kent",
+      "seat": "Dover",
+      "population_2025_estimate": 194786,
+      "population_2020_census": 181851
+    },
+    {
+      "name": "Sussex",
+      "seat": "Georgetown",
+      "population_2025_estimate": 277140,
+      "population_2020_census": 237378
+    }
+  ],
+  "state_population_2025_estimate": 1059952,
+  "courts": [
+    "Supreme Court",
+    "Court of Chancery",
+    "Superior Court",
+    "Family Court",
+    "Court of Common Pleas",
+    "Justice of the Peace Court"
+  ]
+}

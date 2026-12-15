@@ -1,0 +1,11 @@
+# Delaware 154th General Assembly roster research — sources (verified Dec 14, 2026)
+
+- Delaware General Assembly official district member lists (legis.delaware.gov): Senate districts 1–21 and House districts 1–41 name all 62 members of the incoming 154th General Assembly.
+  - https://legis.delaware.gov/Senate/District
+  - http://legis.delaware.gov/House/District
+- Department of Elections official district results (Nov 10, 2026) for the 52 seats on the 2026 ballot (41 House, 11 Senate: districts 1, 5, 7, 8, 9, 12, 13, 14, 15, 19, 20) match the roster names and parties; the 10 holdover senators (districts 2, 3, 4, 6, 10, 11, 16, 17, 18, 21) match the General Assembly list.
+- Composition counted from the roster: Senate 15D–6R, House 30D–11R (Democrats gained House districts 4, 9, 34). Matches Delaware LIVE / Delaware Online / State Chamber post-election reporting.
+- Convening Jan 12, 2027 and leadership caucus selections: House Democratic Caucus release Nov 5, 2026 (housedems.delaware.gov); House Republican release Nov 6, 2026 (housegop.delaware.gov); Senate Democratic caucus selections reported Nov 2026 (Townsend/Hansen/Pinkney; Hocker/Pettyjohn retained). Formal chamber votes Jan 12, 2027 — leadership shown as caucus selections until then.
+- Counties/courts: U.S. Census Bureau QuickFacts Vintage 2025 (July 1, 2025 estimates; 2020 Census counts); Delaware Judiciary court-system overview (courts.delaware.gov/overview.aspx) — Supreme Court, Court of Chancery, Superior Court, Family Court, Court of Common Pleas, Justice of the Peace Court.
+- Amendment route: Delaware Constitution Article XVI §1 primary text as amended by SB 38, 152nd GA (approved Apr 25, 2023; legis.delaware.gov session law ch. 16) — two-thirds of all members elected to each house in two successive General Assemblies, public dissemination 120–90 days before the intervening general election, no popular vote. Convention route Article XVI §2. No citizen initiative: Ballotpedia states-without-initiative list, cross-checked with CSG ballot-measure table (Delaware: initiative No, veto referendum No).
+- CAVEAT: signed canvass signature page NOT visually confirmed in this pass. No grades exist for Delaware lawmakers.

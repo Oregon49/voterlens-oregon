@@ -1,0 +1,350 @@
+{
+  "state": "Delaware",
+  "preview": true,
+  "built": "2026-12-14",
+  "assembly": "154th General Assembly",
+  "convenes": "2027-01-12",
+  "senate": {
+    "seats": 21,
+    "composition": "15D-6R",
+    "members": [
+      {
+        "district": 1,
+        "name": "Daniel Cruce",
+        "party": "D"
+      },
+      {
+        "district": 2,
+        "name": "Darius J. Brown",
+        "party": "D"
+      },
+      {
+        "district": 3,
+        "name": "S. Elizabeth Lockman",
+        "party": "D"
+      },
+      {
+        "district": 4,
+        "name": "Laura V. Sturgeon",
+        "party": "D"
+      },
+      {
+        "district": 5,
+        "name": "Shay Frisby",
+        "party": "D"
+      },
+      {
+        "district": 6,
+        "name": "Russell Huxtable",
+        "party": "D"
+      },
+      {
+        "district": 7,
+        "name": "Spiros Mantzavinos",
+        "party": "D"
+      },
+      {
+        "district": 8,
+        "name": "Mara Gorman",
+        "party": "D"
+      },
+      {
+        "district": 9,
+        "name": "John \"Jack\" Walsh",
+        "party": "D"
+      },
+      {
+        "district": 10,
+        "name": "Stephanie L. Hansen",
+        "party": "D"
+      },
+      {
+        "district": 11,
+        "name": "Bryan Townsend",
+        "party": "D"
+      },
+      {
+        "district": 12,
+        "name": "Nicole Poore",
+        "party": "D"
+      },
+      {
+        "district": 13,
+        "name": "Marie Pinkney",
+        "party": "D"
+      },
+      {
+        "district": 14,
+        "name": "Kyra L. Hoffner",
+        "party": "D"
+      },
+      {
+        "district": 15,
+        "name": "Emily A. Thompson",
+        "party": "R"
+      },
+      {
+        "district": 16,
+        "name": "Eric Buckson",
+        "party": "R"
+      },
+      {
+        "district": 17,
+        "name": "Trey Paradee",
+        "party": "D"
+      },
+      {
+        "district": 18,
+        "name": "David L. Wilson",
+        "party": "R"
+      },
+      {
+        "district": 19,
+        "name": "Brian G. Pettyjohn",
+        "party": "R"
+      },
+      {
+        "district": 20,
+        "name": "Gerald W. Hocker",
+        "party": "R"
+      },
+      {
+        "district": 21,
+        "name": "Bryant L. Richardson",
+        "party": "R"
+      }
+    ]
+  },
+  "house": {
+    "seats": 41,
+    "composition": "30D-11R",
+    "members": [
+      {
+        "district": 1,
+        "name": "Nnamdi O. Chukwuocha",
+        "party": "D"
+      },
+      {
+        "district": 2,
+        "name": "Michelle H. Booker",
+        "party": "D"
+      },
+      {
+        "district": 3,
+        "name": "Branden Fletcher-Dominguez",
+        "party": "D"
+      },
+      {
+        "district": 4,
+        "name": "Gregg Lindner",
+        "party": "D"
+      },
+      {
+        "district": 5,
+        "name": "Kendra Johnson",
+        "party": "D"
+      },
+      {
+        "district": 6,
+        "name": "Rachel \"Rae\" Krantz",
+        "party": "D"
+      },
+      {
+        "district": 7,
+        "name": "Larry Lambert",
+        "party": "D"
+      },
+      {
+        "district": 8,
+        "name": "Sherae'a Moore",
+        "party": "D"
+      },
+      {
+        "district": 9,
+        "name": "Ayanna Khan-Flowers",
+        "party": "D"
+      },
+      {
+        "district": 10,
+        "name": "Melanie Ross Levin",
+        "party": "D"
+      },
+      {
+        "district": 11,
+        "name": "Jeffrey N. Spiegelman",
+        "party": "R"
+      },
+      {
+        "district": 12,
+        "name": "Krista Griffith",
+        "party": "D"
+      },
+      {
+        "district": 13,
+        "name": "DeShanna U. Neal",
+        "party": "D"
+      },
+      {
+        "district": 14,
+        "name": "Claire Snyder-Hall",
+        "party": "D"
+      },
+      {
+        "district": 15,
+        "name": "Kamela T. Smith",
+        "party": "D"
+      },
+      {
+        "district": 16,
+        "name": "Pamela Salaam",
+        "party": "D"
+      },
+      {
+        "district": 17,
+        "name": "Melissa Minor-Brown",
+        "party": "D"
+      },
+      {
+        "district": 18,
+        "name": "Sophie Phillips",
+        "party": "D"
+      },
+      {
+        "district": 19,
+        "name": "Kimberly Williams",
+        "party": "D"
+      },
+      {
+        "district": 20,
+        "name": "Alonna Berry",
+        "party": "D"
+      },
+      {
+        "district": 21,
+        "name": "Frank Burns",
+        "party": "D"
+      },
+      {
+        "district": 22,
+        "name": "Michael F. Smith",
+        "party": "R"
+      },
+      {
+        "district": 23,
+        "name": "Dave Redlawsk",
+        "party": "D"
+      },
+      {
+        "district": 24,
+        "name": "Edward S. Osienski",
+        "party": "D"
+      },
+      {
+        "district": 25,
+        "name": "Cyndie Romer",
+        "party": "D"
+      },
+      {
+        "district": 26,
+        "name": "Madinah Wilson-Anton",
+        "party": "D"
+      },
+      {
+        "district": 27,
+        "name": "Eric Morrison",
+        "party": "D"
+      },
+      {
+        "district": 28,
+        "name": "Tyeisha \"Tye\" Grier",
+        "party": "D"
+      },
+      {
+        "district": 29,
+        "name": "William Bush",
+        "party": "D"
+      },
+      {
+        "district": 30,
+        "name": "Shannon Morris",
+        "party": "R"
+      },
+      {
+        "district": 31,
+        "name": "Sean M. Lynn",
+        "party": "D"
+      },
+      {
+        "district": 32,
+        "name": "Kerri Evelyn Harris",
+        "party": "D"
+      },
+      {
+        "district": 33,
+        "name": "Morgan Hudson",
+        "party": "R"
+      },
+      {
+        "district": 34,
+        "name": "Annie Norman",
+        "party": "D"
+      },
+      {
+        "district": 35,
+        "name": "Jesse R. Vanderwende",
+        "party": "R"
+      },
+      {
+        "district": 36,
+        "name": "Bryan W. Shupe",
+        "party": "R"
+      },
+      {
+        "district": 37,
+        "name": "Valerie Jones Giltner",
+        "party": "R"
+      },
+      {
+        "district": 38,
+        "name": "Carlie Carey",
+        "party": "R"
+      },
+      {
+        "district": 39,
+        "name": "Daniel B. Short",
+        "party": "R"
+      },
+      {
+        "district": 40,
+        "name": "Timothy D. Dukes",
+        "party": "R"
+      },
+      {
+        "district": 41,
+        "name": "John Atkins",
+        "party": "R"
+      }
+    ]
+  },
+  "vacancies": 0,
+  "grades": "none - no voting record graded yet",
+  "leadership_caucus_selections_pending_jan12_vote": {
+    "senate": {
+      "president_pro_tempore_pick": "Bryan Townsend (D)",
+      "majority_leader": "Stephanie Hansen (D)",
+      "majority_whip": "Marie Pinkney (D)",
+      "minority_leader": "Gerald Hocker (R)",
+      "minority_whip": "Brian Pettyjohn (R)"
+    },
+    "house": {
+      "speaker_pick": "Melissa Minor-Brown (D)",
+      "majority_leader": "Kerri Evelyn Harris (D)",
+      "majority_whip": "Cyndie Romer (D)",
+      "minority_leader": "Danny Short (R)",
+      "minority_whip": "Valerie Jones Giltner (R)"
+    }
+  },
+  "caveats": [
+    "Signed canvass signature page not visually confirmed."
+  ]
+}

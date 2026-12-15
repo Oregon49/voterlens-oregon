@@ -1,0 +1,81 @@
+{
+  "state": "Delaware",
+  "preview": true,
+  "built": "2026-12-14",
+  "election": {
+    "date": "2026-11-03",
+    "official_results_report_time": "2026-11-10 13:49 ET",
+    "votes_cast": 384862,
+    "registered_voters": 810407,
+    "turnout_percent": 47.49,
+    "election_districts_reporting": "530 of 530",
+    "signed_canvass_signature_page_visually_confirmed": false
+  },
+  "federal": [
+    {
+      "office": "U.S. Senate",
+      "winner": "Chris Coons",
+      "party": "D",
+      "votes": 240587,
+      "percent": 63.58,
+      "runner_up": "Michael \"Dr. Mike\" Katz (R) 137,837 (36.42%)"
+    },
+    {
+      "office": "U.S. House at-large",
+      "winner": "Sarah McBride",
+      "party": "D",
+      "votes": 243687,
+      "percent": 64.35,
+      "runner_up": "Joseph \"Dr. Joe\" Arminio (R) 135,016 (35.65%)"
+    }
+  ],
+  "statewide": [
+    {
+      "office": "Governor",
+      "on_2026_ballot": false,
+      "holder": "Matt Meyer (D)",
+      "next_election": 2028
+    },
+    {
+      "office": "Lieutenant Governor",
+      "on_2026_ballot": false,
+      "holder": "Kyle Evans Gay (D)",
+      "next_election": 2028
+    },
+    {
+      "office": "Attorney General",
+      "winner": "Kathy Jennings",
+      "party": "D",
+      "votes": 240626,
+      "percent": 63.63,
+      "runner_up": "David C. \"Dave\" Graham (R) 137,516 (36.37%)"
+    },
+    {
+      "office": "State Treasurer",
+      "winner": "Ted Lauzen",
+      "party": "D",
+      "votes": 235779,
+      "percent": 62.44,
+      "runner_up": "Michael Ramone (R) 141,812 (37.56%)"
+    },
+    {
+      "office": "Auditor of Accounts",
+      "winner": "Lydia York",
+      "party": "D",
+      "votes": 227685,
+      "percent": 60.4,
+      "others": "April Callaway (R) 130,928 (34.73%); Austin Cassidy (Independent Party of Delaware) 18,380 (4.88%)"
+    }
+  ],
+  "general_assembly": {
+    "senate": "15D-6R",
+    "house": "30D-11R",
+    "house_democratic_gain": 3,
+    "seats_on_ballot": "41 House, 11 Senate"
+  },
+  "ballot_measures": [],
+  "caveats": [
+    "Signed canvass signature page not visually confirmed.",
+    "Leadership picks are caucus selections until formal chamber votes Jan 12, 2027."
+  ]
+}
