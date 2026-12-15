@@ -1,0 +1,1446 @@
+{
+ "state": "Mississippi",
+ "built": "2026-12-14",
+ "preview": true,
+ "composition": {
+  "senate_seats": 52,
+  "senate_tally_code": {
+   "R": 34,
+   "D": 17,
+   "Vacant": 1
+  },
+  "house_seats": 122,
+  "house_tally_code": {
+   "R": 78,
+   "D": 42,
+   "I": 2
+  },
+  "counties": 82
+ },
+ "session_convenes": "2027-01-05T12:00",
+ "next_state_election": "2027-11-02",
+ "federal_2026_certified": "2026-11-30",
+ "senate_race": {
+  "winner": "Scott Colom (D)",
+  "votes": {
+   "Scott Colom (D)": 480153,
+   "Cindy Hyde-Smith (R)": 472122,
+   "Ty Pinkins (I)": 20469
+  }
+ },
+ "house_races": [
+  {
+   "district": 1,
+   "winner": "Trent Kelly (R)",
+   "votes": 141401
+  },
+  {
+   "district": 2,
+   "winner": "Bennie G. Thompson (D)",
+   "votes": 169048
+  },
+  {
+   "district": 3,
+   "winner": "Michael Guest (R)",
+   "votes": 147295
+  },
+  {
+   "district": 4,
+   "winner": "Mike Ezell (R)",
+   "votes": 133614
+  }
+ ],
+ "specials": {
+  "house_70_runoff_2026-12-01": "Marcus Cheatham 1142, James Lott III 1083 (unofficial)",
+  "house_77_runoff_2026-12-01": "Melissa Sullivan ~65% over Christopher Dunn (unofficial, totals vary)",
+  "senate_34": "vacant, special election 2026-12-22, runoff 2027-01-19 if needed"
+ },
+ "statewide_measures_2026": 0,
+ "citizen_initiative": "inoperative since 2021-05-14 (Butler v. Watson); restoration failed again in 2026",
+ "senate": [
+  {
+   "district": "1",
+   "name": "Michael McLendon",
+   "party": "R",
+   "area": "DeSoto"
+  },
+  {
+   "district": "2",
+   "name": "Theresa Gillespie Isom",
+   "party": "D",
+   "area": "DeSoto"
+  },
+  {
+   "district": "3",
+   "name": "Kathy Chism",
+   "party": "R",
+   "area": "Benton, Marshall, Pontotoc, Prentiss, Union"
+  },
+  {
+   "district": "4",
+   "name": "Rita Potts Parks",
+   "party": "R",
+   "area": "Alcorn, Tippah"
+  },
+  {
+   "district": "5",
+   "name": "Daniel Sparks",
+   "party": "R",
+   "area": "Itawamba, Prentiss, Tishomingo"
+  },
+  {
+   "district": "6",
+   "name": "Chad McMahan",
+   "party": "R",
+   "area": "Lee"
+  },
+  {
+   "district": "7",
+   "name": "Hob Bryan",
+   "party": "D",
+   "area": "Itawamba, Lee, Monroe"
+  },
+  {
+   "district": "8",
+   "name": "Benjamin Suber",
+   "party": "R",
+   "area": "Calhoun, Chickasaw, Lafayette, Pontotoc, Yalobusha"
+  },
+  {
+   "district": "9",
+   "name": "Nicole Akins Boyd",
+   "party": "R",
+   "area": "Lafayette, Panola"
+  },
+  {
+   "district": "10",
+   "name": "Neil Whaley",
+   "party": "R",
+   "area": "Lafayette, Marshall, Tate, Union"
+  },
+  {
+   "district": "11",
+   "name": "Reginald Jackson",
+   "party": "D",
+   "area": "Coahoma, DeSoto, Quitman, Tate, Tunica"
+  },
+  {
+   "district": "12",
+   "name": "Derrick Simmons",
+   "party": "D",
+   "area": "Bolivar, Coahoma, Washington"
+  },
+  {
+   "district": "13",
+   "name": "Sarita Simmons",
+   "party": "D",
+   "area": "Bolivar, Sunflower, Tallahatchie"
+  },
+  {
+   "district": "14",
+   "name": "Lydia Chassaniol",
+   "party": "R",
+   "area": "Attala, Carroll, Grenada, Leflore, Montgomery"
+  },
+  {
+   "district": "15",
+   "name": "Bart Williams",
+   "party": "R",
+   "area": "Choctaw, Montgomery, Oktibbeha, Webster"
+  },
+  {
+   "district": "16",
+   "name": "Angela Turner-Ford",
+   "party": "D",
+   "area": "Clay, Lowndes, Noxubee, Oktibbeha"
+  },
+  {
+   "district": "17",
+   "name": "Charles Younger",
+   "party": "R",
+   "area": "Lowndes, Monroe, Oktibbeha"
+  },
+  {
+   "district": "18",
+   "name": "Lane Taylor",
+   "party": "R",
+   "area": "Leake, Neshoba, Winston"
+  },
+  {
+   "district": "19",
+   "name": "Kevin Blackwell",
+   "party": "R",
+   "area": "DeSoto"
+  },
+  {
+   "district": "20",
+   "name": "Josh Harkins",
+   "party": "R",
+   "area": "Rankin"
+  },
+  {
+   "district": "21",
+   "name": "Bradford Blackmon",
+   "party": "D",
+   "area": "Attala, Holmes, Leake, Madison"
+  },
+  {
+   "district": "22",
+   "name": "Joseph C. Thomas",
+   "party": "D",
+   "area": "Humphreys, Madison, Sharkey, Yazoo"
+  },
+  {
+   "district": "23",
+   "name": "Briggs Hopson",
+   "party": "R",
+   "area": "Issaquena, Madison, Warren, Yazoo"
+  },
+  {
+   "district": "24",
+   "name": "Justin Pope",
+   "party": "D",
+   "area": "Leflore, Panola, Tallahatchie"
+  },
+  {
+   "district": "25",
+   "name": "J. Walter Michel",
+   "party": "R",
+   "area": "Hinds, Madison"
+  },
+  {
+   "district": "26",
+   "name": "Kamesha Mumford",
+   "party": "D",
+   "area": "Hinds, Madison"
+  },
+  {
+   "district": "27",
+   "name": "Hillman Terome Frazier",
+   "party": "D",
+   "area": "Hinds"
+  },
+  {
+   "district": "28",
+   "name": "Sollie Norwood",
+   "party": "D",
+   "area": "Hinds"
+  },
+  {
+   "district": "29",
+   "name": "David Blount",
+   "party": "D",
+   "area": "Hinds"
+  },
+  {
+   "district": "30",
+   "name": "Dean Kirby",
+   "party": "R",
+   "area": "Rankin"
+  },
+  {
+   "district": "31",
+   "name": "Tyler McCaughn",
+   "party": "R",
+   "area": "Lauderdale, Newton, Rankin, Scott"
+  },
+  {
+   "district": "32",
+   "name": "Rod Hickman",
+   "party": "D",
+   "area": "Kemper, Lauderdale, Noxubee, Winston"
+  },
+  {
+   "district": "33",
+   "name": "Jeff Tate",
+   "party": "R",
+   "area": "Clarke, Lauderdale"
+  },
+  {
+   "district": "34",
+   "name": "Vacant (special election Dec 22, 2026)",
+   "party": "Vacant",
+   "area": "Forrest, Jasper, Jones (district lines disputed - see caveat)"
+  },
+  {
+   "district": "35",
+   "name": "Andy Berry",
+   "party": "R",
+   "area": "Copiah, Jefferson Davis, Lawrence, Simpson"
+  },
+  {
+   "district": "36",
+   "name": "Brian Rhodes",
+   "party": "R",
+   "area": "Rankin, Smith"
+  },
+  {
+   "district": "37",
+   "name": "Albert Butler",
+   "party": "D",
+   "area": "Adams, Claiborne, Copiah, Franklin, Hinds, Jefferson"
+  },
+  {
+   "district": "38",
+   "name": "Gary Brumfield",
+   "party": "D",
+   "area": "Adams, Amite, Pike, Walthall, Wilkinson"
+  },
+  {
+   "district": "39",
+   "name": "Jason Barrett",
+   "party": "R",
+   "area": "Amite, Franklin, Lawrence, Lincoln, Pike"
+  },
+  {
+   "district": "40",
+   "name": "Angela Burks Hill",
+   "party": "R",
+   "area": "Pearl River, Stone"
+  },
+  {
+   "district": "41",
+   "name": "Joey Fillingane",
+   "party": "R",
+   "area": "Covington, Lamar, Marion, Walthall"
+  },
+  {
+   "district": "42",
+   "name": "Don Hartness",
+   "party": "R",
+   "area": "Forrest, Greene, Jones, Wayne"
+  },
+  {
+   "district": "43",
+   "name": "Dennis DeBar",
+   "party": "R",
+   "area": "George, Greene, Wayne"
+  },
+  {
+   "district": "44",
+   "name": "Chris Johnson",
+   "party": "R",
+   "area": "Lamar"
+  },
+  {
+   "district": "45",
+   "name": "Johnny DuPree",
+   "party": "D",
+   "area": "Forrest, Perry"
+  },
+  {
+   "district": "46",
+   "name": "Philman Ladner",
+   "party": "R",
+   "area": "Hancock, Harrison"
+  },
+  {
+   "district": "47",
+   "name": "Mike Seymour",
+   "party": "R",
+   "area": "Harrison, Jackson, Stone"
+  },
+  {
+   "district": "48",
+   "name": "Mike Thompson",
+   "party": "R",
+   "area": "Hancock, Harrison"
+  },
+  {
+   "district": "49",
+   "name": "Joel Carter",
+   "party": "R",
+   "area": "Harrison"
+  },
+  {
+   "district": "50",
+   "name": "Scott DeLano",
+   "party": "R",
+   "area": "Harrison"
+  },
+  {
+   "district": "51",
+   "name": "Jeremy England",
+   "party": "R",
+   "area": "Jackson"
+  },
+  {
+   "district": "52",
+   "name": "Brice Wiggins",
+   "party": "R",
+   "area": "Jackson"
+  }
+ ],
+ "house": [
+  {
+   "district": "1",
+   "name": "Lester Carpenter",
+   "party": "R",
+   "area": "Burnsville"
+  },
+  {
+   "district": "2",
+   "name": "Brad Mattox",
+   "party": "R",
+   "area": "Corinth"
+  },
+  {
+   "district": "3",
+   "name": "William Tracy Arnold",
+   "party": "R",
+   "area": "Booneville"
+  },
+  {
+   "district": "4",
+   "name": "Jody Steverson",
+   "party": "R",
+   "area": "Ripley"
+  },
+  {
+   "district": "5",
+   "name": "John Faulkner",
+   "party": "D",
+   "area": "Holly Springs"
+  },
+  {
+   "district": "6",
+   "name": "Justin Keen",
+   "party": "R",
+   "area": "Byhalia"
+  },
+  {
+   "district": "7",
+   "name": "Kimberly Remak",
+   "party": "R",
+   "area": "Olive Branch"
+  },
+  {
+   "district": "8",
+   "name": "Trey Lamar",
+   "party": "R",
+   "area": "Senatobia"
+  },
+  {
+   "district": "9",
+   "name": "Cedric Burnett",
+   "party": "D",
+   "area": "Tunica"
+  },
+  {
+   "district": "10",
+   "name": "Josh Hawkins",
+   "party": "R",
+   "area": "Batesville"
+  },
+  {
+   "district": "11",
+   "name": "Lataisha Jackson",
+   "party": "D",
+   "area": "Como"
+  },
+  {
+   "district": "12",
+   "name": "Clay Deweese",
+   "party": "R",
+   "area": "Oxford"
+  },
+  {
+   "district": "13",
+   "name": "Steve Massengill",
+   "party": "R",
+   "area": "Hickory Flat"
+  },
+  {
+   "district": "14",
+   "name": "Sam Creekmore IV",
+   "party": "R",
+   "area": "New Albany"
+  },
+  {
+   "district": "15",
+   "name": "Beth Luther Waldo",
+   "party": "R",
+   "area": "Pontotoc"
+  },
+  {
+   "district": "16",
+   "name": "Rickey W. Thompson",
+   "party": "D",
+   "area": "Shannon"
+  },
+  {
+   "district": "17",
+   "name": "Shane Aguirre",
+   "party": "R",
+   "area": "Tupelo"
+  },
+  {
+   "district": "18",
+   "name": "Jerry Turner",
+   "party": "R",
+   "area": "Baldwyn"
+  },
+  {
+   "district": "19",
+   "name": "Randy Boyd",
+   "party": "R",
+   "area": "Mantachie"
+  },
+  {
+   "district": "20",
+   "name": "Rodney Hall",
+   "party": "R",
+   "area": "Southaven"
+  },
+  {
+   "district": "21",
+   "name": "Donnie Bell",
+   "party": "R",
+   "area": "Fulton"
+  },
+  {
+   "district": "22",
+   "name": "Justin Crosby",
+   "party": "D",
+   "area": "Aberdeen"
+  },
+  {
+   "district": "23",
+   "name": "Perry Van Bailey",
+   "party": "R",
+   "area": "Calhoun City"
+  },
+  {
+   "district": "24",
+   "name": "Jeff Hale",
+   "party": "R",
+   "area": "Nesbit"
+  },
+  {
+   "district": "25",
+   "name": "Dan Eubanks",
+   "party": "R",
+   "area": "Walls"
+  },
+  {
+   "district": "26",
+   "name": "Otha Williams",
+   "party": "D",
+   "area": "Lyon"
+  },
+  {
+   "district": "27",
+   "name": "Kenji Holloway",
+   "party": "D",
+   "area": "Carthage"
+  },
+  {
+   "district": "28",
+   "name": "Doc Harris",
+   "party": "R",
+   "area": "Hernando"
+  },
+  {
+   "district": "29",
+   "name": "Robert L. Sanders",
+   "party": "D",
+   "area": "Cleveland"
+  },
+  {
+   "district": "30",
+   "name": "Tracey Rosebud",
+   "party": "D",
+   "area": "Tutwiler"
+  },
+  {
+   "district": "31",
+   "name": "Otis Anthony",
+   "party": "D",
+   "area": "Indianola"
+  },
+  {
+   "district": "32",
+   "name": "Solomon Osborne",
+   "party": "D",
+   "area": "Greenwood"
+  },
+  {
+   "district": "33",
+   "name": "Jim Estrada",
+   "party": "R",
+   "area": "Saucier"
+  },
+  {
+   "district": "34",
+   "name": "Kevin Horan",
+   "party": "R",
+   "area": "Grenada"
+  },
+  {
+   "district": "35",
+   "name": "Joey Hood",
+   "party": "R",
+   "area": "Ackerman"
+  },
+  {
+   "district": "36",
+   "name": "Karl Gibbs",
+   "party": "D",
+   "area": "West Point"
+  },
+  {
+   "district": "37",
+   "name": "Andy Boyd",
+   "party": "R",
+   "area": "Columbus"
+  },
+  {
+   "district": "38",
+   "name": "Cheikh Taylor",
+   "party": "D",
+   "area": "Starkville"
+  },
+  {
+   "district": "39",
+   "name": "Dana McLean",
+   "party": "R",
+   "area": "Columbus"
+  },
+  {
+   "district": "40",
+   "name": "Hester Jackson-McCray",
+   "party": "D",
+   "area": "Horn Lake"
+  },
+  {
+   "district": "41",
+   "name": "Kabir Karriem",
+   "party": "D",
+   "area": "Columbus"
+  },
+  {
+   "district": "42",
+   "name": "Carl Mickens",
+   "party": "D",
+   "area": "Brooksville"
+  },
+  {
+   "district": "43",
+   "name": "Rob Roberson",
+   "party": "R",
+   "area": "Starkville"
+  },
+  {
+   "district": "44",
+   "name": "C. Scott Bounds",
+   "party": "R",
+   "area": "Philadelphia"
+  },
+  {
+   "district": "45",
+   "name": "Keith Jackson",
+   "party": "D",
+   "area": "Preston"
+  },
+  {
+   "district": "46",
+   "name": "Karl Oliver",
+   "party": "R",
+   "area": "Winona"
+  },
+  {
+   "district": "47",
+   "name": "Bryant Clark",
+   "party": "D",
+   "area": "Pickens"
+  },
+  {
+   "district": "48",
+   "name": "Jason White",
+   "party": "R",
+   "area": "West"
+  },
+  {
+   "district": "49",
+   "name": "Willie Bailey",
+   "party": "D",
+   "area": "Greenville"
+  },
+  {
+   "district": "50",
+   "name": "John Hines",
+   "party": "D",
+   "area": "Greenville"
+  },
+  {
+   "district": "51",
+   "name": "Timaka James-Jones",
+   "party": "D",
+   "area": "Belzoni"
+  },
+  {
+   "district": "52",
+   "name": "Bill Kinkade",
+   "party": "R",
+   "area": "Byhalia"
+  },
+  {
+   "district": "53",
+   "name": "Vince Mangold",
+   "party": "R",
+   "area": "Brookhaven"
+  },
+  {
+   "district": "54",
+   "name": "Kevin Ford",
+   "party": "R",
+   "area": "Vicksburg"
+  },
+  {
+   "district": "55",
+   "name": "Oscar Denton",
+   "party": "D",
+   "area": "Vicksburg"
+  },
+  {
+   "district": "56",
+   "name": "Clay Mansell",
+   "party": "R",
+   "area": "Clinton"
+  },
+  {
+   "district": "57",
+   "name": "Lawrence Blackmon",
+   "party": "D",
+   "area": "Canton"
+  },
+  {
+   "district": "58",
+   "name": "Jonathan McMillan",
+   "party": "R",
+   "area": "Madison"
+  },
+  {
+   "district": "59",
+   "name": "Brent Powell",
+   "party": "R",
+   "area": "Brandon"
+  },
+  {
+   "district": "60",
+   "name": "Fred Shanks",
+   "party": "R",
+   "area": "Brandon"
+  },
+  {
+   "district": "61",
+   "name": "Gene Newman",
+   "party": "R",
+   "area": "Pearl"
+  },
+  {
+   "district": "62",
+   "name": "Lance Varner",
+   "party": "R",
+   "area": "Florence"
+  },
+  {
+   "district": "63",
+   "name": "Stephanie Foster",
+   "party": "D",
+   "area": "Jackson"
+  },
+  {
+   "district": "64",
+   "name": "Shanda Yates",
+   "party": "I",
+   "area": "Jackson"
+  },
+  {
+   "district": "65",
+   "name": "Chris Bell",
+   "party": "D",
+   "area": "Jackson"
+  },
+  {
+   "district": "66",
+   "name": "Fabian Nelson",
+   "party": "D",
+   "area": "Byram"
+  },
+  {
+   "district": "67",
+   "name": "Earle S. Banks",
+   "party": "D",
+   "area": "Jackson"
+  },
+  {
+   "district": "68",
+   "name": "Zakiya Summers",
+   "party": "D",
+   "area": "Jackson"
+  },
+  {
+   "district": "69",
+   "name": "Tamarra Butler-Washington",
+   "party": "D",
+   "area": "Jackson"
+  },
+  {
+   "district": "70",
+   "name": "Marcus Cheatham",
+   "party": "D",
+   "area": "Hinds County (elected Dec 1, 2026 runoff)"
+  },
+  {
+   "district": "71",
+   "name": "Ronnie Crudup Jr.",
+   "party": "D",
+   "area": "Jackson"
+  },
+  {
+   "district": "72",
+   "name": "Justis Gibbs",
+   "party": "D",
+   "area": "Jackson"
+  },
+  {
+   "district": "73",
+   "name": "Jill Ford",
+   "party": "R",
+   "area": "Madison"
+  },
+  {
+   "district": "74",
+   "name": "Lee Yancey",
+   "party": "R",
+   "area": "Brandon"
+  },
+  {
+   "district": "75",
+   "name": "Celeste Hurst",
+   "party": "R",
+   "area": "Sandhill"
+  },
+  {
+   "district": "76",
+   "name": "Gregory Holloway Sr.",
+   "party": "D",
+   "area": "Hazlehurst"
+  },
+  {
+   "district": "77",
+   "name": "Melissa Sullivan",
+   "party": "R",
+   "area": "Rankin/Simpson (elected Dec 1, 2026 runoff)"
+  },
+  {
+   "district": "78",
+   "name": "Randy Rushing",
+   "party": "R",
+   "area": "Decatur"
+  },
+  {
+   "district": "79",
+   "name": "Mark Tullos",
+   "party": "R",
+   "area": "Raleigh"
+  },
+  {
+   "district": "80",
+   "name": "Omeria Scott",
+   "party": "D",
+   "area": "Laurel"
+  },
+  {
+   "district": "81",
+   "name": "Stephen Horne",
+   "party": "R",
+   "area": "Meridian"
+  },
+  {
+   "district": "82",
+   "name": "Gregory Elliott",
+   "party": "D",
+   "area": "Meridian"
+  },
+  {
+   "district": "83",
+   "name": "Billy Adam Calvert",
+   "party": "R",
+   "area": "Meridian"
+  },
+  {
+   "district": "84",
+   "name": "Troy Smith",
+   "party": "R",
+   "area": "Enterprise"
+  },
+  {
+   "district": "85",
+   "name": "Jeffery Harness",
+   "party": "D",
+   "area": "Fayette"
+  },
+  {
+   "district": "86",
+   "name": "Shane Barnett",
+   "party": "R",
+   "area": "Waynesboro"
+  },
+  {
+   "district": "87",
+   "name": "Joseph Tubb",
+   "party": "R",
+   "area": "Purvis"
+  },
+  {
+   "district": "88",
+   "name": "Charles Blackwell",
+   "party": "R",
+   "area": "Ellisville"
+  },
+  {
+   "district": "89",
+   "name": "Donnie Scoggin",
+   "party": "R",
+   "area": "Ellisville"
+  },
+  {
+   "district": "90",
+   "name": "Noah Sanford",
+   "party": "R",
+   "area": "Collins"
+  },
+  {
+   "district": "91",
+   "name": "Bob Evans",
+   "party": "D",
+   "area": "Monticello"
+  },
+  {
+   "district": "92",
+   "name": "Becky Currie",
+   "party": "R",
+   "area": "Brookhaven"
+  },
+  {
+   "district": "93",
+   "name": "Timmy Ladner",
+   "party": "R",
+   "area": "Poplarville"
+  },
+  {
+   "district": "94",
+   "name": "Robert Johnson III",
+   "party": "D",
+   "area": "Natchez"
+  },
+  {
+   "district": "95",
+   "name": "Jay McKnight",
+   "party": "R",
+   "area": "Gulfport"
+  },
+  {
+   "district": "96",
+   "name": "Angela Cockerham",
+   "party": "I",
+   "area": "Magnolia"
+  },
+  {
+   "district": "97",
+   "name": "Sam Mims V",
+   "party": "R",
+   "area": "McComb"
+  },
+  {
+   "district": "98",
+   "name": "Daryl Porter Jr.",
+   "party": "D",
+   "area": "Summit"
+  },
+  {
+   "district": "99",
+   "name": "Bill Pigott",
+   "party": "R",
+   "area": "Tylertown"
+  },
+  {
+   "district": "100",
+   "name": "Ken Morgan",
+   "party": "R",
+   "area": "Morgantown"
+  },
+  {
+   "district": "101",
+   "name": "Kent McCarty",
+   "party": "R",
+   "area": "Hattiesburg"
+  },
+  {
+   "district": "102",
+   "name": "Missy McGee",
+   "party": "R",
+   "area": "Hattiesburg"
+  },
+  {
+   "district": "103",
+   "name": "Percy Watson",
+   "party": "D",
+   "area": "Hattiesburg"
+  },
+  {
+   "district": "104",
+   "name": "Larry Byrd",
+   "party": "R",
+   "area": "Petal"
+  },
+  {
+   "district": "105",
+   "name": "Elliot Burch",
+   "party": "R",
+   "area": "Lucedale"
+  },
+  {
+   "district": "106",
+   "name": "Jansen Owen",
+   "party": "R",
+   "area": "Poplarville"
+  },
+  {
+   "district": "107",
+   "name": "Steve Lott",
+   "party": "R",
+   "area": "Lucedale"
+  },
+  {
+   "district": "108",
+   "name": "Stacey Hobgood-Wilkes",
+   "party": "R",
+   "area": "Picayune"
+  },
+  {
+   "district": "109",
+   "name": "Manly Barton",
+   "party": "R",
+   "area": "Moss Point"
+  },
+  {
+   "district": "110",
+   "name": "Jeramey Anderson",
+   "party": "D",
+   "area": "Escatawpa"
+  },
+  {
+   "district": "111",
+   "name": "Jimmy Fondren",
+   "party": "R",
+   "area": "Pascagoula"
+  },
+  {
+   "district": "112",
+   "name": "John Read",
+   "party": "R",
+   "area": "Gautier"
+  },
+  {
+   "district": "113",
+   "name": "Henry Zuber III",
+   "party": "R",
+   "area": "Ocean Springs"
+  },
+  {
+   "district": "114",
+   "name": "Jeffrey S. Guice",
+   "party": "R",
+   "area": "Ocean Springs"
+  },
+  {
+   "district": "115",
+   "name": "Zachary Grady",
+   "party": "R",
+   "area": "D'Iberville"
+  },
+  {
+   "district": "116",
+   "name": "Casey Eure",
+   "party": "R",
+   "area": "Saucier"
+  },
+  {
+   "district": "117",
+   "name": "Kevin Felsher",
+   "party": "R",
+   "area": "Biloxi"
+  },
+  {
+   "district": "118",
+   "name": "Greg Haney",
+   "party": "R",
+   "area": "Gulfport"
+  },
+  {
+   "district": "119",
+   "name": "Jeffrey Hulum III",
+   "party": "D",
+   "area": "Gulfport"
+  },
+  {
+   "district": "120",
+   "name": "Richard Bennett",
+   "party": "R",
+   "area": "Long Beach"
+  },
+  {
+   "district": "121",
+   "name": "Carolyn Crawford",
+   "party": "R",
+   "area": "Pass Christian"
+  },
+  {
+   "district": "122",
+   "name": "Brent Anderson",
+   "party": "R",
+   "area": "Bay St. Louis"
+  }
+ ],
+ "counties": [
+  {
+   "county": "Adams",
+   "seat": "Natchez"
+  },
+  {
+   "county": "Alcorn",
+   "seat": "Corinth"
+  },
+  {
+   "county": "Amite",
+   "seat": "Liberty"
+  },
+  {
+   "county": "Attala",
+   "seat": "Kosciusko"
+  },
+  {
+   "county": "Benton",
+   "seat": "Ashland"
+  },
+  {
+   "county": "Bolivar",
+   "seat": "Cleveland and Rosedale"
+  },
+  {
+   "county": "Calhoun",
+   "seat": "Pittsboro"
+  },
+  {
+   "county": "Carroll",
+   "seat": "Carrollton and Vaiden"
+  },
+  {
+   "county": "Chickasaw",
+   "seat": "Houston and Okolona"
+  },
+  {
+   "county": "Choctaw",
+   "seat": "Ackerman"
+  },
+  {
+   "county": "Claiborne",
+   "seat": "Port Gibson"
+  },
+  {
+   "county": "Clarke",
+   "seat": "Quitman"
+  },
+  {
+   "county": "Clay",
+   "seat": "West Point"
+  },
+  {
+   "county": "Coahoma",
+   "seat": "Clarksdale"
+  },
+  {
+   "county": "Copiah",
+   "seat": "Hazlehurst"
+  },
+  {
+   "county": "Covington",
+   "seat": "Collins"
+  },
+  {
+   "county": "DeSoto",
+   "seat": "Hernando"
+  },
+  {
+   "county": "Forrest",
+   "seat": "Hattiesburg"
+  },
+  {
+   "county": "Franklin",
+   "seat": "Meadville"
+  },
+  {
+   "county": "George",
+   "seat": "Lucedale"
+  },
+  {
+   "county": "Greene",
+   "seat": "Leakesville"
+  },
+  {
+   "county": "Grenada",
+   "seat": "Grenada"
+  },
+  {
+   "county": "Hancock",
+   "seat": "Bay St. Louis"
+  },
+  {
+   "county": "Harrison",
+   "seat": "Gulfport and Biloxi"
+  },
+  {
+   "county": "Hinds",
+   "seat": "Jackson and Raymond"
+  },
+  {
+   "county": "Holmes",
+   "seat": "Lexington"
+  },
+  {
+   "county": "Humphreys",
+   "seat": "Belzoni"
+  },
+  {
+   "county": "Issaquena",
+   "seat": "Mayersville"
+  },
+  {
+   "county": "Itawamba",
+   "seat": "Fulton"
+  },
+  {
+   "county": "Jackson",
+   "seat": "Pascagoula"
+  },
+  {
+   "county": "Jasper",
+   "seat": "Bay Springs and Paulding"
+  },
+  {
+   "county": "Jefferson",
+   "seat": "Fayette"
+  },
+  {
+   "county": "Jefferson Davis",
+   "seat": "Prentiss"
+  },
+  {
+   "county": "Jones",
+   "seat": "Laurel and Ellisville"
+  },
+  {
+   "county": "Kemper",
+   "seat": "De Kalb"
+  },
+  {
+   "county": "Lafayette",
+   "seat": "Oxford"
+  },
+  {
+   "county": "Lamar",
+   "seat": "Purvis"
+  },
+  {
+   "county": "Lauderdale",
+   "seat": "Meridian"
+  },
+  {
+   "county": "Lawrence",
+   "seat": "Monticello"
+  },
+  {
+   "county": "Leake",
+   "seat": "Carthage"
+  },
+  {
+   "county": "Lee",
+   "seat": "Tupelo"
+  },
+  {
+   "county": "Leflore",
+   "seat": "Greenwood"
+  },
+  {
+   "county": "Lincoln",
+   "seat": "Brookhaven"
+  },
+  {
+   "county": "Lowndes",
+   "seat": "Columbus"
+  },
+  {
+   "county": "Madison",
+   "seat": "Canton"
+  },
+  {
+   "county": "Marion",
+   "seat": "Columbia"
+  },
+  {
+   "county": "Marshall",
+   "seat": "Holly Springs"
+  },
+  {
+   "county": "Monroe",
+   "seat": "Aberdeen"
+  },
+  {
+   "county": "Montgomery",
+   "seat": "Winona"
+  },
+  {
+   "county": "Neshoba",
+   "seat": "Philadelphia"
+  },
+  {
+   "county": "Newton",
+   "seat": "Decatur"
+  },
+  {
+   "county": "Noxubee",
+   "seat": "Macon"
+  },
+  {
+   "county": "Oktibbeha",
+   "seat": "Starkville"
+  },
+  {
+   "county": "Panola",
+   "seat": "Batesville and Sardis"
+  },
+  {
+   "county": "Pearl River",
+   "seat": "Poplarville"
+  },
+  {
+   "county": "Perry",
+   "seat": "New Augusta"
+  },
+  {
+   "county": "Pike",
+   "seat": "Magnolia"
+  },
+  {
+   "county": "Pontotoc",
+   "seat": "Pontotoc"
+  },
+  {
+   "county": "Prentiss",
+   "seat": "Booneville"
+  },
+  {
+   "county": "Quitman",
+   "seat": "Marks"
+  },
+  {
+   "county": "Rankin",
+   "seat": "Brandon"
+  },
+  {
+   "county": "Scott",
+   "seat": "Forest"
+  },
+  {
+   "county": "Sharkey",
+   "seat": "Rolling Fork"
+  },
+  {
+   "county": "Simpson",
+   "seat": "Mendenhall"
+  },
+  {
+   "county": "Smith",
+   "seat": "Raleigh"
+  },
+  {
+   "county": "Stone",
+   "seat": "Wiggins"
+  },
+  {
+   "county": "Sunflower",
+   "seat": "Indianola"
+  },
+  {
+   "county": "Tallahatchie",
+   "seat": "Charleston and Sumner"
+  },
+  {
+   "county": "Tate",
+   "seat": "Senatobia"
+  },
+  {
+   "county": "Tippah",
+   "seat": "Ripley"
+  },
+  {
+   "county": "Tishomingo",
+   "seat": "Iuka"
+  },
+  {
+   "county": "Tunica",
+   "seat": "Tunica"
+  },
+  {
+   "county": "Union",
+   "seat": "New Albany"
+  },
+  {
+   "county": "Walthall",
+   "seat": "Tylertown"
+  },
+  {
+   "county": "Warren",
+   "seat": "Vicksburg"
+  },
+  {
+   "county": "Washington",
+   "seat": "Greenville"
+  },
+  {
+   "county": "Wayne",
+   "seat": "Waynesboro"
+  },
+  {
+   "county": "Webster",
+   "seat": "Walthall"
+  },
+  {
+   "county": "Wilkinson",
+   "seat": "Woodville"
+  },
+  {
+   "county": "Winston",
+   "seat": "Louisville"
+  },
+  {
+   "county": "Yalobusha",
+   "seat": "Water Valley and Coffeeville"
+  },
+  {
+   "county": "Yazoo",
+   "seat": "Yazoo City"
+  }
+ ],
+ "caveats": [
+  "signed Nov 30 certification signature page not visually confirmed",
+  "legislature.ms.gov roster pages did not render in text checks; official re-pull gate",
+  "Dec 1 runoff results unofficial in sources checked",
+  "2027 district lines disputed after Dec 2026 special session",
+  "county seats seat-by-seat official pass open",
+  "no grades invented"
+ ]
+}
