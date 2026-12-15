@@ -36,12 +36,13 @@
   .row-note{display:block;color:#444;font-size:.92rem}
   #no-match{display:none;font-weight:700;padding:12px;background:#fdecea;border:2px solid #8d261d;border-radius:6px}
   footer{max-width:720px;margin:0 auto;padding:0 14px 40px;color:var(--muted);font-size:13px;text-align:center}
+  table{display:block;overflow-x:auto;-webkit-overflow-scrolling:touch} th,td{overflow-wrap:anywhere} .backnav{margin:0 0 14px;font-weight:600}
 </style></head><body>
 <header><p class="kicker">VoterLens &middot; Montana</p><h1>Montana Counties &amp; Courts</h1>
 <p>All 56 counties &mdash; county seat, population, and how Montana courts are organized.</p></header>
 <div class="accent" aria-hidden="true"></div>
 <main>
-<p><a href="montana.html?v=20261213">&larr; Back to Montana front door</a> &middot; <a href="../index.html">VoterLens home</a></p>
+<p class="backnav"><a href="montana.html?v=20261214">&larr; Back to Montana front door</a> &middot; <a href="../index.html">VoterLens home</a></p>
 <section class="card"><h2>Montana&rsquo;s 56 counties</h2>
 <p>Yellowstone County (Billings), at 172,692 people, is the largest; Petroleum County (Winnett), at 548, is the smallest. Montana has two consolidated city-counties: Anaconda&ndash;Deer Lodge and Butte&ndash;Silver Bow.</p>
 <div class="search-wrap"><label for="county-search">Find your county</label>
@@ -52,10 +53,11 @@
 <section class="card"><h2>How Montana courts are organized</h2>
 <p><strong>Supreme Court:</strong> 7 justices, elected statewide in nonpartisan elections. The court of last resort on Montana law. CI-132 (passed Nov 2026) writes nonpartisan judicial elections into the state constitution.</p>
 <p><strong>No intermediate appellate court:</strong> Montana has no court of appeals between the trial courts and the Supreme Court &mdash; appeals go directly to the Supreme Court.</p>
-<p><strong>District courts:</strong> the general-jurisdiction trial courts, organized into 22 judicial districts with 51 district judges, elected in nonpartisan elections.</p>
-<p class="sources">County seats and populations: Census Bureau Vintage 2025 estimates (July 1, 2025) via the Wikipedia list of counties in Montana &mdash; secondary; pull the Census county file directly before publishing. Court structure: Montana Judicial Branch (courts.mt.gov) per research record. County-by-county judicial-district assignments were not compiled in this pass and are not published here.</p></section>
+<p><strong>District courts:</strong> the general-jurisdiction trial courts, organized into 22 judicial districts with 53 district judges, elected in nonpartisan elections.</p>
+<p class="sources">Sources: Census Bureau Vintage 2025 population estimates (July 1, 2025) for county populations; <a href="https://courts.mt.gov/courts/dcourt/" target="_blank" rel="noopener">Montana Judicial Branch &mdash; District Courts</a> (56 district courts in 22 judicial districts, served by 53 district court judges). County-by-county judicial-district assignments are not shown here.</p></section>
 <script>(function(){var input=document.getElementById('county-search'),count=document.getElementById('county-count'),noMatch=document.getElementById('no-match'),rows=Array.prototype.slice.call(document.querySelectorAll('.county-row'));function apply(){var q=input.value.trim().toLowerCase(),shown=0;rows.forEach(function(r){var hit=!q||r.getAttribute('data-name').indexOf(q)>=0||r.getAttribute('data-seat').indexOf(q)>=0;r.style.display=hit?'':'none';if(hit)shown++;});count.textContent='Showing '+shown+' of 56 counties.';noMatch.style.display=shown===0?'block':'none';}input.addEventListener('input',apply);})();</script>
 
+<p class="backnav"><a href="montana.html?v=20261214">&larr; Back to Montana front door</a></p>
 </main>
-<footer>VoterLens &middot; Montana preview &mdash; built Dec 13, 2026. Factual and nonpartisan; no lawmaker grades exist yet for Montana.</footer>
-<script>window.addEventListener('pageshow',function(e){if(e.persisted){window.location.reload();}});</script></body></html>
+<footer>VoterLens &middot; Montana preview &mdash; updated Dec 14, 2026. Factual and nonpartisan; no lawmaker grades exist yet for Montana.</footer>
+<script>window.addEventListener('pageshow',function(e){if(e.persisted){window.location.reload();}});if('serviceWorker' in navigator){navigator.serviceWorker.register('../sw.js').then(function(r){if(r.update)r.update();}).catch(function(){});}</script></body></html>

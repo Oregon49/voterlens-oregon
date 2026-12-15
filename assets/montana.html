@@ -36,31 +36,29 @@
   .row-note{display:block;color:#444;font-size:.92rem}
   #no-match{display:none;font-weight:700;padding:12px;background:#fdecea;border:2px solid #8d261d;border-radius:6px}
   footer{max-width:720px;margin:0 auto;padding:0 14px 40px;color:var(--muted);font-size:13px;text-align:center}
+  table{display:block;overflow-x:auto;-webkit-overflow-scrolling:touch} th,td{overflow-wrap:anywhere} .backnav{margin:0 0 14px;font-weight:600}
 </style></head><body>
 <header><p class="kicker">VoterLens &middot; Montana</p><h1>Montana</h1>
-<p>Your Montana ballot in plain English &mdash; every race and measure, checked against official sources.</p></header>
+<p>Your Montana ballot in plain English &mdash; the statewide races and measures and the 150-seat Legislature, drawn from official sources. Local and district-court races are not covered yet.</p></header>
 <div class="accent" aria-hidden="true"></div>
 <main>
 
-<div class="notice">70th Legislature &mdash; convenes Jan 4, 2027. Nov 3, 2026 results: state canvass Nov 30, 2026 (Ballotpedia; Secretary of State canvass PDF exists &mdash; the signed signature page was <strong>not visually confirmed</strong> in this pass, flagged plainly). Senate 30R&ndash;20D, House 56R&ndash;44D. No vacancies found.</div>
+<div class="notice">70th Legislature &mdash; convenes Jan 4, 2027. Nov 3, 2026 results: state canvass Nov 30, 2026. Senate 30R&ndash;20D, House 56R&ndash;44D. No vacancies found. The official canvass PDFs posted by the Secretary of State contain no signed signature page, so the signed canvass has not been visually confirmed for this preview. <strong>I-194 is under federal court challenge; whether it takes effect Jan 1, 2027 is not settled</strong> (see ballot guide).</div>
 <section aria-label="What are you here for?">
 <h2>What are you here for?</h2>
-<a class="door" href="montana-ballot.html?v=20261213"><strong>My ballot</strong><span>Your Nov 3, 2026 Montana ballot &mdash; U.S. Senate and House, Public Service Commission, Supreme Court, and the three ballot measures (all passed).</span></a>
-<a class="door" href="montana-lawmaker-roster.html?v=20261213"><strong>Lawmaker roster</strong><span>All 150 lawmakers in the 70th Legislature &mdash; Senate and House, searchable by name or district.</span></a>
+<a class="door" href="montana-ballot.html?v=20261214"><strong>My ballot</strong><span>Your Nov 3, 2026 Montana ballot &mdash; U.S. Senate and House, Public Service Commission, Supreme Court, and the three ballot measures (all passed).</span></a>
+<a class="door" href="montana-lawmaker-roster.html?v=20261214"><strong>Lawmaker roster</strong><span>All 150 lawmakers in the 70th Legislature &mdash; Senate and House, searchable by name or district.</span></a>
 <div class="door disabled"><strong>Lawmaker grades<span class="tag">Not yet built</span></strong><span>Montana lawmaker grades do not exist yet. No grades or scores are shown anywhere on this site for Montana lawmakers.</span></div>
-<a class="door" href="montana-referendum.html?v=20261213"><strong>Referendum &amp; initiatives</strong><span>How Montanans put a law &mdash; or a constitutional amendment &mdash; on the ballot. The Montana process, in plain words.</span></a>
-<a class="door" href="montana-counties.html?v=20261213"><strong>Counties &amp; courts</strong><span>All 56 counties &mdash; county seat, population, and court structure.</span></a>
+<a class="door" href="montana-referendum.html?v=20261214"><strong>Referendum &amp; initiatives</strong><span>How Montanans put a law &mdash; or a constitutional amendment &mdash; on the ballot. The Montana process, in plain words.</span></a>
+<a class="door" href="montana-counties.html?v=20261214"><strong>Counties &amp; courts</strong><span>All 56 counties &mdash; county seat, population, and court structure.</span></a>
 </section>
 <section class="card">
 <h2>About this preview</h2>
-<p>VoterLens is building out state by state. Montana is a preview: the roster, ballot guide, counties, and
-referendum pages are built from research verified Dec 13, 2026. Thin spots are flagged on each page &mdash;
-including the unconfirmed canvass signature page, name-form variants, and a district-judge retention list
-that was not compiled. The Legislature&rsquo;s own 70th-Legislature roster page (legmt.gov) was not yet live
-when checked; re-verify against it before publishing.</p>
+<p>VoterLens is building out state by state. Montana is a preview covering the Nov 3, 2026 statewide contests, the three ballot measures, and the 150-seat 70th Legislature. It does not yet cover local offices or the full district-judge list. The signed canvass signature page has not been visually confirmed (the posted canvass PDFs have none), and the Legislature&rsquo;s own 70th-Legislature roster was not yet live when checked Dec 14, 2026 &mdash; names should be re-checked against it before this page is published as a full state page.</p>
+<p class="sources">Sources: <a href="https://sosmt.gov/wp-content/uploads/wpfd/preview_files/2026-General-Election-State-Canvass(da3adaf606ca4192b8d335998841e8e5).pdf" target="_blank" rel="noopener">Secretary of State 2026 statewide general election canvass (PDF)</a>; <a href="https://sosmt.gov/wp-content/uploads/wpfd/preview_files/2026-General-Election-Report-State-Canvass-Legislative(6d13c2f44f841673e9097c2137cf6def).pdf" target="_blank" rel="noopener">legislative canvass (PDF)</a>; <a href="https://www.legmt.gov/senate/" target="_blank" rel="noopener">Montana Legislature &mdash; Senate</a> and <a href="https://www.legmt.gov/house/" target="_blank" rel="noopener">House</a>.</p>
 <p><a href="../index.html">VoterLens home (Oregon)</a></p>
 </section>
 
 </main>
-<footer>VoterLens &middot; Montana preview &mdash; built Dec 13, 2026. Factual and nonpartisan; no lawmaker grades exist yet for Montana.</footer>
-<script>window.addEventListener('pageshow',function(e){if(e.persisted){window.location.reload();}});</script></body></html>
+<footer>VoterLens &middot; Montana preview &mdash; updated Dec 14, 2026. Factual and nonpartisan; no lawmaker grades exist yet for Montana.</footer>
+<script>window.addEventListener('pageshow',function(e){if(e.persisted){window.location.reload();}});if('serviceWorker' in navigator){navigator.serviceWorker.register('../sw.js').then(function(r){if(r.update)r.update();}).catch(function(){});}</script></body></html>

@@ -36,24 +36,27 @@
   .row-note{display:block;color:#444;font-size:.92rem}
   #no-match{display:none;font-weight:700;padding:12px;background:#fdecea;border:2px solid #8d261d;border-radius:6px}
   footer{max-width:720px;margin:0 auto;padding:0 14px 40px;color:var(--muted);font-size:13px;text-align:center}
+  table{display:block;overflow-x:auto;-webkit-overflow-scrolling:touch} th,td{overflow-wrap:anywhere} .backnav{margin:0 0 14px;font-weight:600}
 </style></head><body>
 <header><p class="kicker">VoterLens &middot; Montana</p><h1>Referendum &amp; Initiatives in Montana</h1>
 <p>How Montanans put a law &mdash; or a constitutional amendment &mdash; on the ballot.</p></header>
 <div class="accent" aria-hidden="true"></div>
 <main>
-<p><a href="montana.html?v=20261213">&larr; Back to Montana front door</a> &middot; <a href="../index.html">VoterLens home</a></p>
+<p class="backnav"><a href="montana.html?v=20261214">&larr; Back to Montana front door</a> &middot; <a href="../index.html">VoterLens home</a></p>
 <section class="card"><h2>What Montanans can put on the ballot</h2>
 <p>Montana is one of the states where citizens can do more than elect lawmakers. By <strong>initiative</strong>, voters can propose a <strong>statute</strong> &mdash; or, unlike most initiative states, a <strong>constitutional amendment</strong> (that is what CI-132 and CI-133 were in 2026; I-194 was a statutory initiative). By <strong>referendum</strong>, voters can approve or reject a law the Legislature already passed.</p>
-<p><strong>CI-133 flag:</strong> voters approved CI-133 in November 2026 (65.40%), adding the initiative and referendum powers to the constitution&rsquo;s Declaration of Rights, requiring strict scrutiny for limits on them, and requiring an impartial, predictable, transparent, and expeditious process. How courts and the Legislature apply those new protections is not settled yet &mdash; the thresholds below are the standing rules as researched Dec 13, 2026.</p></section>
+<p><strong>Note on CI-133:</strong> voters approved CI-133 in November 2026 (65.40%), adding the initiative and referendum powers to the constitution&rsquo;s Declaration of Rights, requiring strict scrutiny for limits on them, and requiring an impartial, predictable, transparent, and expeditious process. How courts and the Legislature apply those new protections is not settled yet &mdash; the thresholds below are the standing rules as of Dec 14, 2026.</p></section>
 <section class="card"><h2>Signature thresholds</h2>
 <table><tr><th>Route</th><th>Standard</th><th>2026 cycle</th></tr>
 <tr><td>Statutory initiative / referendum</td><td>5% of qualified electors statewide, including 5% in each of at least 34 of the 100 House districts</td><td>30,121 valid signatures</td></tr>
 <tr><td>Constitutional initiative</td><td>10% of qualified electors statewide, including 10% in each of at least 40 of the 100 House districts</td><td>60,241 valid signatures</td></tr></table>
-<p class="fig">Percentages are of the qualified electors of the state (based on votes cast for governor at the last general election), with the district-distribution requirement shown. 2026-cycle numbers per the research record; confirm the next cycle&rsquo;s official Secretary of State figures before relying on them &mdash; no computed next-cycle number is published here.</p>
-<p>In 2026, three citizen measures qualified and all three passed: CI-132 (nonpartisan judicial elections, 68.20%), CI-133 (initiative/referendum protections, 65.40%), and I-194 (artificial-persons political spending, 65.60%, effective Jan 1, 2027).</p></section>
+<p class="fig">Percentages are of the qualified electors of the state (based on votes cast for governor at the last general election), with the district-distribution requirement shown. The signature counts shown are the 2026-cycle figures; the Secretary of State publishes new figures each cycle.</p>
+<p><strong>Suspending a referred law takes more signatures.</strong> A law the Legislature passed stays in effect while a referendum on it is pending &mdash; unless the referendum petitions are signed by at least <strong>15% of the qualified electors in a majority of the 100 House districts</strong> (at least 51 districts). Only then is the act suspended, becoming operative only if voters approve it at the election (Montana Constitution, Article III, Section 5(2)). Getting a referendum on the ballot takes 5%; suspending the law in the meantime takes 15%.</p>
+<p>In 2026, three citizen measures qualified and all three passed: CI-132 (nonpartisan judicial elections, 68.20%), CI-133 (initiative/referendum protections, 65.40%), and I-194 (artificial-persons political spending, 65.60%, scheduled to take effect Jan 1, 2027 &mdash; now under federal court challenge, with the attorney general declining to defend it and no ruling yet on motions to block it; see the ballot guide).</p></section>
 <section class="card"><h2>Official sources</h2>
-<p class="sources">Montana Secretary of State ballot-issues pages (sosmt.gov); Montana Constitution Articles III and XIV (initiative, referendum, constitutional amendment); Ballotpedia initiative-law summaries. Full source record: <code>assets/montana-2026-ballot-research-SOURCES.md</code>. CI-133&rsquo;s practical effect on future petitions is flagged above as unsettled.</p></section>
+<p class="sources">Sources: <a href="https://sosmt.gov/elections/ballot_issues/proposed-2026-ballot-issues/" target="_blank" rel="noopener">Secretary of State, Proposed 2026 Ballot Issues</a> (5% / 34-district and 10% / 40-district standards); Montana Constitution, Articles III and XIV, as reproduced in the <a href="https://sosmt.gov/wp-content/uploads/wpfd/preview_files/Rights-and-Responsibilities-of-Signature-Gatherers(188b8a4c8450ae946afdf57ca3012ead).pdf" target="_blank" rel="noopener">Secretary of State signature-gathering guidelines (PDF)</a>, including Article III, Section 5(2) on the 15% suspension threshold. How CI-133&rsquo;s new protections will be applied is not yet settled.</p></section>
 
+<p class="backnav"><a href="montana.html?v=20261214">&larr; Back to Montana front door</a></p>
 </main>
-<footer>VoterLens &middot; Montana preview &mdash; built Dec 13, 2026. Factual and nonpartisan; no lawmaker grades exist yet for Montana.</footer>
-<script>window.addEventListener('pageshow',function(e){if(e.persisted){window.location.reload();}});</script></body></html>
+<footer>VoterLens &middot; Montana preview &mdash; updated Dec 14, 2026. Factual and nonpartisan; no lawmaker grades exist yet for Montana.</footer>
+<script>window.addEventListener('pageshow',function(e){if(e.persisted){window.location.reload();}});if('serviceWorker' in navigator){navigator.serviceWorker.register('../sw.js').then(function(r){if(r.update)r.update();}).catch(function(){});}</script></body></html>
