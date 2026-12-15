@@ -1,0 +1,950 @@
+{
+ "state": "Alabama",
+ "built": "2026-12-14",
+ "preview_only": true,
+ "grades": null,
+ "election": {
+  "primary": "2026-05-19",
+  "primary_runoff": "2026-06-16",
+  "general": "2026-11-03",
+  "certified": "2026-11-23 (State Canvassing Board; Senate District 10 held for recount)",
+  "sd10_recount": "2026-11-25, Battles (I) 20,402 to Jones (R) 20,333, margin 69; SOS lists recount certification 2026-12-10",
+  "certification_caveat": "Signed canvass signature pages not visually confirmed; exact totals vary slightly between election-night, semi-official and certified pulls, winners/percentages agree"
+ },
+ "legislature": {
+  "seats": {
+   "senate": 35,
+   "house": 105
+  },
+  "term_years": 4,
+  "term_limits": null,
+  "regular_elections": "every four years; next November 2030, all 140 seats",
+  "seated_2026_12_14": {
+   "senate": {
+    "R": 24,
+    "D": 10,
+    "I": 1
+   },
+   "house": {
+    "R": 74,
+    "D": 31
+   }
+  },
+  "was": {
+   "senate": {
+    "R": 27,
+    "D": 8
+   },
+   "house": {
+    "R": 76,
+    "D": 29
+   }
+  },
+  "flips": [
+   "Senate 2 Drake D",
+   "Senate 7 Sluss D",
+   "Senate 10 Battles I",
+   "House 15 Brown D",
+   "House 25 Montgomery D"
+  ],
+  "senate_members": [
+   {
+    "district": 1,
+    "name": "Tim Melson",
+    "party": "R"
+   },
+   {
+    "district": 2,
+    "name": "Rudolph Drake",
+    "party": "D"
+   },
+   {
+    "district": 3,
+    "name": "Arthur Orr",
+    "party": "R"
+   },
+   {
+    "district": 4,
+    "name": "Garlan Gudger",
+    "party": "R"
+   },
+   {
+    "district": 5,
+    "name": "Matt Woods",
+    "party": "R"
+   },
+   {
+    "district": 6,
+    "name": "Larry Stutts",
+    "party": "R"
+   },
+   {
+    "district": 7,
+    "name": "Jared Sluss",
+    "party": "D"
+   },
+   {
+    "district": 8,
+    "name": "Steve Livingston",
+    "party": "R"
+   },
+   {
+    "district": 9,
+    "name": "Wes Kitchens",
+    "party": "R"
+   },
+   {
+    "district": 10,
+    "name": "Jesse Battles",
+    "party": "I"
+   },
+   {
+    "district": 11,
+    "name": "Lance Bell",
+    "party": "R"
+   },
+   {
+    "district": 12,
+    "name": "Keith Kelley",
+    "party": "R"
+   },
+   {
+    "district": 13,
+    "name": "Randy Price",
+    "party": "R"
+   },
+   {
+    "district": 14,
+    "name": "April Weaver",
+    "party": "R"
+   },
+   {
+    "district": 15,
+    "name": "Scott Ortis",
+    "party": "R"
+   },
+   {
+    "district": 16,
+    "name": "J. T. 'Jabo' Waggoner",
+    "party": "R"
+   },
+   {
+    "district": 17,
+    "name": "Shay Shelnutt",
+    "party": "R"
+   },
+   {
+    "district": 18,
+    "name": "Rodger M. Smitherman",
+    "party": "D"
+   },
+   {
+    "district": 19,
+    "name": "Merika Coleman",
+    "party": "D"
+   },
+   {
+    "district": 20,
+    "name": "Linda Coleman-Madison",
+    "party": "D"
+   },
+   {
+    "district": 21,
+    "name": "Gerald H. Allen",
+    "party": "R"
+   },
+   {
+    "district": 22,
+    "name": "Terry Waters",
+    "party": "R"
+   },
+   {
+    "district": 23,
+    "name": "Robert Stewart",
+    "party": "D"
+   },
+   {
+    "district": 24,
+    "name": "Bobby D. Singleton",
+    "party": "D"
+   },
+   {
+    "district": 25,
+    "name": "Will Barfoot",
+    "party": "R"
+   },
+   {
+    "district": 26,
+    "name": "Kirk Hatcher",
+    "party": "D"
+   },
+   {
+    "district": 27,
+    "name": "Jay Hovey",
+    "party": "R"
+   },
+   {
+    "district": 28,
+    "name": "William M. Beasley",
+    "party": "D"
+   },
+   {
+    "district": 29,
+    "name": "Donnie Chesteen",
+    "party": "R"
+   },
+   {
+    "district": 30,
+    "name": "Clyde Chambliss",
+    "party": "R"
+   },
+   {
+    "district": 31,
+    "name": "Josh Carnley",
+    "party": "R"
+   },
+   {
+    "district": 32,
+    "name": "Chris Elliott",
+    "party": "R"
+   },
+   {
+    "district": 33,
+    "name": "Vivian Davis Figures",
+    "party": "D"
+   },
+   {
+    "district": 34,
+    "name": "Rusty Glover",
+    "party": "R"
+   },
+   {
+    "district": 35,
+    "name": "David Sessions",
+    "party": "R"
+   }
+  ],
+  "house_members": [
+   {
+    "district": 1,
+    "name": "Maurice McCaney",
+    "party": "R"
+   },
+   {
+    "district": 2,
+    "name": "Ben Harrison",
+    "party": "R"
+   },
+   {
+    "district": 3,
+    "name": "Kerry (Bubba) Underwood",
+    "party": "R"
+   },
+   {
+    "district": 4,
+    "name": "Parker Moore",
+    "party": "R"
+   },
+   {
+    "district": 5,
+    "name": "Danny Crawford",
+    "party": "R"
+   },
+   {
+    "district": 6,
+    "name": "Andy Whitt",
+    "party": "R"
+   },
+   {
+    "district": 7,
+    "name": "Ernie Yarbrough",
+    "party": "R"
+   },
+   {
+    "district": 8,
+    "name": "Patrick Johnson",
+    "party": "R"
+   },
+   {
+    "district": 9,
+    "name": "Scott Stadthagen",
+    "party": "R"
+   },
+   {
+    "district": 10,
+    "name": "Marilyn Lands",
+    "party": "D"
+   },
+   {
+    "district": 11,
+    "name": "Heath Allbright",
+    "party": "R"
+   },
+   {
+    "district": 12,
+    "name": "Cindy Myrex",
+    "party": "R"
+   },
+   {
+    "district": 13,
+    "name": "Mike Elliott",
+    "party": "R"
+   },
+   {
+    "district": 14,
+    "name": "Tim Wadsworth",
+    "party": "R"
+   },
+   {
+    "district": 15,
+    "name": "Nell Brown",
+    "party": "D"
+   },
+   {
+    "district": 16,
+    "name": "Bryan Brinyark",
+    "party": "R"
+   },
+   {
+    "district": 17,
+    "name": "Phil Segraves",
+    "party": "R"
+   },
+   {
+    "district": 18,
+    "name": "Jamie Kiel",
+    "party": "R"
+   },
+   {
+    "district": 19,
+    "name": "Laura Hall",
+    "party": "D"
+   },
+   {
+    "district": 20,
+    "name": "James Lomax",
+    "party": "R"
+   },
+   {
+    "district": 21,
+    "name": "Rex Reynolds",
+    "party": "R"
+   },
+   {
+    "district": 22,
+    "name": "Ritchie Whorton",
+    "party": "R"
+   },
+   {
+    "district": 23,
+    "name": "Mike Kirkland",
+    "party": "R"
+   },
+   {
+    "district": 24,
+    "name": "Nathaniel Ledbetter",
+    "party": "R"
+   },
+   {
+    "district": 25,
+    "name": "Allison Montgomery",
+    "party": "D"
+   },
+   {
+    "district": 26,
+    "name": "William Brock Colvin",
+    "party": "R"
+   },
+   {
+    "district": 27,
+    "name": "Jeana Ross",
+    "party": "R"
+   },
+   {
+    "district": 28,
+    "name": "Mack Butler",
+    "party": "R"
+   },
+   {
+    "district": 29,
+    "name": "Mark Gidley",
+    "party": "R"
+   },
+   {
+    "district": 30,
+    "name": "Craig Lipscomb",
+    "party": "R"
+   },
+   {
+    "district": 31,
+    "name": "Troy Stubbs",
+    "party": "R"
+   },
+   {
+    "district": 32,
+    "name": "Debra Foster",
+    "party": "D"
+   },
+   {
+    "district": 33,
+    "name": "Ben Robbins",
+    "party": "R"
+   },
+   {
+    "district": 34,
+    "name": "David Standridge",
+    "party": "R"
+   },
+   {
+    "district": 35,
+    "name": "Steve Hurst",
+    "party": "R"
+   },
+   {
+    "district": 36,
+    "name": "Randy Wood",
+    "party": "R"
+   },
+   {
+    "district": 37,
+    "name": "Jeff Monroe",
+    "party": "R"
+   },
+   {
+    "district": 38,
+    "name": "Kristin Nelson",
+    "party": "R"
+   },
+   {
+    "district": 39,
+    "name": "Ginny Shaver",
+    "party": "R"
+   },
+   {
+    "district": 40,
+    "name": "Chad Robertson",
+    "party": "R"
+   },
+   {
+    "district": 41,
+    "name": "Corley Ellis",
+    "party": "R"
+   },
+   {
+    "district": 42,
+    "name": "Ivan Smith",
+    "party": "R"
+   },
+   {
+    "district": 43,
+    "name": "Arnold Mooney",
+    "party": "R"
+   },
+   {
+    "district": 44,
+    "name": "Danny Garrett",
+    "party": "R"
+   },
+   {
+    "district": 45,
+    "name": "Susan DuBose",
+    "party": "R"
+   },
+   {
+    "district": 46,
+    "name": "David Faulkner",
+    "party": "R"
+   },
+   {
+    "district": 47,
+    "name": "Michael A. Shaw",
+    "party": "R"
+   },
+   {
+    "district": 48,
+    "name": "Lloyd Peeples",
+    "party": "R"
+   },
+   {
+    "district": 49,
+    "name": "Russell Bedsole",
+    "party": "R"
+   },
+   {
+    "district": 50,
+    "name": "Bill Morris",
+    "party": "R"
+   },
+   {
+    "district": 51,
+    "name": "Allen Treadaway",
+    "party": "R"
+   },
+   {
+    "district": 52,
+    "name": "GiGi Hayes",
+    "party": "D"
+   },
+   {
+    "district": 53,
+    "name": "Anthony Daniels",
+    "party": "D"
+   },
+   {
+    "district": 54,
+    "name": "Neil Rafferty",
+    "party": "D"
+   },
+   {
+    "district": 55,
+    "name": "Travis Hendrix",
+    "party": "D"
+   },
+   {
+    "district": 56,
+    "name": "Ontario Tillman",
+    "party": "D"
+   },
+   {
+    "district": 57,
+    "name": "Patrick Sellers",
+    "party": "D"
+   },
+   {
+    "district": 58,
+    "name": "Rolanda Hollis",
+    "party": "D"
+   },
+   {
+    "district": 59,
+    "name": "Mary Moore",
+    "party": "D"
+   },
+   {
+    "district": 60,
+    "name": "Alicia Escott Lumpkin",
+    "party": "D"
+   },
+   {
+    "district": 61,
+    "name": "Ron Bolton",
+    "party": "R"
+   },
+   {
+    "district": 62,
+    "name": "Bill Lamb",
+    "party": "R"
+   },
+   {
+    "district": 63,
+    "name": "Norman Crow",
+    "party": "R"
+   },
+   {
+    "district": 64,
+    "name": "Donna Givens",
+    "party": "R"
+   },
+   {
+    "district": 65,
+    "name": "John Knapp",
+    "party": "R"
+   },
+   {
+    "district": 66,
+    "name": "Alan Baker",
+    "party": "R"
+   },
+   {
+    "district": 67,
+    "name": "Prince Chestnut",
+    "party": "D"
+   },
+   {
+    "district": 68,
+    "name": "Thomas Jackson",
+    "party": "D"
+   },
+   {
+    "district": 69,
+    "name": "Kelvin Lawrence",
+    "party": "D"
+   },
+   {
+    "district": 70,
+    "name": "Chris England",
+    "party": "D"
+   },
+   {
+    "district": 71,
+    "name": "Artis J. McCampbell",
+    "party": "D"
+   },
+   {
+    "district": 72,
+    "name": "Curtis Travis",
+    "party": "D"
+   },
+   {
+    "district": 73,
+    "name": "Kenneth Paschal",
+    "party": "R"
+   },
+   {
+    "district": 74,
+    "name": "Jasmyne Crimiel",
+    "party": "D"
+   },
+   {
+    "district": 75,
+    "name": "Reed Ingram",
+    "party": "R"
+   },
+   {
+    "district": 76,
+    "name": "Patrice (Penni) McClammy",
+    "party": "D"
+   },
+   {
+    "district": 77,
+    "name": "TaShina Morris",
+    "party": "D"
+   },
+   {
+    "district": 78,
+    "name": "Kenyatt\u00e9 Hassell",
+    "party": "D"
+   },
+   {
+    "district": 79,
+    "name": "Joe Lovvorn",
+    "party": "R"
+   },
+   {
+    "district": 80,
+    "name": "Chris Blackshear",
+    "party": "R"
+   },
+   {
+    "district": 81,
+    "name": "Ed Oliver",
+    "party": "R"
+   },
+   {
+    "district": 82,
+    "name": "Pebblin Warren",
+    "party": "D"
+   },
+   {
+    "district": 83,
+    "name": "Jeremy Gray",
+    "party": "D"
+   },
+   {
+    "district": 84,
+    "name": "Berry Forte",
+    "party": "D"
+   },
+   {
+    "district": 85,
+    "name": "Rick Rehm",
+    "party": "R"
+   },
+   {
+    "district": 86,
+    "name": "Paul Lee",
+    "party": "R"
+   },
+   {
+    "district": 87,
+    "name": "Jeff Sorrells",
+    "party": "R"
+   },
+   {
+    "district": 88,
+    "name": "Jerry Starnes",
+    "party": "R"
+   },
+   {
+    "district": 89,
+    "name": "Marcus Paramore",
+    "party": "R"
+   },
+   {
+    "district": 90,
+    "name": "Chris Sells",
+    "party": "R"
+   },
+   {
+    "district": 91,
+    "name": "Jody Linton",
+    "party": "R"
+   },
+   {
+    "district": 92,
+    "name": "Matthew Hammett",
+    "party": "R"
+   },
+   {
+    "district": 93,
+    "name": "Steve Clouse",
+    "party": "R"
+   },
+   {
+    "district": 94,
+    "name": "Jennifer Fidler",
+    "party": "R"
+   },
+   {
+    "district": 95,
+    "name": "Frances Holk-Jones",
+    "party": "R"
+   },
+   {
+    "district": 96,
+    "name": "Danielle Duggar",
+    "party": "R"
+   },
+   {
+    "district": 97,
+    "name": "Adline Clarke",
+    "party": "D"
+   },
+   {
+    "district": 98,
+    "name": "Napoleon Bracy Jr.",
+    "party": "D"
+   },
+   {
+    "district": 99,
+    "name": "Sam Jones",
+    "party": "D"
+   },
+   {
+    "district": 100,
+    "name": "Mark Shirey",
+    "party": "R"
+   },
+   {
+    "district": 101,
+    "name": "Chris Pringle",
+    "party": "R"
+   },
+   {
+    "district": 102,
+    "name": "Shane Stringer",
+    "party": "R"
+   },
+   {
+    "district": 103,
+    "name": "Barbara Drummond",
+    "party": "D"
+   },
+   {
+    "district": 104,
+    "name": "Margie Wilcox",
+    "party": "R"
+   },
+   {
+    "district": 105,
+    "name": "Chip Brown",
+    "party": "R"
+   }
+  ],
+  "roster_caveat": "Nov 30 read of official member list lists Nell Brown (HD15) as Republican; certified-winner tally records Democrat flip; counted as D to match 74R-31D, flagged for verification"
+ },
+ "federal": {
+  "us_senate_2026": {
+   "winner": "Barry Moore (R)",
+   "votes": 918207,
+   "pct": 54.68,
+   "runner_up": "Everett Wess (D)",
+   "runner_up_votes": 759018,
+   "runner_up_pct": 45.2,
+   "succeeds": "Tommy Tuberville (R), ran for governor"
+  },
+  "us_house_2026": [
+   {
+    "district": 1,
+    "winner": "Jerry Carl (R)",
+    "pct": 58.9
+   },
+   {
+    "district": 2,
+    "winner": "Shomari Figures (D)",
+    "pct": 53.72
+   },
+   {
+    "district": 3,
+    "winner": "Mike Rogers (R)",
+    "pct": 63.83
+   },
+   {
+    "district": 4,
+    "winner": "Robert Aderholt (R)",
+    "pct": 74.79
+   },
+   {
+    "district": 5,
+    "winner": "Dale Strong (R)",
+    "pct": 53.13
+   },
+   {
+    "district": 6,
+    "winner": "Gary Palmer (R)",
+    "pct": 57.39
+   },
+   {
+    "district": 7,
+    "winner": "Terri Sewell (D)",
+    "pct": 69.47
+   }
+  ]
+ },
+ "statewide": {
+  "governor": {
+   "winner": "Tommy Tuberville (R)",
+   "votes": 872910,
+   "pct": 51.78,
+   "runner_up": "Doug Jones (D)",
+   "runner_up_votes": 806868,
+   "runner_up_pct": 47.87,
+   "succeeds": "Kay Ivey (R), term-limited"
+  },
+  "lieutenant_governor": "John Wahl (R) 54.29% over Phillip Ensler (D)",
+  "attorney_general": "Katherine Robertson (R) 54.93% over Jeff McLaughlin (D)",
+  "secretary_of_state": "Caroleene Dobson (R) 54.54% over Wayne Rogers (D)",
+  "treasurer": "Young Boozer (R) re-elected 54.98%",
+  "auditor": "Andrew Sorrell (R) re-elected 55.19%",
+  "agriculture_commissioner": "Corey Hill (R) 54.08% over Ron Sparks (D)",
+  "psc": [
+   "Matt Gentry (R) Place 1 55.07%",
+   "Jim Zeigler (R) Place 2 54.72%"
+  ],
+  "courts_2026": [
+   "Greg Shaw (R) Supreme Court Place 8, 54.64% over AshLeigh Meyer Dunham (D)",
+   "Brad Mendheim (R) Supreme Court Place 7, unopposed",
+   "Benjamin M. Bowden (R) Civil Appeals Place 4, unopposed",
+   "Matt Fridy (R) Civil Appeals Place 5, unopposed",
+   "Mary Windom (R) Criminal Appeals Place 4, unopposed",
+   "Riggs Walker (R) Criminal Appeals Place 5, unopposed"
+  ]
+ },
+ "amendments": {
+  "process": "No citizen initiative/referendum. Ala. Const. art. XVIII sec.284: three readings, three-fifths of all elected members of each house (21 Senate / 63 House), then majority of voters on the amendment; governor proclaims, no veto. Convention route also legislature-initiated.",
+  "may_19_2026": [
+   {
+    "no": 1,
+    "subject": "Judge may deny bail for firearm discharge into occupied space and solicitation/attempt/conspiracy to commit murder",
+    "result": "Passed, 81.6% yes"
+   },
+   {
+    "no": 2,
+    "subject": "Prohibit reducing district attorney compensation during term",
+    "result": "Passed, 57.8% yes"
+   }
+  ],
+  "nov_3_2026": [
+   {
+    "no": 1,
+    "subject": "Lieutenant governor vacancy filled by election if >60 days before next general election; legislative salary/travel provisions",
+    "result": "Passed, 65.4% yes"
+   },
+   {
+    "no": 2,
+    "subject": "Voluntary consolidation process for county school systems",
+    "result": "Passed, 50.9% yes"
+   },
+   {
+    "no": 3,
+    "subject": "Daily Pledge of Allegiance and student-led prayer in public schools",
+    "result": "Passed, 62.6% yes"
+   },
+   {
+    "no": 4,
+    "subject": "Weekly Star-Spangled Banner broadcast/performance in public schools",
+    "result": "Passed, 58.6% yes"
+   }
+  ]
+ },
+ "counties": {
+  "count": 67,
+  "names": [
+   "Autauga",
+   "Baldwin",
+   "Barbour",
+   "Bibb",
+   "Blount",
+   "Bullock",
+   "Butler",
+   "Calhoun",
+   "Chambers",
+   "Cherokee",
+   "Chilton",
+   "Choctaw",
+   "Clarke",
+   "Clay",
+   "Cleburne",
+   "Coffee",
+   "Colbert",
+   "Conecuh",
+   "Coosa",
+   "Covington",
+   "Crenshaw",
+   "Cullman",
+   "Dale",
+   "Dallas",
+   "DeKalb",
+   "Elmore",
+   "Escambia",
+   "Etowah",
+   "Fayette",
+   "Franklin",
+   "Geneva",
+   "Greene",
+   "Hale",
+   "Henry",
+   "Houston",
+   "Jackson",
+   "Jefferson",
+   "Lamar",
+   "Lauderdale",
+   "Lawrence",
+   "Lee",
+   "Limestone",
+   "Lowndes",
+   "Macon",
+   "Madison",
+   "Marengo",
+   "Marion",
+   "Marshall",
+   "Mobile",
+   "Monroe",
+   "Montgomery",
+   "Morgan",
+   "Perry",
+   "Pickens",
+   "Pike",
+   "Randolph",
+   "Russell",
+   "Shelby",
+   "St. Clair",
+   "Sumter",
+   "Talladega",
+   "Tallapoosa",
+   "Tuscaloosa",
+   "Walker",
+   "Washington",
+   "Wilcox",
+   "Winston"
+  ]
+ },
+ "courts": {
+  "supreme_court_justices": 9,
+  "court_of_civil_appeals_judges": 5,
+  "court_of_criminal_appeals_judges": 5,
+  "judicial_circuits": 41,
+  "judge_term_years": 6,
+  "selection": "partisan election"
+ }
+}
