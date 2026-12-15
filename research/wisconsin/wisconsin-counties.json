@@ -1,0 +1,370 @@
+{
+ "state": "Wisconsin",
+ "preview": true,
+ "built": "2026-12-14",
+ "county_count": 72,
+ "population_source": "2020 Census (PL 94-171)",
+ "state_population_2020": 5893718,
+ "counties": [
+  {
+   "name": "Adams",
+   "seat": "Friendship",
+   "population_2020": 20654
+  },
+  {
+   "name": "Ashland",
+   "seat": "Ashland",
+   "population_2020": 16027
+  },
+  {
+   "name": "Barron",
+   "seat": "Barron",
+   "population_2020": 46711
+  },
+  {
+   "name": "Bayfield",
+   "seat": "Washburn",
+   "population_2020": 16220
+  },
+  {
+   "name": "Brown",
+   "seat": "Green Bay",
+   "population_2020": 268740
+  },
+  {
+   "name": "Buffalo",
+   "seat": "Alma",
+   "population_2020": 13317
+  },
+  {
+   "name": "Burnett",
+   "seat": "Siren",
+   "population_2020": 16526
+  },
+  {
+   "name": "Calumet",
+   "seat": "Chilton",
+   "population_2020": 52442
+  },
+  {
+   "name": "Chippewa",
+   "seat": "Chippewa Falls",
+   "population_2020": 66297
+  },
+  {
+   "name": "Clark",
+   "seat": "Neillsville",
+   "population_2020": 34659
+  },
+  {
+   "name": "Columbia",
+   "seat": "Portage",
+   "population_2020": 58490
+  },
+  {
+   "name": "Crawford",
+   "seat": "Prairie du Chien",
+   "population_2020": 16113
+  },
+  {
+   "name": "Dane",
+   "seat": "Madison",
+   "population_2020": 561504
+  },
+  {
+   "name": "Dodge",
+   "seat": "Juneau",
+   "population_2020": 89396
+  },
+  {
+   "name": "Door",
+   "seat": "Sturgeon Bay",
+   "population_2020": 30066
+  },
+  {
+   "name": "Douglas",
+   "seat": "Superior",
+   "population_2020": 44295
+  },
+  {
+   "name": "Dunn",
+   "seat": "Menomonie",
+   "population_2020": 45440
+  },
+  {
+   "name": "Eau Claire",
+   "seat": "Eau Claire",
+   "population_2020": 105710
+  },
+  {
+   "name": "Florence",
+   "seat": "Florence",
+   "population_2020": 4558
+  },
+  {
+   "name": "Fond du Lac",
+   "seat": "Fond du Lac",
+   "population_2020": 104154
+  },
+  {
+   "name": "Forest",
+   "seat": "Crandon",
+   "population_2020": 9179
+  },
+  {
+   "name": "Grant",
+   "seat": "Lancaster",
+   "population_2020": 51938
+  },
+  {
+   "name": "Green",
+   "seat": "Monroe",
+   "population_2020": 37093
+  },
+  {
+   "name": "Green Lake",
+   "seat": "Green Lake",
+   "population_2020": 19018
+  },
+  {
+   "name": "Iowa",
+   "seat": "Dodgeville",
+   "population_2020": 23709
+  },
+  {
+   "name": "Iron",
+   "seat": "Hurley",
+   "population_2020": 6137
+  },
+  {
+   "name": "Jackson",
+   "seat": "Black River Falls",
+   "population_2020": 21145
+  },
+  {
+   "name": "Jefferson",
+   "seat": "Jefferson",
+   "population_2020": 84900
+  },
+  {
+   "name": "Juneau",
+   "seat": "Mauston",
+   "population_2020": 26718
+  },
+  {
+   "name": "Kenosha",
+   "seat": "Kenosha",
+   "population_2020": 169151
+  },
+  {
+   "name": "Kewaunee",
+   "seat": "Kewaunee",
+   "population_2020": 20563
+  },
+  {
+   "name": "La Crosse",
+   "seat": "La Crosse",
+   "population_2020": 120784
+  },
+  {
+   "name": "Lafayette",
+   "seat": "Darlington",
+   "population_2020": 16611
+  },
+  {
+   "name": "Langlade",
+   "seat": "Antigo",
+   "population_2020": 19491
+  },
+  {
+   "name": "Lincoln",
+   "seat": "Merrill",
+   "population_2020": 28415
+  },
+  {
+   "name": "Manitowoc",
+   "seat": "Manitowoc",
+   "population_2020": 81359
+  },
+  {
+   "name": "Marathon",
+   "seat": "Wausau",
+   "population_2020": 138013
+  },
+  {
+   "name": "Marinette",
+   "seat": "Marinette",
+   "population_2020": 41872
+  },
+  {
+   "name": "Marquette",
+   "seat": "Montello",
+   "population_2020": 15592
+  },
+  {
+   "name": "Menominee",
+   "seat": "Keshena",
+   "population_2020": 4255
+  },
+  {
+   "name": "Milwaukee",
+   "seat": "Milwaukee",
+   "population_2020": 939489
+  },
+  {
+   "name": "Monroe",
+   "seat": "Sparta",
+   "population_2020": 46274
+  },
+  {
+   "name": "Oconto",
+   "seat": "Oconto",
+   "population_2020": 38965
+  },
+  {
+   "name": "Oneida",
+   "seat": "Rhinelander",
+   "population_2020": 37845
+  },
+  {
+   "name": "Outagamie",
+   "seat": "Appleton",
+   "population_2020": 190705
+  },
+  {
+   "name": "Ozaukee",
+   "seat": "Port Washington",
+   "population_2020": 91503
+  },
+  {
+   "name": "Pepin",
+   "seat": "Durand",
+   "population_2020": 7318
+  },
+  {
+   "name": "Pierce",
+   "seat": "Ellsworth",
+   "population_2020": 42212
+  },
+  {
+   "name": "Polk",
+   "seat": "Balsam Lake",
+   "population_2020": 44977
+  },
+  {
+   "name": "Portage",
+   "seat": "Stevens Point",
+   "population_2020": 70377
+  },
+  {
+   "name": "Price",
+   "seat": "Phillips",
+   "population_2020": 14054
+  },
+  {
+   "name": "Racine",
+   "seat": "Racine",
+   "population_2020": 197727
+  },
+  {
+   "name": "Richland",
+   "seat": "Richland Center",
+   "population_2020": 17304
+  },
+  {
+   "name": "Rock",
+   "seat": "Janesville",
+   "population_2020": 163687
+  },
+  {
+   "name": "Rusk",
+   "seat": "Ladysmith",
+   "population_2020": 14188
+  },
+  {
+   "name": "Sauk",
+   "seat": "Baraboo",
+   "population_2020": 65763
+  },
+  {
+   "name": "Sawyer",
+   "seat": "Hayward",
+   "population_2020": 18074
+  },
+  {
+   "name": "Shawano",
+   "seat": "Shawano",
+   "population_2020": 40881
+  },
+  {
+   "name": "Sheboygan",
+   "seat": "Sheboygan",
+   "population_2020": 118034
+  },
+  {
+   "name": "St. Croix",
+   "seat": "Hudson",
+   "population_2020": 93536
+  },
+  {
+   "name": "Taylor",
+   "seat": "Medford",
+   "population_2020": 19913
+  },
+  {
+   "name": "Trempealeau",
+   "seat": "Whitehall",
+   "population_2020": 30760
+  },
+  {
+   "name": "Vernon",
+   "seat": "Viroqua",
+   "population_2020": 30714
+  },
+  {
+   "name": "Vilas",
+   "seat": "Eagle River",
+   "population_2020": 23047
+  },
+  {
+   "name": "Walworth",
+   "seat": "Elkhorn",
+   "population_2020": 106478
+  },
+  {
+   "name": "Washburn",
+   "seat": "Shell Lake",
+   "population_2020": 16623
+  },
+  {
+   "name": "Washington",
+   "seat": "West Bend",
+   "population_2020": 136761
+  },
+  {
+   "name": "Waukesha",
+   "seat": "Waukesha",
+   "population_2020": 406978
+  },
+  {
+   "name": "Waupaca",
+   "seat": "Waupaca",
+   "population_2020": 51812
+  },
+  {
+   "name": "Waushara",
+   "seat": "Wautoma",
+   "population_2020": 24520
+  },
+  {
+   "name": "Winnebago",
+   "seat": "Oshkosh",
+   "population_2020": 171730
+  },
+  {
+   "name": "Wood",
+   "seat": "Wisconsin Rapids",
+   "population_2020": 74207
+  }
+ ]
+}

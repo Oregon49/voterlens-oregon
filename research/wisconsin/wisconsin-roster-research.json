@@ -1,0 +1,715 @@
+{
+ "state": "Wisconsin",
+ "preview": true,
+ "built": "2026-12-14",
+ "legislature": "108th Wisconsin Legislature, convenes Jan 4, 2027",
+ "senate_composition": "18D-15R",
+ "assembly_composition": "53D-46R",
+ "vacancies_as_elected": 0,
+ "leadership": {
+  "senate_president": "Mark Spreitzer (D)",
+  "senate_majority_leader": "Dianne Hesselbein (D)",
+  "senate_minority_leader": "Julian Bradley (R)",
+  "assembly_speaker": "Greta Neubauer (D)",
+  "assembly_majority_leader": "Kalan Haywood (D)",
+  "assembly_minority_leader": "Tyler August (R)"
+ },
+ "senate": [
+  {
+   "district": 1,
+   "name": "Nic Cravillion",
+   "party": "R",
+   "elected": "2026"
+  },
+  {
+   "district": 2,
+   "name": "Eric Wimberger",
+   "party": "R",
+   "elected": "2024 (holdover)"
+  },
+  {
+   "district": 3,
+   "name": "Tim Carpenter",
+   "party": "D",
+   "elected": "2026"
+  },
+  {
+   "district": 4,
+   "name": "Dora Drake",
+   "party": "D",
+   "elected": "2024 (holdover)"
+  },
+  {
+   "district": 5,
+   "name": "Robyn Vining",
+   "party": "D",
+   "elected": "2026"
+  },
+  {
+   "district": 6,
+   "name": "LaTonya Johnson",
+   "party": "D",
+   "elected": "2024 (holdover)"
+  },
+  {
+   "district": 7,
+   "name": "Chris Larson",
+   "party": "D",
+   "elected": "2026"
+  },
+  {
+   "district": 8,
+   "name": "Jodi Habush Sinykin",
+   "party": "D",
+   "elected": "2024 (holdover)"
+  },
+  {
+   "district": 9,
+   "name": "Amy Binsfeld",
+   "party": "R",
+   "elected": "2026"
+  },
+  {
+   "district": 10,
+   "name": "Rob Stafsholt",
+   "party": "R",
+   "elected": "2024 (holdover)"
+  },
+  {
+   "district": 11,
+   "name": "Ellen Schutt",
+   "party": "R",
+   "elected": "2026"
+  },
+  {
+   "district": 12,
+   "name": "Mary Felzkowski",
+   "party": "R",
+   "elected": "2024 (holdover)"
+  },
+  {
+   "district": 13,
+   "name": "John Jagler",
+   "party": "R",
+   "elected": "2026"
+  },
+  {
+   "district": 14,
+   "name": "Sarah Keyeski",
+   "party": "D",
+   "elected": "2024 (holdover)"
+  },
+  {
+   "district": 15,
+   "name": "Mark Spreitzer",
+   "party": "D",
+   "elected": "2026"
+  },
+  {
+   "district": 16,
+   "name": "Melissa Ratcliff",
+   "party": "D",
+   "elected": "2024 (holdover)"
+  },
+  {
+   "district": 17,
+   "name": "Jenna Jacobson",
+   "party": "D",
+   "elected": "2026"
+  },
+  {
+   "district": 18,
+   "name": "Kristin Dassler-Alfheim",
+   "party": "D",
+   "elected": "2024 (holdover)"
+  },
+  {
+   "district": 19,
+   "name": "Rachael Cabral-Guevara",
+   "party": "R",
+   "elected": "2026"
+  },
+  {
+   "district": 20,
+   "name": "Dan Feyen",
+   "party": "R",
+   "elected": "2024 (holdover)"
+  },
+  {
+   "district": 21,
+   "name": "Trevor Jung",
+   "party": "D",
+   "elected": "2026"
+  },
+  {
+   "district": 22,
+   "name": "Robert Wirch",
+   "party": "D",
+   "elected": "2024 (holdover)"
+  },
+  {
+   "district": 23,
+   "name": "Romaine Quinn",
+   "party": "R",
+   "elected": "2026"
+  },
+  {
+   "district": 24,
+   "name": "Patrick Testin",
+   "party": "R",
+   "elected": "2024 (holdover)"
+  },
+  {
+   "district": 25,
+   "name": "Erik Severson",
+   "party": "R",
+   "elected": "2026"
+  },
+  {
+   "district": 26,
+   "name": "Kelda Roys",
+   "party": "D",
+   "elected": "2024 (holdover)"
+  },
+  {
+   "district": 27,
+   "name": "Dianne Hesselbein",
+   "party": "D",
+   "elected": "2026"
+  },
+  {
+   "district": 28,
+   "name": "Julian Bradley",
+   "party": "R",
+   "elected": "2024 (holdover)"
+  },
+  {
+   "district": 29,
+   "name": "Cory Tomczyk",
+   "party": "R",
+   "elected": "2026"
+  },
+  {
+   "district": 30,
+   "name": "Jamie Wall",
+   "party": "D",
+   "elected": "2024 (holdover)"
+  },
+  {
+   "district": 31,
+   "name": "Jeff Smith",
+   "party": "D",
+   "elected": "2026"
+  },
+  {
+   "district": 32,
+   "name": "Brad Pfaff",
+   "party": "D",
+   "elected": "2024 (holdover)"
+  },
+  {
+   "district": 33,
+   "name": "Chris Kapenga",
+   "party": "R",
+   "elected": "2026"
+  }
+ ],
+ "assembly": [
+  {
+   "district": 1,
+   "name": "Joel Kitchens",
+   "party": "R"
+  },
+  {
+   "district": 2,
+   "name": "Shae Sortwell",
+   "party": "R"
+  },
+  {
+   "district": 3,
+   "name": "Ron Tusler",
+   "party": "R"
+  },
+  {
+   "district": 4,
+   "name": "David Steffen",
+   "party": "R"
+  },
+  {
+   "district": 5,
+   "name": "Joy Goeben",
+   "party": "R"
+  },
+  {
+   "district": 6,
+   "name": "Elijah Behnke",
+   "party": "R"
+  },
+  {
+   "district": 7,
+   "name": "Karen Kirsch",
+   "party": "D"
+  },
+  {
+   "district": 8,
+   "name": "Ismael Luna",
+   "party": "D"
+  },
+  {
+   "district": 9,
+   "name": "Priscilla Prado",
+   "party": "D"
+  },
+  {
+   "district": 10,
+   "name": "Darrin Madison",
+   "party": "D"
+  },
+  {
+   "district": 11,
+   "name": "Sequanna Taylor",
+   "party": "D"
+  },
+  {
+   "district": 12,
+   "name": "Russell Goodwin",
+   "party": "D"
+  },
+  {
+   "district": 13,
+   "name": "Amy Zimmerman",
+   "party": "D"
+  },
+  {
+   "district": 14,
+   "name": "Angelito Tenorio",
+   "party": "D"
+  },
+  {
+   "district": 15,
+   "name": "Adam Neylon",
+   "party": "R"
+  },
+  {
+   "district": 16,
+   "name": "Kalan Haywood",
+   "party": "D"
+  },
+  {
+   "district": 17,
+   "name": "Supreme Moore Omokunde",
+   "party": "D"
+  },
+  {
+   "district": 18,
+   "name": "Margaret Arney",
+   "party": "D"
+  },
+  {
+   "district": 19,
+   "name": "Ryan Clancy",
+   "party": "D"
+  },
+  {
+   "district": 20,
+   "name": "Christine Sinicki",
+   "party": "D"
+  },
+  {
+   "district": 21,
+   "name": "Dan J. Bukiewicz",
+   "party": "D"
+  },
+  {
+   "district": 22,
+   "name": "Paul Melotik",
+   "party": "R"
+  },
+  {
+   "district": 23,
+   "name": "Deb Andraca",
+   "party": "D"
+  },
+  {
+   "district": 24,
+   "name": "Dan Knodl",
+   "party": "R"
+  },
+  {
+   "district": 25,
+   "name": "Paul Tittl",
+   "party": "R"
+  },
+  {
+   "district": 26,
+   "name": "Joe Sheehan",
+   "party": "D"
+  },
+  {
+   "district": 27,
+   "name": "Lindee Brill",
+   "party": "R"
+  },
+  {
+   "district": 28,
+   "name": "Robin Kreibich",
+   "party": "R"
+  },
+  {
+   "district": 29,
+   "name": "Treig Pronschinske",
+   "party": "R"
+  },
+  {
+   "district": 30,
+   "name": "Kevin Knoke",
+   "party": "D"
+  },
+  {
+   "district": 31,
+   "name": "Tyler August",
+   "party": "R"
+  },
+  {
+   "district": 32,
+   "name": "Amanda Nedweski",
+   "party": "R"
+  },
+  {
+   "district": 33,
+   "name": "Steve Wicklund",
+   "party": "R"
+  },
+  {
+   "district": 34,
+   "name": "Rob Swearingen",
+   "party": "R"
+  },
+  {
+   "district": 35,
+   "name": "Calvin Callahan",
+   "party": "R"
+  },
+  {
+   "district": 36,
+   "name": "Jeffrey Mursau",
+   "party": "R"
+  },
+  {
+   "district": 37,
+   "name": "Mark Born",
+   "party": "R"
+  },
+  {
+   "district": 38,
+   "name": "William Penterman",
+   "party": "R"
+  },
+  {
+   "district": 39,
+   "name": "Alex Dallman",
+   "party": "R"
+  },
+  {
+   "district": 40,
+   "name": "Karen DeSanto",
+   "party": "D"
+  },
+  {
+   "district": 41,
+   "name": "Tony Kurtz",
+   "party": "R"
+  },
+  {
+   "district": 42,
+   "name": "Maureen McCarville",
+   "party": "D"
+  },
+  {
+   "district": 43,
+   "name": "Brienne Brown",
+   "party": "D"
+  },
+  {
+   "district": 44,
+   "name": "Ann Roe",
+   "party": "D"
+  },
+  {
+   "district": 45,
+   "name": "Clinton Anderson",
+   "party": "D"
+  },
+  {
+   "district": 46,
+   "name": "Joan Fitzgerald",
+   "party": "D"
+  },
+  {
+   "district": 47,
+   "name": "Randy Udell",
+   "party": "D"
+  },
+  {
+   "district": 48,
+   "name": "Andrew Hysell",
+   "party": "D"
+  },
+  {
+   "district": 49,
+   "name": "Travis Tranel",
+   "party": "R"
+  },
+  {
+   "district": 50,
+   "name": "Bill Oemichen",
+   "party": "D"
+  },
+  {
+   "district": 51,
+   "name": "Ben Gruber",
+   "party": "D"
+  },
+  {
+   "district": 52,
+   "name": "Lee Snodgrass",
+   "party": "D"
+  },
+  {
+   "district": 53,
+   "name": "Becky Nichols",
+   "party": "D"
+  },
+  {
+   "district": 54,
+   "name": "Lori Palmeri",
+   "party": "D"
+  },
+  {
+   "district": 55,
+   "name": "Nate Gustafson",
+   "party": "R"
+  },
+  {
+   "district": 56,
+   "name": "Anthony Phillips",
+   "party": "R"
+  },
+  {
+   "district": 57,
+   "name": "Kevin Krentz",
+   "party": "R"
+  },
+  {
+   "district": 58,
+   "name": "Bernie Newman",
+   "party": "R"
+  },
+  {
+   "district": 59,
+   "name": "Bradley Petersen",
+   "party": "R"
+  },
+  {
+   "district": 60,
+   "name": "Marty Ryan",
+   "party": "R"
+  },
+  {
+   "district": 61,
+   "name": "Ben Brist",
+   "party": "D"
+  },
+  {
+   "district": 62,
+   "name": "Angelina Cruz",
+   "party": "D"
+  },
+  {
+   "district": 63,
+   "name": "Robert Wittke",
+   "party": "R"
+  },
+  {
+   "district": 64,
+   "name": "Tip McGuire",
+   "party": "D"
+  },
+  {
+   "district": 65,
+   "name": "Ben DeSmidt",
+   "party": "D"
+  },
+  {
+   "district": 66,
+   "name": "Greta Neubauer",
+   "party": "D"
+  },
+  {
+   "district": 67,
+   "name": "David Armstrong",
+   "party": "R"
+  },
+  {
+   "district": 68,
+   "name": "Rob Summerfield",
+   "party": "R"
+  },
+  {
+   "district": 69,
+   "name": "Karen Hurd",
+   "party": "R"
+  },
+  {
+   "district": 70,
+   "name": "Nancy VanderMeer",
+   "party": "R"
+  },
+  {
+   "district": 71,
+   "name": "Vinnie Miresse",
+   "party": "D"
+  },
+  {
+   "district": 72,
+   "name": "Scott Krug",
+   "party": "R"
+  },
+  {
+   "district": 73,
+   "name": "Angela Stroud",
+   "party": "D"
+  },
+  {
+   "district": 74,
+   "name": "Chanz Green",
+   "party": "R"
+  },
+  {
+   "district": 75,
+   "name": "Duke Tucker",
+   "party": "R"
+  },
+  {
+   "district": 76,
+   "name": "Dina Nina Martinez-Rutherford",
+   "party": "D"
+  },
+  {
+   "district": 77,
+   "name": "Renuka Mayadev",
+   "party": "D"
+  },
+  {
+   "district": 78,
+   "name": "Shelia Stubbs",
+   "party": "D"
+  },
+  {
+   "district": 79,
+   "name": "Lisa Subeck",
+   "party": "D"
+  },
+  {
+   "district": 80,
+   "name": "Mike Bare",
+   "party": "D"
+  },
+  {
+   "district": 81,
+   "name": "Alex Joers",
+   "party": "D"
+  },
+  {
+   "district": 82,
+   "name": "Bryson Reyes",
+   "party": "R"
+  },
+  {
+   "district": 83,
+   "name": "Dave Maxey",
+   "party": "R"
+  },
+  {
+   "district": 84,
+   "name": "Chuck Wichgers",
+   "party": "R"
+  },
+  {
+   "district": 85,
+   "name": "John Kroll",
+   "party": "D"
+  },
+  {
+   "district": 86,
+   "name": "John Spiros",
+   "party": "R"
+  },
+  {
+   "district": 87,
+   "name": "Brent Jacobson",
+   "party": "R"
+  },
+  {
+   "district": 88,
+   "name": "Brandy Tollefson",
+   "party": "D"
+  },
+  {
+   "district": 89,
+   "name": "Ryan Spaude",
+   "party": "D"
+  },
+  {
+   "district": 90,
+   "name": "Amaad Rivera-Wagner",
+   "party": "D"
+  },
+  {
+   "district": 91,
+   "name": "Jodi Emerson",
+   "party": "D"
+  },
+  {
+   "district": 92,
+   "name": "Jeremiah Fredrickson",
+   "party": "D"
+  },
+  {
+   "district": 93,
+   "name": "Christian Phelps",
+   "party": "D"
+  },
+  {
+   "district": 94,
+   "name": "Steve Doyle",
+   "party": "D"
+  },
+  {
+   "district": 95,
+   "name": "Jill Billings",
+   "party": "D"
+  },
+  {
+   "district": 96,
+   "name": "Tara Johnson",
+   "party": "D"
+  },
+  {
+   "district": 97,
+   "name": "Cindi Duchow",
+   "party": "R"
+  },
+  {
+   "district": 98,
+   "name": "Jim Piwowarczyk",
+   "party": "R"
+  },
+  {
+   "district": 99,
+   "name": "Barbara Dittrich",
+   "party": "R"
+  }
+ ],
+ "caveat": "Official directory still shows 107th until Jan 4, 2027. Odd Senate + all Assembly = certified Nov 3, 2026 winners; even Senate = official 2025 directory holdovers. Kapenga/Neylon Waukesha Co. executive special election Dec 15, 2026 could create a vacancy. No grades."
+}

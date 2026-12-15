@@ -1,0 +1,158 @@
+{
+ "state": "Wisconsin",
+ "preview": true,
+ "built": "2026-12-14",
+ "election": "2026-11-03",
+ "certification": "Wisconsin Elections Commission chair certified Nov 30, 2026 (deadline Dec 1, Wis. Stat. 7.70(3)(a)); governor race ballots 2,673,809, about 56% of voting-age population",
+ "governor": {
+  "winner": "David Crowley / Sarah Godlewski (D)",
+  "votes": 1441175,
+  "share": 53.9,
+  "runner_up": "Tom Tiffany / David Varnam (R)",
+  "runner_up_votes": 1227984,
+  "runner_up_share": 45.93,
+  "write_ins": 4650,
+  "total_votes": 2673809,
+  "margin_votes": 213191,
+  "note": "Open seat; Tony Evers (D) did not seek third term. Democratic hold. Term begins Jan 4, 2027."
+ },
+ "statewide": [
+  {
+   "office": "Attorney General",
+   "winner": "Josh Kaul (D, incumbent)",
+   "votes": 1451302,
+   "share": 54.61,
+   "runner_up": "Eric Toney (R)",
+   "runner_up_votes": 1204388,
+   "runner_up_share": 45.32
+  },
+  {
+   "office": "Secretary of State",
+   "winner": "JoCasta Zamarripa (D)",
+   "votes": 1337309,
+   "share": 50.58,
+   "runner_up": "Jay Schroeder (R)",
+   "runner_up_votes": 1205331,
+   "runner_up_share": 45.59,
+   "third": "Pete Karas (Green) 99,852, 3.78%"
+  },
+  {
+   "office": "State Treasurer",
+   "winner": "Yee Leng Xiong (D)",
+   "votes": 1362438,
+   "share": 51.75,
+   "runner_up": "John Leiber (R, incumbent)",
+   "runner_up_votes": 1268414,
+   "runner_up_share": 48.17,
+   "note": "Democratic gain"
+  }
+ ],
+ "us_senate": {
+  "up_in_2026": false,
+  "note": "Ron Johnson (R) term to Jan 2029, next election 2028; Tammy Baldwin (D) re-elected 2024, term to Jan 2031."
+ },
+ "us_house": {
+  "composition_after": "4D-4R",
+  "composition_before": "6R-2D",
+  "flips": [
+   "District 1 Mitchell Berman (D) over Bryan Steil (R)",
+   "District 3 Rebecca Cooke (D) over Derrick Van Orden (R)"
+  ],
+  "members_elect": [
+   {
+    "district": 1,
+    "name": "Mitchell Berman",
+    "party": "D",
+    "share": 51.9
+   },
+   {
+    "district": 2,
+    "name": "Mark Pocan",
+    "party": "D",
+    "share": 97.6
+   },
+   {
+    "district": 3,
+    "name": "Rebecca Cooke",
+    "party": "D",
+    "share": 52.4
+   },
+   {
+    "district": 4,
+    "name": "Gwen Moore",
+    "party": "D",
+    "share": 79.9
+   },
+   {
+    "district": 5,
+    "name": "Scott Fitzgerald",
+    "party": "R",
+    "share": 59.0
+   },
+   {
+    "district": 6,
+    "name": "Glenn Grothman",
+    "party": "R",
+    "share": 52.8
+   },
+   {
+    "district": 7,
+    "name": "Michael Alfonso",
+    "party": "R",
+    "share": "56.3-56.9 (secondary tallies differ on write-ins; winner not in doubt)"
+   },
+   {
+    "district": 8,
+    "name": "Tony Wied",
+    "party": "R",
+    "share": 53.9
+   }
+  ]
+ },
+ "amendments": [
+  {
+   "question": 1,
+   "subject": "Partial veto: bar creating/increasing or authorizing creation/increase of any tax or fee (Art. V sec. 10(1)(c))",
+   "yes": 1308974,
+   "yes_share": 50.76,
+   "no": 1269976,
+   "no_share": 49.24,
+   "result": "passed"
+  },
+  {
+   "question": 2,
+   "subject": "Places of worship: bar closure/gathering bans during state of emergency (Art. I sec. 18)",
+   "yes": 1244761,
+   "yes_share": 48.08,
+   "no": 1344334,
+   "no_share": 51.92,
+   "result": "failed"
+  },
+  {
+   "question": 3,
+   "subject": "Governmental entities: bar discrimination/preferential treatment by race, sex, color, ethnicity, national origin in public employment, education, contracting, administration (new Art. I sec. 27)",
+   "yes": 1453631,
+   "yes_share": 56.49,
+   "no": 1119767,
+   "no_share": 43.51,
+   "result": "passed"
+  }
+ ],
+ "legislature": {
+  "body": "108th Wisconsin Legislature, convenes Jan 4, 2027, term to Jan 1, 2029",
+  "senate": "18D-15R (was 18R-15D; flips SD 5, 17, 21)",
+  "assembly": "53D-46R (was 54R-45D; flips AD 21, 30, 51, 53, 61, 85, 88, 92)"
+ },
+ "spring_2026": {
+  "supreme_court": "Apr 7, 2026: Chris Taylor 905,490 (60.09%) defeated Maria S. Lazar 600,256 (39.84%) for 10-year term succeeding Rebecca Bradley (retired)",
+  "court_of_appeals": "3 seats on spring ballot (Districts I, II, IV)",
+  "circuit": "26 of 261 circuit seats on spring ballot per election reporting; court-system overview lists 257 circuit judges - count difference flagged"
+ },
+ "caveats": [
+  "District 7 U.S. House share varies 56.3-56.9% across secondary tallies (write-in handling); winner/margin settled.",
+  "Circuit judge count: wicourts.gov overview 257 vs 261 branches/seats in Blue Book/spring reporting - flagged, not resolved.",
+  "Kapenga (SD33) and Neylon (AD15) reported candidates in Dec 15, 2026 Waukesha County executive special election; a win would create a legislative vacancy after this build.",
+  "Official legislature site still lists 107th Legislature until Jan 4, 2027; roster is certified winners + even-district holdovers.",
+  "No grades."
+ ]
+}
