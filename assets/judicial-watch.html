@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Judicial Watch — VoterLens</title>
+<style>
+  :root{--navy:#16265c;--red:#b5442c;--ink:#1a1a1a;--muted:#555;--page:#f2f4f7;--border:#e2e6ea}
+  *{box-sizing:border-box}
+  body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:var(--page);color:var(--ink);line-height:1.6}
+  header{background:var(--navy);color:#fff;padding:26px 16px 22px;text-align:center}
+  header .kicker{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#bcd0e4;margin:0 0 6px}
+  header h1{margin:0;font-size:28px;line-height:1.25}
+  header p{margin:8px auto 0;max-width:640px;color:#d7e2ee}
+  main{max-width:760px;margin:0 auto;padding:18px 16px 48px}
+  .note{background:#fff;border:1px solid var(--border);border-radius:12px;padding:16px 18px;margin:0 0 14px}
+  .note p{margin:0}
+  .doors{display:flex;flex-direction:column;gap:10px}
+  .door{display:flex;align-items:center;gap:12px;min-height:64px;background:#fff;color:var(--navy);border:1px solid var(--border);border-radius:12px;padding:12px 16px;text-decoration:none}
+  .door b{font-size:1.1rem;display:block;line-height:1.25}
+  .door span{font-size:.88rem;color:#445;display:block;line-height:1.35;margin-top:2px}
+  .door .arrow{margin-left:auto;color:var(--red);font-size:1.3rem;flex:none}
+  .pill{display:inline-block;background:var(--red);color:#fff;border-radius:999px;padding:1px 9px;font-size:.7rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;vertical-align:2px;margin-left:6px}
+  .back{display:flex;align-items:center;min-height:56px;background:var(--navy);color:#fff;border-radius:12px;padding:12px 16px;text-decoration:none;font-weight:700;font-size:1.05rem;margin-top:14px}
+  .back .arrow{margin-left:auto;color:#f0c9a8}
+  footer{max-width:760px;margin:0 auto;padding:0 16px 40px;color:var(--muted);font-size:.9rem}
+</style>
+</head>
+<body>
+<header>
+  <p class="kicker">VoterLens USA</p>
+  <h1>Judicial Watch</h1>
+  <p id="jw-sub">Judges by level — pick a level.</p>
+</header>
+<main>
+  <section class="note">
+    <p>Each level gets its own button. Levels with a built page open on real, checked data with its caveats shown. Levels not built yet for your state say so plainly — no invented rosters.</p>
+  </section>
+  <nav class="doors" id="jw-doors" aria-label="Judicial levels"></nav>
+  <a class="back" id="back-menu" href="../">All boards <span class="arrow" aria-hidden="true">›</span></a>
+</main>
+<footer>Free and nonpartisan. Incomplete rosters are flagged where they are incomplete — read the flag before relying on a list.</footer>
+<script>
+(function () {
+  var p = new URLSearchParams(location.search);
+  var names = { AL:"Alabama",AK:"Alaska",AZ:"Arizona",AR:"Arkansas",CA:"California",CO:"Colorado",CT:"Connecticut",DE:"Delaware",FL:"Florida",GA:"Georgia",HI:"Hawaii",ID:"Idaho",IL:"Illinois",IN:"Indiana",IA:"Iowa",KS:"Kansas",KY:"Kentucky",LA:"Louisiana",ME:"Maine",MD:"Maryland",MA:"Massachusetts",MI:"Michigan",MN:"Minnesota",MS:"Mississippi",MO:"Missouri",MT:"Montana",NE:"Nebraska",NV:"Nevada",NH:"New Hampshire",NJ:"New Jersey",NM:"New Mexico",NY:"New York",NC:"North Carolina",ND:"North Dakota",OH:"Ohio",OK:"Oklahoma",OR:"Oregon",PA:"Pennsylvania",RI:"Rhode Island",SC:"South Carolina",SD:"South Dakota",TN:"Tennessee",TX:"Texas",UT:"Utah",VT:"Vermont",VA:"Virginia",WA:"Washington",WV:"West Virginia",WI:"Wisconsin",WY:"Wyoming" };
+  var slug = { AL:"alabama",AK:"alaska",AZ:"arizona",AR:"arkansas",CA:"california",CO:"colorado",CT:"connecticut",DE:"delaware",FL:"florida",GA:"georgia",HI:"hawaii",ID:"idaho",IL:"illinois",IN:"indiana",IA:"iowa",KS:"kansas",KY:"kentucky",LA:"louisiana",ME:"maine",MD:"maryland",MA:"massachusetts",MI:"michigan",MN:"minnesota",MS:"mississippi",MO:"missouri",MT:"montana",NE:"nebraska",NV:"nevada",NH:"new-hampshire",NJ:"new-jersey",NM:"new-mexico",NY:"new-york",NC:"north-carolina",ND:"north-dakota",OH:"ohio",OK:"oklahoma",PA:"pennsylvania",RI:"rhode-island",SC:"south-carolina",SD:"south-dakota",TN:"tennessee",TX:"texas",UT:"utah",VT:"vermont",VA:"virginia",WA:"washington",WV:"west-virginia",WI:"wisconsin",WY:"wyoming" };
+  var code = (p.get("state") || "OR").toUpperCase();
+  if (!names[code]) code = "OR";
+  var stateName = names[code];
+  document.title = "Judicial Watch — " + stateName + " — VoterLens";
+  document.getElementById("jw-sub").textContent =
+    "Judges by level for " + stateName + " — pick a level.";
+  var q = new URLSearchParams();
+  ["org", "ref", "via", "src", "depth", "view", "state", "zip"].forEach(function (k) {
+    if (p.get(k)) q.set(k, p.get(k));
+  });
+  if (!q.get("state")) q.set("state", code.toLowerCase());
+  var qs = q.toString();
+  document.getElementById("back-menu").href = "../?" + qs;
+  function coming(board) {
+    return "board-coming.html?board=" + encodeURIComponent(board) + "&" + qs;
+  }
+  var ballotFile = code === "WY" ? "wyoming-ballot-2026.html" : slug[code] + "-ballot.html";
+  var countiesFile = code === "AK" ? "alaska-boroughs.html"
+    : code === "LA" ? "louisiana-parishes.html"
+    : code === "WY" ? "wyoming-counties-courts.html" : slug[code] + "-counties.html";
+  var levels = [
+    { title: "U.S. Supreme Court", sub: "The nine justices — SCOTUS Scoreboard", href: "scotus-scoreboard.html?" + qs },
+    { title: "Federal Circuit Courts", sub: "Judicial Scoreboard roster — caveats and pilot limits shown on the page", href: "judicial-scoreboard-roster.html?" + qs }
+  ];
+  if (code === "OR") {
+    levels.push(
+      { title: "Oregon Supreme Court & Statewide Courts", sub: "Judicial offices on your Oregon ballot", href: "../?" + qs + "#jump-judicial" },
+      { title: "Oregon Appellate & Circuit Courts", sub: "Level roster coming for Oregon", coming: true, href: coming("Oregon Appellate & Circuit Courts") },
+      { title: "Oregon Local Courts", sub: "Level roster coming for Oregon", coming: true, href: coming("Oregon Local Courts") }
+    );
+  } else if (code === "WY") {
+    levels.push(
+      { title: "Wyoming Supreme Court & Statewide Courts", sub: "Judicial contests on your Wyoming ballot", href: ballotFile + "?" + qs },
+      { title: "Wyoming District & Circuit Courts", sub: "Counties & courts — INCOMPLETE ROSTER, read the flag on that page first", href: countiesFile + "?" + qs },
+      { title: "Wyoming Local Courts", sub: "Counties & courts — INCOMPLETE ROSTER, read the flag on that page first", href: countiesFile + "?" + qs }
+    );
+  } else {
+    levels.push(
+      { title: stateName + " Supreme Court & Statewide Courts", sub: "Statewide judicial contests on your " + stateName + " ballot; full level roster coming", href: ballotFile + "?" + qs },
+      { title: stateName + " Appellate & District Courts", sub: "Counties & courts overview now; level roster coming", href: countiesFile + "?" + qs },
+      { title: stateName + " Local Courts", sub: "Counties & courts overview now; level roster coming", href: countiesFile + "?" + qs }
+    );
+  }
+  var nav = document.getElementById("jw-doors");
+  levels.forEach(function (d) {
+    var a = document.createElement("a");
+    a.className = "door";
+    a.href = d.href;
+    var pill = d.coming ? '<em class="pill">Coming</em>' : "";
+    a.innerHTML = "<span style=\"flex:1\"><b></b><span></span></span><span class=\"arrow\" aria-hidden=\"true\">›</span>";
+    a.querySelector("b").innerHTML = d.title.replace(/&/g, "&amp;") + pill;
+    a.querySelectorAll("span")[1].textContent = d.sub;
+    nav.appendChild(a);
+  });
+  window.addEventListener("pageshow", function (e) { if (e.persisted) window.location.reload(); });
+})();
+</script>
+</body>
+</html>

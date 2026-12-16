@@ -176,7 +176,7 @@
     if (code === "OR") {
       return [
         { title: "Your Ballot", sub: "Your Oregon races, judges, and measures in plain English", tab: "ballot" },
-        { title: "Judicial Watch", sub: "Judicial Scoreboard — the federal judges roster", href: "assets/judicial-scoreboard-roster.html?" + q },
+        { title: "Judicial Watch", sub: "Judges by level — federal, Oregon, local", href: "assets/judicial-watch.html?" + q },
         { title: "Lawmaker Grades", sub: "How Oregon lawmakers scored", tab: "grades" },
         { title: "Measure Guide", sub: "Ballot measures, explained plainly", tab: "measures" },
         { title: "Key Votes", sub: "The votes that mattered, on the record", tab: "votes" },
@@ -189,7 +189,7 @@
     }
     return [
       { title: "Your Ballot", sub: "Your " + name + " races, judges, and measures in plain English", href: "assets/" + ballotFile + "?" + q },
-      { title: "Judicial Watch", sub: "Judicial Scoreboard — the federal judges roster; " + name + " judges are on your ballot page", href: "assets/judicial-scoreboard-roster.html?" + q },
+      { title: "Judicial Watch", sub: "Judges by level — federal, " + name + ", local", href: "assets/judicial-watch.html?" + q },
       { title: "Lawmaker Grades", sub: name + " lawmaker roster — grades for " + name + " are coming", href: "assets/" + slug + "-lawmaker-roster.html?" + q },
       { title: "Measure Guide", sub: "Measures are covered on your " + name + " ballot page", href: "assets/" + ballotFile + "?" + q },
       { title: "Key Votes", sub: "The votes that mattered — coming for " + name, coming: true, href: coming("Key Votes") },
@@ -332,9 +332,13 @@
     wireBallotDropdown();
     /* Deep links (hash anchors from QR codes already in the wild) still
        land where they always did. */
-    if (location.hash && location.hash.length > 1 && !urlState && !storedState) {
-      setStateParam("OR");
-      showChangeChip();
+    if (location.hash && location.hash.length > 1 && (!urlState || urlState === "OR")) {
+      var anchor = location.hash.slice(1);
+      enterOregon(storedZip, "ballot");
+      setTimeout(function () {
+        var t = document.getElementById(anchor);
+        if (t) t.scrollIntoView({ block: "start" });
+      }, 350);
       return;
     }
     var zipState = urlZip ? stateForZip(urlZip) : null;
