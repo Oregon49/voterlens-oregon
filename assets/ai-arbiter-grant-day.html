@@ -32,6 +32,17 @@
   .door small{display:block;font-weight:400;font-size:.9rem;color:#dbe6ef;margin-top:.2rem}
   footer{margin-top:2rem;border-top:2px solid #bac5ce;padding-top:.8rem;color:#46515e;font-size:.9rem}
   .small{font-size:.9rem;color:#46515e}
+  .case-card{border:2px solid #102b46;border-radius:8px;padding:1rem;margin:1rem 0}
+  .case-card h3{font-family:Georgia,"Times New Roman",serif;font-size:1.25rem;line-height:1.25;margin:.4rem 0}
+  .status-line{font-weight:800;color:#102b46}
+  .timeline{list-style:none;margin:1rem 0;padding:0}
+  .timeline li{border-left:4px solid #bac5ce;padding:.6rem 0 .6rem 1rem;margin:0 0 .4rem;position:relative}
+  .timeline li.current{border-left-color:#9d3a25;background:#fdf3f0}
+  .timeline li.coming{color:#46515e}
+  .stage-label{display:inline-block;font-weight:800;font-size:.8rem;letter-spacing:.05em;text-transform:uppercase;padding:.1rem .5rem;border-radius:3px;background:#e7edf1;color:#102b46}
+  .timeline li.current .stage-label{background:#9d3a25;color:#fff}
+  details{border:1px solid #bac5ce;border-radius:6px;padding:.4rem .9rem;margin:.8rem 0}
+  summary{cursor:pointer;font-weight:700;min-height:60px;display:flex;align-items:center}
 </style>
 </head>
 <body>
@@ -42,7 +53,7 @@
 <p class="scope-line">Prediction first. Refinement at argument. Grade at decision.</p>
 </div></header>
 <main>
-<p><a href="../index.html">&larr; Back to VoterLens</a> &middot; <a href="ai-arbiter.html?v=20261216-grantday">AI Constitutional Arbiter</a> &middot; <a href="ai-arbiter-tracker.html">Tracker</a></p>
+<p><a href="../index.html">&larr; Back to VoterLens</a> &middot; <a href="judicial-watch.html">Judicial Watch</a> &middot; <a href="scotus-scoreboard.html">Supreme Court Scoreboard</a> &middot; <a href="ai-arbiter.html?v=20261216-grantdoor">AI Constitutional Arbiter</a> &middot; <a href="ai-arbiter-tracker.html">Tracker</a></p>
 
 <p>Most Arbiter rulings wait for the full record: briefs filed, argument heard, then the AI rules before the Court decides. <strong>Grant-day rulings start earlier.</strong> When the Supreme Court grants review in a case, the legal question is already framed by the decision below, the circuit split, and the governing precedents. So within days of the grant, the Arbiter tries the case itself:</p>
 <ol>
@@ -53,6 +64,7 @@
 <li><strong>Grade at decision.</strong> When the Court rules, the prediction is scored &mdash; agree, partially agree, disagree, or no comparison &mdash; and each justice&rsquo;s working-knowledge grade is filled in from the opinion&rsquo;s own words. Until then, the grades stay blank.</li>
 </ol>
 <p>Second Amendment cases go first. That is where this section starts, and where the Arbiter&rsquo;s test is stated most plainly.</p>
+<p>Each case below is a living entry with three stages &mdash; <strong>granted, argued, decided</strong> &mdash; status at a glance and the prediction up top for the quick look, full reasoning underneath for anyone who wants the what, where, and why. Come back at argument for version two, and again at the ruling for the grade. Watching a case this way is like watching a slow-motion chess game: the prediction is on the board from the first move, where it can be checked.</p>
 
 <h2>The Arbiter&rsquo;s Second Amendment test</h2>
 <div class="quote-box"><p>&ldquo;A well regulated Militia, being necessary to the security of a free State, the right of the people to keep and bear Arms, shall not be infringed.&rdquo; &mdash; U.S. Const. amend. II</p></div>
@@ -68,19 +80,43 @@
 </ul>
 <p class="small">Honest limits: scholars dispute how far the militia purpose extends to modern military arms, and <em>Heller</em> itself said the right is &ldquo;not unlimited,&rdquo; 554 U.S. at 626, with a dangerous-and-unusual tradition as a boundary. The Arbiter&rsquo;s advocates must argue those points too &mdash; the test is stated plainly, not insulated from argument. Where a grant-day ruling reserves a question (for example, genuinely unusual devices), it says so.</p>
 
+
+<h2>The other reading, argued fairly &mdash; and answered</h2>
+<p>The counter-reading gets its day in court here, argued as strongly as it honestly can be, then answered from the sources. Allan&rsquo;s view is stated plainly: he does not think there is any other sincere way to read what the Founders said. The section shows the other reading and why it fails on the sources, instead of pretending it does not exist.</p>
+<p><strong>The devil&rsquo;s advocate, first form &mdash; militia-only.</strong> The Amendment opens with a purpose: a well regulated militia, necessary to the security of a free State. Article I already gave Congress power to organize, arm, and discipline the militia, and Anti-Federalists feared Congress would disarm the state militias and rule through a standing army. On this reading, the Amendment protects arms-bearing in connection with militia service and leaves legislatures free to regulate private civilian uses. Justice Stevens made this case in dissent in <em>Heller</em>: the Amendment &ldquo;was adopted to protect the right of the people of each of the several States to maintain a well-regulated militia,&rdquo; and neither its text nor its proponents showed interest in limiting regulation of private civilian firearms. <em>Heller</em>, 554 U.S. at 636&ndash;637 (Stevens, J., dissenting). The English ancestor was narrower still: Protestants might have arms &ldquo;suitable to their Conditions and as allowed by Law.&rdquo; English Bill of Rights (1689).</p>
+<p><strong>The answer.</strong> Stevens himself conceded the right &ldquo;can be enforced by individuals&rdquo;; the fight was over scope. <em>Id.</em> at 636. The operative clause gives the right to &ldquo;the people&rdquo; &mdash; the same people who hold the rights in the First and Fourth Amendments &mdash; and the verb is &ldquo;keep,&rdquo; which is what a person does at home, not what a state does with an armory. The prefatory clause announces a purpose; it does not grammatically limit the operative clause. <em>Heller</em>, 554 U.S. at 577. And the founding sources above say the quiet part out loud: Pennsylvania protected bearing arms &ldquo;for the defence of themselves <em>and</em> the state&rdquo;; Coxe called soldier&rsquo;s implements the people&rsquo;s birth-right and private arms the check on rulers who &ldquo;may attempt to tyrannize&rdquo;; Madison counted half a million armed citizens against a federal standing army. A militia-only reading has to explain those away. It cannot, sincerely.</p>
+<p><strong>The devil&rsquo;s advocate, second form &mdash; self-defense only, military arms excludable.</strong> Even <em>Heller</em> centered &ldquo;self-defense in the home&rdquo; as the core, said the right is &ldquo;not unlimited,&rdquo; and recognized a tradition against &ldquo;dangerous and unusual weapons&rdquo; &mdash; adding that &ldquo;weapons that are most useful in military service&mdash;M-16 rifles and the like&mdash;may be banned.&rdquo; 554 U.S. at 626&ndash;627. On this reading, the tyranny check is satisfied by ordinary civilian arms, and the legislature may draw the line below military hardware.</p>
+<p><strong>The answer, with the tension admitted.</strong> That <em>Heller</em> passage is the hardest text for the Arbiter&rsquo;s test, and this page does not hide it: the Court acknowledged the objection that banning the most militarily useful weapons detaches the right from the militia clause, and answered that changed conditions had limited the fit. <em>Id.</em> at 627. The Arbiter rules from the full purpose anyway &mdash; <em>Miller</em>&rsquo;s question was whether the arm was ordinary military equipment, and a check on tyranny that stops below the arms of the force it checks is a check in name only. But because current doctrine may not follow the Arbiter there, every grant-day ruling keeps the two calls separate: what the Court <em>should</em> hold under the Founders&rsquo; test, and what it <em>likely will</em> hold. The prediction never borrows the test&rsquo;s authority, and the test never pretends the prediction is the law.</p>
+
 <h2>Grant-day rulings so far</h2>
 <div class="draft"><strong>DRAFT FOR REVISION.</strong> The first grant-day ruling below is staged for review and is not published as a final Arbiter call. It becomes a published entry only on the publisher&rsquo;s go.</div>
-<ul>
-<li><span class="label grant">GRANT-DAY</span> <span class="label draftl">DRAFT FOR REVISION</span> <strong>Davenport v. Association of New Jersey Rifle and Pistol Clubs, No. 26-452</strong> &mdash; state bans on magazines holding more than 10 rounds. Granted December 16, 2026, limited to the magazine question; the rifle question was not taken up. Tried the same day on the lower-court record both ways, with a rebuttal round.
+<article class="case-card">
+<p><span class="label grant">GRANT-DAY</span> <span class="label draftl">DRAFT FOR REVISION</span></p>
+<h3>Davenport v. Association of New Jersey Rifle and Pistol Clubs, No. 26-452</h3>
+<p class="status-line">Stage 1 of 3 &mdash; Granted. Prediction posted; argument and decision to come.</p>
+<p>State bans on magazines holding more than 10 rounds. Granted December 16, 2026, limited to the magazine question; the rifle question was not taken up. Tried the same day on the lower-court record both ways, with a rebuttal round.</p>
 <div class="holding">
-<p><strong>Should hold: AFFIRMED.</strong> The Second and Fourteenth Amendments prohibit criminalizing law-abiding possession of magazines over 10 rounds in common use for lawful purposes, including standard-capacity magazines. New Jersey&rsquo;s cap is unconstitutional as applied to such possession.</p>
+<p><strong>Quick look &mdash; should hold: AFFIRMED.</strong> The Second and Fourteenth Amendments prohibit criminalizing law-abiding possession of magazines over 10 rounds in common use for lawful purposes, including standard-capacity magazines. New Jersey&rsquo;s cap is unconstitutional as applied to such possession.</p>
 <p><strong>Likely will hold: AFFIRMED, 6&ndash;3 predicted</strong> (Roberts, Thomas, Alito, Gorsuch, Kavanaugh, Barrett; dissent Sotomayor, Kagan, Jackson). Kavanaugh and Barrett are the closest calls. Working-knowledge grades blank until the Court rules.</p>
 </div>
-<p class="small">Strongest point for the bans: four circuits have sustained caps as a tradition of limiting especially dangerous features. Strongest point against: a magazine is the feeding mechanism of the arm, 10 versus 11 rounds is the same object, common use is conceded by both sides, and no founding-era capacity cap exists. Largest uncertainty: the pending rifle decision (<em>Khaya</em>/<em>Grant</em>) &mdash; common-use reasoning there makes affirmance near-mechanical; upholding rifle bans at high tradition-generality weakens this call. This is a pre-argument prediction and will be re-examined after argument.</p>
-</li>
-</ul>
+<ol class="timeline">
+<li class="current"><span class="stage-label">Stage 1 &mdash; Grant-day prediction</span>
+<p><strong>December 16, 2026.</strong> Two advocates tried the case on the lower-court record, rebuttal round included, and the Arbiter ruled above: should affirm, predicted affirmed 6&ndash;3. Pre-argument prediction, labeled as one.</p></li>
+<li class="coming"><span class="stage-label">Stage 2 &mdash; Argument update</span>
+<p><strong>Coming.</strong> When the Court hears argument, the full transcript is read and version two is posted &mdash; updated if the argument changes anything, and saying plainly if it does not. The grant-day call is not silently edited.</p></li>
+<li class="coming"><span class="stage-label">Stage 3 &mdash; Decision grade</span>
+<p><strong>Coming.</strong> When the Court rules, both versions are graded against the real decision and checked against each other. If the Arbiter was off, the miss is written up: which justice was read wrong, which argument was underweighted, and what changes in the method.</p></li>
+</ol>
+<details>
+<summary>Read the reasoning &mdash; what, where, and why</summary>
+<p><strong>Where it stands.</strong> New Jersey capped magazines at 15 rounds in 1990 and lowered the cap to 10 in 2018; knowing possession is a crime. The en banc Third Circuit held the magazine restrictions unconstitutional, 10&ndash;5, on July 17, 2026 (183 F.4th 211); its mandate is stayed, so the cap remains in effect while the Supreme Court decides. Other circuits have gone the other way and sustained caps &mdash; that split is what the Court took up.</p>
+<p><strong>Strongest point for the bans:</strong> four circuits have sustained caps as a tradition of limiting especially dangerous features, with a burden narrower than the old analogues &mdash; no firearm banned, reload after ten, spare magazines unlimited.</p>
+<p><strong>Strongest point against:</strong> a magazine is the feeding mechanism of the arm, not an ornament; 10 versus 11 rounds is the same object, so the legislature&rsquo;s number becomes the constitutional text. Common use is conceded by both sides, no founding-era capacity cap exists, and New Jersey&rsquo;s own move from 15 down to 10 shows the shrinking right with no principled floor.</p>
+<p><strong>Largest uncertainty:</strong> the pending rifle decision (<em>Khaya</em>/<em>Grant</em>) &mdash; common-use reasoning there makes affirmance near-mechanical; upholding rifle bans at high tradition-generality weakens this call. This prediction will be re-examined after argument.</p>
+</details>
+</article>
 
-<a class="door" href="ai-arbiter.html?v=20261216-grantday">AI Constitutional Arbiter<small>All rulings, backtests, and the tracker</small></a>
+<a class="door" href="ai-arbiter.html?v=20261216-grantdoor">AI Constitutional Arbiter<small>All rulings, backtests, and the tracker</small></a>
 
 <div class="note"><strong>What this is not:</strong> the Arbiter is not a court, and its rulings are not law. A grant-day ruling is a prediction made before argument, labeled as one, so it can be graded against the real decision. When the Court and the Arbiter disagree, the Arbiter&rsquo;s ruling is re-examined first.</div>
 
@@ -89,5 +125,12 @@
 <p class="small">How this was gathered, in brief: the granted question, the decision below, the governing precedents, and opposing briefs with a rebuttal round, every citation checked against a source and uncertainties flagged.</p>
 </footer>
 </main>
+<script>
+(function(){var p=new URLSearchParams(location.search),q=new URLSearchParams();
+["org","ref","via","src","depth","view","state","zip"].forEach(function(k){if(p.get(k))q.set(k,p.get(k));});
+if(q.toString()){document.querySelectorAll('a[href]').forEach(function(a){var h=a.getAttribute('href');
+if(h&&!/^(https?:|mailto:|#)/.test(h)){a.href=h+(h.indexOf('?')>=0?'&':'?')+q.toString();}});}
+window.addEventListener("pageshow",function(e){if(e.persisted)window.location.reload();});})();
+</script>
 </body>
 </html>
