@@ -63,6 +63,8 @@
   .wk-evidence{border:1px solid #bac5ce;background:#f8fafb;padding:.7rem .9rem;margin:.6rem 0}
   .wk-evidence summary{cursor:pointer}
   .wk-hint{font-size:.85rem;color:#46515e;font-weight:400}
+  .door{display:block;min-height:60px;padding:.9rem 1rem;margin:.6rem 0;background:#102b46;color:#fff;text-decoration:none;border-radius:6px;font-weight:700;font-size:1.05rem}
+  .door small{display:block;font-weight:400;font-size:.9rem;color:#dbe6ef;margin-top:.2rem}
 </style>
 </head>
 <body>
@@ -73,7 +75,14 @@
 <p class="scope-line">Decided cases, graded &mdash; what the Court already ruled, measured against the Founders&rsquo; test.</p>
 </div></header>
 <main>
-<p><a href="../index.html">&larr; Back to VoterLens</a></p>
+<p><a href="../index.html">&larr; Back to VoterLens</a> &middot; <a href="judicial-watch.html">Judicial Watch</a> &middot; <a href="ai-arbiter.html?v=20261216-grantdoor">AI Constitutional Arbiter</a></p>
+<a class="door" id="grant-day-door" href="ai-arbiter-grant-day.html?v=20261216-grantdoor">Grant-Day Rulings &mdash; AI Arbiter<small>Cases the Court just agreed to hear, tried on the lower-court record: prediction at the grant, update at argument, grade at decision. First entry: Davenport magazine case.</small></a>
+<script>
+(function(){var p=new URLSearchParams(location.search),q=new URLSearchParams();
+["org","ref","via","src","depth","view","state","zip"].forEach(function(k){if(p.get(k))q.set(k,p.get(k));});
+if(q.toString()){var d=document.getElementById("grant-day-door");d.href=d.getAttribute("href")+"&"+q.toString();}
+window.addEventListener("pageshow",function(e){if(e.persisted)window.location.reload();});})();
+</script>
 
 <div class="preview-banner">October Term 2025 &mdash; 14 major cases, decided. 9 Consistent, 5 Mixed, 0 Inconsistent. The verdicts are analysis under the framework below &mdash; not a court&rsquo;s ruling, not a grade. The OT2026 tracker below is a watch list, not a verified record &mdash; see its flag.</div>
 

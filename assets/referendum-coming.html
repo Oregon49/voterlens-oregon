@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Referendum — Coming — VoterLens</title>
+<style>
+  :root{--navy:#16265c;--red:#b5442c;--ink:#1a1a1a;--muted:#555;--page:#f2f4f7;--border:#e2e6ea}
+  *{box-sizing:border-box}
+  body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:var(--page);color:var(--ink);line-height:1.6}
+  header{background:var(--navy);color:#fff;padding:26px 16px 22px;text-align:center}
+  header .kicker{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#bcd0e4;margin:0 0 6px}
+  header h1{margin:0;font-size:28px;line-height:1.25}
+  header p{margin:8px auto 0;max-width:640px;color:#d7e2ee}
+  .pill{display:inline-block;background:var(--red);color:#fff;border-radius:999px;padding:2px 12px;font-size:.78rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;margin-top:12px}
+  main{max-width:760px;margin:0 auto;padding:18px 16px 48px}
+  .card{background:#fff;border:1px solid var(--border);border-radius:12px;padding:18px;margin:0 0 14px}
+  .card h2{margin:0 0 8px;font-size:20px;color:var(--navy)}
+  .card p{margin:0 0 10px}
+  .card ol{margin:0;padding-left:22px}
+  .card li{margin:0 0 8px}
+  .doors{display:flex;flex-direction:column;gap:10px}
+  .door{display:flex;align-items:center;min-height:56px;background:var(--navy);color:#fff;border-radius:12px;padding:12px 16px;text-decoration:none;font-weight:700;font-size:1.05rem}
+  .door.alt{background:#fff;color:var(--navy);border:1px solid var(--border)}
+  .door .arrow{margin-left:auto;color:var(--red)}
+  footer{max-width:760px;margin:0 auto;padding:0 16px 40px;color:var(--muted);font-size:.9rem}
+</style>
+</head>
+<body>
+<header>
+  <p class="kicker">VoterLens USA</p>
+  <h1>Referendum</h1>
+  <p>Should the people have a say?</p>
+  <span class="pill">Coming — not live yet</span>
+</header>
+<main>
+  <section class="card">
+    <h2>This board is being built</h2>
+    <p>The Referendum board is not live yet, and no signatures are being gathered here. This page is the honest placeholder so the door exists while the board is finished and checked.</p>
+    <p>State pages already explain each state&rsquo;s current referendum and initiative rules where that work is built. This board is the next step: helping ordinary voters actually use those rules.</p>
+  </section>
+  <section class="card">
+    <h2>How it is planned to work</h2>
+    <ol>
+      <li>You raise your hand in VoterLens to say you want to sign.</li>
+      <li>The official signature sheet is sent to your home.</li>
+      <li>You sign it in ink — Oregon requires ink signatures on official petition sheets, so a tap in an app is not a legal signature.</li>
+      <li>You mail the signed sheet where it is supposed to go. Nobody has to run around with a clipboard.</li>
+    </ol>
+    <p>That is the plan, plainly labeled as planned. Until this board opens, nothing here collects your name for a petition.</p>
+  </section>
+  <nav class="doors" aria-label="Back to VoterLens">
+    <a class="door" id="back-menu" href="../">All boards <span class="arrow" aria-hidden="true">›</span></a>
+    <a class="door alt" id="back-ballot" href="../">Your Ballot <span class="arrow" aria-hidden="true">›</span></a>
+  </nav>
+</main>
+<footer>Free and nonpartisan. Sources and caveats are shown plainly on each VoterLens page.</footer>
+<script>
+(function () {
+  var p = new URLSearchParams(location.search);
+  var q = new URLSearchParams();
+  ["org", "ref", "via", "src", "depth", "view", "state", "zip"].forEach(function (k) {
+    if (p.get(k)) q.set(k, p.get(k));
+  });
+  var qs = q.toString();
+  document.getElementById("back-menu").href = "../" + (qs ? "?" + qs : "");
+  var slug = { AL:"alabama",AK:"alaska",AZ:"arizona",AR:"arkansas",CA:"california",CO:"colorado",CT:"connecticut",DE:"delaware",FL:"florida",GA:"georgia",HI:"hawaii",ID:"idaho",IL:"illinois",IN:"indiana",IA:"iowa",KS:"kansas",KY:"kentucky",LA:"louisiana",ME:"maine",MD:"maryland",MA:"massachusetts",MI:"michigan",MN:"minnesota",MS:"mississippi",MO:"missouri",MT:"montana",NE:"nebraska",NV:"nevada",NH:"new-hampshire",NJ:"new-jersey",NM:"new-mexico",NY:"new-york",NC:"north-carolina",ND:"north-dakota",OH:"ohio",OK:"oklahoma",PA:"pennsylvania",RI:"rhode-island",SC:"south-carolina",SD:"south-dakota",TN:"tennessee",TX:"texas",UT:"utah",VT:"vermont",VA:"virginia",WA:"washington",WV:"west-virginia",WI:"wisconsin",WY:"wyoming" };
+  var code = (p.get("state") || "").toUpperCase();
+  if (slug[code]) {
+    var file = code === "WY" ? "wyoming-ballot-2026.html" : slug[code] + "-ballot.html";
+    document.getElementById("back-ballot").href = file + (qs ? "?" + qs : "");
+  }
+  window.addEventListener("pageshow", function (e) { if (e.persisted) window.location.reload(); });
+})();
+</script>
+</body>
+</html>
