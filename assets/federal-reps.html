@@ -1,0 +1,55 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Your Federal Representatives &amp; How They Voted — VoterLens</title>
+<style>
+body{margin:0;font-family:system-ui,sans-serif;background:#f2f5f7;color:#111820;line-height:1.5}
+main{max-width:860px;margin:0 auto;padding:1rem;background:#fff;min-height:100vh}
+h1{font-family:Georgia,serif;line-height:1.15} select{font-size:1.1rem;padding:.6rem;width:100%;margin:.5rem 0 1rem}
+.note{background:#fff3cd;border:2px solid #b58900;border-radius:10px;padding:.8rem 1rem}
+.card{border:2px solid #102b46;border-radius:12px;padding:1rem;margin:.8rem 0}
+.card h3{margin:.1rem 0}.party{color:#46515e;font-weight:700}
+table{width:100%;border-collapse:collapse;font-size:.95rem}td{padding:.35rem .2rem;border-top:1px solid #dbe6ef;vertical-align:top}
+.yea{color:#1e6b1e;font-weight:800}.nay{color:#9d3a25;font-weight:800}.nv{color:#666;font-weight:700}
+a{color:#2456c8}.small{font-size:.9rem;color:#46515e}
+</style></head><body><main>
+<p><a href="../index.html">&larr; VoterLens home</a></p>
+<h1>Your federal representatives — and how they voted</h1>
+<p>Who speaks for your state in Washington right now, and how each one voted on key bills. No grades yet: the bill list below is staged for publisher approval before any grade is figured.</p>
+<div class="note"><strong>Plain truth about ZIP codes:</strong> a ZIP code picks your state, but mail routes cross House district lines, so a ZIP alone cannot prove which House member is yours. We will not guess. Every House member for your state is listed with their district number — find yours, or check your voter registration. Address lookup is staged, not live yet.</div>
+<label for="st"><strong>Pick your state</strong></label>
+<select id="st"></select>
+<div id="out"></div>
+<p class="small">How this was gathered: member roster checked against the official House and Senate directories (three seats vacant at update: CA District 34, FL District 20, TX District 23 — those districts have no member to list); every vote below is taken from the official House Clerk and Senate roll-call records, linked per bill. A blank vote means the member was not in office for that vote or no vote was recorded — it is never filled in by guessing. Updated December 20, 2026. Key votes shown are 2025 passage votes, the latest complete verified set.</p>
+</main>
+<script src="federal-reps-data.js?v=20261220"></script>
+<script>
+var NAMES={AL:"Alabama",AK:"Alaska",AZ:"Arizona",AR:"Arkansas",CA:"California",CO:"Colorado",CT:"Connecticut",DE:"Delaware",FL:"Florida",GA:"Georgia",HI:"Hawaii",ID:"Idaho",IL:"Illinois",IN:"Indiana",IA:"Iowa",KS:"Kansas",KY:"Kentucky",LA:"Louisiana",ME:"Maine",MD:"Maryland",MA:"Massachusetts",MI:"Michigan",MN:"Minnesota",MS:"Mississippi",MO:"Missouri",MT:"Montana",NE:"Nebraska",NV:"Nevada",NH:"New Hampshire",NJ:"New Jersey",NM:"New Mexico",NY:"New York",NC:"North Carolina",ND:"North Dakota",OH:"Ohio",OK:"Oklahoma",OR:"Oregon",PA:"Pennsylvania",RI:"Rhode Island",SC:"South Carolina",SD:"South Dakota",TN:"Tennessee",TX:"Texas",UT:"Utah",VT:"Vermont",VA:"Virginia",WA:"Washington",WV:"West Virginia",WI:"Wisconsin",WY:"Wyoming"};
+var sel=document.getElementById('st');
+Object.keys(NAMES).forEach(function(c){var o=document.createElement('option');o.value=c;o.textContent=NAMES[c];sel.appendChild(o);});
+var q=new URLSearchParams(location.search);
+sel.value=(q.get('state')||'OR').toUpperCase(); if(!NAMES[sel.value])sel.value='OR';
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
+function voteCell(v){if(!v)return '<span class="nv">— no vote recorded</span>';
+ var cls=(v==='Yea'||v==='Aye')?'yea':(v==='Nay'||v==='No')?'nay':'nv';
+ var word=(v==='Yea'||v==='Aye')?'YES':(v==='Nay'||v==='No')?'NO':v;
+ return '<span class="'+cls+'">'+word+'</span>';}
+function render(){
+ var code=sel.value, D=window.FEDERAL_REPS, ms=D.states[code]||[];
+ var html='<h2>'+NAMES[code]+'</h2>';
+ [['sen','U.S. Senators — they represent the whole state',D.senate_votes,'senate'],
+  ['rep','U.S. House members — each represents one district',D.house_votes,'house']].forEach(function(g){
+  html+='<h2>'+g[1]+'</h2>';
+  ms.filter(function(m){return m.type===g[0];}).forEach(function(m){
+   var dist=m.type==='rep'?('District '+(m.district===0?'at-large (whole state)':m.district)):'Statewide';
+   html+='<div class="card"><h3>'+esc(m.name)+'</h3><div class="party">'+esc(m.party)+' · '+dist+'</div><table>';
+   g[2].forEach(function(v){
+    var link=g[3]==='house'?'https://clerk.house.gov/Votes/2025'+v.roll:'https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_'+String(v.roll).padStart(5,'0')+'.htm';
+    html+='<tr><td><a href="'+link+'">'+esc(v.label)+'</a><br><span class="small">'+v.date+'</span></td><td style="text-align:right;white-space:nowrap">'+voteCell(m.votes[v.label])+'</td></tr>';
+   });
+   html+='</table></div>';
+  });
+ });
+ document.getElementById('out').innerHTML=html;
+}
+sel.addEventListener('change',render); render();
+</script></body></html>
