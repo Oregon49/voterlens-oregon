@@ -1,6 +1,6 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Arizona Counties & Courts | VoterLens</title><style>
+<title>Arizona Counties & Courts | VoterLens USA</title><style>
   :root{--navy:#16265c;--navy-dark:#101d47;--red:#c8102e;--ink:#1a1a1a;--muted:#555;
   --card:#ffffff;--page:#f2f4f7;--border:#e2e6ea}
   *{box-sizing:border-box}
@@ -37,7 +37,7 @@
   #no-match{display:none;font-weight:700;padding:12px;background:#fdecea;border:2px solid #8d261d;border-radius:6px}
   footer{max-width:720px;margin:0 auto;padding:0 14px 40px;color:var(--muted);font-size:13px;text-align:center}
 </style></head><body>
-<header><p class="kicker">VoterLens &middot; Arizona</p><h1>Arizona Counties &amp; Courts</h1>
+<header><p class="kicker">VoterLens USA &mdash; Arizona</p><h1>Arizona Counties &amp; Courts</h1>
 <p>All 15 counties &mdash; county seat, population, and how Arizona courts are organized.</p></header>
 <div class="accent" aria-hidden="true"></div>
 <main>
@@ -60,7 +60,7 @@
 <section class="card"><h2>Sources</h2><p class="sources">How this page was gathered: <a href="https://www.azcourts.gov/guidetoazcourts/How-Arizona-Courts-are-Organized" target="_blank" rel="noopener">Arizona Judicial Branch court-organization chart</a> (updated from its 2025 annual report; headline 185 judges, county figures summing to 186) and <a href="https://www.azcourts.gov/jnc/Frequently-Asked-Questions" target="_blank" rel="noopener">merit-selection FAQ</a> (Coconino adopted merit selection by vote in Nov 2018); partisan-primary / no-party-designation general ballot per Arizona Constitution Art. VI, sec. 12 and sec. 37/40. Census Bureau July 1, 2025 population estimates.</p></section>
 <script>(function(){var input=document.getElementById('county-search'),count=document.getElementById('county-count'),noMatch=document.getElementById('no-match'),rows=Array.prototype.slice.call(document.querySelectorAll('.county-row'));function apply(){var q=input.value.trim().toLowerCase(),shown=0;rows.forEach(function(r){var hit=!q||r.getAttribute('data-name').indexOf(q)>=0||r.getAttribute('data-seat').indexOf(q)>=0;r.style.display=hit?'':'none';if(hit)shown++;});count.textContent='Showing '+shown+' of 15 counties.';noMatch.style.display=shown===0?'block':'none';}input.addEventListener('input',apply);})();</script>
 <section class="card vl-official-sources"><h2>Official sources</h2><p>Check the official record directly:</p><ul><li><a href="https://azsos.gov/elections/election-information/2026-election-info" target="_blank" rel="noopener">Arizona Secretary of State — 2026 election information and statewide canvass</a></li><li><a href="https://azsos.gov/news/1092" target="_blank" rel="noopener">Arizona Secretary of State — statewide canvass release, Nov. 23, 2026</a></li><li><a href="https://www.azleg.gov/MemberRoster/" target="_blank" rel="noopener">Arizona Legislature — member roster</a></li></ul></section></main>
-<footer>VoterLens &middot; Arizona preview &mdash; updated Dec 14, 2026. Factual and nonpartisan; no lawmaker grades exist yet for Arizona.</footer>
+<footer>VoterLens USA &mdash; Arizona preview &mdash; updated Dec 14, 2026. Factual and nonpartisan; no lawmaker grades exist yet for Arizona.</footer>
 <script>window.addEventListener('pageshow',function(e){if(e.persisted){window.location.reload();}});</script><script>if('serviceWorker' in navigator){navigator.serviceWorker.register('../sw.js').then(function(r){if(r.update)r.update();}).catch(function(){});}</script><script>(function(){var p=new URLSearchParams(location.search);var a=document.createElement("a");var q=new URLSearchParams();["org","ref","via"].forEach(function(k){if(p.get(k))q.set(k,p.get(k))});a.href="../?"+q.toString();a.textContent="VoterLens USA \u00b7 change ZIP";a.style.cssText="position:fixed;right:12px;bottom:12px;z-index:9998;background:#16265c;color:#fff;border:1px solid #fff;border-radius:999px;padding:8px 14px;font-size:.85rem;font-family:system-ui,sans-serif;text-decoration:none;box-shadow:0 2px 8px rgba(0,0,0,.35)";document.body.appendChild(a);})();</script>
 <script src="analytics.js?v=20261214-referral"></script>
 <script src="share.js?v=20261214-referral"></script>

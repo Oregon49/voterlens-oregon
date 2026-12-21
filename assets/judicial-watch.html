@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>The Judges Board — VoterLens</title>
+<title>The Judges Board — VoterLens USA</title>
 <style>
   :root{--navy:#16265c;--red:#b5442c;--ink:#1a1a1a;--muted:#555;--page:#f2f4f7;--border:#e2e6ea}
   *{box-sizing:border-box}
@@ -48,7 +48,7 @@
   var code = (p.get("state") || "OR").toUpperCase();
   if (!names[code]) code = "OR";
   var stateName = names[code];
-  document.title = "The Judges Board — " + stateName + " — VoterLens";
+  document.title = "The Judges Board — " + stateName + " — VoterLens USA";
   document.getElementById("jw-sub").textContent =
     "Judges by level for " + stateName + " — pick a level.";
   var q = new URLSearchParams();

@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Coming — VoterLens</title>
+<title>Coming — VoterLens USA</title>
 <style>
   :root{--navy:#16265c;--red:#b5442c;--ink:#1a1a1a;--muted:#555;--page:#f2f4f7;--border:#e2e6ea}
   *{box-sizing:border-box}
@@ -37,12 +37,12 @@
     <p id="board-note">This board is not built yet for your state. Rather than show a half-finished page or invent grades, votes, or guidance we have not checked, this door tells you plainly that it is coming.</p>
     <p>Your ballot, lawmaker roster, counties and courts, and official sources for your state are ready now — start from All boards below.</p>
   </section>
-  <nav class="doors" aria-label="Back to VoterLens">
+  <nav class="doors" aria-label="Back to VoterLens USA">
     <a class="door" id="back-menu" href="../">All boards <span class="arrow" aria-hidden="true">›</span></a>
     <a class="door alt" id="back-ballot" href="../">Your Ballot <span class="arrow" aria-hidden="true">›</span></a>
   </nav>
 </main>
-<footer>Free and nonpartisan. Sources and caveats are shown plainly on each VoterLens page.</footer>
+<footer>Free and nonpartisan. Sources and caveats are shown plainly on each VoterLens USA page.</footer>
 <script>
 (function () {
   var p = new URLSearchParams(location.search);
@@ -51,7 +51,7 @@
   var slug = { AL:"alabama",AK:"alaska",AZ:"arizona",AR:"arkansas",CA:"california",CO:"colorado",CT:"connecticut",DE:"delaware",FL:"florida",GA:"georgia",HI:"hawaii",ID:"idaho",IL:"illinois",IN:"indiana",IA:"iowa",KS:"kansas",KY:"kentucky",LA:"louisiana",ME:"maine",MD:"maryland",MA:"massachusetts",MI:"michigan",MN:"minnesota",MS:"mississippi",MO:"missouri",MT:"montana",NE:"nebraska",NV:"nevada",NH:"new-hampshire",NJ:"new-jersey",NM:"new-mexico",NY:"new-york",NC:"north-carolina",ND:"north-dakota",OH:"ohio",OK:"oklahoma",PA:"pennsylvania",RI:"rhode-island",SC:"south-carolina",SD:"south-dakota",TN:"tennessee",TX:"texas",UT:"utah",VT:"vermont",VA:"virginia",WA:"washington",WV:"west-virginia",WI:"wisconsin",WY:"wyoming" };
   var code = (p.get("state") || "").toUpperCase();
   var stateName = names[code] || "your state";
-  document.title = board + " — Coming — VoterLens";
+  document.title = board + " — Coming — VoterLens USA";
   document.getElementById("board-title").textContent = board;
   document.getElementById("board-sub").textContent = "Coming for " + stateName + ".";
   document.getElementById("board-note").textContent =
