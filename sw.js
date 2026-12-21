@@ -8,7 +8,7 @@
 // (swipe away and reopen) never fetched at all. v4 forces the navigation
 // fetch past the HTTP cache, and the page itself reloads on bfcache restore
 // (see index.html pageshow handler). Old cache is cleared on activate.
-var CACHE = 'voterlens-v19';
+var CACHE = 'voterlens-v20';
 var SHELL = ['/', '/index.html', '/manifest.json', '/assets/icon-192.png', '/assets/icon-512.png'];
 self.addEventListener('install', function(e) {
   e.waitUntil(caches.open(CACHE).then(function(c) { return c.addAll(SHELL); }).then(function() { return self.skipWaiting(); }));
