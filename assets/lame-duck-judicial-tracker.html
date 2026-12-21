@@ -4,27 +4,18 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="color-scheme" content="light">
-<meta name="voterlens-version" content="2026-11-17-v1">
+<meta name="voterlens-version" content="2026-12-20-v2">
 <title>Lame-Duck Judicial Tracker — VoterLens</title>
 <!--
-===== TRACKER DATA — UPDATE THIS BLOCK EVERY TWO WEEKS =====
-Next update: ~December 1, 2026. Change the numbers below AND the matching
-visible text in the page. Never present a stale number as current: if a count
-cannot be re-verified, label it "as of" its last verified date.
-  LAST_UPDATED: November 17, 2026
-  PAGE_VERSION: 2026-11-17-v1
-  PENDING_JUDICIAL_NOMINEES: 21 (Reuters, Nov 17, 2026)
-  CONFIRMED_THIS_TERM: 59 (58 through Nov 16 + Anna St. John, Nov 17)
-  NOMINATIONS_ASKED: 161 total, incl. 25 federal judges (White House, Nov 9)
-  TRUMP_APPOINTEES_TOTAL: 234 (first term) + 59 = 293 of ~870 seats
-  CONFIRMED_LAME_DUCK: Daniel Domenico (Nov 16, 51-46); Anna St. John (Nov 17, 52-46)
-  ADVANCED_TO_FLOOR: Nov 10 — Reardon, Ballou, Bennett, Coker.
-                      Nov 17 — Long (12-10), Mansfield (14-8), Osete (12-10)
-  BLOCKED: West + Pemberton (Oklahoma) — committee votes postponed again Nov 17.
-           Gaiser (Dallas) — hearing Nov 18, Cornyn withholding blue slip.
-  WITHDRAWN: Rudofsky (8th Cir., Nov 10) — replaced by J. Cody Hiland.
-  NAMED_PENDING: 12 of 21. 9 more are pending in committee with no verified
-  public status in this update — they get named when their status is verified.
+===== TRACKER DATA - refreshed Dec 20, 2026 =====
+  LAST_UPDATED: December 20, 2026
+  PAGE_VERSION: 2026-12-20-v2
+  PENDING: 2 (Fahey PN1523-1, O'Neill PN1523-2; committee, no hearing)
+  CONFIRMED_THIS_TERM: 79 Article III (64 district, 14 circuit, 1 CIT)
+  VACANCIES: 17 current, all district (uscourts.gov Dec 20)
+  DEC 19-20: Sullivan 51-45, Meyers 51-47; en bloc 103 S.Res.979 50-47 Roll 331;
+             Butler 51-47 Roll 338; Mufarrige rejected 47-51 Roll 334; Morris rejected 44-54 Roll 337
+  Pro forma Dec 21/24/28/31; sine die Jan 3 11:45am; new Senate noon Jan 3 2027; Rule XXXI returns.
 =============================================================
 -->
 <style>
@@ -76,7 +67,7 @@ cannot be re-verified, label it "as of" its last verified date.
 <header class="site-head"><div class="inner">
 <p class="eyebrow">VoterLens &middot; Judicial Scoreboard</p>
 <h1>Lame-Duck Judicial Tracker</h1>
-<p class="tagline">Who is holding up the judges, and how much time is left.</p>
+<p class="tagline">How the lame-duck judge rush ended, and how much time is left.</p>
 </div></header>
 <main>
 <p><a href="../index.html">&larr; Back to VoterLens</a></p>
@@ -86,7 +77,7 @@ cannot be re-verified, label it "as of" its last verified date.
 <option value="">Jump to a section&hellip;</option>
 <option value="countdown">The countdown</option>
 <option value="numbers">The numbers</option>
-<option value="watch">The three to watch</option>
+<option value="watch">How the stuck cases ended</option>
 <option value="all">Where every pending nominee stands</option>
 <option value="confirmed">Confirmed in the lame duck</option>
 <option value="blueslip">How the blue slip works</option>
@@ -94,7 +85,7 @@ cannot be re-verified, label it "as of" its last verified date.
 <option value="sources">Sources</option>
 </select></p>
 
-<p>The Senate changes hands on January 3, 2027. Until then, the outgoing majority is trying to confirm as many lifetime judges as it can. This page tracks every pending judicial nominee: where they stand, who is holding them up and how, and what the holder said in their own words. One sentence per fact. Every claim carries its source. If something could not be verified, it says so — it is never filled in.</p>
+<p>The Senate changes hands on January 3, 2027. Until December 20, the outgoing majority confirmed as many lifetime judges as it could. This page tracks how that ended: who was confirmed, who was rejected, the two nominees still pending, and what happens to them on January 3. One sentence per fact. Every claim carries its source. If something could not be verified, it says so — it is never filled in.</p>
 
 <div class="countdown" id="countdown">
 <p class="days"><span id="days-left">&hellip;</span> days left</p>
@@ -103,76 +94,87 @@ cannot be re-verified, label it "as of" its last verified date.
 
 <h2 id="numbers">The numbers</h2>
 <div class="numbers">
-<p><span class="big">21</span> &mdash; judicial nominees still pending, as of November 17, 2026.</p>
-<p><span class="big">59</span> &mdash; judges confirmed in this term so far (234 were confirmed in the first term).</p>
-<p><span class="big">161</span> &mdash; total nominations the White House asked the Senate to confirm, including 25 federal judges.</p>
-<p>About <strong>one in three</strong> active federal judges is a Trump appointee: 234 from the first term plus 59 from this term, out of about 870 seats.</p>
-<p class="small">Pending count: Reuters, November 17, 2026. Confirmations: Senate roll calls, November 16 and 17. The 161 figure: White House, November 9. The count moves daily &mdash; this page is updated every two weeks, and the date of the last check is at the bottom.</p>
+<p><span class="big">2</span> &mdash; judicial nominees still pending, as of December 20, 2026. Both are in committee with no hearing held.</p>
+<p><span class="big">79</span> &mdash; lifetime (Article III) judges confirmed in this term: 64 district, 14 appeals-court, 1 Court of International Trade.</p>
+<p><span class="big">22</span> &mdash; judges confirmed since November 16 in the lame-duck rush, ending with Gregory Todd Butler to the Fifth Circuit early December 20.</p>
+<p><span class="big">17</span> &mdash; current judicial vacancies, all in the district courts.</p>
+<p>Across both terms, <strong>313</strong> Trump judicial nominees have been confirmed, including three Supreme Court justices &mdash; roughly one in three federal judges.</p>
+<p class="small">Confirmations and votes: Senate.gov roll calls, 119th Congress 2nd session. Vacancies: uscourts.gov, retrieved December 20, 2026. Pending count: the two nominations received November 30 still in the Judiciary Committee; Reuters, December 20, 2026, likewise reported &ldquo;just two unconfirmed.&rdquo;</p>
 </div>
 
-<h2 id="watch">The three to watch</h2>
-<p>Three nominees are stuck, and the reason in each case is a fellow Republican. These are the cases that show how the lame duck actually works.</p>
+<div class="good">
+<p><b>The December 19&ndash;20 finish.</b> The Senate worked through Saturday night into Sunday morning. Plain English:</p>
+<ul>
+<li><b>103 executive nominees confirmed in one vote, 50&ndash;47</b> (Roll Call 331, December 20), under S. Res. 979 &mdash; including five U.S. Attorneys. These were executive-branch jobs, not lifetime judgeships, except nine fixed 15-year-term judgeships (Tax Court, Veterans Claims, D.C. Superior Court).</li>
+<li><b>Gregory Todd Butler confirmed to the Fifth Circuit, 51&ndash;47</b> (Roll Call 338, December 20) &mdash; a lifetime appeals-court seat.</li>
+<li><b>Two district judges confirmed December 19:</b> James P. Sullivan, Western District of Texas, 51&ndash;45 (Roll Call 329), and Brian S. Meyers, Eastern District of North Carolina, 51&ndash;47 (Roll Call 330).</li>
+<li><b>Two nominees rejected outright December 20:</b> Christopher Mufarrige for the Federal Trade Commission, 47&ndash;51 (Roll Call 334), and Nathaniel Morris as ambassador to Colombia, 44&ndash;54 (Roll Call 337). Rejected means the Senate voted no on confirmation itself &mdash; not a delay.</li>
+</ul>
+<p class="small">Source: Senate.gov roll calls 329&ndash;331, 334, 337, 338; Senate Judiciary Committee release on the en bloc package, December 20, 2026.</p>
+</div>
+
+<h2 id="watch">How the three stuck cases ended</h2>
+<p>On November 17 this page flagged three nominees stuck by fellow Republicans. All three fights are now over. Here is how each one ended.</p>
 
 <div class="card">
-<h3>Zach West &mdash; Eastern District of Oklahoma <span class="status blocked">BLOCKED IN COMMITTEE</span></h3>
-<p class="field"><b>Who he is:</b> A lawyer in the Oklahoma Attorney General&rsquo;s office, formerly the state&rsquo;s solicitor general. Nominated September 14, 2026.</p>
-<p class="field"><b>Who is holding him:</b> Senator Alan Armstrong of Oklahoma. Armstrong first returned a favorable blue slip for West, then withdrew it. His stated reason: <q>just purely qualification, versus the other candidates that we&rsquo;ve suggested.</q> Senator Thom Tillis of North Carolina, on the Judiciary Committee, backed Armstrong &mdash; and with the committee split 12&ndash;10, one Republican defection stops a nominee.</p>
-<p class="field"><b>Where it stands:</b> The committee vote on West has been postponed twice, most recently on November 17, with no reason given. The White House would rather West and Trevor Pemberton, the other Oklahoma nominee, move together &mdash; so both are stuck.</p>
-<p class="field"><b>What could change it:</b> Armstrong leaves the Senate on November 30. Senator-elect Kevin Hern, who succeeds him, has said he would support West &mdash; and Tillis has said he would drop his opposition if Hern wants West advanced.</p>
-<p class="src">Sources: Reuters, November 15 and 17, 2026; Bloomberg Law, November 17, 2026; Senate Judiciary Committee agenda and releases, November 17, 2026.</p>
+<h3>Zach West &amp; Trevor Pemberton &mdash; Oklahoma <span class="status confirmed">BOTH CONFIRMED</span></h3>
+<p class="field"><b>What happened:</b> Senator Alan Armstrong, who had withdrawn his blue slip for West (Pemberton was held with him), left the Senate November 30. Senator Kevin Hern was sworn in the same day. The Judiciary Committee advanced both nominees December 1, 12&ndash;10, with Hern&rsquo;s support.</p>
+<p class="field"><b>Result:</b> Pemberton confirmed December 8, 53&ndash;43 (Roll Call 296), to the Northern District of Oklahoma. West confirmed December 10, 51&ndash;46 (Roll Call 301), to the Eastern District of Oklahoma.</p>
+<p class="src">Sources: Senate.gov Oklahoma roster; Judiciary Committee release, December 1, 2026; Senate roll calls 296 and 301.</p>
 </div>
 
 <div class="card">
-<h3>T. Elliot Gaiser &mdash; Northern District of Texas (Dallas) <span class="status blocked">BLOCKED BEFORE A HEARING</span></h3>
-<p class="field"><b>Who he is:</b> Head of the Justice Department&rsquo;s Office of Legal Counsel. Nominated for a federal bench in Dallas.</p>
-<p class="field"><b>Who is holding him:</b> Senator John Cornyn of Texas is withholding the blue slip Gaiser needs for a hearing. Without it, Gaiser cannot appear at the committee hearing scheduled for November 18.</p>
-<p class="field"><b>Where it stands:</b> No hearing, no committee vote, no floor vote &mdash; the nomination cannot move until Cornyn signs off or the chairman moves it without him.</p>
-<p class="src">Sources: Reuters, November 15, 2026; Senate Judiciary Committee hearing schedule, November 18, 2026.</p>
+<h3>T. Elliot Gaiser &rarr; Stephen Fahey &mdash; Northern District of Texas <span class="status withdrawn">GAISER WITHDRAWN</span></h3>
+<p class="field"><b>What happened:</b> Senator John Cornyn withheld Gaiser&rsquo;s blue slip, saying Gaiser was not from Texas and had not been vetted through the Texas senators&rsquo; screening process. Gaiser never got a hearing. On November 30 the White House withdrew Gaiser and nominated Stephen P. Fahey, Cornyn&rsquo;s recommended candidate, for the same Dallas seat.</p>
+<p class="field"><b>Where it stands:</b> Fahey is one of only two judicial nominees still pending. He has had no hearing. Cornyn&rsquo;s support is on the record; whether a blue slip was physically returned could not be verified from a primary source, and this page does not claim it.</p>
+<p class="src">Sources: White House nominations notice, November 30, 2026; Judiciary Committee release on partial materials for two nominees; Reuters, November 26 and December 20, 2026.</p>
 </div>
 
 <div class="card">
-<h3>Lee Rudofsky &rarr; J. Cody Hiland &mdash; Eighth Circuit <span class="status withdrawn">WITHDRAWN, REPLACED</span></h3>
-<p class="field"><b>What happened:</b> The White House withdrew Rudofsky&rsquo;s nomination to the Eighth Circuit on November 10, and replaced him with Arkansas Supreme Court Justice J. Cody Hiland.</p>
-<p class="field"><b>Why:</b> Senators John Boozman and Tom Cotton of Arkansas opposed Rudofsky. Tillis and Cornyn had also privately told the chairman they would vote against him. Rudofsky&rsquo;s own words: <q>without the support of my home-state senators, confirmation is simply not a practical possibility in today&rsquo;s Senate.</q></p>
-<p class="field"><b>Where it stands:</b> Hiland is now the nominee for the Eighth Circuit seat. No hearing has been scheduled yet.</p>
-<p class="src">Sources: Reuters, November 15, 2026; Bloomberg Law, November 17, 2026.</p>
+<h3>Lee Rudofsky &rarr; J. Cody Hiland &mdash; Eighth Circuit <span class="status confirmed">HILAND CONFIRMED</span></h3>
+<p class="field"><b>What happened:</b> Rudofsky was withdrawn November 10 after Arkansas&rsquo;s senators opposed him. His replacement, Arkansas Supreme Court Justice James Cody Hiland, got a hearing November 18 and advanced from committee December 8, 12&ndash;10.</p>
+<p class="field"><b>Result:</b> Hiland confirmed December 15, 51&ndash;47 (Roll Call 308), to the Eighth Circuit.</p>
+<p class="src">Sources: Judiciary Committee hearing and releases, November 18 and December 8, 2026; Senate Roll Call 308.</p>
 </div>
 
 <h2 id="all">Where every pending nominee stands</h2>
-<p class="small">21 nominees are pending. Twelve are named below with a verified status. Nine more are pending in committee with no verified public status in this update &mdash; they will be named here when their status is verified, not before.</p>
+<p class="small">Only two judicial nominations remain unconfirmed. The Senate holds no-business pro forma sessions December 21, 24, 28 and 31, adjourns for good the morning of January 3, and the new Senate convenes at noon that day. Under Senate Rule XXXI, nominations still unconfirmed at the end of a Congress are returned to the President &mdash; they do not carry over. Fahey and O&rsquo;Neill would have to be renominated to the new Senate to proceed.</p>
 
-<h3>On the Senate floor &mdash; waiting on a vote</h3>
-<p>These seven were voted out of the Judiciary Committee and are waiting on the full Senate.</p>
+<h3>Still pending &mdash; in committee, no hearing</h3>
 <ul>
-<li><strong>Robert E. Long, Jr.</strong> &mdash; Middle District of Florida. Advanced 12&ndash;10 on November 17.</li>
-<li><strong>Peter M. Mansfield</strong> &mdash; Eastern District of Louisiana. Advanced 14&ndash;8 on November 17, with two Democrats joining.</li>
-<li><strong>Jesus A. Osete</strong> &mdash; Western District of Missouri. Advanced 12&ndash;10 on November 17.</li>
-<li><strong>Kyle Reardon</strong> &mdash; District of Alaska. Advanced 16&ndash;6 on November 10, with four Democrats joining.</li>
-<li><strong>Daniel Ballou</strong> &mdash; Eastern District of Kentucky. Advanced 12&ndash;10 on November 10.</li>
-<li><strong>Richard Bennett</strong> &mdash; Southern District of Texas. Advanced 12&ndash;10 on November 10.</li>
-<li><strong>Courtney Coker</strong> &mdash; Northern District of Texas. Advanced 12&ndash;10 on November 10.</li>
+<li><strong>Stephen P. Fahey</strong> &mdash; Northern District of Texas (Dallas), PN1523-1. Nominated November 30, 2026, replacing the withdrawn T. Elliot Gaiser. Backed by Senator Cornyn. No hearing held.</li>
+<li><strong>James R. O&rsquo;Neill</strong> &mdash; Middle District of North Carolina, PN1523-2. Nominated November 30, 2026, for a future vacancy. No hearing held.</li>
 </ul>
-
-<h3>Blocked in committee</h3>
-<ul>
-<li><strong>Zachary Paul West</strong> &mdash; Eastern District of Oklahoma. Blue slip withdrawn by Senator Armstrong; committee vote postponed twice. See the card above.</li>
-<li><strong>Trevor Scott Pemberton</strong> &mdash; Northern District of Oklahoma. Armstrong also withdrew his support, after previously signing off on him. Committee vote postponed November 17, with no reason given.</li>
-</ul>
-
-<h3>Waiting on a hearing or a committee vote</h3>
-<ul>
-<li><strong>T. Elliot Gaiser</strong> &mdash; Northern District of Texas. Hearing scheduled November 18; Senator Cornyn is withholding the blue slip. See the card above.</li>
-<li><strong>Todd Butler</strong> &mdash; Fifth Circuit. Hearing held November 10; waiting on a committee vote.</li>
-<li><strong>J. Cody Hiland</strong> &mdash; Eighth Circuit. Nominated November 10 after Rudofsky was withdrawn; no hearing scheduled yet.</li>
-</ul>
-
-<h3>Nine more, not yet named here</h3>
-<p>Nine further nominees are pending in committee. Their names and status will be added when verified &mdash; this page does not guess.</p>
+<p class="src">Sources: White House nominations notice, November 30, 2026; Judiciary Committee release on partial materials; Congressional Record, December 19, 2026 (pro forma schedule and sine die adjournment); CRS report R46664 on Rule XXXI.</p>
 
 <h2 id="confirmed">Confirmed in the lame duck</h2>
+<p>22 lifetime judges confirmed November 16 &ndash; December 20, 2026. Every tally is from the Senate roll-call record.</p>
 <div class="good">
-<p><b>Anna St. John</b> &mdash; confirmed November 17, 2026, 52&ndash;46, to the Fifth Circuit (New Orleans). She was a U.S. District Judge in the Eastern District of Louisiana.</p>
-<p><b>Daniel Domenico</b> &mdash; confirmed November 16, 2026, 51&ndash;46, to the Tenth Circuit.</p>
+<ul>
+<li><b>Daniel Domenico</b> &mdash; Tenth Circuit, November 16, 51&ndash;46 (Roll Call 263).</li>
+<li><b>Anna St. John</b> &mdash; Fifth Circuit, November 17, 52&ndash;46 (Roll Call 265).</li>
+<li><b>Richard Wesley Bennett</b> &mdash; Southern District of Texas, November 20, 49&ndash;43 (Roll Call 272).</li>
+<li><b>Courtney Leigh Coker</b> &mdash; Northern District of Texas, November 20, 49&ndash;41 (Roll Call 274).</li>
+<li><b>Kyle Frederick Reardon</b> &mdash; District of Alaska, November 30, 59&ndash;36 (Roll Call 280).</li>
+<li><b>Daniel Lewis Ballou</b> &mdash; Eastern District of Kentucky, December 1, 53&ndash;46 (Roll Call 281).</li>
+<li><b>Robert E. Long, Jr.</b> &mdash; Middle District of Florida, December 1, 52&ndash;46 (Roll Call 282).</li>
+<li><b>Peter M. Mansfield</b> &mdash; Eastern District of Louisiana, December 2, 56&ndash;43 (Roll Call 283).</li>
+<li><b>Jesus A. Osete</b> &mdash; Western District of Missouri, December 2, 52&ndash;45 (Roll Call 284). The Judiciary Committee counted this as the 300th Trump-nominated judge confirmed across both terms.</li>
+<li><b>Trevor Scott Pemberton</b> &mdash; Northern District of Oklahoma, December 8, 53&ndash;43 (Roll Call 296).</li>
+<li><b>Zachary Paul West</b> &mdash; Eastern District of Oklahoma, December 10, 51&ndash;46 (Roll Call 301).</li>
+<li><b>James Cody Hiland</b> &mdash; Eighth Circuit, December 15, 51&ndash;47 (Roll Call 308).</li>
+<li><b>Philip Axt</b> &mdash; District of North Dakota, December 16, 51&ndash;47 (Roll Call 310).</li>
+<li><b>Samuel D. Adkisson</b> &mdash; Eastern District of Tennessee, December 16, 50&ndash;46 (Roll Call 312).</li>
+<li><b>William Grayson Lambert</b> &mdash; District of South Carolina, December 16, 49&ndash;41 (Roll Call 314).</li>
+<li><b>Joseph Patrick Falvey</b> &mdash; Northern District of Indiana, December 18, 49&ndash;41 (Roll Call 319).</li>
+<li><b>Eric James Hamilton</b> &mdash; District of Nebraska, December 18, 49&ndash;45 (Roll Call 321).</li>
+<li><b>Philip Lawrence Aubart</b> &mdash; Middle District of North Carolina, December 18, 50&ndash;39 (Roll Call 323).</li>
+<li><b>Bradford J. Kelley</b> &mdash; Eastern District of Louisiana, December 18, 49&ndash;44 (Roll Call 325).</li>
+<li><b>James P. Sullivan</b> &mdash; Western District of Texas, December 19, 51&ndash;45 (Roll Call 329).</li>
+<li><b>Brian S. Meyers</b> &mdash; Eastern District of North Carolina, December 19, 51&ndash;47 (Roll Call 330).</li>
+<li><b>Gregory Todd Butler</b> &mdash; Fifth Circuit, December 20, 51&ndash;47 (Roll Call 338).</li>
+</ul>
+<p class="small">Count check: 59 judges confirmed this term through November 17, plus 20 more November 18 &ndash; December 20, equals 79. Reuters counted 23 confirmations since the November 3 election, which also includes Gregory Carl Cook (Northern District of Alabama, November 12, 49&ndash;27, Roll Call 260), confirmed before this page&rsquo;s November 16 window. Confirmation date is the Senate vote date, not necessarily the day a judge took the bench.</p>
 </div>
 
 <h2 id="blueslip">How the blue slip works</h2>
@@ -193,31 +195,32 @@ cannot be re-verified, label it "as of" its last verified date.
 </div>
 
 <h2>How this tracker is kept</h2>
-<p>This page is updated <strong>every two weeks</strong>. Between updates the numbers can lag the news by a few days &mdash; during the lame duck the count moves daily &mdash; but what is shown here stays verified rather than fresh-but-wrong. If a fact on this page turns out to be wrong, it is fixed with a dated note saying what changed and why. A correction is not hidden.</p>
-<p class="meta"><strong>Last updated: November 17, 2026.</strong> Next update: about December 1, 2026. Page version 2026-11-17-v1.</p>
+<p>This page was first published November 17, 2026 and refreshed December 20, 2026, after the Senate finished its confirmation votes for the year. What is shown here stays verified rather than fresh-but-wrong. If a fact on this page turns out to be wrong, it is fixed with a dated note saying what changed and why. A correction is not hidden.</p>
+<p class="meta"><strong>Last updated: December 20, 2026.</strong> Next update: after January 3, 2027, when the new Senate convenes and the two returned nominations are resolved one way or the other. Page version 2026-12-20-v2.</p>
 
 <h2 id="sources">Sources</h2>
 <ul>
-<li>Reuters, &ldquo;US Senate confirms Trump appellate judge pick as Oklahoma nominees stall,&rdquo; November 17, 2026 &mdash; <a href="https://www.reuters.com/legal/government/us-senate-confirms-trump-appellate-judge-pick-oklahoma-nominees-stall-2026-11-17/">reuters.com</a></li>
-<li>Reuters, &ldquo;Trump&rsquo;s judge appointment blitz faces Republican resistance,&rdquo; November 15, 2026</li>
-<li>Bloomberg Law, &ldquo;Republican Tensions Again Delay Judicial Nominees in Senate,&rdquo; November 17, 2026 &mdash; <a href="https://news.bloomberglaw.com/us-law-week/republican-tensions-again-delay-judicial-nominees-in-senate">news.bloomberglaw.com</a></li>
-<li>Senate Judiciary Committee, &ldquo;Senate Judiciary Committee Advances 11 Judicial and Executive Nominees,&rdquo; November 17, 2026 &mdash; <a href="https://www.judiciary.senate.gov/press/rep/releases/senate-judiciary-committee-advances-11-judicial-and-executive-nominees">judiciary.senate.gov</a></li>
-<li>Senate Judiciary Committee, Chairman Grassley&rsquo;s opening statement, executive business meeting, November 17, 2026 &mdash; <a href="https://www.judiciary.senate.gov/press/rep/releases/grassley-opens-judiciary-committee-executive-business-meeting-on-district-judges-and-executive-nominees">judiciary.senate.gov</a></li>
-<li>Nomination Notes, &ldquo;Three more of Trump&rsquo;s lifetime judicial nominees advance to the Senate floor,&rdquo; November 17, 2026 &mdash; <a href="https://nominationnotes.substack.com/p/three-more-of-trumps-lifetime-judicial">nominationnotes.substack.com</a></li>
-<li>Washington Examiner, &ldquo;Senate Judiciary Committee advances 11 nominees as key Trump picks remain in limbo,&rdquo; November 17, 2026 &mdash; <a href="https://www.washingtonexaminer.com/news/justice/4805922/senate-judiciary-committee-advances-11-nominees-as-key-trump-picks-remain-in-limbo/">washingtonexaminer.com</a></li>
-<li>Glenn Beck Program, &ldquo;Why Republicans Are Sabotaging Trump&rsquo;s Judges On Their Way Out,&rdquo; YouTube, November 17, 2026 &mdash; <a href="https://www.youtube.com/watch?v=YkYPLjsLow8">youtube.com</a> (the segment that raised the story; claims from it are used here only where independently verified)</li>
-<li>U.S. Courts, judicial vacancies and authorized judgeships &mdash; <a href="https://www.uscourts.gov/judges-judgeships/judicial-vacancies">uscourts.gov</a></li>
+<li>U.S. Senate, Roll Call Votes, 119th Congress 2nd session (2026) &mdash; votes 260&ndash;338 cited above &mdash; <a href="https://www.senate.gov/legislative/LIS/roll_call_lists/vote_menu_119_2.htm">senate.gov</a></li>
+<li>Senate Democratic Caucus, Wrap Up for Saturday, December 19, 2026 (103 en bloc, Butler, Sullivan) &mdash; <a href="https://www.democrats.senate.gov/2026/12/20/wrap-up-for-saturday-december-19-2026">democrats.senate.gov</a></li>
+<li>Senate Judiciary Committee releases: advances two district judges, December 1, 2026; advances 11 judicial nominees, December 8, 2026; partial materials for two judicial nominees; 300th Trump-nominated judge, December 2, 2026; en bloc executive confirmations, December 20, 2026 &mdash; <a href="https://www.judiciary.senate.gov/">judiciary.senate.gov</a></li>
+<li>White House, Nominations Sent to the Senate, November 30, 2026 (Gaiser withdrawn; Fahey and O&rsquo;Neill nominated) &mdash; <a href="https://www.whitehouse.gov/presidential-actions/2026/11/nominations-sent-to-the-senate-f999">whitehouse.gov</a></li>
+<li>U.S. Courts, judicial vacancies summary and current list, retrieved December 20, 2026 &mdash; <a href="https://www.uscourts.gov/judges-judgeships/judicial-vacancies">uscourts.gov</a></li>
+<li>Congressional Record, December 19, 2026 (pro forma schedule; sine die adjournment January 3; new Senate at noon) &mdash; <a href="https://www.govinfo.gov/content/pkg/CREC-2026-12-19/html/CREC-2026-12-19-pt1-PgS6853-2.htm">govinfo.gov</a></li>
+<li>Congressional Research Service, R46664 (Senate Rule XXXI, return of nominations) &mdash; <a href="https://www.congress.gov/crs_external_products/R/PDF/R46664/R46664.4.pdf">congress.gov</a></li>
+<li>Reuters, &ldquo;US Senate Republicans cap judge approvals race with Trump&rsquo;s appeals court nominee,&rdquo; December 20, 2026 (313 total; two unconfirmed) &mdash; <a href="https://www.reuters.com/world/us/us-senate-republicans-cap-judge-approvals-race-with-trumps-appeals-court-nominee-2026-12-20/">reuters.com</a></li>
+<li>Earlier reporting behind the November 17 edition: Reuters, November 15 and 17, 2026; Bloomberg Law, November 17, 2026.</li>
 </ul>
+<p class="small">Flagged as unverified on this page: whether Senator Cornyn physically returned a blue slip for Stephen Fahey (his public support is verified; the slip itself is not). Congress.gov nomination pages were unreachable during this refresh; Senate action history above is from Senate.gov, which is the primary record of Senate votes.</p>
 
 <footer>
 <p>VoterLens is an independent civic project. It is not affiliated with the Oregon Secretary of State or any county elections office. Grades come from the 16-vote Oregon Legislature scorecard; what candidates say is quoted in their own words &mdash; never twisted; sponsors never affect the grades.</p>
-<p>Lame-Duck Judicial Tracker, live November 17, 2026. Page version 2026-11-17-v1. <a href="../index.html">&larr; Back to VoterLens</a></p>
+<p>Lame-Duck Judicial Tracker, live November 17, 2026; refreshed December 20, 2026. Page version 2026-12-20-v2. <a href="../index.html">&larr; Back to VoterLens</a></p>
 </footer>
 </main>
 <script>
 (function(){
   // Live countdown to January 3, 2027 (new Senate seated).
-  var target = new Date(2027, 0, 3, 12, 0, 0);
+  var target = new Date("2027-01-03T12:00:00-05:00");
   var now = new Date();
   var days = Math.max(0, Math.ceil((target.getTime() - now.getTime()) / 86400000));
   var el = document.getElementById('days-left');
