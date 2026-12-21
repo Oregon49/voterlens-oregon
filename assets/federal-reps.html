@@ -29,6 +29,8 @@ var sel=document.getElementById('st');
 Object.keys(NAMES).forEach(function(c){var o=document.createElement('option');o.value=c;o.textContent=NAMES[c];sel.appendChild(o);});
 var q=new URLSearchParams(location.search);
 sel.value=(q.get('state')||'OR').toUpperCase(); if(!NAMES[sel.value])sel.value='OR';
+var STRIPS={"S. 5 Laken Riley Act":"laken-riley","H.R. 22 SAVE Act (proof of citizenship to register)":"save-act","H.R. 1 One Big Beautiful Act":"one-big-beautiful","H.R. 4 Rescissions Act (claw back spending)":"rescissions","H.R. 3838 Defense Authorization FY2026":"ndaa-fy2026","H.R. 5371 Continuing Appropriations (fund government)":"continuing-appropriations-2026","H.R. 5371 Continuing Appropriations (end shutdown)":"continuing-appropriations-2026","H.R. 1968 Full-Year Continuing Appropriations":"full-year-cr-2025","S. 1582 GENIUS Act (stablecoins)":"genius-act"};
+function stripLink(label){var a=STRIPS[label];return a?' · <a href="bill-stripper.html#'+a+'">Bill Stripper strip + VoterLens call</a>':' · Bill Stripper strip coming';}
 function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
 function voteCell(v){if(!v)return '<span class="nv">— no vote recorded</span>';
  var cls=(v==='Yea'||v==='Aye')?'yea':(v==='Nay'||v==='No')?'nay':'nv';
@@ -46,7 +48,7 @@ function render(){
    html+='<div class="card"><h3>'+esc(m.name)+'</h3><div class="party">'+esc(m.party)+' · '+dist+'</div><p>'+grade(m,g[2])+'</p><table>';
    g[2].forEach(function(v){
     var link=g[3]==='house'?'https://clerk.house.gov/Votes/2025'+v.roll:'https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_'+String(v.roll).padStart(5,'0')+'.htm';
-    html+='<tr><td><a href="'+link+'">'+esc(v.label)+'</a> <span class="small">(official roll call) · Bill Stripper strip coming</span><br><span class="small">'+v.date+'</span></td><td style="text-align:right;white-space:nowrap">'+voteCell(m.votes[v.label])+'</td></tr>';
+    html+='<tr><td><a href="'+link+'">'+esc(v.label)+'</a> <span class="small">(official roll call)'+stripLink(v.label)+'</span><br><span class="small">'+v.date+'</span></td><td style="text-align:right;white-space:nowrap">'+voteCell(m.votes[v.label])+'</td></tr>';
    });
    html+='</table></div>';
   });
@@ -57,7 +59,7 @@ sel.addEventListener('change',render); render();
 function breakdown(){
  var D=window.FEDERAL_REPS, all=[];
  Object.keys(D.states).forEach(function(st){D.states[st].forEach(function(m){m._st=st;all.push(m);});});
- var html='<h2>The bills — party breakdown</h2><p>Counted among the current members listed on this page, from the official roll calls linked per bill. &ldquo;No vote recorded&rdquo; means the member was not in office for that vote or did not vote — never counted against anyone. A crossover is a member who voted against most of their own party on that bill. Bill Stripper strips for these scorecard bills are coming; the yes/no call on each bill comes after publisher review.</p>';
+ var html='<h2>The bills — party breakdown</h2><p>Counted among the current members listed on this page, from the official roll calls linked per bill. &ldquo;No vote recorded&rdquo; means the member was not in office for that vote or did not vote — never counted against anyone. A crossover is a member who voted against most of their own party on that bill. Each bill links to its Bill Stripper strip, with a YES / NO / YOUR CALL judgment by stated tests — same tests for both parties&rsquo; bills.</p>';
  [['House',D.house_votes,'rep'],['Senate',D.senate_votes,'sen']].forEach(function(g){
   html+='<h3>'+g[0]+'</h3>';
   g[1].forEach(function(v){
@@ -70,7 +72,7 @@ function breakdown(){
      rows.forEach(function(m){if(m.party===p&&yn(m)&&yn(m)!==maj)cross.push(esc(m.name)+' ('+p.charAt(0)+'-'+m._st+') '+yn(m));});});
    var link=g[2]==='rep'?'https://clerk.house.gov/Votes/2025'+v.roll:'https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_'+String(v.roll).padStart(5,'0')+'.htm';
    html+='<div class="card"><h3><a href="'+link+'">'+esc(v.label)+'</a></h3>'
-     +'<p><strong>'+tally.YES+' YES – '+tally.NO+' NO</strong> among current members ('+tally.NV+' no vote recorded) · '+v.date+' · <span class="small">Bill Stripper strip coming</span></p><table>'
+     +'<p><strong>'+tally.YES+' YES – '+tally.NO+' NO</strong> among current members ('+tally.NV+' no vote recorded) · '+v.date+''+stripLink(v.label)+'</p><table>'
      +Object.keys(party).map(function(p){return '<tr><td>'+esc(p)+'</td><td style="text-align:right">'+party[p].YES+' YES · '+party[p].NO+' NO · '+party[p].NV+' no vote recorded</td></tr>';}).join('')
      +'</table><p class="small"><strong>Crossovers ('+cross.length+'):</strong> '+(cross.length?cross.join(', '):'none — party-line vote')+'</p></div>';
   });
