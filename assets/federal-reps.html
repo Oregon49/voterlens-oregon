@@ -20,7 +20,7 @@ a{color:#2456c8}.small{font-size:.9rem;color:#46515e}
 <select id="st"></select>
 <div id="breakdown"></div>
 <div id="out"></div>
-<p class="small">How this was gathered: member roster checked against the official House and Senate directories (three seats vacant at update: CA District 34, FL District 20, TX District 23 — those districts have no member to list); every vote below is taken from the official House Clerk and Senate roll-call records, linked per bill. A blank vote means the member was not in office for that vote or no vote was recorded — it is never filled in by guessing. Updated December 20, 2026. Key votes shown are 2025 passage votes, the latest complete verified set.</p>
+<p class="small">How this was gathered: member roster checked against the official House and Senate directories (three seats vacant at update: CA District 34, FL District 20, TX District 23 — those districts have no member to list); every vote below is taken from the official House Clerk and Senate roll-call records, linked per bill. A blank vote means the member was not in office for that vote or no vote was recorded — it is never filled in by guessing. Updated December 21, 2026. Key votes shown are 2025 passage votes, the latest complete verified set.</p>
 </main>
 <script src="federal-reps-data.js?v=20261220"></script>
 <script>
@@ -36,6 +36,7 @@ function voteCell(v){if(!v)return '<span class="nv">— no vote recorded</span>'
  var cls=(v==='Yea'||v==='Aye')?'yea':(v==='Nay'||v==='No')?'nay':'nv';
  var word=(v==='Yea'||v==='Aye')?'YES':(v==='Nay'||v==='No')?'NO':v;
  return '<span class="'+cls+'">'+word+'</span>';}
+var ACTIONS={"Jeff Merkley":'<h4 style="margin:.8rem 0 .3rem">On the record — actions, not roll-call votes</h4><p style="margin:0"><strong>Dec. 20, 2026 (about 3:44 a.m. ET) — objected to S. 1462, the Fix Our Forests Act.</strong> Plainly: there was no roll-call vote. The bill was brought up by unanimous consent, which means one senator&rsquo;s objection stops it. Merkley first offered his own substitute — forest-work funding, restoring Forest Service staffing, and public notice/comment on large projects — and Sen. Curtis objected to that substitute. Merkley then objected to passing the original bill. The Senate adjourned about 40 minutes later, and the bill did not pass this Congress. This action is recorded here for the record; it does not change the scorecard grade above, which counts roll-call votes only. <a href="https://www.govinfo.gov/content/pkg/CREC-2026-12-19/html/CREC-2026-12-19-pt1-PgS6832-2.htm">Congressional Record, Dec. 19, 2026 session, pages S6832&ndash;S6834</a></p>'};
 function grade(m,vs){var yes=0,tot=0;vs.forEach(function(v){var x=m.votes[v.label];if(x==='Yea'||x==='Aye'){yes++;tot++;}else if(x==='Nay'||x==='No'){tot++;}});if(!tot)return 'Grade: — (no votes recorded on this list)';var p=yes/tot;var L=p>=.9?'A':p>=.8?'B':p>=.7?'C':p>=.6?'D':'F';return 'Scorecard grade: <strong>'+L+'</strong> — voted YES on '+yes+' of '+tot+' recorded votes on this list';}
 function render(){
  var code=sel.value, D=window.FEDERAL_REPS, ms=D.states[code]||[];
@@ -50,7 +51,7 @@ function render(){
     var link=g[3]==='house'?'https://clerk.house.gov/Votes/2025'+v.roll:'https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_'+String(v.roll).padStart(5,'0')+'.htm';
     html+='<tr><td><a href="'+link+'">'+esc(v.label)+'</a> <span class="small">(official roll call)'+stripLink(v.label)+'</span><br><span class="small">'+v.date+'</span></td><td style="text-align:right;white-space:nowrap">'+voteCell(m.votes[v.label])+'</td></tr>';
    });
-   html+='</table></div>';
+   html+='</table>'+(ACTIONS[m.name]||'')+'</div>';
   });
  });
  document.getElementById('out').innerHTML=html;
