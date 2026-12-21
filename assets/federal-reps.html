@@ -1,6 +1,6 @@
 <!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Your Federal Representatives &amp; How They Voted — VoterLens</title>
+<title>Your Federal Representatives &amp; How They Voted — VoterLens USA</title>
 <style>
 body{margin:0;font-family:system-ui,sans-serif;background:#f2f5f7;color:#111820;line-height:1.5}
 main{max-width:860px;margin:0 auto;padding:1rem;background:#fff;min-height:100vh}
@@ -12,9 +12,9 @@ table{width:100%;border-collapse:collapse;font-size:.95rem}td{padding:.35rem .2r
 .yea{color:#1e6b1e;font-weight:800}.nay{color:#9d3a25;font-weight:800}.nv{color:#666;font-weight:700}
 a{color:#2456c8}.small{font-size:.9rem;color:#46515e}
 </style></head><body><main>
-<p><a href="../index.html">&larr; VoterLens home</a></p>
+<p><a href="../index.html">&larr; VoterLens USA home</a></p>
 <h1>Your federal representatives — and how they voted</h1>
-<p>Who speaks for your state in Washington right now, and how each one voted on key bills. No grades yet: the bill list below is staged for publisher approval before any grade is figured.</p>
+<p>Who speaks for your state in Washington right now, and how each one voted on key bills. Each member carries a scorecard grade on the approved bill list below. <strong>What the grade means, plainly:</strong> a higher grade means the member voted YES on a larger share of these bills; a lower grade means a smaller share. It measures alignment with this bill list as approved — it is not a verdict that a member is good or bad. Votes with no vote recorded — including Present and Not Voting — are left out, never counted against anyone.</p>
 <div class="note"><strong>Plain truth about ZIP codes:</strong> a ZIP code picks your state, but mail routes cross House district lines, so a ZIP alone cannot prove which House member is yours. We will not guess. Every House member for your state is listed with their district number — find yours, or check your voter registration. Address lookup is staged, not live yet.</div>
 <label for="st"><strong>Pick your state</strong></label>
 <select id="st"></select>
@@ -33,6 +33,7 @@ function voteCell(v){if(!v)return '<span class="nv">— no vote recorded</span>'
  var cls=(v==='Yea'||v==='Aye')?'yea':(v==='Nay'||v==='No')?'nay':'nv';
  var word=(v==='Yea'||v==='Aye')?'YES':(v==='Nay'||v==='No')?'NO':v;
  return '<span class="'+cls+'">'+word+'</span>';}
+function grade(m,vs){var yes=0,tot=0;vs.forEach(function(v){var x=m.votes[v.label];if(x==='Yea'||x==='Aye'){yes++;tot++;}else if(x==='Nay'||x==='No'){tot++;}});if(!tot)return 'Grade: — (no votes recorded on this list)';var p=yes/tot;var L=p>=.9?'A':p>=.8?'B':p>=.7?'C':p>=.6?'D':'F';return 'Scorecard grade: <strong>'+L+'</strong> — voted YES on '+yes+' of '+tot+' recorded votes on this list';}
 function render(){
  var code=sel.value, D=window.FEDERAL_REPS, ms=D.states[code]||[];
  var html='<h2>'+NAMES[code]+'</h2>';
@@ -41,7 +42,7 @@ function render(){
   html+='<h2>'+g[1]+'</h2>';
   ms.filter(function(m){return m.type===g[0];}).forEach(function(m){
    var dist=m.type==='rep'?('District '+(m.district===0?'at-large (whole state)':m.district)):'Statewide';
-   html+='<div class="card"><h3>'+esc(m.name)+'</h3><div class="party">'+esc(m.party)+' · '+dist+'</div><table>';
+   html+='<div class="card"><h3>'+esc(m.name)+'</h3><div class="party">'+esc(m.party)+' · '+dist+'</div><p>'+grade(m,g[2])+'</p><table>';
    g[2].forEach(function(v){
     var link=g[3]==='house'?'https://clerk.house.gov/Votes/2025'+v.roll:'https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_'+String(v.roll).padStart(5,'0')+'.htm';
     html+='<tr><td><a href="'+link+'">'+esc(v.label)+'</a><br><span class="small">'+v.date+'</span></td><td style="text-align:right;white-space:nowrap">'+voteCell(m.votes[v.label])+'</td></tr>';
