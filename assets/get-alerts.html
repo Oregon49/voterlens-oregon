@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Get Alerts — VoterLens USA</title>
+<style>
+  :root{--navy:#16265c;--red:#b5442c;--ink:#1a1a1a;--muted:#555;--page:#f2f4f7;--border:#e2e6ea}
+  *{box-sizing:border-box}
+  body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:var(--page);color:var(--ink);line-height:1.6}
+  header{background:var(--navy);color:#fff;padding:26px 16px 22px;text-align:center}
+  header .kicker{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#bcd0e4;margin:0 0 6px}
+  header h1{margin:0;font-size:28px;line-height:1.25}
+  header p{margin:8px auto 0;max-width:640px;color:#d7e2ee}
+  main{max-width:760px;margin:0 auto;padding:18px 16px 48px}
+  .card{background:#fff;border:1px solid var(--border);border-radius:12px;padding:18px;margin:0 0 14px}
+  .card h2{margin:0 0 8px;font-size:20px;color:var(--navy)}
+  label{display:block;font-weight:700;margin:14px 0 6px}
+  input[type=email],input[type=text]{width:100%;min-height:52px;font-size:1.05rem;padding:12px;border:1px solid var(--border);border-radius:10px}
+  .check{display:flex;gap:12px;align-items:flex-start;min-height:52px;padding:10px 0;font-weight:400}
+  .check input{width:26px;height:26px;flex:0 0 auto;margin-top:2px}
+  .check small{display:block;color:var(--muted)}
+  button{width:100%;min-height:56px;background:var(--navy);color:#fff;border:0;border-radius:12px;font-size:1.1rem;font-weight:700;margin-top:16px}
+  .status{margin-top:14px;font-weight:700}
+  .status a{color:var(--navy)}
+  .note{color:var(--muted);font-size:.95rem}
+  .doors{display:flex;flex-direction:column;gap:10px}
+  .door{display:flex;align-items:center;min-height:56px;background:#fff;color:var(--navy);border:1px solid var(--border);border-radius:12px;padding:12px 16px;text-decoration:none;font-weight:700}
+  .door .arrow{margin-left:auto;color:var(--red)}
+  footer{max-width:760px;margin:0 auto;padding:0 16px 40px;color:var(--muted);font-size:.9rem}
+</style>
+</head>
+<body>
+<header>
+  <p class="kicker">VoterLens USA</p>
+  <h1>Get alerts</h1>
+  <p>We&rsquo;ll tell you when something happens — you don&rsquo;t have to keep checking.</p>
+</header>
+<main>
+  <section class="card">
+    <h2>Sign up for email alerts</h2>
+    <p>No account, no password. Check what you want to hear about, and we email you only about those things. Every alert links straight to the item. Stop anytime with one click.</p>
+    <p class="note">Our calls in plain English: <b>YES</b> means we suggest a yes vote — the bill should pass. <b>NO</b> means we suggest a no vote — it should not pass. <b>YOUR CALL</b> means you decide.</p>
+    <form id="alerts-form" novalidate>
+      <label for="email">Email address</label>
+      <input type="email" id="email" name="email" autocomplete="email" required placeholder="you@example.com">
+      <label for="zip">ZIP code <span class="note">(optional — only for the state filter)</span></label>
+      <input type="text" id="zip" name="zip" inputmode="numeric" maxlength="5" autocomplete="postal-code" placeholder="97355">
+      <label>Alert me when:</label>
+      <label class="check"><input type="checkbox" name="cat" value="bill-stripped"><span><b>A bill is stripped</b><small>Plain-English breakdown of a bill, with our call</small></span></label>
+      <label class="check"><input type="checkbox" name="cat" value="vote-taken"><span><b>A vote is taken</b><small>House or Senate votes on a bill we&rsquo;ve stripped</small></span></label>
+      <label class="check"><input type="checkbox" name="cat" value="court-hears"><span><b>The Supreme Court hears a case</b><small>Argument scheduled or held</small></span></label>
+      <label class="check"><input type="checkbox" name="cat" value="court-rules"><span><b>The Supreme Court rules</b><small>A decision comes down</small></span></label>
+      <label class="check"><input type="checkbox" id="state-only"><span><b>Only my state</b><small>Limit alerts to my state&rsquo;s delegation and ballot (uses your ZIP)</small></span></label>
+      <label class="check"><input type="checkbox" id="consent"><span>Yes, email me VoterLens alerts about the items I checked. I can stop anytime with one click.</span></label>
+      <button type="submit">Sign me up</button>
+      <p class="status" id="status" role="status" aria-live="polite"></p>
+    </form>
+    <p class="note">Privacy, plainly: we collect your email, optional ZIP, and the boxes you checked — nothing else. The list is never sold, rented, or shared with anyone. Nobody who doesn&rsquo;t confirm ever gets an alert.</p>
+  </section>
+  <nav class="doors" aria-label="Back to VoterLens USA">
+    <a class="door" href="../">All boards <span class="arrow" aria-hidden="true">›</span></a>
+    <a class="door" href="referendum.html">Referendum — raise your hand <span class="arrow" aria-hidden="true">›</span></a>
+  </nav>
+</main>
+<footer>Free and nonpartisan. Sources and caveats are shown plainly on each VoterLens USA page.</footer>
+<script>
+(function () {
+  var form = document.getElementById('alerts-form');
+  var status = document.getElementById('status');
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    var cats = Array.prototype.map.call(
+      form.querySelectorAll('input[name=cat]:checked'), function (c) { return c.value; });
+    var payload = {
+      kind: 'subscribe',
+      email: document.getElementById('email').value.trim(),
+      zip: document.getElementById('zip').value.trim(),
+      categories: cats,
+      stateOnly: document.getElementById('state-only').checked,
+      consent: document.getElementById('consent').checked
+    };
+    status.textContent = 'Sending…';
+    fetch('/api/alerts', { method: 'POST', headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify(payload) })
+      .then(function (r) { return r.json().then(function (j) { return { ok: r.ok, j: j }; }); })
+      .then(function (x) {
+        if (!x.ok || !x.j.ok) { status.textContent = (x.j && x.j.error) || 'Something went wrong. Please try again.'; return; }
+        status.textContent = x.j.message;
+        if (x.j.confirmUrl) {
+          var a = document.createElement('a');
+          a.href = x.j.confirmUrl; a.textContent = 'Tap here to confirm (preview test link)';
+          status.appendChild(document.createElement('br')); status.appendChild(a);
+        }
+      })
+      .catch(function () { status.textContent = 'Network error. Please try again.'; });
+  });
+})();
+</script>
+</body>
+</html>

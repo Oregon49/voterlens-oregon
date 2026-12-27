@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Referendum — VoterLens USA</title>
+<style>
+  :root{--navy:#16265c;--red:#b5442c;--ink:#1a1a1a;--muted:#555;--page:#f2f4f7;--border:#e2e6ea}
+  *{box-sizing:border-box}
+  body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:var(--page);color:var(--ink);line-height:1.6}
+  header{background:var(--navy);color:#fff;padding:26px 16px 22px;text-align:center}
+  header .kicker{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#bcd0e4;margin:0 0 6px}
+  header h1{margin:0;font-size:28px;line-height:1.25}
+  header p{margin:8px auto 0;max-width:640px;color:#d7e2ee}
+  .pill{display:inline-block;background:var(--red);color:#fff;border-radius:999px;padding:2px 12px;font-size:.78rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;margin-top:12px}
+  main{max-width:760px;margin:0 auto;padding:18px 16px 48px}
+  .card{background:#fff;border:1px solid var(--border);border-radius:12px;padding:18px;margin:0 0 14px}
+  .card h2{margin:0 0 8px;font-size:20px;color:var(--navy)}
+  .card ol{margin:0;padding-left:22px}.card li{margin:0 0 8px}
+  label{display:block;font-weight:700;margin:14px 0 6px}
+  input[type=email],input[type=text],textarea,select{width:100%;min-height:52px;font-size:1.05rem;padding:12px;border:1px solid var(--border);border-radius:10px;font-family:inherit}
+  .check{display:flex;gap:12px;align-items:flex-start;min-height:52px;padding:10px 0;font-weight:400}
+  .check input{width:26px;height:26px;flex:0 0 auto;margin-top:2px}
+  button{width:100%;min-height:56px;background:var(--navy);color:#fff;border:0;border-radius:12px;font-size:1.1rem;font-weight:700;margin-top:16px}
+  .status{margin-top:14px;font-weight:700}
+  .note{color:var(--muted);font-size:.95rem}
+  .advocacy{border-left:6px solid var(--red)}
+  .doors{display:flex;flex-direction:column;gap:10px}
+  .door{display:flex;align-items:center;min-height:56px;background:#fff;color:var(--navy);border:1px solid var(--border);border-radius:12px;padding:12px 16px;text-decoration:none;font-weight:700}
+  .door .arrow{margin-left:auto;color:var(--red)}
+  footer{max-width:760px;margin:0 auto;padding:0 16px 40px;color:var(--muted);font-size:.9rem}
+</style>
+</head>
+<body>
+<header>
+  <p class="kicker">VoterLens USA</p>
+  <h1>Referendum</h1>
+  <p>Should the people have a say? Here is how you help put a question on the ballot.</p>
+  <span class="pill">Preview — first item coming</span>
+</header>
+<main>
+  <section class="card advocacy">
+    <h2>Plainly stated: this page is advocacy</h2>
+    <p>The rest of VoterLens USA is factual and nonpartisan — your ballot, the boards, and our calls (<b>YES</b> means we suggest a yes vote, <b>NO</b> means we suggest a no vote, <b>YOUR CALL</b> means you decide). This Referendum page is different: it helps gather signatures for a chosen item. That is advocacy, and we label it as such so there is no confusion.</p>
+  </section>
+  <section class="card">
+    <h2>How it works</h2>
+    <ol>
+      <li><b>Suggest an item</b> below — anything you think the people should vote on directly.</li>
+      <li>Allan picks <b>one or two</b> useful items. Not everything suggested can run.</li>
+      <li>When an item opens, <b>raise your hand</b> and we email you the signature sheet and plain instructions.</li>
+      <li>You sign in ink — a tap in an app is not a legal signature. Sheets come one signature per page, or a family sheet with four or five lines.</li>
+      <li>You mail the signed sheet to the <b>signature collector</b> named in the instructions — <b>never to VoterLens</b>. Nobody has to run around with a clipboard.</li>
+    </ol>
+    <p class="note">First item: a constitutional change is planned and will be named here when it opens. Until then, suggestions and raise-hand signups below are how the list gets built, so an item can move within days once it opens.</p>
+    <p><a href="signature-sheet-sample.html">See a sample signature sheet</a> <span class="note">(marked SAMPLE — not for signing)</span></p>
+  </section>
+  <section class="card">
+    <h2>Raise your hand</h2>
+    <p>Say you want the signature sheet when the first item opens. This is a separate signup from alerts — checking this box does not sign you up for anything else.</p>
+    <form id="raise-form" novalidate>
+      <label for="r-email">Email address</label>
+      <input type="email" id="r-email" autocomplete="email" required placeholder="you@example.com">
+      <label for="r-zip">ZIP code</label>
+      <input type="text" id="r-zip" inputmode="numeric" maxlength="5" autocomplete="postal-code" placeholder="97355">
+      <label for="r-sheet">Which sheet?</label>
+      <select id="r-sheet">
+        <option value="one-signature">One signature per page — just me</option>
+        <option value="family">Family sheet — four or five lines</option>
+      </select>
+      <label class="check"><input type="checkbox" id="r-consent"><span>Yes, email me the referendum signature sheet and instructions when the item opens. I can stop anytime.</span></label>
+      <button type="submit">Raise my hand</button>
+      <p class="status" id="r-status" role="status" aria-live="polite"></p>
+    </form>
+  </section>
+  <section class="card">
+    <h2>Suggest an item</h2>
+    <form id="suggest-form" novalidate>
+      <label for="s-email">Email address</label>
+      <input type="email" id="s-email" autocomplete="email" required placeholder="you@example.com">
+      <label for="s-zip">ZIP code <span class="note">(optional)</span></label>
+      <input type="text" id="s-zip" inputmode="numeric" maxlength="5" autocomplete="postal-code" placeholder="97355">
+      <label for="s-idea">What should the people vote on?</label>
+      <textarea id="s-idea" rows="4" maxlength="1000" placeholder="Say it plainly — what changes, and why it matters."></textarea>
+      <label class="check"><input type="checkbox" id="s-consent"><span>Yes, you may email me about this suggestion.</span></label>
+      <button type="submit">Send my suggestion</button>
+      <p class="status" id="s-status" role="status" aria-live="polite"></p>
+    </form>
+    <p class="note">Your email is used only for what you checked. The list is never sold, rented, or shared.</p>
+  </section>
+  <nav class="doors" aria-label="Back to VoterLens USA">
+    <a class="door" href="../">All boards <span class="arrow" aria-hidden="true">›</span></a>
+    <a class="door" href="get-alerts.html">Get alerts <span class="arrow" aria-hidden="true">›</span></a>
+  </nav>
+</main>
+<footer>Free and nonpartisan boards; this Referendum page is labeled advocacy. Sources and caveats are shown plainly on each VoterLens USA page.</footer>
+<script>
+(function () {
+  function wire(formId, statusId, build) {
+    var form = document.getElementById(formId);
+    var status = document.getElementById(statusId);
+    form.addEventListener('submit', function (e) {
+      e.preventDefault();
+      status.textContent = 'Sending…';
+      fetch('/api/alerts', { method: 'POST', headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(build()) })
+        .then(function (r) { return r.json().then(function (j) { return { ok: r.ok, j: j }; }); })
+        .then(function (x) { status.textContent = x.j.message || x.j.error || 'Something went wrong. Please try again.'; })
+        .catch(function () { status.textContent = 'Network error. Please try again.'; });
+    });
+  }
+  wire('raise-form', 'r-status', function () {
+    return { kind: 'raise-hand',
+      email: document.getElementById('r-email').value.trim(),
+      zip: document.getElementById('r-zip').value.trim(),
+      sheet: document.getElementById('r-sheet').value,
+      consent: document.getElementById('r-consent').checked };
+  });
+  wire('suggest-form', 's-status', function () {
+    return { kind: 'suggest',
+      email: document.getElementById('s-email').value.trim(),
+      zip: document.getElementById('s-zip').value.trim(),
+      idea: document.getElementById('s-idea').value.trim(),
+      consent: document.getElementById('s-consent').checked };
+  });
+})();
+</script>
+</body>
+</html>

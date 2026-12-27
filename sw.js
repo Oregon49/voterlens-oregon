@@ -1,4 +1,5 @@
 // VoterLens service worker — enables PWA install prompt, basic offline shell
+// v30 (Dec 26, 2026): opt-in + referendum preview branch; cache bumped per rule.
 // v6 (Dec 20, 2026): Bill Stripper federal page; cache bumped per rule.
 // v5 (Dec 17, 2026): cache name bumped so activate clears every older cache;
 // Dec 16 night a phone ran pre-merge front-door.js from cache and told a
@@ -8,7 +9,7 @@
 // (swipe away and reopen) never fetched at all. v4 forces the navigation
 // fetch past the HTTP cache, and the page itself reloads on bfcache restore
 // (see index.html pageshow handler). Old cache is cleared on activate.
-var CACHE = 'voterlens-v29';
+var CACHE = 'voterlens-v30';
 var SHELL = ['/', '/index.html', '/manifest.json', '/assets/icon-192.png', '/assets/icon-512.png'];
 self.addEventListener('install', function(e) {
   e.waitUntil(caches.open(CACHE).then(function(c) { return c.addAll(SHELL); }).then(function() { return self.skipWaiting(); }));
